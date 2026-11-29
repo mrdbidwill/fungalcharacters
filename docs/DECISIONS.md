@@ -128,3 +128,4 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 - Phones (Will, 2026-11-29): some people do this work almost entirely on a phone, so it must work well there. Will uploaded from an iPhone the same day: it worked (description made, quick review saved), but it is a lot to do on a phone.
 - Phone review, first batch (Will agreed, 2026-11-29): on narrow screens each value is a card; "Photo n" opens the photo over the page and returns to the same spot; one Save stays on screen and keeps your place. Next batch: "Select photos" near the top for signed-in users, and review by part with sections that fold away.
 
+- Universal mushroom glossary (Will, 2026-11-29): no action now. Mention it only as a totally separate future possibility.
