@@ -253,3 +253,6 @@ fieldset.field summary { cursor: pointer; font-weight: 700; }
 details.editor label, details.editor fieldset.plain label { display: block; font-weight: 400; margin: .25rem 0; }
 .editor input[type=text] { width: 100%; }
 .editor .choices { max-width: 22rem; }
+
+/* Long option names must not widen the page on a phone. */
+.filter select, .filter input[type=search] { max-width: 100%; min-width: 0; }
