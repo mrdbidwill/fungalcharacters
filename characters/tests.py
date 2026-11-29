@@ -579,7 +579,8 @@ class ReleaseBuildTests(TestCase):
         from pathlib import Path
         from .release import build_release
         out = Path(tempfile.mkdtemp())
-        summary = build_release(version, "2026-11-26", "Test notes.", out_root=out)
+        # Compared with a fixed earlier release, so publishing a new one does not change what these tests see.
+        summary = build_release(version, "2026-11-26", "Test notes.", out_root=out, previous="1.1.0")
         return out / version, summary
 
     def test_release_has_every_format_and_the_same_structure(self):
