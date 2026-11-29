@@ -1,0 +1,16 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% blocktranslate %}Suggest a change: {{ name }}{% endblocktranslate %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<p><a href="{{ back }}">← {% translate "Back" %}</a></p>
+<div class="prose">
+<h1>{% blocktranslate %}Suggest a change: {{ name }}{% endblocktranslate %}</h1>
+<p><code>{{ obj.code }}</code></p>
+<p>{% translate "Change what you think should be different and say why. Nothing changes until the administrator accepts it. Accepted wording is public, credited to you, and dedicated to the public domain (CC0). An accepted removal hides the entry from the public." %}</p>
+</div>
+<form class="form" method="post">{% csrf_token %}
+  {{ form.as_div }}
+  <div class="actions"><button type="submit">{% translate "Send suggestion" %}</button></div>
+</form>
+{% endblock %}

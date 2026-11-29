@@ -1153,3 +1153,82 @@ class WithheldWordingTests(TestCase):
         self.assertTrue(withheld.HASHES)
         self.assertEqual(withheld.shown("An ordinary definition."), "An ordinary definition.")
 
+
+class SuggestionTests(TestCase):
+    """Suggest a change (Will, 2026-11-29): anyone contributing may propose; only the admin's acceptance changes data."""
+
+    def test_suggest_then_accept_or_decline(self):
+        from .models import Suggestion
+        c = Character.objects.get(code="FCC00019")
+        url = "/id/FCC00019/suggest/"
+        self.assertEqual(self.client.get(url).status_code, 302)                       # sign in first
+        ann = contributor("ann")
+        self.client.force_login(ann)
+        current = {"name": c.name, "scientific_name": label(c, "scientific_name"), "definition": c.description}
+        current["scientific_name"] = c.props.get("name_scientific", "")
+        long_why = "The present wording does not say where on the cap the measurement is taken, so readers differ. " * 3
+        self.assertContains(self.client.post(url, dict(current, why="x")), "Nothing is different yet")
+        self.client.post(url, dict(current, definition="Widest distance across the cap.", why=long_why))
+        s = Suggestion.objects.get()
+        self.assertEqual(s.after, {"definition": "Widest distance across the cap."})
+        c.refresh_from_db()
+        self.assertNotEqual(c.description, s.after["definition"])                     # nothing changes yet
+        self.assertEqual(self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept"}).status_code, 404)
+        self.client.force_login(contributor("bob"))
+        self.assertNotContains(self.client.get("/suggestions/"), "Widest distance")   # private to its author
+        admin = make_admin("boss")
+        self.client.force_login(admin)
+        self.assertContains(self.client.get("/suggestions/"), "Suggestions (1)")
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept", "answer": "Thanks"})
+        c.refresh_from_db()
+        self.assertEqual(c.description, "Widest distance across the cap.")
+        self.assertEqual(label(c, "definition"), "Widest distance across the cap.")
+        latest = c.history.order_by("-history_date", "-history_id").first()
+        self.assertEqual(latest.history_user, ann)                                    # credited to the suggester
+        self.assertIn("Accepted suggestion", latest.history_change_reason)
+        page = self.client.get("/id/FCC00019/history/").content.decode()
+        self.assertIn("ann", page)
+        self.assertEqual(self.client.post(f"/suggestions/{s.pk}/", {"decision": "decline"}).status_code, 404)
+
+    def test_value_option_removal_hides_and_decline_changes_nothing(self):
+        from .models import Suggestion, ValueOption
+        v = ValueOption.objects.get(code="FCV00157")
+        self.client.force_login(contributor("cat"))
+        url = f"/id/{v.code}/suggest/"
+        self.client.post(url, {"name": "Bowed", "definition": v.description or "", "why": "x"})
+        self.client.post(url, {"name": v.name, "definition": v.description or "", "hide": "on", "why": "Repeats."})
+        rename, removal = Suggestion.objects.order_by("id")
+        self.client.force_login(make_admin("boss"))
+        self.client.post(f"/suggestions/{rename.pk}/", {"decision": "decline"})
+        self.client.post(f"/suggestions/{removal.pk}/", {"decision": "accept"})
+        v.refresh_from_db()
+        self.assertEqual(v.name, "Arched")
+        self.assertTrue(ItemMeta.objects.get(item_type="LookupItem", item_id=v.pk).is_hidden)
+
+
+class SuggestionSafetyTests(TestCase):
+    def test_credit_only_for_what_the_suggestion_wrote_and_no_duplicate_names(self):
+        from .forms import set_label
+        from .models import Suggestion
+        c = Character.objects.get(code="FCC00019")
+        ann, admin = contributor("ann"), make_admin("boss")
+        set_label("MrCharacter", c.pk, "definition", "Same words.", "admin edit")
+        before = list(Label.history.filter(labelable_id=c.pk, label_type="definition").values_list("history_id", "history_user_id"))
+        s = Suggestion.objects.create(user=ann, item_type="MrCharacter", item_id=c.pk, code=c.code, why="y",
+                                      before={"definition": c.description}, after={"definition": "Same words."})
+        self.client.force_login(admin)
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept"})
+        after = list(Label.history.filter(labelable_id=c.pk, label_type="definition").values_list("history_id", "history_user_id"))
+        self.assertEqual(before, after)                       # the earlier line is not re-credited
+        taken = Character.objects.get(code="FCC00018")
+        s = Suggestion.objects.create(user=ann, item_type="MrCharacter", item_id=c.pk, code=c.code, why="y",
+                                      before={"name": c.name}, after={"name": taken.name.upper()})
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept"})
+        s.refresh_from_db()
+        self.assertEqual(s.status, "pending")
+    def test_a_long_reason_never_fails(self):
+        c = Character.objects.get(code="FCC00019")
+        c.comments, c._change_reason = "note", "long " * 60
+        c.save()
+        self.assertEqual(len(c.history.first().history_change_reason), 100)
+

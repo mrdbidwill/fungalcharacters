@@ -25,6 +25,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
 from simple_history.models import HistoricalRecords
+from simple_history.signals import pre_create_historical_record
 
 # labels.labelable_type values used by the release.
 CHARACTER_TYPE = "MrCharacter"
@@ -468,3 +469,37 @@ class PhotoJob(models.Model):
 def _remove_photo_files(sender, instance, **kwargs):
     """However a job row goes (including with its user), its photos go too."""
     shutil.rmtree(Path(settings.UPLOADS_DIR) / str(instance.pk), ignore_errors=True)
+
+
+class Suggestion(models.Model):
+    """A contributor's proposed change to a character or value option, which the admin accepts or declines
+    (Will, 2026-11-29). Website table; nothing changes until it is accepted."""
+
+    PENDING, ACCEPTED, DECLINED = "pending", "accepted", "declined"
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.PROTECT, related_name="suggestions")
+    item_type = models.CharField(max_length=50)   # CHARACTER_TYPE or VALUE_TYPE
+    item_id = models.BigIntegerField()
+    code = models.CharField(max_length=16)
+    before = models.JSONField()                   # the wording when it was suggested
+    after = models.JSONField()                    # only the fields to change
+    hide = models.BooleanField(default=False)     # "this should be removed": accepting hides it (reversible)
+    why = models.TextField(max_length=1000)
+    status = models.CharField(max_length=10, default=PENDING)
+    answer = models.TextField(blank=True, max_length=1000)
+    created_at = models.DateTimeField(default=timezone.now)
+    decided_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-created_at", "-id"]
+
+    def __str__(self):
+        return f"Suggestion {self.pk} for {self.code} ({self.status})"
+
+
+@receiver(pre_create_historical_record)
+def _fit_reason(sender, history_instance, **kwargs):
+    """The history's reason column holds 100 characters; a longer reason is cut, never an error."""
+    reason = history_instance.history_change_reason
+    if reason and len(reason) > 100:
+        history_instance.history_change_reason = reason[:99] + "…"

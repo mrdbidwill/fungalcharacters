@@ -57,6 +57,7 @@
       </span>
       {% if user.is_authenticated %}
         <a href="{% url 'characters:account' %}" title="{% translate "Your account" %}"{% if here == 'account' %} aria-current="page"{% endif %}><strong>{{ user.username }}</strong></a>
+        <a href="{% url 'characters:suggestions' %}">{% translate "Suggestions" %}{% if suggestions_waiting %} ({{ suggestions_waiting }}){% endif %}</a>
         {% if user.is_superuser %}<a href="{% url 'characters:report' %}">{% translate "Corrections" %}</a> <a href="{% url 'admin:index' %}">{% translate "Admin" %}</a>{% endif %}
         <form class="inline" method="post" action="{% url 'account_logout' %}">{% csrf_token %}<button class="link" type="submit">{% translate "Sign out" %}</button></form>
       {% else %}

@@ -283,3 +283,5 @@ details.part > summary h3 { display: inline; margin-inline-end: .5rem; }
 details.part { border-bottom: 2px solid var(--line); }
 details.about-upload { margin: 1.5rem 0; }
 details.about-upload > summary { font-weight: 700; color: var(--link); }
+.suggestion { border: 2px solid var(--line); border-radius: 10px; padding: .25rem 1rem .75rem; margin: 0 0 1rem; max-width: 52rem; }
+.suggestion h3 { margin-top: .75rem; }

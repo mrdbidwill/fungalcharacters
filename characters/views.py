@@ -938,6 +938,7 @@ def delete_account(request):
             with transaction.atomic():
                 logout(request)
                 from .uploads import erase
+                user.suggestions.filter(status="pending").delete()
                 erase(user.photo_jobs.all())
                 _anonymize(user)
             messages.success(request, _("Your account has been deleted. Your contributions stay on the site, credited to a former contributor."))
@@ -1011,6 +1012,8 @@ Disallow: /value-types/new/
 Disallow: /sources/new/
 Disallow: /languages/*/next/
 Disallow: /*/edit/
+Disallow: /*/suggest/
+Disallow: /suggestions/
 Disallow: /*/delete/
 Disallow: /*/translate/
 Disallow: /*/values/new/

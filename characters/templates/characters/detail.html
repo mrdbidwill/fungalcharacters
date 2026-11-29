@@ -17,6 +17,7 @@
   {% if c|editable_by:user %}<a href="{% url 'characters:edit' c.code %}">{% translate "Edit" %}</a> <a href="{% url 'characters:delete' c.code %}">{% translate "Delete" %}</a>{% endif %}
   {% include "characters/_admin_hide.html" with kind="character" obj_pk=c.pk %}
   <a href="{% url 'characters:history_by_code' c.code %}">{% translate "Edit history" %}</a>
+  <a rel="nofollow" href="{% url 'characters:suggest' c.code %}">{% translate "Suggest a change" %}</a>
   <a rel="nofollow" href="{% url 'characters:review_request' 'character' c.pk %}">{% translate "Needs review" %}</a>
   {% if user.is_authenticated %}<a href="{% url 'characters:translate' c.code %}">{% translate "Translate" %}</a>{% endif %}
 </p>
@@ -54,6 +55,7 @@
       <td><div class="actions">
         {% if v|editable_by:user %}<a href="{% url 'characters:edit' v.code %}">{% translate "Edit" %}</a> <a href="{% url 'characters:delete' v.code %}">{% translate "Delete" %}</a>{% endif %}
         {% include "characters/_admin_hide.html" with kind="value" obj_pk=v.pk hidden=v.hidden %}
+        <a rel="nofollow" href="{% url 'characters:suggest' v.code %}">{% translate "Suggest a change" %}<span class="visually-hidden">: {{ v.name }}</span></a>
         <a href="{% url 'characters:history_by_code' v.code %}">{% translate "History" %}</a>
       </div></td>
     </tr>

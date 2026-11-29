@@ -1,0 +1,10 @@
+{% load i18n %}<p class="muted">{{ s.user.username }}, {{ s.created_at|date:"Y-m-d" }}</p>
+{% for c in s.changes %}
+<dl class="fields">
+  <dt>{{ c.label }}: {% translate "was" %}</dt><dd>{{ c.before|default:"—" }}</dd>
+  <dt>{% translate "suggested" %}</dt><dd><strong>{{ c.after|default:"—" }}</strong></dd>
+  {% if c.moved and s.status == "pending" %}<dt>{% translate "now" %}</dt><dd class="warn">{{ c.now|default:"—" }} ({% translate "changed since this was suggested" %})</dd>{% endif %}
+</dl>
+{% endfor %}
+{% if s.hide %}<p><strong>{% translate "Suggests removing this entry." %}</strong> {% if admin and s.status == "pending" %}{% translate "Accepting hides it; you can show it again." %}{% endif %}</p>{% endif %}
+<p><strong>{% translate "Why" %}:</strong> {{ s.why }}</p>

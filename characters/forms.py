@@ -1,3 +1,4 @@
+import re
 from difflib import SequenceMatcher
 
 from django import forms
@@ -16,6 +17,7 @@ AGREE_LABEL = _("I agree: everything I add to fungalcharacters.org is dedicated 
 AGREE_HELP = mark_safe(_('Do not paste text copied from books or websites unless its license allows it. '
                          '<a href="/privacy/">Contributions and privacy</a>.'))
 
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 SIMILARITY = 0.85  # names at least this similar (after normalizing) are shown before saving
 
 
@@ -49,7 +51,7 @@ def ensure_history_baseline(obj):
         )
 
 
-def set_label(item_type, item_id, label_type, text, reason, language="en"):
+def set_label(item_type, item_id, label_type, text, reason, language="en", user=None):
     """Create, update or remove one label so it matches `text`. Returns (label or None, created)."""
     text = (text or "").strip()
     label = Label.objects.filter(
@@ -57,16 +59,23 @@ def set_label(item_type, item_id, label_type, text, reason, language="en"):
     ).first()
     if label:
         ensure_history_baseline(label)
+    def credit(row):   # only a row this call writes is credited to `user`
+        if user is not None:
+            row._history_user = user
+
     if label and not text:
+        credit(label)
         label._change_reason = reason
         label.delete()
     elif label and label.text != text:
         label.text = text
+        credit(label)
         label._change_reason = reason
         label.save()
     elif not label and text:
         label = Label(labelable_type=item_type, labelable_id=item_id, language=language,
                       label_type=label_type, text=text)
+        credit(label)
         label._change_reason = reason
         label.save()
         return label, True
@@ -75,7 +84,7 @@ def set_label(item_type, item_id, label_type, text, reason, language="en"):
 
 class ReasonForm(forms.Form):
     reason = forms.CharField(
-        label=_("Reason for this change"), required=False,
+        label=_("Reason for this change"), required=False, max_length=100,
         widget=forms.Textarea(attrs={"rows": 2}),
         help_text=_("Optional. Shown in the public edit history."),
     )
@@ -101,6 +110,9 @@ class TrackedForm(forms.ModelForm):
 
     def clean(self):
         cleaned = super().clean()
+        for name, text in list(cleaned.items()):
+            if isinstance(text, str) and CONTROL.search(text):  # would break the spreadsheet and XML releases
+                cleaned[name] = CONTROL.sub("", text)
         value = cleaned.get(self.dup_field)
         if not value:
             return cleaned

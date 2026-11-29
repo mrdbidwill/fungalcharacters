@@ -1,0 +1,31 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Suggested changes" %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<h1>{% translate "Suggested changes" %}</h1>
+<p>{% if admin %}{% translate "Everyone’s suggestions. Accepting makes the change live at once, credited to the person who suggested it." %}{% else %}{% translate "Your suggestions. To make one, open a character and choose “Suggest a change”." %}{% endif %}</p>
+<h2>{% blocktranslate with n=waiting|length %}Waiting ({{ n }}){% endblocktranslate %}</h2>
+{% for s in waiting %}
+  <section class="suggestion" aria-labelledby="s{{ s.pk }}">
+    <h3 id="s{{ s.pk }}">{% if s.obj %}<a href="{% url 'characters:by_code' s.code %}">{{ s.title }}</a>{% else %}{% translate "not shown" %}{% endif %} <code>{{ s.code }}</code></h3>
+    {% include "characters/_suggestion_body.html" %}
+    {% if admin %}
+    <form method="post" action="{% url 'characters:suggestion_decide' s.pk %}">{% csrf_token %}
+      <label for="a{{ s.pk }}">{% blocktranslate with n=s.pk %}Answer to suggestion {{ n }} (optional){% endblocktranslate %}</label>
+      <input id="a{{ s.pk }}" type="text" name="answer" maxlength="1000" class="wide">
+      <div class="actions"><button type="submit" name="decision" value="accept">{% translate "Accept" %}</button> <button type="submit" name="decision" value="decline">{% translate "Decline" %}</button></div>
+    </form>
+    {% endif %}
+  </section>
+{% empty %}<p>{% translate "None." %}</p>{% endfor %}
+<h2>{% translate "Decided" %}</h2>
+{% for s in decided %}
+  <section class="suggestion">
+    <h3>{% if s.obj %}<a href="{% url 'characters:by_code' s.code %}">{{ s.title }}</a>{% else %}{% translate "not shown" %}{% endif %} <code>{{ s.code }}</code> — {% if s.status == "accepted" %}{% translate "Accepted" %}{% else %}{% translate "Declined" %}{% endif %}</h3>
+    {% include "characters/_suggestion_body.html" %}
+    {% if s.answer %}<p><strong>{% translate "Answer" %}:</strong> {{ s.answer }}</p>{% endif %}
+  </section>
+{% empty %}<p>{% translate "None." %}</p>{% endfor %}
+{% if decided.has_other_pages %}<p>{% if decided.has_previous %}<a href="?page={{ decided.previous_page_number }}">← {% translate "Previous" %}</a>{% endif %} {% if decided.has_next %}<a href="?page={{ decided.next_page_number }}">{% translate "Next" %} →</a>{% endif %}</p>{% endif %}
+{% endblock %}
