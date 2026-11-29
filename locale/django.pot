@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 14:54+0000\n"
+"POT-Creation-Date: 2026-11-29 00:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -184,22 +184,22 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: characters/hosted.py:37 characters/templates/characters/documents.html:3
+#: characters/hosted.py:38 characters/templates/characters/documents.html:3
 #: characters/templates/characters/documents.html:6
 msgid "Documents"
 msgstr ""
 
-#: characters/hosted.py:38
+#: characters/hosted.py:39
 msgid "a page hosted for its author, shown exactly as sent"
 msgstr ""
 
 #. Translators: a required notice. Translate the meaning exactly; keep it short and plain. gettext(u'No advice about consumption.') XXXXXXXXX  gettext(u'fungalcharacters.org reports how sources describe fungi. It is not a guide to eating, using or handling any fungus, and nothing here says whether any fungus is safe. Values about chemistry or toxicity are reported only as their source states them.') XXXX
-#: characters/hosted.py:40
+#: characters/hosted.py:47
 #: characters/templates/characters/_disclaimer_near.html:1
 msgid "No advice about consumption."
 msgstr ""
 
-#: characters/hosted.py:41
+#: characters/hosted.py:48
 msgid ""
 "fungalcharacters.org reports how sources describe fungi. It is not a guide "
 "to eating, using or handling any fungus, and nothing here says whether any "
@@ -369,7 +369,7 @@ msgstr ""
 
 #: characters/templates/characters/accessibility.html:3
 #: characters/templates/characters/accessibility.html:6
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:80
 msgid "Accessibility"
 msgstr ""
 
@@ -646,7 +646,7 @@ msgid "Your data"
 msgstr ""
 
 #: characters/templates/characters/account.html:20
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:80
 #: characters/templates/characters/privacy.html:3
 #: characters/templates/characters/privacy.html:6
 msgid "Contributions and privacy"
@@ -686,7 +686,7 @@ msgid "None yet."
 msgstr ""
 
 #: characters/templates/characters/account.html:26
-#: characters/templates/characters/home.html:29
+#: characters/templates/characters/home.html:25
 #: characters/templates/characters/list.html:11 characters/views.py:407
 msgid "Add a character"
 msgstr ""
@@ -717,7 +717,7 @@ msgid "Names and definitions you wrote in other languages."
 msgstr ""
 
 #: characters/templates/characters/account.html:34
-#: characters/templates/characters/home.html:34
+#: characters/templates/characters/home.html:30
 #: characters/templates/characters/languages.html:20
 msgid "Help translate"
 msgstr ""
@@ -752,7 +752,7 @@ msgid "Cancel"
 msgstr ""
 
 #: characters/templates/characters/api_docs.html:3
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:80
 msgid "API"
 msgstr ""
 
@@ -819,7 +819,7 @@ msgstr ""
 
 #: characters/templates/characters/base.html:8
 #: characters/templates/characters/base.html:14
-#: characters/templates/characters/home.html:11
+#: characters/templates/characters/home.html:7
 msgid ""
 "A free, publicly maintained list of the characters used to describe and "
 "identify fungi."
@@ -875,7 +875,7 @@ msgstr ""
 #: characters/templates/characters/downloads.html:3
 #: characters/templates/characters/downloads.html:5
 #: characters/templates/characters/downloads.html:9
-#: characters/templates/characters/home.html:24
+#: characters/templates/characters/home.html:20
 msgid "Downloads"
 msgstr ""
 
@@ -915,42 +915,42 @@ msgid "Admin"
 msgstr ""
 
 #: characters/templates/characters/base.html:63
-#: characters/templates/characters/home.html:29
+#: characters/templates/characters/home.html:25
 msgid "Sign in"
 msgstr ""
 
 #: characters/templates/characters/base.html:64
-#: characters/templates/characters/home.html:29
+#: characters/templates/characters/home.html:25
 msgid "Sign up"
 msgstr ""
 
-#: characters/templates/characters/base.html:78
+#: characters/templates/characters/base.html:77
 #, python-format
 msgid "Character data: Fungal Characters release %(version)s (%(date)s)."
 msgstr ""
 
-#: characters/templates/characters/base.html:78
+#: characters/templates/characters/base.html:77
 msgid "Character data."
 msgstr ""
 
-#: characters/templates/characters/base.html:79
+#: characters/templates/characters/base.html:78
 msgid ""
 "Dedicated to the public domain under <a href=\"https://creativecommons.org/"
 "publicdomain/zero/1.0/\">CC0 1.0</a>: free to use in any way. Code: MIT."
 msgstr ""
 
-#: characters/templates/characters/base.html:80
+#: characters/templates/characters/base.html:79
 #, python-format
 msgid ""
 "Please cite as: Fungal Characters, release %(version)s, https://"
 "fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:80
+#: characters/templates/characters/base.html:79
 msgid "Please cite as: Fungal Characters, https://fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:80
 msgid "Help translate this site"
 msgstr ""
 
@@ -1057,7 +1057,7 @@ msgid "Needs review"
 msgstr ""
 
 #: characters/templates/characters/detail.html:21
-#: characters/templates/characters/home.html:32
+#: characters/templates/characters/home.html:28
 msgid "Translate"
 msgstr ""
 
@@ -1281,19 +1281,7 @@ msgstr ""
 msgid "No visible field changed"
 msgstr ""
 
-#: characters/templates/characters/home.html:6
-msgid "Looking for general mushroom information?"
-msgstr ""
-
-#: characters/templates/characters/home.html:7
-msgid ""
-"This site is a technical list of the features used to describe fungi. For "
-"help with mushrooms you find, including getting them DNA-sequenced on the "
-"U.S. Gulf Coast, visit <a href=\"https://gulfcoastfungi.com/\">Gulf Coast "
-"Fungi (gulfcoastfungi.com)</a>."
-msgstr ""
-
-#: characters/templates/characters/home.html:12
+#: characters/templates/characters/home.html:8
 msgid ""
 "Characters are the features recorded when describing a fungus, such as Cap "
 "Width or Gill Attachment. For each one, this site gives its name and "
@@ -1302,51 +1290,51 @@ msgid ""
 "can help maintain."
 msgstr ""
 
-#: characters/templates/characters/home.html:17
+#: characters/templates/characters/home.html:13
 msgid "View it here"
 msgstr ""
 
-#: characters/templates/characters/home.html:18
+#: characters/templates/characters/home.html:14
 #, python-format
 msgid ""
 "Browse and search all %(n_characters)s characters and %(n_values)s value "
 "options, with their sources and the public history of every change."
 msgstr ""
 
-#: characters/templates/characters/home.html:19
+#: characters/templates/characters/home.html:15
 msgid "Browse characters"
 msgstr ""
 
-#: characters/templates/characters/home.html:22
+#: characters/templates/characters/home.html:18
 msgid "Get the data"
 msgstr ""
 
-#: characters/templates/characters/home.html:23
+#: characters/templates/characters/home.html:19
 msgid ""
 "Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS "
 "and SDD. Free to use in any way (CC0)."
 msgstr ""
 
-#: characters/templates/characters/home.html:27
+#: characters/templates/characters/home.html:23
 msgid "Add and edit"
 msgstr ""
 
-#: characters/templates/characters/home.html:28
+#: characters/templates/characters/home.html:24
 msgid ""
 "Sign up and sign in to add characters, value options, value types and "
 "sources, and to edit what you added. Every change is public, showing who "
 "made it and why."
 msgstr ""
 
-#: characters/templates/characters/home.html:33
+#: characters/templates/characters/home.html:29
 msgid "Help bring the site and its characters into your language."
 msgstr ""
 
-#: characters/templates/characters/home.html:39
+#: characters/templates/characters/home.html:35
 msgid "Where people disagree"
 msgstr ""
 
-#: characters/templates/characters/home.html:40
+#: characters/templates/characters/home.html:36
 #, python-format
 msgid ""
 "Mycologists and collectors do not always agree on terms or on values. On "
@@ -1358,7 +1346,7 @@ msgid ""
 "endorses any value on the site."
 msgstr ""
 
-#: characters/templates/characters/home.html:41
+#: characters/templates/characters/home.html:37
 msgid "Open tools and public data to improve the accuracy of fungal data."
 msgstr ""
 

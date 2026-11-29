@@ -4,8 +4,9 @@ Brian Hunt's Lumen Granuli Praecisi (v1.0) was served at mrdbid.com/documents/lu
 2026-09-27), and gulfcoastfungi.com links to that address. Will, 2026-11-11: keep it working. When mrdbid.com
 forwards to fungalcharacters.org (Will, 2026-11-25), mrdbid.com/documents/… forwards to the same path here, so the
 page is served at the same path on this site. Files copied byte for byte from the MRDBID app's hosted/ folder on
-2026-11-25 (including Will's 2026-09-28 "build on video" box). A small bar linking back to the site and the shared
-disclaimer are added at the top and bottom as the page is served; the author's file is not edited.
+2026-11-25 (including Will's 2026-09-28 "build on video" box). A small bar linking back to the site is added at the top
+and bottom as the page is served, and the shared disclaimer at the bottom only (Will, 2026-11-28); the author's file
+is not edited.
 """
 import mimetypes
 import re
@@ -30,16 +31,22 @@ BODY_CLOSE = re.compile(rb"</body\s*>", re.IGNORECASE)
 
 
 def _bar():
-    """Site bar and the shared disclaimer (Claude_AI/shared_reference/disclaimer/), in the reader's language."""
+    """Site bar, in the reader's language."""
     from django.utils.translation import get_language
     bar = (f'<div lang="{escape(get_language() or "en")}" style="font:16px system-ui,sans-serif;background:#1F4D2E;color:#fff;padding:.5rem 1rem">'
            f'<a style="color:#fff" href="/">Fungal Characters</a> &middot; '
            f'<a style="color:#fff" href="/documents/">{escape(_("Documents"))}</a> &middot; '
-           f'{escape(_("a page hosted for its author, shown exactly as sent"))}</div>'
-           f'<p style="font:16px system-ui,sans-serif;background:#fff4e0;border-left:4px solid #8a4b00;color:#3b2a10;'
-           f'padding:.4rem .7rem;margin:0"><strong>{escape(_("No advice about consumption."))}</strong> '
-           f'{escape(_("fungalcharacters.org reports how sources describe fungi. It is not a guide to eating, using or handling any fungus, and nothing here says whether any fungus is safe. Values about chemistry or toxicity are reported only as their source states them."))}</p>')
+           f'{escape(_("a page hosted for its author, shown exactly as sent"))}</div>')
     return bar.encode("utf-8")
+
+
+def _notice():
+    """The shared disclaimer (Claude_AI/shared_reference/disclaimer/), quiet, at the bottom."""
+    from django.utils.translation import get_language
+    notice = (f'<p lang="{escape(get_language() or "en")}" style="font:14px system-ui,sans-serif;background:#FBFAF6;color:#45473F;'
+              f'padding:.5rem 1rem;margin:0"><strong>{escape(_("No advice about consumption."))}</strong> '
+              f'{escape(_("fungalcharacters.org reports how sources describe fungi. It is not a guide to eating, using or handling any fungus, and nothing here says whether any fungus is safe. Values about chemistry or toxicity are reported only as their source states them."))}</p>')
+    return notice.encode("utf-8")
 
 
 def _page(slug):
@@ -57,12 +64,13 @@ def page(request, slug):
     p = _page(slug)
     body = (HOSTED_DIR / p["folder"] / p["page"]).read_bytes()
     bar = _bar()
+    end = bar + _notice()
     m = BODY_OPEN.search(body)
     ends = list(BODY_CLOSE.finditer(body))
     if m and ends and ends[-1].start() > m.end():
-        body = body[:m.end()] + bar + body[m.end():ends[-1].start()] + bar + body[ends[-1].start():]
+        body = body[:m.end()] + bar + body[m.end():ends[-1].start()] + end + body[ends[-1].start():]
     else:
-        body = bar + body + bar
+        body = bar + body + end
     return HttpResponse(body, content_type="text/html; charset=utf-8")
 
 

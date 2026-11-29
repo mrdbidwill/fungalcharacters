@@ -325,22 +325,20 @@ class AccountTests(TestCase):
 
 
 class DisclaimerTests(TestCase):
-    """Shared disclaimer (Claude_AI/shared_reference/disclaimer/): top and bottom of every page, and beside
+    """Shared disclaimer (Claude_AI/shared_reference/disclaimer/): bottom of every page (top removed, Will 2026-11-28), and beside
     items about eating, using or handling fungi."""
 
     LEAD = "<strong>No advice about consumption.</strong>"
 
-    def test_top_and_bottom_of_every_page(self):
+    def test_bottom_of_every_page_only(self):
         for url in ["/", "/characters/", "/id/FCC00019", "/thanks/", "/downloads/", "/sources/", "/value-types/",
                     "/changes/", "/accounts/login/", "/accounts/signup/", "/no-such-page/"]:
-            r = self.client.get(url)
-            body = r.content.decode()
+            body = self.client.get(url).content.decode()
             opening = '<main id="main" class="wrap">'
             main = body[body.index(opening) + len(opening):body.index('</main>')].strip()
-            self.assertTrue(main.startswith('<p class="disclaimer">' + self.LEAD), url)          # first thing on the page
-            last = main.rsplit('<p class="disclaimer">', 1)[1]
+            self.assertEqual(body.count('<p class="disclaimer foot">'), 1, url)
+            last = main.rsplit('<p class="disclaimer foot">', 1)[1]
             self.assertTrue(last.startswith(self.LEAD) and last.rstrip().endswith('</p>') and last.count('<') == 3, url)  # last thing
-            self.assertGreaterEqual(body.count('<p class="disclaimer">'), 2, url)
 
     def test_note_beside_chemistry_and_toxicity_items_only(self):
         chem = Character.objects.filter(observation_method__name="Field Chemical Test").first()
@@ -444,7 +442,8 @@ class HostedPageTests(TestCase):
         original = (settings.BASE_DIR / "hosted" / "lumen_granuli_praecisi_v1_0" / "lumen_granuli_praecisi_v1_0.html").read_bytes()
         inner = original[original.index(b">", original.index(b"<body")) + 1:original.rindex(b"</body")]
         self.assertIn(inner, body)                                  # author's content byte for byte
-        self.assertEqual(body.count(b"No advice about consumption."), 2)  # top and bottom
+        self.assertEqual(body.count(b"No advice about consumption."), 1)  # bottom only
+        self.assertGreater(body.index(b"No advice about consumption."), body.index(inner))
 
     def test_images_and_safety(self):
         self.assertEqual(self.client.get("/documents/lumen-granuli-praecisi/images_web/parts.jpg").status_code, 200)
@@ -737,7 +736,8 @@ class HomeAndListTweaksTests(TestCase):
         r = self.client.get("/")
         self.assertContains(r, "Mention on the")
         self.assertNotContains(r, "Thanks on the")
-        self.assertEqual(r.content.decode().count("No advice about consumption"), 2)   # top and bottom only
+        self.assertEqual(r.content.decode().count("No advice about consumption"), 1)   # bottom only
+        self.assertNotContains(r, "Looking for general mushroom information")
 
     def test_list_intro_and_page_size(self):
         r = self.client.get("/characters/")
@@ -898,10 +898,3 @@ class ReleaseDoiTests(TestCase):
         from django.test import override_settings
         with override_settings(RELEASE_DOIS={"1.0.0": "10.5281/zenodo.1"}, DATA_CONCEPT_DOI="10.5281/zenodo.2"):
             self.assertContains(self.client.get("/downloads/"), "https://doi.org/10.5281/zenodo.2")
-
-
-class HomePointerTests(TestCase):
-    def test_pointer_to_gulf_coast_fungi_at_top(self):
-        body = self.client.get("/").content.decode()
-        self.assertIn('href="https://gulfcoastfungi.com/"', body)
-        self.assertLess(body.index("Looking for general mushroom information?"), body.index("<h1>Fungal Characters</h1>"))

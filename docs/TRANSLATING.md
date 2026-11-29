@@ -34,7 +34,7 @@ The site uses standard gettext files: `locale/<language>/LC_MESSAGES/django.po` 
 
 Guidelines:
 - Keep placeholders exactly: `%(name)s`, `%(n)d`, `{{ count }}` and HTML such as `<strong>…</strong>` or `<a href="…">`.
-- "No advice about consumption." is a required notice on every page: translate its meaning exactly, short and plain.
+- "No advice about consumption." is a required notice at the bottom of every page: translate its meaning exactly, short and plain.
 - Character, value option, value type: see the Terms in docs/DECISIONS.md. A *value* is what one mushroom has;
   *value options* are a character's allowed choices.
 - Keep the tone plain and short; many readers use screen readers or read in a second language.

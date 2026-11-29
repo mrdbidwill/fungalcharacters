@@ -187,6 +187,8 @@ input[type=checkbox], input[type=radio] { width: 1.25rem; height: 1.25rem; accen
 .disclaimer strong{font-weight:700}
 .disclaimer.near{font-size:.9em;margin:.3rem 0 .2rem}
 .disclaimer a{color:#1A4F7A}
+/* The bottom-of-page notice is quiet here: small plain text, no amber box (Will, 2026-11-28). */
+.disclaimer.foot{background:none;border-left:0;padding:0;color:var(--muted);font-size:.85rem;margin:2rem 0 0}
 
 /* ---------- translation pages ---------- */
 .translate-form fieldset { border: 1px solid var(--line); border-radius: 8px; padding: .5rem 1rem 0; margin: 0 0 1rem; }
@@ -214,8 +216,3 @@ fieldset.plain label { display: inline; font-weight: 400; }
 /* "More characters for this part" on character pages. */
 .related { columns: 2 16rem; padding-inline-start: 1.2rem; }
 .related li { break-inside: avoid; margin-bottom: .25rem; }
-
-/* Home page: friendly pointer for visitors who wanted general mushroom information (Will, 2026-11-27). */
-.pointer-card { max-width: 42rem; background: var(--stripe); border: 2px solid var(--primary); border-radius: 10px;
-  padding: .75rem 1.1rem; margin: .5rem 0 1rem; }
-.pointer-card p { margin: 0; }
