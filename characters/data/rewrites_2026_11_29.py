@@ -1,4 +1,4 @@
-"""Definitions written afresh on 2026-11-29, replacing wording that matched pages that are not public domain
+"""Definitions written afresh on 2026-11-29 (three entries later removed: see the margin_decisions command), replacing wording that matched pages that are not public domain
 (a site's mushroom morphology pages, and for FCC00653 a Wikipedia article)."""
 import json
 
@@ -55,7 +55,6 @@ for number, name, text in [
     (143, "Decurved", "The edge bends gently downward."),
     (144, "Incurved", "The edge bends down and in toward the stem."),
     (145, "Involute", "The edge is rolled under, toward the gills; also called inrolled."),
-    (146, "Arched", "Between stem and edge the cap rises in an arch."),
     (147, "Uplifted", "The edge is raised above its earlier level; also called elevated."),
     (148, "Revolute", "The edge is rolled back and upward, away from the gills."),
     (149, "Exceeding", "The edge reaches out beyond the ends of the gills."),
@@ -68,8 +67,6 @@ for number, name, text in [
     (170, "Undulating - Hairy", "Wavy, rising and falling around the edge."),
     (171, "Crenate - Hairy", "Scalloped, with small rounded teeth."),
     (172, "Serrate - Hairy", "Toothed like a saw, with sharp points."),
-    (240, "Superior", "High on the stem, close to the cap."),
-    (241, "Apical", "Somewhere in the upper half of the stem."),
     (242, "Median", "About halfway up the stem."),
     (243, "Inferior", "On the lower part of the stem."),
     (244, "Basal", "At or very near the foot of the stem."),

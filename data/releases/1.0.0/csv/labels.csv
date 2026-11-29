@@ -1671,8 +1671,7 @@
 1670,MrCharacter,652,en,scientific_name,Peridium,2026-11-25 00:00:00,2026-11-25 00:00:00
 1671,MrCharacter,653,en,name,Endoperidium,2026-11-25 00:00:00,2026-11-25 00:00:00
 1672,MrCharacter,653,en,scientific_name,Endoperidium,2026-11-25 00:00:00,2026-11-25 00:00:00
-1673,MrCharacter,653,en,definition,"https://en.wikipedia.org/wiki/Geasteroides Geasteroides texensis has a fruit body that splits open in maturity in a star-like fashion to reveal a spherical inner spore sac (gleba). The ochre to whitish outer layer of skin, the exoperidium, is thick and leathery and often has a thin layer of adhering cobweb-like mycelium and debris that peels away as the fungus matures. The exoperidium splits open into four to seven rays that are curved backward overall, with tips curved inward. Expanded fruit bodies are 4–10 cm (1.6–3.9 in) in diameter. The inner surface of the exoperidum is dark brown, with deep cracks when dry. The special inner endoperidium rests upon a short stem that broadens to a top-shaped, corky base. The height of base and endoperidium is 1–3 cm (0.4–1.2 in), and it is roughly the same width. The fragile, whitish to brownish endoperidium opens irregularly near the top to reveal purplish-brown gleba. In some mature, weathered specimens, the gleba may be completely absent, with only the interior stem and corky base remaining in the endoperidium. The spores are spherical with faint warts on the surface, and measure 3–5 μm in diameter. Capillitium threads in the gleba are long and sparingly branched, measuring 7–10 μm thick.[1]
-",2026-11-25 00:00:00,2026-11-25 00:00:00
+1673,MrCharacter,653,en,definition,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",2026-11-25 00:00:00,2026-11-25 00:00:00
 1674,MrCharacter,654,en,name,Peristome Color,2026-11-25 00:00:00,2026-11-25 00:00:00
 1675,MrCharacter,654,en,scientific_name,Peristome Color,2026-11-25 00:00:00,2026-11-25 00:00:00
 1676,MrCharacter,655,en,name,Peridial Segments,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -1955,18 +1954,18 @@
 1953,LookupItem,53,en,definition,bullet,2026-11-25 00:00:00,2026-11-25 00:00:00
 1954,LookupItem,54,en,name,Flat,2026-11-25 00:00:00,2026-11-25 00:00:00
 1955,LookupItem,55,en,name,Depressed,2026-11-25 00:00:00,2026-11-25 00:00:00
-1956,LookupItem,55,en,definition,Saucer-shaped; The center is lower than the cap margin.,2026-11-25 00:00:00,2026-11-25 00:00:00
+1956,LookupItem,55,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 1957,LookupItem,56,en,name,Funnel-Shaped,2026-11-25 00:00:00,2026-11-25 00:00:00
 1958,LookupItem,57,en,name,Campanulate,2026-11-25 00:00:00,2026-11-25 00:00:00
 1959,LookupItem,57,en,definition,bell-shaped.,2026-11-25 00:00:00,2026-11-25 00:00:00
 1960,LookupItem,58,en,name,Cuspidate,2026-11-25 00:00:00,2026-11-25 00:00:00
-1961,LookupItem,58,en,definition,Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth.,2026-11-25 00:00:00,2026-11-25 00:00:00
+1961,LookupItem,58,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 1962,LookupItem,59,en,name,Umbonate,2026-11-25 00:00:00,2026-11-25 00:00:00
 1963,LookupItem,59,en,definition,w/bump,2026-11-25 00:00:00,2026-11-25 00:00:00
 1964,LookupItem,60,en,name,Papillate,2026-11-25 00:00:00,2026-11-25 00:00:00
 1965,LookupItem,60,en,definition,w/nipple,2026-11-25 00:00:00,2026-11-25 00:00:00
 1966,LookupItem,61,en,name,Umbilicate,2026-11-25 00:00:00,2026-11-25 00:00:00
-1967,LookupItem,61,en,definition,a navel-like depression in the center.,2026-11-25 00:00:00,2026-11-25 00:00:00
+1967,LookupItem,61,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 1968,LookupItem,62,en,name,Uplifted,2026-11-25 00:00:00,2026-11-25 00:00:00
 1969,LookupItem,62,en,definition,From XDE,2026-11-25 00:00:00,2026-11-25 00:00:00
 1970,LookupItem,63,en,name,Parabolic,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2008,13 +2007,13 @@
 2006,LookupItem,88,en,name,Downy-Wooly,2026-11-25 00:00:00,2026-11-25 00:00:00
 2007,LookupItem,89,en,name,Matted-Fibrillose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2008,LookupItem,90,en,name,Furfuraceous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2009,LookupItem,90,en,definition,A surface covered in flaky bran-like particles; dandruff-like.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2009,LookupItem,90,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2010,LookupItem,91,en,name,Granulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2011,LookupItem,91,en,definition,A surface covered in salt-like granulates.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2011,LookupItem,91,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2012,LookupItem,92,en,name,Pruinose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2013,LookupItem,92,en,definition,A surface covered with a white powdery frostlike substance.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2013,LookupItem,92,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2014,LookupItem,93,en,name,Squamose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2015,LookupItem,93,en,definition,A surface covered with scales.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2015,LookupItem,93,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2016,LookupItem,94,en,name,Squamulose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2017,LookupItem,95,en,name,Scaly,2026-11-25 00:00:00,2026-11-25 00:00:00
 2018,LookupItem,96,en,name,Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2026,14 +2025,14 @@
 2024,LookupItem,102,en,name,Appressed-Fibrillose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2025,LookupItem,103,en,name,Tomentose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2026,LookupItem,104,en,name,Virgate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2027,LookupItem,104,en,definition,A streaked surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2027,LookupItem,104,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2028,LookupItem,105,en,name,Scrobiculate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2029,LookupItem,105,en,definition,A pitted or furrowed surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2029,LookupItem,105,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2030,LookupItem,106,en,name,Alveolate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2031,LookupItem,107,en,name,Lacunose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2032,LookupItem,108,en,name,Lacinate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2033,LookupItem,109,en,name,Areolate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2034,LookupItem,109,en,definition,A cracked surface resembling dried-mud or paint.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2034,LookupItem,109,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2035,LookupItem,110,en,name,Atomate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2036,LookupItem,111,en,name,Micaceous,2026-11-25 00:00:00,2026-11-25 00:00:00
 2037,LookupItem,112,en,name,Superficial,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2041,78 +2040,78 @@
 2039,LookupItem,114,en,name,Venose,2026-11-25 00:00:00,2026-11-25 00:00:00
 2040,LookupItem,115,en,name,Other,2026-11-25 00:00:00,2026-11-25 00:00:00
 2041,LookupItem,116,en,name,Smooth,2026-11-25 00:00:00,2026-11-25 00:00:00
-2042,LookupItem,116,en,definition,No defining features found on the surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2042,LookupItem,116,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2043,LookupItem,117,en,name,Uneven,2026-11-25 00:00:00,2026-11-25 00:00:00
-2044,LookupItem,117,en,definition,A bumpy surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2044,LookupItem,117,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2045,LookupItem,118,en,name,Rugose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2046,LookupItem,118,en,definition,A wrinkled or rough surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2046,LookupItem,118,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2047,LookupItem,119,en,name,Rugulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2048,LookupItem,119,en,definition,A slightly wrinkled surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2048,LookupItem,119,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2049,LookupItem,120,en,name,Rivulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2050,LookupItem,120,en,definition,A thinly wrinkled surface of branching wavy or crooked lines.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2050,LookupItem,120,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2051,LookupItem,121,en,name,Warty,2026-11-25 00:00:00,2026-11-25 00:00:00
-2052,LookupItem,121,en,definition,Remnants of the universal veil remain on the surface in small patches.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2052,LookupItem,121,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2053,LookupItem,122,en,name,Hygrophanous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2054,LookupItem,122,en,definition,A surface that is transparent when wet and opaque when dry.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2054,LookupItem,122,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2055,LookupItem,123,en,name,Sericeous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2056,LookupItem,123,en,definition,A silky surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2056,LookupItem,123,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2057,LookupItem,124,en,name,Fibrillose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2058,LookupItem,124,en,definition,A surface covered in thread-like filaments.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2058,LookupItem,124,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2059,LookupItem,125,en,name,Squarrose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2060,LookupItem,125,en,definition,A ragged surface covered with small scales.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2060,LookupItem,125,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2061,LookupItem,126,en,name,Pulverulent,2026-11-25 00:00:00,2026-11-25 00:00:00
-2062,LookupItem,126,en,definition,A surface covered with fine dust or powder.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2062,LookupItem,126,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2063,LookupItem,127,en,name,Zonate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2064,LookupItem,127,en,definition,A surface containing zones or bands that are distinguished by texture or color.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2064,LookupItem,127,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2065,LookupItem,128,en,name,Rimose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2066,LookupItem,128,en,definition,A surface covered in cracks and crevices.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2066,LookupItem,128,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2067,LookupItem,129,en,name,Laccate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2068,LookupItem,129,en,definition,A waxy or lacquered surface texture.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2068,LookupItem,129,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2069,LookupItem,130,en,name,Viscid,2026-11-25 00:00:00,2026-11-25 00:00:00
-2070,LookupItem,130,en,definition,A sticky glue-like surface texture.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2070,LookupItem,130,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2071,LookupItem,131,en,name,Glutinous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2072,LookupItem,131,en,definition,A slimy surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2072,LookupItem,131,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2073,LookupItem,132,en,name,Glabrous - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2074,LookupItem,132,en,definition,Hairy - a bald surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2074,LookupItem,132,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2075,LookupItem,133,en,name,Velvety - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2076,LookupItem,133,en,definition,Hairy - A surface covered with very fine and soft hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2076,LookupItem,133,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2077,LookupItem,134,en,name,Pubescent - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2078,LookupItem,134,en,definition,Hairy - A surface cover with fuzz or fine hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2078,LookupItem,134,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2079,LookupItem,135,en,name,Canescent - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2080,LookupItem,135,en,definition,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2080,LookupItem,135,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2081,LookupItem,136,en,name,Floccose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2082,LookupItem,136,en,definition,Hairy - A surface covered in Wooly or cotton-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2082,LookupItem,136,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2083,LookupItem,137,en,name,Tomentose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2084,LookupItem,137,en,definition,Hairy - A surface covered densely with matted hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2084,LookupItem,137,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2085,LookupItem,138,en,name,Hispid - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2086,LookupItem,138,en,definition,Hairy - A surface covered with straight bristle-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2086,LookupItem,138,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2087,LookupItem,139,en,name,Hirsute - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2088,LookupItem,139,en,definition,Hairy - A surface covered with slightly stiff and shaggy hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2088,LookupItem,139,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2089,LookupItem,140,en,name,Villose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2090,LookupItem,140,en,definition,Hairy - A surface covered with long soft hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2090,LookupItem,140,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2091,LookupItem,141,en,name,Strigose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2092,LookupItem,141,en,definition,Hairy - A surface covered with long bristle-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2092,LookupItem,141,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2093,LookupItem,142,en,name,Straight,2026-11-25 00:00:00,2026-11-25 00:00:00
-2094,LookupItem,142,en,definition,The margins remain uniform and do not curve.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2094,LookupItem,142,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2095,LookupItem,143,en,name,Decurved,2026-11-25 00:00:00,2026-11-25 00:00:00
-2096,LookupItem,143,en,definition,The margins curve slightly downwards.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2096,LookupItem,143,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2097,LookupItem,144,en,name,Incurved,2026-11-25 00:00:00,2026-11-25 00:00:00
-2098,LookupItem,144,en,definition,The margins curve down and inwards.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2098,LookupItem,144,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2099,LookupItem,145,en,name,Involute,2026-11-25 00:00:00,2026-11-25 00:00:00
-2100,LookupItem,145,en,definition,The margins curve downwards and roll inwards. Also known as inrolled.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2100,LookupItem,145,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2101,LookupItem,146,en,name,Arched,2026-11-25 00:00:00,2026-11-25 00:00:00
-2102,LookupItem,146,en,definition,The margins curve upwards between the edge and stem.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2102,LookupItem,146,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2103,LookupItem,147,en,name,Uplifted,2026-11-25 00:00:00,2026-11-25 00:00:00
-2104,LookupItem,147,en,definition,The margins curve upwards. Also known as elevated.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2104,LookupItem,147,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2105,LookupItem,148,en,name,Revolute,2026-11-25 00:00:00,2026-11-25 00:00:00
-2106,LookupItem,148,en,definition,The margins curve inwards and also rolled back..,2026-11-25 00:00:00,2026-11-25 00:00:00
+2106,LookupItem,148,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2107,LookupItem,149,en,name,Exceeding,2026-11-25 00:00:00,2026-11-25 00:00:00
-2108,LookupItem,149,en,definition,The margins extend past the gills.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2108,LookupItem,149,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2109,LookupItem,150,en,name,Straight,2026-11-25 00:00:00,2026-11-25 00:00:00
 2110,LookupItem,151,en,name,Undulating,2026-11-25 00:00:00,2026-11-25 00:00:00
 2111,LookupItem,151,en,definition,Also called: Wavy,2026-11-25 00:00:00,2026-11-25 00:00:00
 2112,LookupItem,152,en,name,Appendiculate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2113,LookupItem,152,en,definition,Remnants of a partial veil hang from the edge of the cap.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2113,LookupItem,152,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2114,LookupItem,153,en,name,Incurved,2026-11-25 00:00:00,2026-11-25 00:00:00
 2115,LookupItem,153,en,definition,Also called: Encurved,2026-11-25 00:00:00,2026-11-25 00:00:00
 2116,LookupItem,154,en,name,Decurved,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2125,28 +2124,28 @@
 2123,LookupItem,159,en,name,Revolute,2026-11-25 00:00:00,2026-11-25 00:00:00
 2124,LookupItem,159,en,definition,Also called: Rolled Back,2026-11-25 00:00:00,2026-11-25 00:00:00
 2125,LookupItem,160,en,name,Split,2026-11-25 00:00:00,2026-11-25 00:00:00
-2126,LookupItem,160,en,definition,The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2126,LookupItem,160,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2127,LookupItem,161,en,name,Exceeding Gills,2026-11-25 00:00:00,2026-11-25 00:00:00
 2128,LookupItem,162,en,name,Serrate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2129,LookupItem,163,en,name,Other,2026-11-25 00:00:00,2026-11-25 00:00:00
 2130,LookupItem,164,en,name,Entire,2026-11-25 00:00:00,2026-11-25 00:00:00
-2131,LookupItem,164,en,definition,"There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular.",2026-11-25 00:00:00,2026-11-25 00:00:00
+2131,LookupItem,164,en,definition,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",2026-11-25 00:00:00,2026-11-25 00:00:00
 2132,LookupItem,165,en,name,Striate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2133,LookupItem,165,en,definition,"Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,",2026-11-25 00:00:00,2026-11-25 00:00:00
+2133,LookupItem,165,en,definition,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",2026-11-25 00:00:00,2026-11-25 00:00:00
 2134,LookupItem,166,en,name,Sulcate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2135,LookupItem,166,en,definition,Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2135,LookupItem,166,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2136,LookupItem,167,en,name,Plicate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2137,LookupItem,167,en,definition,Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2137,LookupItem,167,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2138,LookupItem,168,en,name,Eroded,2026-11-25 00:00:00,2026-11-25 00:00:00
-2139,LookupItem,168,en,definition,"Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged.",2026-11-25 00:00:00,2026-11-25 00:00:00
+2139,LookupItem,168,en,definition,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",2026-11-25 00:00:00,2026-11-25 00:00:00
 2140,LookupItem,169,en,name,Lacerate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2141,LookupItem,169,en,definition,"Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn.",2026-11-25 00:00:00,2026-11-25 00:00:00
+2141,LookupItem,169,en,definition,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",2026-11-25 00:00:00,2026-11-25 00:00:00
 2142,LookupItem,170,en,name,Undulating - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2143,LookupItem,170,en,definition,Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2143,LookupItem,170,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2144,LookupItem,171,en,name,Crenate - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2145,LookupItem,171,en,definition,Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2145,LookupItem,171,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2146,LookupItem,172,en,name,Serrate - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2147,LookupItem,172,en,definition,Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2147,LookupItem,172,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2148,LookupItem,173,en,name,Tight,2026-11-25 00:00:00,2026-11-25 00:00:00
 2149,LookupItem,174,en,name,Broadly opened,2026-11-25 00:00:00,2026-11-25 00:00:00
 2150,LookupItem,175,en,name,Soft,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2176,7 +2175,7 @@
 2174,LookupItem,198,en,name,Sinuate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2175,LookupItem,199,en,name,Decurrent,2026-11-25 00:00:00,2026-11-25 00:00:00
 2176,LookupItem,200,en,name,Collared,2026-11-25 00:00:00,2026-11-25 00:00:00
-2177,LookupItem,200,en,definition,Gills are attached to a collar or ring that encircles the stem.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2177,LookupItem,200,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2178,LookupItem,201,en,name,Free,2026-11-25 00:00:00,2026-11-25 00:00:00
 2179,LookupItem,202,en,name,Other,2026-11-25 00:00:00,2026-11-25 00:00:00
 2180,LookupItem,203,en,name,Free - remote,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2218,15 +2217,15 @@
 2216,LookupItem,238,en,name,Persistent,2026-11-25 00:00:00,2026-11-25 00:00:00
 2217,LookupItem,239,en,name,Disappearing with age,2026-11-25 00:00:00,2026-11-25 00:00:00
 2218,LookupItem,240,en,name,Superior,2026-11-25 00:00:00,2026-11-25 00:00:00
-2219,LookupItem,240,en,definition,Near the cap,2026-11-25 00:00:00,2026-11-25 00:00:00
+2219,LookupItem,240,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2220,LookupItem,241,en,name,Apical,2026-11-25 00:00:00,2026-11-25 00:00:00
-2221,LookupItem,241,en,definition,upper half,2026-11-25 00:00:00,2026-11-25 00:00:00
+2221,LookupItem,241,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2222,LookupItem,242,en,name,Median,2026-11-25 00:00:00,2026-11-25 00:00:00
-2223,LookupItem,242,en,definition,in the middle,2026-11-25 00:00:00,2026-11-25 00:00:00
+2223,LookupItem,242,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2224,LookupItem,243,en,name,Inferior,2026-11-25 00:00:00,2026-11-25 00:00:00
-2225,LookupItem,243,en,definition,Lower half,2026-11-25 00:00:00,2026-11-25 00:00:00
+2225,LookupItem,243,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2226,LookupItem,244,en,name,Basal,2026-11-25 00:00:00,2026-11-25 00:00:00
-2227,LookupItem,244,en,definition,Near the base,2026-11-25 00:00:00,2026-11-25 00:00:00
+2227,LookupItem,244,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2228,LookupItem,245,en,name,None,2026-11-25 00:00:00,2026-11-25 00:00:00
 2229,LookupItem,245,en,definition,Does not have annulus ring,2026-11-25 00:00:00,2026-11-25 00:00:00
 2230,LookupItem,246,en,name,Membranous (skin-like),2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2247,21 +2246,21 @@
 2245,LookupItem,259,en,name,Subperonate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2246,LookupItem,260,en,name,"Peronate (w/""boot"")",2026-11-25 00:00:00,2026-11-25 00:00:00
 2247,LookupItem,261,en,name,Flaring,2026-11-25 00:00:00,2026-11-25 00:00:00
-2248,LookupItem,261,en,definition,The annulus is flaring upwards.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2248,LookupItem,261,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2249,LookupItem,262,en,name,Pendant,2026-11-25 00:00:00,2026-11-25 00:00:00
-2250,LookupItem,262,en,definition,The veil is hanging downward from the stem.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2250,LookupItem,262,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2251,LookupItem,263,en,name,Double Rings,2026-11-25 00:00:00,2026-11-25 00:00:00
-2252,LookupItem,263,en,definition,Two visible veils..,2026-11-25 00:00:00,2026-11-25 00:00:00
+2252,LookupItem,263,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2253,LookupItem,264,en,name,Ring Zone,2026-11-25 00:00:00,2026-11-25 00:00:00
-2254,LookupItem,264,en,definition,The stem is marked with the remnants of the annulus,2026-11-25 00:00:00,2026-11-25 00:00:00
+2254,LookupItem,264,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2255,LookupItem,265,en,name,Cortinate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2256,LookupItem,265,en,definition,The partial veil is cobweb-like or tread-like (Fibrillose)..,2026-11-25 00:00:00,2026-11-25 00:00:00
+2256,LookupItem,265,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2257,LookupItem,266,en,name,Stellate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2258,LookupItem,266,en,definition,The partial veil resembles a cogwheel.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2258,LookupItem,266,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2259,LookupItem,267,en,name,Floccose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2260,LookupItem,267,en,definition,The partial veil is fluffy and down-like.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2260,LookupItem,267,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2261,LookupItem,268,en,name,Peronate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2262,LookupItem,268,en,definition,The stem resembles a sheath-like boot or stocking,2026-11-25 00:00:00,2026-11-25 00:00:00
+2262,LookupItem,268,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2263,LookupItem,269,en,name,Weak,2026-11-25 00:00:00,2026-11-25 00:00:00
 2264,LookupItem,270,en,name,Moderate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2265,LookupItem,271,en,name,Strong,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2299,7 +2298,7 @@
 2297,LookupItem,303,en,name,Oblique (angle),2026-11-25 00:00:00,2026-11-25 00:00:00
 2298,LookupItem,304,en,name,Marginate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2299,LookupItem,305,en,name,Smooth,2026-11-25 00:00:00,2026-11-25 00:00:00
-2300,LookupItem,305,en,definition,No defining features found on the surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2300,LookupItem,305,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2301,LookupItem,306,en,name,Banded,2026-11-25 00:00:00,2026-11-25 00:00:00
 2302,LookupItem,307,en,name,Peronate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2303,LookupItem,308,en,name,Fibrose,2026-11-25 00:00:00,2026-11-25 00:00:00
@@ -2321,67 +2320,67 @@
 2319,LookupItem,317,en,definition,fishnet,2026-11-25 00:00:00,2026-11-25 00:00:00
 2320,LookupItem,318,en,name,Other,2026-11-25 00:00:00,2026-11-25 00:00:00
 2321,LookupItem,319,en,name,Uneven,2026-11-25 00:00:00,2026-11-25 00:00:00
-2322,LookupItem,319,en,definition,A bumpy surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2322,LookupItem,319,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2323,LookupItem,320,en,name,Rugose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2324,LookupItem,320,en,definition,A wrinkled or rough surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2324,LookupItem,320,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2325,LookupItem,321,en,name,Rugulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2326,LookupItem,321,en,definition,A slightly wrinkled surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2326,LookupItem,321,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2327,LookupItem,322,en,name,Rivulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2328,LookupItem,322,en,definition,A thinly wrinkled surface of branching wavy or crooked lines.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2328,LookupItem,322,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2329,LookupItem,323,en,name,Scrobiculate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2330,LookupItem,323,en,definition,A pitted or furrowed surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2330,LookupItem,323,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2331,LookupItem,324,en,name,Warty,2026-11-25 00:00:00,2026-11-25 00:00:00
-2332,LookupItem,324,en,definition,Remnants of the universal veil remain on the surface in small patches.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2332,LookupItem,324,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2333,LookupItem,325,en,name,Virgate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2334,LookupItem,325,en,definition,A streaked surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2334,LookupItem,325,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2335,LookupItem,326,en,name,Hygrophanous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2336,LookupItem,326,en,definition,A surface that is transparent when wet and opaque when dry.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2336,LookupItem,326,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2337,LookupItem,327,en,name,Sericeous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2338,LookupItem,327,en,definition,A silky surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2338,LookupItem,327,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2339,LookupItem,328,en,name,Fibrillose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2340,LookupItem,328,en,definition,A surface covered in thread-like filaments.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2340,LookupItem,328,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2341,LookupItem,329,en,name,Squamose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2342,LookupItem,329,en,definition,A surface covered with scales.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2342,LookupItem,329,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2343,LookupItem,330,en,name,Squarrose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2344,LookupItem,330,en,definition,A ragged surface covered with small scales.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2344,LookupItem,330,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2345,LookupItem,331,en,name,Pulverulent,2026-11-25 00:00:00,2026-11-25 00:00:00
-2346,LookupItem,331,en,definition,A surface covered with fine dust or powder.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2346,LookupItem,331,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2347,LookupItem,332,en,name,Granulose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2348,LookupItem,332,en,definition,A surface covered in salt-like granulates.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2348,LookupItem,332,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2349,LookupItem,333,en,name,Furfuraceous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2350,LookupItem,333,en,definition,A surface covered in flaky bran-like particles; dandruff-like.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2350,LookupItem,333,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2351,LookupItem,334,en,name,Zonate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2352,LookupItem,334,en,definition,A surface containing zones or bands that are distinguished by texture or color.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2352,LookupItem,334,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2353,LookupItem,335,en,name,Areolate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2354,LookupItem,335,en,definition,A cracked surface resembling dried-mud or paint.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2354,LookupItem,335,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2355,LookupItem,336,en,name,Rimose,2026-11-25 00:00:00,2026-11-25 00:00:00
-2356,LookupItem,336,en,definition,A surface covered in cracks and crevices.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2356,LookupItem,336,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2357,LookupItem,337,en,name,Laccate,2026-11-25 00:00:00,2026-11-25 00:00:00
-2358,LookupItem,337,en,definition,A waxy or lacquered surface texture.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2358,LookupItem,337,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2359,LookupItem,338,en,name,Viscid,2026-11-25 00:00:00,2026-11-25 00:00:00
-2360,LookupItem,338,en,definition,A sticky glue-like surface texture.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2360,LookupItem,338,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2361,LookupItem,339,en,name,Glutinous,2026-11-25 00:00:00,2026-11-25 00:00:00
-2362,LookupItem,339,en,definition,A slimy surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2362,LookupItem,339,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2363,LookupItem,340,en,name,Glabrous - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2364,LookupItem,340,en,definition,Hairy - a bald surface.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2364,LookupItem,340,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2365,LookupItem,341,en,name,Velvety - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2366,LookupItem,341,en,definition,Hairy - A surface covered with very fine and soft hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2366,LookupItem,341,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2367,LookupItem,342,en,name,Pubescent - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2368,LookupItem,342,en,definition,Hairy - A surface cover with fuzz or fine hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2368,LookupItem,342,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2369,LookupItem,343,en,name,Canescent - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2370,LookupItem,343,en,definition,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2370,LookupItem,343,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2371,LookupItem,344,en,name,Floccose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2372,LookupItem,344,en,definition,Hairy - A surface covered in Wooly or cotton-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2372,LookupItem,344,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2373,LookupItem,345,en,name,Tomentose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2374,LookupItem,345,en,definition,Hairy - A surface covered densely with matted hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2374,LookupItem,345,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2375,LookupItem,346,en,name,Hispid - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2376,LookupItem,346,en,definition,Hairy - A surface covered with straight bristle-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2376,LookupItem,346,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2377,LookupItem,347,en,name,Hirsute - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2378,LookupItem,347,en,definition,Hairy - A surface covered with slightly stiff and shaggy hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2378,LookupItem,347,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2379,LookupItem,348,en,name,Villose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2380,LookupItem,348,en,definition,Hairy - A surface covered with long soft hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2380,LookupItem,348,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2381,LookupItem,349,en,name,Strigose - Hairy,2026-11-25 00:00:00,2026-11-25 00:00:00
-2382,LookupItem,349,en,definition,Hairy - A surface covered with long bristle-like hairs.,2026-11-25 00:00:00,2026-11-25 00:00:00
+2382,LookupItem,349,en,definition,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],2026-11-25 00:00:00,2026-11-25 00:00:00
 2383,LookupItem,350,en,name,Fibrous,2026-11-25 00:00:00,2026-11-25 00:00:00
 2384,LookupItem,351,en,name,Ribbed/Costate,2026-11-25 00:00:00,2026-11-25 00:00:00
 2385,LookupItem,352,en,name,Fragile,2026-11-25 00:00:00,2026-11-25 00:00:00

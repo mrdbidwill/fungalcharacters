@@ -53,13 +53,13 @@ FCV00051,FCC00016,Cap Shape,Ovoid,egg
 FCV00052,FCC00016,Cap Shape,Conical,
 FCV00053,FCC00016,Cap Shape,Cylindric,bullet
 FCV00054,FCC00016,Cap Shape,Flat,
-FCV00055,FCC00016,Cap Shape,Depressed,Saucer-shaped; The center is lower than the cap margin.
+FCV00055,FCC00016,Cap Shape,Depressed,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00056,FCC00016,Cap Shape,Funnel-Shaped,
 FCV00057,FCC00016,Cap Shape,Campanulate,bell-shaped.
-FCV00058,FCC00016,Cap Shape,Cuspidate,Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth.
+FCV00058,FCC00016,Cap Shape,Cuspidate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00059,FCC00016,Cap Shape,Umbonate,w/bump
 FCV00060,FCC00016,Cap Shape,Papillate,w/nipple
-FCV00061,FCC00016,Cap Shape,Umbilicate,a navel-like depression in the center.
+FCV00061,FCC00016,Cap Shape,Umbilicate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00062,FCC00016,Cap Shape,Uplifted,From XDE
 FCV00063,FCC00016,Cap Shape,Parabolic,half-egg
 FCV00064,FCC00016,Cap Shape,Pulvinate,cushion
@@ -88,10 +88,10 @@ FCV00086,FCC00036,Cap Central Disc Tone,Darker,
 FCV00087,FCC00036,Cap Central Disc Tone,Lighter,
 FCV00088,FCC00040,Cap Surface Texture,Downy-Wooly,
 FCV00089,FCC00040,Cap Surface Texture,Matted-Fibrillose,
-FCV00090,FCC00040,Cap Surface Texture,Furfuraceous,A surface covered in flaky bran-like particles; dandruff-like.
-FCV00091,FCC00040,Cap Surface Texture,Granulose,A surface covered in salt-like granulates.
-FCV00092,FCC00040,Cap Surface Texture,Pruinose,A surface covered with a white powdery frostlike substance.
-FCV00093,FCC00040,Cap Surface Texture,Squamose,A surface covered with scales.
+FCV00090,FCC00040,Cap Surface Texture,Furfuraceous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00091,FCC00040,Cap Surface Texture,Granulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00092,FCC00040,Cap Surface Texture,Pruinose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00093,FCC00040,Cap Surface Texture,Squamose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00094,FCC00040,Cap Surface Texture,Squamulose,
 FCV00095,FCC00040,Cap Surface Texture,Scaly,
 FCV00096,FCC00040,Cap Surface Texture,Hairy,
@@ -102,55 +102,55 @@ FCV00100,FCC00040,Cap Surface Texture,Warted,
 FCV00101,FCC00040,Cap Surface Texture,Appressed,
 FCV00102,FCC00040,Cap Surface Texture,Appressed-Fibrillose,
 FCV00103,FCC00040,Cap Surface Texture,Tomentose,
-FCV00104,FCC00040,Cap Surface Texture,Virgate,A streaked surface.
-FCV00105,FCC00040,Cap Surface Texture,Scrobiculate,A pitted or furrowed surface.
+FCV00104,FCC00040,Cap Surface Texture,Virgate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00105,FCC00040,Cap Surface Texture,Scrobiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00106,FCC00040,Cap Surface Texture,Alveolate,
 FCV00107,FCC00040,Cap Surface Texture,Lacunose,
 FCV00108,FCC00040,Cap Surface Texture,Lacinate,
-FCV00109,FCC00040,Cap Surface Texture,Areolate,A cracked surface resembling dried-mud or paint.
+FCV00109,FCC00040,Cap Surface Texture,Areolate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00110,FCC00040,Cap Surface Texture,Atomate,
 FCV00111,FCC00040,Cap Surface Texture,Micaceous,
 FCV00112,FCC00040,Cap Surface Texture,Superficial,
 FCV00113,FCC00040,Cap Surface Texture,Innate,
 FCV00114,FCC00040,Cap Surface Texture,Venose,
 FCV00115,FCC00040,Cap Surface Texture,Other,
-FCV00116,FCC00040,Cap Surface Texture,Smooth,No defining features found on the surface.
-FCV00117,FCC00040,Cap Surface Texture,Uneven,A bumpy surface.
-FCV00118,FCC00040,Cap Surface Texture,Rugose,A wrinkled or rough surface.
-FCV00119,FCC00040,Cap Surface Texture,Rugulose,A slightly wrinkled surface.
-FCV00120,FCC00040,Cap Surface Texture,Rivulose,A thinly wrinkled surface of branching wavy or crooked lines.
-FCV00121,FCC00040,Cap Surface Texture,Warty,Remnants of the universal veil remain on the surface in small patches.
-FCV00122,FCC00040,Cap Surface Texture,Hygrophanous,A surface that is transparent when wet and opaque when dry.
-FCV00123,FCC00040,Cap Surface Texture,Sericeous,A silky surface.
-FCV00124,FCC00040,Cap Surface Texture,Fibrillose,A surface covered in thread-like filaments.
-FCV00125,FCC00040,Cap Surface Texture,Squarrose,A ragged surface covered with small scales.
-FCV00126,FCC00040,Cap Surface Texture,Pulverulent,A surface covered with fine dust or powder.
-FCV00127,FCC00040,Cap Surface Texture,Zonate,A surface containing zones or bands that are distinguished by texture or color.
-FCV00128,FCC00040,Cap Surface Texture,Rimose,A surface covered in cracks and crevices.
-FCV00129,FCC00040,Cap Surface Texture,Laccate,A waxy or lacquered surface texture.
-FCV00130,FCC00040,Cap Surface Texture,Viscid,A sticky glue-like surface texture.
-FCV00131,FCC00040,Cap Surface Texture,Glutinous,A slimy surface.
-FCV00132,FCC00040,Cap Surface Texture,Glabrous - Hairy,Hairy - a bald surface.
-FCV00133,FCC00040,Cap Surface Texture,Velvety - Hairy,Hairy - A surface covered with very fine and soft hairs.
-FCV00134,FCC00040,Cap Surface Texture,Pubescent - Hairy,Hairy - A surface cover with fuzz or fine hairs.
-FCV00135,FCC00040,Cap Surface Texture,Canescent - Hairy,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.
-FCV00136,FCC00040,Cap Surface Texture,Floccose - Hairy,Hairy - A surface covered in Wooly or cotton-like hairs.
-FCV00137,FCC00040,Cap Surface Texture,Tomentose - Hairy,Hairy - A surface covered densely with matted hairs.
-FCV00138,FCC00040,Cap Surface Texture,Hispid - Hairy,Hairy - A surface covered with straight bristle-like hairs.
-FCV00139,FCC00040,Cap Surface Texture,Hirsute - Hairy,Hairy - A surface covered with slightly stiff and shaggy hairs.
-FCV00140,FCC00040,Cap Surface Texture,Villose - Hairy,Hairy - A surface covered with long soft hairs.
-FCV00141,FCC00040,Cap Surface Texture,Strigose - Hairy,Hairy - A surface covered with long bristle-like hairs.
-FCV00142,FCC00041,Cap Margin Shape,Straight,The margins remain uniform and do not curve.
-FCV00143,FCC00041,Cap Margin Shape,Decurved,The margins curve slightly downwards.
-FCV00144,FCC00041,Cap Margin Shape,Incurved,The margins curve down and inwards.
-FCV00145,FCC00041,Cap Margin Shape,Involute,The margins curve downwards and roll inwards. Also known as inrolled.
-FCV00146,FCC00041,Cap Margin Shape,Arched,The margins curve upwards between the edge and stem.
-FCV00147,FCC00041,Cap Margin Shape,Uplifted,The margins curve upwards. Also known as elevated.
-FCV00148,FCC00041,Cap Margin Shape,Revolute,The margins curve inwards and also rolled back..
-FCV00149,FCC00041,Cap Margin Shape,Exceeding,The margins extend past the gills.
+FCV00116,FCC00040,Cap Surface Texture,Smooth,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00117,FCC00040,Cap Surface Texture,Uneven,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00118,FCC00040,Cap Surface Texture,Rugose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00119,FCC00040,Cap Surface Texture,Rugulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00120,FCC00040,Cap Surface Texture,Rivulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00121,FCC00040,Cap Surface Texture,Warty,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00122,FCC00040,Cap Surface Texture,Hygrophanous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00123,FCC00040,Cap Surface Texture,Sericeous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00124,FCC00040,Cap Surface Texture,Fibrillose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00125,FCC00040,Cap Surface Texture,Squarrose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00126,FCC00040,Cap Surface Texture,Pulverulent,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00127,FCC00040,Cap Surface Texture,Zonate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00128,FCC00040,Cap Surface Texture,Rimose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00129,FCC00040,Cap Surface Texture,Laccate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00130,FCC00040,Cap Surface Texture,Viscid,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00131,FCC00040,Cap Surface Texture,Glutinous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00132,FCC00040,Cap Surface Texture,Glabrous - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00133,FCC00040,Cap Surface Texture,Velvety - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00134,FCC00040,Cap Surface Texture,Pubescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00135,FCC00040,Cap Surface Texture,Canescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00136,FCC00040,Cap Surface Texture,Floccose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00137,FCC00040,Cap Surface Texture,Tomentose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00138,FCC00040,Cap Surface Texture,Hispid - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00139,FCC00040,Cap Surface Texture,Hirsute - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00140,FCC00040,Cap Surface Texture,Villose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00141,FCC00040,Cap Surface Texture,Strigose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00142,FCC00041,Cap Margin Shape,Straight,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00143,FCC00041,Cap Margin Shape,Decurved,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00144,FCC00041,Cap Margin Shape,Incurved,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00145,FCC00041,Cap Margin Shape,Involute,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00146,FCC00041,Cap Margin Shape,Arched,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00147,FCC00041,Cap Margin Shape,Uplifted,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00148,FCC00041,Cap Margin Shape,Revolute,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00149,FCC00041,Cap Margin Shape,Exceeding,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00150,FCC00042,Cap Margin Form,Straight,
 FCV00151,FCC00042,Cap Margin Form,Undulating,Also called: Wavy
-FCV00152,FCC00042,Cap Margin Form,Appendiculate,Remnants of a partial veil hang from the edge of the cap.
+FCV00152,FCC00042,Cap Margin Form,Appendiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00153,FCC00042,Cap Margin Form,Incurved,Also called: Encurved
 FCV00154,FCC00042,Cap Margin Form,Decurved,
 FCV00155,FCC00042,Cap Margin Form,Involute,Also called: Inrolled
@@ -158,19 +158,19 @@ FCV00156,FCC00042,Cap Margin Form,Ciliate,Also called: Fringed
 FCV00157,FCC00042,Cap Margin Form,Arched,
 FCV00158,FCC00042,Cap Margin Form,Uplifted,
 FCV00159,FCC00042,Cap Margin Form,Revolute,Also called: Rolled Back
-FCV00160,FCC00042,Cap Margin Form,Split,The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose.
+FCV00160,FCC00042,Cap Margin Form,Split,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00161,FCC00042,Cap Margin Form,Exceeding Gills,
 FCV00162,FCC00042,Cap Margin Form,Serrate,
 FCV00163,FCC00042,Cap Margin Form,Other,
-FCV00164,FCC00042,Cap Margin Form,Entire,"There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular."
-FCV00165,FCC00042,Cap Margin Form,Striate,"Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,"
-FCV00166,FCC00042,Cap Margin Form,Sulcate,Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate.
-FCV00167,FCC00042,Cap Margin Form,Plicate,Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged.
-FCV00168,FCC00042,Cap Margin Form,Eroded,"Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged."
-FCV00169,FCC00042,Cap Margin Form,Lacerate,"Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn."
-FCV00170,FCC00042,Cap Margin Form,Undulating - Hairy,Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony.
-FCV00171,FCC00042,Cap Margin Form,Crenate - Hairy,Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped.
-FCV00172,FCC00042,Cap Margin Form,Serrate - Hairy,Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins.
+FCV00164,FCC00042,Cap Margin Form,Entire,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
+FCV00165,FCC00042,Cap Margin Form,Striate,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
+FCV00166,FCC00042,Cap Margin Form,Sulcate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00167,FCC00042,Cap Margin Form,Plicate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00168,FCC00042,Cap Margin Form,Eroded,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
+FCV00169,FCC00042,Cap Margin Form,Lacerate,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
+FCV00170,FCC00042,Cap Margin Form,Undulating - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00171,FCC00042,Cap Margin Form,Crenate - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00172,FCC00042,Cap Margin Form,Serrate - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00173,FCC00044,Cap Margin Cleft Fold Width,Tight,
 FCV00174,FCC00044,Cap Margin Cleft Fold Width,Broadly opened,
 FCV00175,FCC00061,Cap Flesh Texture,Soft,
@@ -198,7 +198,7 @@ FCV00196,FCC00082,Gill Attachment,Adnate,
 FCV00197,FCC00082,Gill Attachment,Adnexed,almost free
 FCV00198,FCC00082,Gill Attachment,Sinuate,
 FCV00199,FCC00082,Gill Attachment,Decurrent,
-FCV00200,FCC00082,Gill Attachment,Collared,Gills are attached to a collar or ring that encircles the stem.
+FCV00200,FCC00082,Gill Attachment,Collared,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00201,FCC00082,Gill Attachment,Free,
 FCV00202,FCC00082,Gill Attachment,Other,
 FCV00203,FCC00082,Gill Attachment,Free - remote,
@@ -238,11 +238,11 @@ FCV00236,FCC00110,Annulus or Annular Zone,Annular zone,
 FCV00237,FCC00110,Annulus or Annular Zone,Absent,
 FCV00238,FCC00115,Annulus Persistence,Persistent,
 FCV00239,FCC00115,Annulus Persistence,Disappearing with age,
-FCV00240,FCC00117,Annulus Position,Superior,Near the cap
-FCV00241,FCC00117,Annulus Position,Apical,upper half
-FCV00242,FCC00117,Annulus Position,Median,in the middle
-FCV00243,FCC00117,Annulus Position,Inferior,Lower half
-FCV00244,FCC00117,Annulus Position,Basal,Near the base
+FCV00240,FCC00117,Annulus Position,Superior,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00241,FCC00117,Annulus Position,Apical,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00242,FCC00117,Annulus Position,Median,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00243,FCC00117,Annulus Position,Inferior,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00244,FCC00117,Annulus Position,Basal,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00245,FCC00117,Annulus Position,None,Does not have annulus ring
 FCV00246,FCC00119,Partial Veil Texture,Membranous (skin-like),
 FCV00247,FCC00119,Partial Veil Texture,Cortinate (cobwebby),
@@ -259,14 +259,14 @@ FCV00257,FCC00121,Partial Veil Appearance,Single Ring thick on edge,
 FCV00258,FCC00121,Partial Veil Appearance,Pendant (hanging),
 FCV00259,FCC00121,Partial Veil Appearance,Subperonate,
 FCV00260,FCC00121,Partial Veil Appearance,"Peronate (w/""boot"")",
-FCV00261,FCC00122,Veil Type,Flaring,The annulus is flaring upwards.
-FCV00262,FCC00122,Veil Type,Pendant,The veil is hanging downward from the stem.
-FCV00263,FCC00122,Veil Type,Double Rings,Two visible veils..
-FCV00264,FCC00122,Veil Type,Ring Zone,The stem is marked with the remnants of the annulus
-FCV00265,FCC00122,Veil Type,Cortinate,The partial veil is cobweb-like or tread-like (Fibrillose)..
-FCV00266,FCC00122,Veil Type,Stellate,The partial veil resembles a cogwheel.
-FCV00267,FCC00122,Veil Type,Floccose,The partial veil is fluffy and down-like.
-FCV00268,FCC00122,Veil Type,Peronate,The stem resembles a sheath-like boot or stocking
+FCV00261,FCC00122,Veil Type,Flaring,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00262,FCC00122,Veil Type,Pendant,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00263,FCC00122,Veil Type,Double Rings,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00264,FCC00122,Veil Type,Ring Zone,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00265,FCC00122,Veil Type,Cortinate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00266,FCC00122,Veil Type,Stellate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00267,FCC00122,Veil Type,Floccose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00268,FCC00122,Veil Type,Peronate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00269,FCC00124,Veil Relative Strength,Weak,
 FCV00270,FCC00124,Veil Relative Strength,Moderate,
 FCV00271,FCC00124,Veil Relative Strength,Strong,
@@ -303,7 +303,7 @@ FCV00301,FCC00146,Stem Shape,Abruptly bulbous,
 FCV00302,FCC00146,Stem Shape,Rounded,
 FCV00303,FCC00146,Stem Shape,Oblique (angle),
 FCV00304,FCC00146,Stem Shape,Marginate,
-FCV00305,FCC00155,Stem Surface Texture,Smooth,No defining features found on the surface.
+FCV00305,FCC00155,Stem Surface Texture,Smooth,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00306,FCC00155,Stem Surface Texture,Banded,
 FCV00307,FCC00155,Stem Surface Texture,Peronate,
 FCV00308,FCC00155,Stem Surface Texture,Fibrose,
@@ -317,37 +317,37 @@ FCV00315,FCC00155,Stem Surface Texture,Punctate,w/small dots
 FCV00316,FCC00155,Stem Surface Texture,Glandular-Dotted,w/dark sticky dots
 FCV00317,FCC00155,Stem Surface Texture,Reticulate,fishnet
 FCV00318,FCC00155,Stem Surface Texture,Other,
-FCV00319,FCC00155,Stem Surface Texture,Uneven,A bumpy surface.
-FCV00320,FCC00155,Stem Surface Texture,Rugose,A wrinkled or rough surface.
-FCV00321,FCC00155,Stem Surface Texture,Rugulose,A slightly wrinkled surface.
-FCV00322,FCC00155,Stem Surface Texture,Rivulose,A thinly wrinkled surface of branching wavy or crooked lines.
-FCV00323,FCC00155,Stem Surface Texture,Scrobiculate,A pitted or furrowed surface.
-FCV00324,FCC00155,Stem Surface Texture,Warty,Remnants of the universal veil remain on the surface in small patches.
-FCV00325,FCC00155,Stem Surface Texture,Virgate,A streaked surface.
-FCV00326,FCC00155,Stem Surface Texture,Hygrophanous,A surface that is transparent when wet and opaque when dry.
-FCV00327,FCC00155,Stem Surface Texture,Sericeous,A silky surface.
-FCV00328,FCC00155,Stem Surface Texture,Fibrillose,A surface covered in thread-like filaments.
-FCV00329,FCC00155,Stem Surface Texture,Squamose,A surface covered with scales.
-FCV00330,FCC00155,Stem Surface Texture,Squarrose,A ragged surface covered with small scales.
-FCV00331,FCC00155,Stem Surface Texture,Pulverulent,A surface covered with fine dust or powder.
-FCV00332,FCC00155,Stem Surface Texture,Granulose,A surface covered in salt-like granulates.
-FCV00333,FCC00155,Stem Surface Texture,Furfuraceous,A surface covered in flaky bran-like particles; dandruff-like.
-FCV00334,FCC00155,Stem Surface Texture,Zonate,A surface containing zones or bands that are distinguished by texture or color.
-FCV00335,FCC00155,Stem Surface Texture,Areolate,A cracked surface resembling dried-mud or paint.
-FCV00336,FCC00155,Stem Surface Texture,Rimose,A surface covered in cracks and crevices.
-FCV00337,FCC00155,Stem Surface Texture,Laccate,A waxy or lacquered surface texture.
-FCV00338,FCC00155,Stem Surface Texture,Viscid,A sticky glue-like surface texture.
-FCV00339,FCC00155,Stem Surface Texture,Glutinous,A slimy surface.
-FCV00340,FCC00155,Stem Surface Texture,Glabrous - Hairy,Hairy - a bald surface.
-FCV00341,FCC00155,Stem Surface Texture,Velvety - Hairy,Hairy - A surface covered with very fine and soft hairs.
-FCV00342,FCC00155,Stem Surface Texture,Pubescent - Hairy,Hairy - A surface cover with fuzz or fine hairs.
-FCV00343,FCC00155,Stem Surface Texture,Canescent - Hairy,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.
-FCV00344,FCC00155,Stem Surface Texture,Floccose - Hairy,Hairy - A surface covered in Wooly or cotton-like hairs.
-FCV00345,FCC00155,Stem Surface Texture,Tomentose - Hairy,Hairy - A surface covered densely with matted hairs.
-FCV00346,FCC00155,Stem Surface Texture,Hispid - Hairy,Hairy - A surface covered with straight bristle-like hairs.
-FCV00347,FCC00155,Stem Surface Texture,Hirsute - Hairy,Hairy - A surface covered with slightly stiff and shaggy hairs.
-FCV00348,FCC00155,Stem Surface Texture,Villose - Hairy,Hairy - A surface covered with long soft hairs.
-FCV00349,FCC00155,Stem Surface Texture,Strigose - Hairy,Hairy - A surface covered with long bristle-like hairs.
+FCV00319,FCC00155,Stem Surface Texture,Uneven,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00320,FCC00155,Stem Surface Texture,Rugose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00321,FCC00155,Stem Surface Texture,Rugulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00322,FCC00155,Stem Surface Texture,Rivulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00323,FCC00155,Stem Surface Texture,Scrobiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00324,FCC00155,Stem Surface Texture,Warty,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00325,FCC00155,Stem Surface Texture,Virgate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00326,FCC00155,Stem Surface Texture,Hygrophanous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00327,FCC00155,Stem Surface Texture,Sericeous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00328,FCC00155,Stem Surface Texture,Fibrillose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00329,FCC00155,Stem Surface Texture,Squamose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00330,FCC00155,Stem Surface Texture,Squarrose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00331,FCC00155,Stem Surface Texture,Pulverulent,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00332,FCC00155,Stem Surface Texture,Granulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00333,FCC00155,Stem Surface Texture,Furfuraceous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00334,FCC00155,Stem Surface Texture,Zonate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00335,FCC00155,Stem Surface Texture,Areolate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00336,FCC00155,Stem Surface Texture,Rimose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00337,FCC00155,Stem Surface Texture,Laccate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00338,FCC00155,Stem Surface Texture,Viscid,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00339,FCC00155,Stem Surface Texture,Glutinous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00340,FCC00155,Stem Surface Texture,Glabrous - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00341,FCC00155,Stem Surface Texture,Velvety - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00342,FCC00155,Stem Surface Texture,Pubescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00343,FCC00155,Stem Surface Texture,Canescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00344,FCC00155,Stem Surface Texture,Floccose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00345,FCC00155,Stem Surface Texture,Tomentose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00346,FCC00155,Stem Surface Texture,Hispid - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00347,FCC00155,Stem Surface Texture,Hirsute - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00348,FCC00155,Stem Surface Texture,Villose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
+FCV00349,FCC00155,Stem Surface Texture,Strigose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]
 FCV00350,FCC00155,Stem Surface Texture,Fibrous,
 FCV00351,FCC00155,Stem Surface Texture,Ribbed/Costate,
 FCV00352,FCC00156,Stem Texture (Consistency),Fragile,

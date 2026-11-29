@@ -13,4 +13,4 @@ The software code in this repository is licensed separately under the MIT Licens
 ## Not covered
 The files under `hosted/` (a page and photographs by their author, Brian Hunt) and the fonts (SIL Open Font License) are not part of the character data and are not dedicated to the public domain by this project.
 
-Releases 1.0.0 and 1.1.0 contain a few definitions that matched pages not in the public domain. They were rewritten on 2026-11-29; please use release 1.2.0 or later.
+Releases 1.0.0 and 1.1.0 were revised on 2026-11-29: definitions that matched pages not in the public domain were withdrawn from them. Please use release 1.3.0 or later.

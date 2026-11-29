@@ -6356,8 +6356,7 @@ fc:FCC00652 a skos:Concept ;
     skos:scopeNote "Part: Gasteroid Structures. Method: Macro. Data type: text_box_string."@en .
 
 fc:FCC00653 a skos:Concept ;
-    skos:definition """https://en.wikipedia.org/wiki/Geasteroides Geasteroides texensis has a fruit body that splits open in maturity in a star-like fashion to reveal a spherical inner spore sac (gleba). The ochre to whitish outer layer of skin, the exoperidium, is thick and leathery and often has a thin layer of adhering cobweb-like mycelium and debris that peels away as the fungus matures. The exoperidium splits open into four to seven rays that are curved backward overall, with tips curved inward. Expanded fruit bodies are 4–10 cm (1.6–3.9 in) in diameter. The inner surface of the exoperidum is dark brown, with deep cracks when dry. The special inner endoperidium rests upon a short stem that broadens to a top-shaped, corky base. The height of base and endoperidium is 1–3 cm (0.4–1.2 in), and it is roughly the same width. The fragile, whitish to brownish endoperidium opens irregularly near the top to reveal purplish-brown gleba. In some mature, weathered specimens, the gleba may be completely absent, with only the interior stem and corky base remaining in the endoperidium. The spores are spherical with faint warts on the surface, and measure 3–5 μm in diameter. Capillitium threads in the gleba are long and sparingly branched, measuring 7–10 μm thick.[1]
-"""@en ;
+    skos:definition """[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"""@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCC00653" ;
     skos:prefLabel "Endoperidium"@en ;
@@ -7283,7 +7282,7 @@ fc:FCV00054 a skos:Concept ;
     skos:prefLabel "Flat"@en .
 
 fc:FCV00055 a skos:Concept ;
-    skos:definition "Saucer-shaped; The center is lower than the cap margin."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00055" ;
     skos:prefLabel "Depressed"@en .
@@ -7300,7 +7299,7 @@ fc:FCV00057 a skos:Concept ;
     skos:prefLabel "Campanulate"@en .
 
 fc:FCV00058 a skos:Concept ;
-    skos:definition "Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00058" ;
     skos:prefLabel "Cuspidate"@en .
@@ -7318,7 +7317,7 @@ fc:FCV00060 a skos:Concept ;
     skos:prefLabel "Papillate"@en .
 
 fc:FCV00061 a skos:Concept ;
-    skos:definition "a navel-like depression in the center."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00061" ;
     skos:prefLabel "Umbilicate"@en .
@@ -7476,25 +7475,25 @@ fc:FCV00089 a skos:Concept ;
     skos:prefLabel "Matted-Fibrillose"@en .
 
 fc:FCV00090 a skos:Concept ;
-    skos:definition "A surface covered in flaky bran-like particles; dandruff-like."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00090" ;
     skos:prefLabel "Furfuraceous"@en .
 
 fc:FCV00091 a skos:Concept ;
-    skos:definition "A surface covered in salt-like granulates."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00091" ;
     skos:prefLabel "Granulose"@en .
 
 fc:FCV00092 a skos:Concept ;
-    skos:definition "A surface covered with a white powdery frostlike substance."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00092" ;
     skos:prefLabel "Pruinose"@en .
 
 fc:FCV00093 a skos:Concept ;
-    skos:definition "A surface covered with scales."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00093" ;
     skos:prefLabel "Squamose"@en .
@@ -7550,13 +7549,13 @@ fc:FCV00103 a skos:Concept ;
     skos:prefLabel "Tomentose"@en .
 
 fc:FCV00104 a skos:Concept ;
-    skos:definition "A streaked surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00104" ;
     skos:prefLabel "Virgate"@en .
 
 fc:FCV00105 a skos:Concept ;
-    skos:definition "A pitted or furrowed surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00105" ;
     skos:prefLabel "Scrobiculate"@en .
@@ -7577,7 +7576,7 @@ fc:FCV00108 a skos:Concept ;
     skos:prefLabel "Lacinate"@en .
 
 fc:FCV00109 a skos:Concept ;
-    skos:definition "A cracked surface resembling dried-mud or paint."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00109" ;
     skos:prefLabel "Areolate"@en .
@@ -7613,205 +7612,205 @@ fc:FCV00115 a skos:Concept ;
     skos:prefLabel "Other"@en .
 
 fc:FCV00116 a skos:Concept ;
-    skos:definition "No defining features found on the surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00116" ;
     skos:prefLabel "Smooth"@en .
 
 fc:FCV00117 a skos:Concept ;
-    skos:definition "A bumpy surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00117" ;
     skos:prefLabel "Uneven"@en .
 
 fc:FCV00118 a skos:Concept ;
-    skos:definition "A wrinkled or rough surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00118" ;
     skos:prefLabel "Rugose"@en .
 
 fc:FCV00119 a skos:Concept ;
-    skos:definition "A slightly wrinkled surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00119" ;
     skos:prefLabel "Rugulose"@en .
 
 fc:FCV00120 a skos:Concept ;
-    skos:definition "A thinly wrinkled surface of branching wavy or crooked lines."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00120" ;
     skos:prefLabel "Rivulose"@en .
 
 fc:FCV00121 a skos:Concept ;
-    skos:definition "Remnants of the universal veil remain on the surface in small patches."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00121" ;
     skos:prefLabel "Warty"@en .
 
 fc:FCV00122 a skos:Concept ;
-    skos:definition "A surface that is transparent when wet and opaque when dry."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00122" ;
     skos:prefLabel "Hygrophanous"@en .
 
 fc:FCV00123 a skos:Concept ;
-    skos:definition "A silky surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00123" ;
     skos:prefLabel "Sericeous"@en .
 
 fc:FCV00124 a skos:Concept ;
-    skos:definition "A surface covered in thread-like filaments."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00124" ;
     skos:prefLabel "Fibrillose"@en .
 
 fc:FCV00125 a skos:Concept ;
-    skos:definition "A ragged surface covered with small scales."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00125" ;
     skos:prefLabel "Squarrose"@en .
 
 fc:FCV00126 a skos:Concept ;
-    skos:definition "A surface covered with fine dust or powder."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00126" ;
     skos:prefLabel "Pulverulent"@en .
 
 fc:FCV00127 a skos:Concept ;
-    skos:definition "A surface containing zones or bands that are distinguished by texture or color."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00127" ;
     skos:prefLabel "Zonate"@en .
 
 fc:FCV00128 a skos:Concept ;
-    skos:definition "A surface covered in cracks and crevices."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00128" ;
     skos:prefLabel "Rimose"@en .
 
 fc:FCV00129 a skos:Concept ;
-    skos:definition "A waxy or lacquered surface texture."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00129" ;
     skos:prefLabel "Laccate"@en .
 
 fc:FCV00130 a skos:Concept ;
-    skos:definition "A sticky glue-like surface texture."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00130" ;
     skos:prefLabel "Viscid"@en .
 
 fc:FCV00131 a skos:Concept ;
-    skos:definition "A slimy surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00131" ;
     skos:prefLabel "Glutinous"@en .
 
 fc:FCV00132 a skos:Concept ;
-    skos:definition "Hairy - a bald surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00132" ;
     skos:prefLabel "Glabrous - Hairy"@en .
 
 fc:FCV00133 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with very fine and soft hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00133" ;
     skos:prefLabel "Velvety - Hairy"@en .
 
 fc:FCV00134 a skos:Concept ;
-    skos:definition "Hairy - A surface cover with fuzz or fine hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00134" ;
     skos:prefLabel "Pubescent - Hairy"@en .
 
 fc:FCV00135 a skos:Concept ;
-    skos:definition "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00135" ;
     skos:prefLabel "Canescent - Hairy"@en .
 
 fc:FCV00136 a skos:Concept ;
-    skos:definition "Hairy - A surface covered in Wooly or cotton-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00136" ;
     skos:prefLabel "Floccose - Hairy"@en .
 
 fc:FCV00137 a skos:Concept ;
-    skos:definition "Hairy - A surface covered densely with matted hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00137" ;
     skos:prefLabel "Tomentose - Hairy"@en .
 
 fc:FCV00138 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with straight bristle-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00138" ;
     skos:prefLabel "Hispid - Hairy"@en .
 
 fc:FCV00139 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with slightly stiff and shaggy hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00139" ;
     skos:prefLabel "Hirsute - Hairy"@en .
 
 fc:FCV00140 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with long soft hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00140" ;
     skos:prefLabel "Villose - Hairy"@en .
 
 fc:FCV00141 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with long bristle-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00141" ;
     skos:prefLabel "Strigose - Hairy"@en .
 
 fc:FCV00142 a skos:Concept ;
-    skos:definition "The margins remain uniform and do not curve."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00142" ;
     skos:prefLabel "Straight"@en .
 
 fc:FCV00143 a skos:Concept ;
-    skos:definition "The margins curve slightly downwards."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00143" ;
     skos:prefLabel "Decurved"@en .
 
 fc:FCV00144 a skos:Concept ;
-    skos:definition "The margins curve down and inwards."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00144" ;
     skos:prefLabel "Incurved"@en .
 
 fc:FCV00145 a skos:Concept ;
-    skos:definition "The margins curve downwards and roll inwards. Also known as inrolled."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00145" ;
     skos:prefLabel "Involute"@en .
 
 fc:FCV00146 a skos:Concept ;
-    skos:definition "The margins curve upwards between the edge and stem."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00146" ;
     skos:prefLabel "Arched"@en .
 
 fc:FCV00147 a skos:Concept ;
-    skos:definition "The margins curve upwards. Also known as elevated."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00147" ;
     skos:prefLabel "Uplifted"@en .
 
 fc:FCV00148 a skos:Concept ;
-    skos:definition "The margins curve inwards and also rolled back.."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00148" ;
     skos:prefLabel "Revolute"@en .
 
 fc:FCV00149 a skos:Concept ;
-    skos:definition "The margins extend past the gills."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00149" ;
     skos:prefLabel "Exceeding"@en .
@@ -7828,7 +7827,7 @@ fc:FCV00151 a skos:Concept ;
     skos:prefLabel "Undulating"@en .
 
 fc:FCV00152 a skos:Concept ;
-    skos:definition "Remnants of a partial veil hang from the edge of the cap."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00152" ;
     skos:prefLabel "Appendiculate"@en .
@@ -7873,7 +7872,7 @@ fc:FCV00159 a skos:Concept ;
     skos:prefLabel "Revolute"@en .
 
 fc:FCV00160 a skos:Concept ;
-    skos:definition "The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00160" ;
     skos:prefLabel "Split"@en .
@@ -7894,55 +7893,55 @@ fc:FCV00163 a skos:Concept ;
     skos:prefLabel "Other"@en .
 
 fc:FCV00164 a skos:Concept ;
-    skos:definition "There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00164" ;
     skos:prefLabel "Entire"@en .
 
 fc:FCV00165 a skos:Concept ;
-    skos:definition "Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00165" ;
     skos:prefLabel "Striate"@en .
 
 fc:FCV00166 a skos:Concept ;
-    skos:definition "Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00166" ;
     skos:prefLabel "Sulcate"@en .
 
 fc:FCV00167 a skos:Concept ;
-    skos:definition "Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00167" ;
     skos:prefLabel "Plicate"@en .
 
 fc:FCV00168 a skos:Concept ;
-    skos:definition "Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00168" ;
     skos:prefLabel "Eroded"@en .
 
 fc:FCV00169 a skos:Concept ;
-    skos:definition "Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00169" ;
     skos:prefLabel "Lacerate"@en .
 
 fc:FCV00170 a skos:Concept ;
-    skos:definition "Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00170" ;
     skos:prefLabel "Undulating - Hairy"@en .
 
 fc:FCV00171 a skos:Concept ;
-    skos:definition "Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00171" ;
     skos:prefLabel "Crenate - Hairy"@en .
 
 fc:FCV00172 a skos:Concept ;
-    skos:definition "Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00172" ;
     skos:prefLabel "Serrate - Hairy"@en .
@@ -8084,7 +8083,7 @@ fc:FCV00199 a skos:Concept ;
     skos:prefLabel "Decurrent"@en .
 
 fc:FCV00200 a skos:Concept ;
-    skos:definition "Gills are attached to a collar or ring that encircles the stem."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00200" ;
     skos:prefLabel "Collared"@en .
@@ -8286,31 +8285,31 @@ fc:FCV00239 a skos:Concept ;
     skos:prefLabel "Disappearing with age"@en .
 
 fc:FCV00240 a skos:Concept ;
-    skos:definition "Near the cap"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00240" ;
     skos:prefLabel "Superior"@en .
 
 fc:FCV00241 a skos:Concept ;
-    skos:definition "upper half"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00241" ;
     skos:prefLabel "Apical"@en .
 
 fc:FCV00242 a skos:Concept ;
-    skos:definition "in the middle"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00242" ;
     skos:prefLabel "Median"@en .
 
 fc:FCV00243 a skos:Concept ;
-    skos:definition "Lower half"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00243" ;
     skos:prefLabel "Inferior"@en .
 
 fc:FCV00244 a skos:Concept ;
-    skos:definition "Near the base"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00244" ;
     skos:prefLabel "Basal"@en .
@@ -8399,49 +8398,49 @@ fc:FCV00260 a skos:Concept ;
     skos:prefLabel "Peronate (w/\"boot\")"@en .
 
 fc:FCV00261 a skos:Concept ;
-    skos:definition "The annulus is flaring upwards."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00261" ;
     skos:prefLabel "Flaring"@en .
 
 fc:FCV00262 a skos:Concept ;
-    skos:definition "The veil is hanging downward from the stem."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00262" ;
     skos:prefLabel "Pendant"@en .
 
 fc:FCV00263 a skos:Concept ;
-    skos:definition "Two visible veils.."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00263" ;
     skos:prefLabel "Double Rings"@en .
 
 fc:FCV00264 a skos:Concept ;
-    skos:definition "The stem is marked with the remnants of the annulus"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00264" ;
     skos:prefLabel "Ring Zone"@en .
 
 fc:FCV00265 a skos:Concept ;
-    skos:definition "The partial veil is cobweb-like or tread-like (Fibrillose).."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00265" ;
     skos:prefLabel "Cortinate"@en .
 
 fc:FCV00266 a skos:Concept ;
-    skos:definition "The partial veil resembles a cogwheel."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00266" ;
     skos:prefLabel "Stellate"@en .
 
 fc:FCV00267 a skos:Concept ;
-    skos:definition "The partial veil is fluffy and down-like."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00267" ;
     skos:prefLabel "Floccose"@en .
 
 fc:FCV00268 a skos:Concept ;
-    skos:definition "The stem resembles a sheath-like boot or stocking"@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00268" ;
     skos:prefLabel "Peronate"@en .
@@ -8627,7 +8626,7 @@ fc:FCV00304 a skos:Concept ;
     skos:prefLabel "Marginate"@en .
 
 fc:FCV00305 a skos:Concept ;
-    skos:definition "No defining features found on the surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00305" ;
     skos:prefLabel "Smooth"@en .
@@ -8705,187 +8704,187 @@ fc:FCV00318 a skos:Concept ;
     skos:prefLabel "Other"@en .
 
 fc:FCV00319 a skos:Concept ;
-    skos:definition "A bumpy surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00319" ;
     skos:prefLabel "Uneven"@en .
 
 fc:FCV00320 a skos:Concept ;
-    skos:definition "A wrinkled or rough surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00320" ;
     skos:prefLabel "Rugose"@en .
 
 fc:FCV00321 a skos:Concept ;
-    skos:definition "A slightly wrinkled surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00321" ;
     skos:prefLabel "Rugulose"@en .
 
 fc:FCV00322 a skos:Concept ;
-    skos:definition "A thinly wrinkled surface of branching wavy or crooked lines."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00322" ;
     skos:prefLabel "Rivulose"@en .
 
 fc:FCV00323 a skos:Concept ;
-    skos:definition "A pitted or furrowed surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00323" ;
     skos:prefLabel "Scrobiculate"@en .
 
 fc:FCV00324 a skos:Concept ;
-    skos:definition "Remnants of the universal veil remain on the surface in small patches."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00324" ;
     skos:prefLabel "Warty"@en .
 
 fc:FCV00325 a skos:Concept ;
-    skos:definition "A streaked surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00325" ;
     skos:prefLabel "Virgate"@en .
 
 fc:FCV00326 a skos:Concept ;
-    skos:definition "A surface that is transparent when wet and opaque when dry."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00326" ;
     skos:prefLabel "Hygrophanous"@en .
 
 fc:FCV00327 a skos:Concept ;
-    skos:definition "A silky surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00327" ;
     skos:prefLabel "Sericeous"@en .
 
 fc:FCV00328 a skos:Concept ;
-    skos:definition "A surface covered in thread-like filaments."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00328" ;
     skos:prefLabel "Fibrillose"@en .
 
 fc:FCV00329 a skos:Concept ;
-    skos:definition "A surface covered with scales."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00329" ;
     skos:prefLabel "Squamose"@en .
 
 fc:FCV00330 a skos:Concept ;
-    skos:definition "A ragged surface covered with small scales."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00330" ;
     skos:prefLabel "Squarrose"@en .
 
 fc:FCV00331 a skos:Concept ;
-    skos:definition "A surface covered with fine dust or powder."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00331" ;
     skos:prefLabel "Pulverulent"@en .
 
 fc:FCV00332 a skos:Concept ;
-    skos:definition "A surface covered in salt-like granulates."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00332" ;
     skos:prefLabel "Granulose"@en .
 
 fc:FCV00333 a skos:Concept ;
-    skos:definition "A surface covered in flaky bran-like particles; dandruff-like."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00333" ;
     skos:prefLabel "Furfuraceous"@en .
 
 fc:FCV00334 a skos:Concept ;
-    skos:definition "A surface containing zones or bands that are distinguished by texture or color."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00334" ;
     skos:prefLabel "Zonate"@en .
 
 fc:FCV00335 a skos:Concept ;
-    skos:definition "A cracked surface resembling dried-mud or paint."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00335" ;
     skos:prefLabel "Areolate"@en .
 
 fc:FCV00336 a skos:Concept ;
-    skos:definition "A surface covered in cracks and crevices."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00336" ;
     skos:prefLabel "Rimose"@en .
 
 fc:FCV00337 a skos:Concept ;
-    skos:definition "A waxy or lacquered surface texture."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00337" ;
     skos:prefLabel "Laccate"@en .
 
 fc:FCV00338 a skos:Concept ;
-    skos:definition "A sticky glue-like surface texture."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00338" ;
     skos:prefLabel "Viscid"@en .
 
 fc:FCV00339 a skos:Concept ;
-    skos:definition "A slimy surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00339" ;
     skos:prefLabel "Glutinous"@en .
 
 fc:FCV00340 a skos:Concept ;
-    skos:definition "Hairy - a bald surface."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00340" ;
     skos:prefLabel "Glabrous - Hairy"@en .
 
 fc:FCV00341 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with very fine and soft hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00341" ;
     skos:prefLabel "Velvety - Hairy"@en .
 
 fc:FCV00342 a skos:Concept ;
-    skos:definition "Hairy - A surface cover with fuzz or fine hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00342" ;
     skos:prefLabel "Pubescent - Hairy"@en .
 
 fc:FCV00343 a skos:Concept ;
-    skos:definition "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00343" ;
     skos:prefLabel "Canescent - Hairy"@en .
 
 fc:FCV00344 a skos:Concept ;
-    skos:definition "Hairy - A surface covered in Wooly or cotton-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00344" ;
     skos:prefLabel "Floccose - Hairy"@en .
 
 fc:FCV00345 a skos:Concept ;
-    skos:definition "Hairy - A surface covered densely with matted hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00345" ;
     skos:prefLabel "Tomentose - Hairy"@en .
 
 fc:FCV00346 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with straight bristle-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00346" ;
     skos:prefLabel "Hispid - Hairy"@en .
 
 fc:FCV00347 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with slightly stiff and shaggy hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00347" ;
     skos:prefLabel "Hirsute - Hairy"@en .
 
 fc:FCV00348 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with long soft hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00348" ;
     skos:prefLabel "Villose - Hairy"@en .
 
 fc:FCV00349 a skos:Concept ;
-    skos:definition "Hairy - A surface covered with long bristle-like hairs."@en ;
+    skos:definition "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"@en ;
     skos:inScheme fc:scheme ;
     skos:notation "FCV00349" ;
     skos:prefLabel "Strigose - Hairy"@en .

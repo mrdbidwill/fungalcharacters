@@ -287,7 +287,7 @@
           <StateDefinition id="FCV00055">
             <Representation>
               <Label>Depressed</Label>
-              <Detail>Saucer-shaped; The center is lower than the cap margin.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00056">
@@ -304,7 +304,7 @@
           <StateDefinition id="FCV00058">
             <Representation>
               <Label>Cuspidate</Label>
-              <Detail>Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00059">
@@ -322,7 +322,7 @@
           <StateDefinition id="FCV00061">
             <Representation>
               <Label>Umbilicate</Label>
-              <Detail>a navel-like depression in the center.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00062">
@@ -713,25 +713,25 @@
           <StateDefinition id="FCV00090">
             <Representation>
               <Label>Furfuraceous</Label>
-              <Detail>A surface covered in flaky bran-like particles; dandruff-like.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00091">
             <Representation>
               <Label>Granulose</Label>
-              <Detail>A surface covered in salt-like granulates.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00092">
             <Representation>
               <Label>Pruinose</Label>
-              <Detail>A surface covered with a white powdery frostlike substance.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00093">
             <Representation>
               <Label>Squamose</Label>
-              <Detail>A surface covered with scales.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00094">
@@ -787,13 +787,13 @@
           <StateDefinition id="FCV00104">
             <Representation>
               <Label>Virgate</Label>
-              <Detail>A streaked surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00105">
             <Representation>
               <Label>Scrobiculate</Label>
-              <Detail>A pitted or furrowed surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00106">
@@ -814,7 +814,7 @@
           <StateDefinition id="FCV00109">
             <Representation>
               <Label>Areolate</Label>
-              <Detail>A cracked surface resembling dried-mud or paint.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00110">
@@ -850,157 +850,157 @@
           <StateDefinition id="FCV00116">
             <Representation>
               <Label>Smooth</Label>
-              <Detail>No defining features found on the surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00117">
             <Representation>
               <Label>Uneven</Label>
-              <Detail>A bumpy surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00118">
             <Representation>
               <Label>Rugose</Label>
-              <Detail>A wrinkled or rough surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00119">
             <Representation>
               <Label>Rugulose</Label>
-              <Detail>A slightly wrinkled surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00120">
             <Representation>
               <Label>Rivulose</Label>
-              <Detail>A thinly wrinkled surface of branching wavy or crooked lines.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00121">
             <Representation>
               <Label>Warty</Label>
-              <Detail>Remnants of the universal veil remain on the surface in small patches.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00122">
             <Representation>
               <Label>Hygrophanous</Label>
-              <Detail>A surface that is transparent when wet and opaque when dry.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00123">
             <Representation>
               <Label>Sericeous</Label>
-              <Detail>A silky surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00124">
             <Representation>
               <Label>Fibrillose</Label>
-              <Detail>A surface covered in thread-like filaments.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00125">
             <Representation>
               <Label>Squarrose</Label>
-              <Detail>A ragged surface covered with small scales.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00126">
             <Representation>
               <Label>Pulverulent</Label>
-              <Detail>A surface covered with fine dust or powder.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00127">
             <Representation>
               <Label>Zonate</Label>
-              <Detail>A surface containing zones or bands that are distinguished by texture or color.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00128">
             <Representation>
               <Label>Rimose</Label>
-              <Detail>A surface covered in cracks and crevices.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00129">
             <Representation>
               <Label>Laccate</Label>
-              <Detail>A waxy or lacquered surface texture.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00130">
             <Representation>
               <Label>Viscid</Label>
-              <Detail>A sticky glue-like surface texture.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00131">
             <Representation>
               <Label>Glutinous</Label>
-              <Detail>A slimy surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00132">
             <Representation>
               <Label>Glabrous - Hairy</Label>
-              <Detail>Hairy - a bald surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00133">
             <Representation>
               <Label>Velvety - Hairy</Label>
-              <Detail>Hairy - A surface covered with very fine and soft hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00134">
             <Representation>
               <Label>Pubescent - Hairy</Label>
-              <Detail>Hairy - A surface cover with fuzz or fine hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00135">
             <Representation>
               <Label>Canescent - Hairy</Label>
-              <Detail>Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00136">
             <Representation>
               <Label>Floccose - Hairy</Label>
-              <Detail>Hairy - A surface covered in Wooly or cotton-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00137">
             <Representation>
               <Label>Tomentose - Hairy</Label>
-              <Detail>Hairy - A surface covered densely with matted hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00138">
             <Representation>
               <Label>Hispid - Hairy</Label>
-              <Detail>Hairy - A surface covered with straight bristle-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00139">
             <Representation>
               <Label>Hirsute - Hairy</Label>
-              <Detail>Hairy - A surface covered with slightly stiff and shaggy hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00140">
             <Representation>
               <Label>Villose - Hairy</Label>
-              <Detail>Hairy - A surface covered with long soft hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00141">
             <Representation>
               <Label>Strigose - Hairy</Label>
-              <Detail>Hairy - A surface covered with long bristle-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
         </States>
@@ -1013,49 +1013,49 @@
           <StateDefinition id="FCV00142">
             <Representation>
               <Label>Straight</Label>
-              <Detail>The margins remain uniform and do not curve.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00143">
             <Representation>
               <Label>Decurved</Label>
-              <Detail>The margins curve slightly downwards.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00144">
             <Representation>
               <Label>Incurved</Label>
-              <Detail>The margins curve down and inwards.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00145">
             <Representation>
               <Label>Involute</Label>
-              <Detail>The margins curve downwards and roll inwards. Also known as inrolled.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00146">
             <Representation>
               <Label>Arched</Label>
-              <Detail>The margins curve upwards between the edge and stem.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00147">
             <Representation>
               <Label>Uplifted</Label>
-              <Detail>The margins curve upwards. Also known as elevated.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00148">
             <Representation>
               <Label>Revolute</Label>
-              <Detail>The margins curve inwards and also rolled back..</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00149">
             <Representation>
               <Label>Exceeding</Label>
-              <Detail>The margins extend past the gills.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
         </States>
@@ -1080,7 +1080,7 @@
           <StateDefinition id="FCV00152">
             <Representation>
               <Label>Appendiculate</Label>
-              <Detail>Remnants of a partial veil hang from the edge of the cap.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00153">
@@ -1125,7 +1125,7 @@
           <StateDefinition id="FCV00160">
             <Representation>
               <Label>Split</Label>
-              <Detail>The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00161">
@@ -1146,55 +1146,55 @@
           <StateDefinition id="FCV00164">
             <Representation>
               <Label>Entire</Label>
-              <Detail>There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00165">
             <Representation>
               <Label>Striate</Label>
-              <Detail>Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00166">
             <Representation>
               <Label>Sulcate</Label>
-              <Detail>Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00167">
             <Representation>
               <Label>Plicate</Label>
-              <Detail>Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00168">
             <Representation>
               <Label>Eroded</Label>
-              <Detail>Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00169">
             <Representation>
               <Label>Lacerate</Label>
-              <Detail>Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00170">
             <Representation>
               <Label>Undulating - Hairy</Label>
-              <Detail>Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00171">
             <Representation>
               <Label>Crenate - Hairy</Label>
-              <Detail>Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00172">
             <Representation>
               <Label>Serrate - Hairy</Label>
-              <Detail>Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
         </States>
@@ -1721,7 +1721,7 @@
           <StateDefinition id="FCV00200">
             <Representation>
               <Label>Collared</Label>
-              <Detail>Gills are attached to a collar or ring that encircles the stem.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00201">
@@ -2368,31 +2368,31 @@
           <StateDefinition id="FCV00240">
             <Representation>
               <Label>Superior</Label>
-              <Detail>Near the cap</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00241">
             <Representation>
               <Label>Apical</Label>
-              <Detail>upper half</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00242">
             <Representation>
               <Label>Median</Label>
-              <Detail>in the middle</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00243">
             <Representation>
               <Label>Inferior</Label>
-              <Detail>Lower half</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00244">
             <Representation>
               <Label>Basal</Label>
-              <Detail>Near the base</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00245">
@@ -2514,49 +2514,49 @@
           <StateDefinition id="FCV00261">
             <Representation>
               <Label>Flaring</Label>
-              <Detail>The annulus is flaring upwards.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00262">
             <Representation>
               <Label>Pendant</Label>
-              <Detail>The veil is hanging downward from the stem.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00263">
             <Representation>
               <Label>Double Rings</Label>
-              <Detail>Two visible veils..</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00264">
             <Representation>
               <Label>Ring Zone</Label>
-              <Detail>The stem is marked with the remnants of the annulus</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00265">
             <Representation>
               <Label>Cortinate</Label>
-              <Detail>The partial veil is cobweb-like or tread-like (Fibrillose)..</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00266">
             <Representation>
               <Label>Stellate</Label>
-              <Detail>The partial veil resembles a cogwheel.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00267">
             <Representation>
               <Label>Floccose</Label>
-              <Detail>The partial veil is fluffy and down-like.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00268">
             <Representation>
               <Label>Peronate</Label>
-              <Detail>The stem resembles a sheath-like boot or stocking</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
         </States>
@@ -3030,7 +3030,7 @@
           <StateDefinition id="FCV00305">
             <Representation>
               <Label>Smooth</Label>
-              <Detail>No defining features found on the surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00306">
@@ -3108,187 +3108,187 @@
           <StateDefinition id="FCV00319">
             <Representation>
               <Label>Uneven</Label>
-              <Detail>A bumpy surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00320">
             <Representation>
               <Label>Rugose</Label>
-              <Detail>A wrinkled or rough surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00321">
             <Representation>
               <Label>Rugulose</Label>
-              <Detail>A slightly wrinkled surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00322">
             <Representation>
               <Label>Rivulose</Label>
-              <Detail>A thinly wrinkled surface of branching wavy or crooked lines.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00323">
             <Representation>
               <Label>Scrobiculate</Label>
-              <Detail>A pitted or furrowed surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00324">
             <Representation>
               <Label>Warty</Label>
-              <Detail>Remnants of the universal veil remain on the surface in small patches.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00325">
             <Representation>
               <Label>Virgate</Label>
-              <Detail>A streaked surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00326">
             <Representation>
               <Label>Hygrophanous</Label>
-              <Detail>A surface that is transparent when wet and opaque when dry.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00327">
             <Representation>
               <Label>Sericeous</Label>
-              <Detail>A silky surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00328">
             <Representation>
               <Label>Fibrillose</Label>
-              <Detail>A surface covered in thread-like filaments.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00329">
             <Representation>
               <Label>Squamose</Label>
-              <Detail>A surface covered with scales.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00330">
             <Representation>
               <Label>Squarrose</Label>
-              <Detail>A ragged surface covered with small scales.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00331">
             <Representation>
               <Label>Pulverulent</Label>
-              <Detail>A surface covered with fine dust or powder.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00332">
             <Representation>
               <Label>Granulose</Label>
-              <Detail>A surface covered in salt-like granulates.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00333">
             <Representation>
               <Label>Furfuraceous</Label>
-              <Detail>A surface covered in flaky bran-like particles; dandruff-like.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00334">
             <Representation>
               <Label>Zonate</Label>
-              <Detail>A surface containing zones or bands that are distinguished by texture or color.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00335">
             <Representation>
               <Label>Areolate</Label>
-              <Detail>A cracked surface resembling dried-mud or paint.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00336">
             <Representation>
               <Label>Rimose</Label>
-              <Detail>A surface covered in cracks and crevices.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00337">
             <Representation>
               <Label>Laccate</Label>
-              <Detail>A waxy or lacquered surface texture.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00338">
             <Representation>
               <Label>Viscid</Label>
-              <Detail>A sticky glue-like surface texture.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00339">
             <Representation>
               <Label>Glutinous</Label>
-              <Detail>A slimy surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00340">
             <Representation>
               <Label>Glabrous - Hairy</Label>
-              <Detail>Hairy - a bald surface.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00341">
             <Representation>
               <Label>Velvety - Hairy</Label>
-              <Detail>Hairy - A surface covered with very fine and soft hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00342">
             <Representation>
               <Label>Pubescent - Hairy</Label>
-              <Detail>Hairy - A surface cover with fuzz or fine hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00343">
             <Representation>
               <Label>Canescent - Hairy</Label>
-              <Detail>Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00344">
             <Representation>
               <Label>Floccose - Hairy</Label>
-              <Detail>Hairy - A surface covered in Wooly or cotton-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00345">
             <Representation>
               <Label>Tomentose - Hairy</Label>
-              <Detail>Hairy - A surface covered densely with matted hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00346">
             <Representation>
               <Label>Hispid - Hairy</Label>
-              <Detail>Hairy - A surface covered with straight bristle-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00347">
             <Representation>
               <Label>Hirsute - Hairy</Label>
-              <Detail>Hairy - A surface covered with slightly stiff and shaggy hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00348">
             <Representation>
               <Label>Villose - Hairy</Label>
-              <Detail>Hairy - A surface covered with long soft hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00349">
             <Representation>
               <Label>Strigose - Hairy</Label>
-              <Detail>Hairy - A surface covered with long bristle-like hairs.</Detail>
+              <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
             </Representation>
           </StateDefinition>
           <StateDefinition id="FCV00350">
@@ -9980,8 +9980,7 @@
       <TextCharacter id="FCC00653">
         <Representation>
           <Label>Endoperidium</Label>
-          <Detail>https://en.wikipedia.org/wiki/Geasteroides Geasteroides texensis has a fruit body that splits open in maturity in a star-like fashion to reveal a spherical inner spore sac (gleba). The ochre to whitish outer layer of skin, the exoperidium, is thick and leathery and often has a thin layer of adhering cobweb-like mycelium and debris that peels away as the fungus matures. The exoperidium splits open into four to seven rays that are curved backward overall, with tips curved inward. Expanded fruit bodies are 4–10 cm (1.6–3.9 in) in diameter. The inner surface of the exoperidum is dark brown, with deep cracks when dry. The special inner endoperidium rests upon a short stem that broadens to a top-shaped, corky base. The height of base and endoperidium is 1–3 cm (0.4–1.2 in), and it is roughly the same width. The fragile, whitish to brownish endoperidium opens irregularly near the top to reveal purplish-brown gleba. In some mature, weathered specimens, the gleba may be completely absent, with only the interior stem and corky base remaining in the endoperidium. The spores are spherical with faint warts on the surface, and measure 3–5 μm in diameter. Capillitium threads in the gleba are long and sparingly branched, measuring 7–10 μm thick.[1]
-</Detail>
+          <Detail>[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]</Detail>
         </Representation>
       </TextCharacter>
       <TextCharacter id="FCC00654">

@@ -1552,7 +1552,7 @@
     {
      "code": "FCV00055",
      "name": "Depressed",
-     "definition": "Saucer-shaped; The center is lower than the cap margin.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -1562,7 +1562,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Saucer-shaped; The center is lower than the cap margin."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -1598,7 +1598,7 @@
     {
      "code": "FCV00058",
      "name": "Cuspidate",
-     "definition": "Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -1608,7 +1608,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -1649,7 +1649,7 @@
     {
      "code": "FCV00061",
      "name": "Umbilicate",
-     "definition": "a navel-like depression in the center.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -1659,7 +1659,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "a navel-like depression in the center."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -2851,7 +2851,7 @@
     {
      "code": "FCV00090",
      "name": "Furfuraceous",
-     "definition": "A surface covered in flaky bran-like particles; dandruff-like.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -2861,14 +2861,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in flaky bran-like particles; dandruff-like."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00091",
      "name": "Granulose",
-     "definition": "A surface covered in salt-like granulates.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -2878,14 +2878,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in salt-like granulates."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00092",
      "name": "Pruinose",
-     "definition": "A surface covered with a white powdery frostlike substance.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -2895,14 +2895,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered with a white powdery frostlike substance."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00093",
      "name": "Squamose",
-     "definition": "A surface covered with scales.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -2912,7 +2912,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered with scales."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -3039,7 +3039,7 @@
     {
      "code": "FCV00104",
      "name": "Virgate",
-     "definition": "A streaked surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3049,14 +3049,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A streaked surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00105",
      "name": "Scrobiculate",
-     "definition": "A pitted or furrowed surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3066,7 +3066,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A pitted or furrowed surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -3109,7 +3109,7 @@
     {
      "code": "FCV00109",
      "name": "Areolate",
-     "definition": "A cracked surface resembling dried-mud or paint.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3119,7 +3119,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A cracked surface resembling dried-mud or paint."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -3198,7 +3198,7 @@
     {
      "code": "FCV00116",
      "name": "Smooth",
-     "definition": "No defining features found on the surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3208,14 +3208,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "No defining features found on the surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00117",
      "name": "Uneven",
-     "definition": "A bumpy surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3225,14 +3225,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A bumpy surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00118",
      "name": "Rugose",
-     "definition": "A wrinkled or rough surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3242,14 +3242,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A wrinkled or rough surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00119",
      "name": "Rugulose",
-     "definition": "A slightly wrinkled surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3259,14 +3259,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A slightly wrinkled surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00120",
      "name": "Rivulose",
-     "definition": "A thinly wrinkled surface of branching wavy or crooked lines.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3276,14 +3276,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A thinly wrinkled surface of branching wavy or crooked lines."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00121",
      "name": "Warty",
-     "definition": "Remnants of the universal veil remain on the surface in small patches.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3293,14 +3293,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Remnants of the universal veil remain on the surface in small patches."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00122",
      "name": "Hygrophanous",
-     "definition": "A surface that is transparent when wet and opaque when dry.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3310,14 +3310,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface that is transparent when wet and opaque when dry."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00123",
      "name": "Sericeous",
-     "definition": "A silky surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3327,14 +3327,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A silky surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00124",
      "name": "Fibrillose",
-     "definition": "A surface covered in thread-like filaments.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3344,14 +3344,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in thread-like filaments."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00125",
      "name": "Squarrose",
-     "definition": "A ragged surface covered with small scales.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3361,14 +3361,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A ragged surface covered with small scales."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00126",
      "name": "Pulverulent",
-     "definition": "A surface covered with fine dust or powder.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3378,14 +3378,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered with fine dust or powder."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00127",
      "name": "Zonate",
-     "definition": "A surface containing zones or bands that are distinguished by texture or color.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3395,14 +3395,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface containing zones or bands that are distinguished by texture or color."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00128",
      "name": "Rimose",
-     "definition": "A surface covered in cracks and crevices.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3412,14 +3412,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in cracks and crevices."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00129",
      "name": "Laccate",
-     "definition": "A waxy or lacquered surface texture.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3429,14 +3429,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A waxy or lacquered surface texture."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00130",
      "name": "Viscid",
-     "definition": "A sticky glue-like surface texture.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3446,14 +3446,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A sticky glue-like surface texture."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00131",
      "name": "Glutinous",
-     "definition": "A slimy surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3463,14 +3463,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A slimy surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00132",
      "name": "Glabrous - Hairy",
-     "definition": "Hairy - a bald surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3480,14 +3480,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - a bald surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00133",
      "name": "Velvety - Hairy",
-     "definition": "Hairy - A surface covered with very fine and soft hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3497,14 +3497,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with very fine and soft hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00134",
      "name": "Pubescent - Hairy",
-     "definition": "Hairy - A surface cover with fuzz or fine hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3514,14 +3514,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface cover with fuzz or fine hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00135",
      "name": "Canescent - Hairy",
-     "definition": "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3531,14 +3531,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00136",
      "name": "Floccose - Hairy",
-     "definition": "Hairy - A surface covered in Wooly or cotton-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3548,14 +3548,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered in Wooly or cotton-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00137",
      "name": "Tomentose - Hairy",
-     "definition": "Hairy - A surface covered densely with matted hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3565,14 +3565,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered densely with matted hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00138",
      "name": "Hispid - Hairy",
-     "definition": "Hairy - A surface covered with straight bristle-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3582,14 +3582,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with straight bristle-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00139",
      "name": "Hirsute - Hairy",
-     "definition": "Hairy - A surface covered with slightly stiff and shaggy hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3599,14 +3599,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with slightly stiff and shaggy hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00140",
      "name": "Villose - Hairy",
-     "definition": "Hairy - A surface covered with long soft hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3616,14 +3616,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with long soft hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00141",
      "name": "Strigose - Hairy",
-     "definition": "Hairy - A surface covered with long bristle-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3633,7 +3633,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with long bristle-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     }
@@ -3669,7 +3669,7 @@
     {
      "code": "FCV00142",
      "name": "Straight",
-     "definition": "The margins remain uniform and do not curve.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3679,14 +3679,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins remain uniform and do not curve."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00143",
      "name": "Decurved",
-     "definition": "The margins curve slightly downwards.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3696,14 +3696,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve slightly downwards."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00144",
      "name": "Incurved",
-     "definition": "The margins curve down and inwards.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3713,14 +3713,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve down and inwards."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00145",
      "name": "Involute",
-     "definition": "The margins curve downwards and roll inwards. Also known as inrolled.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3730,14 +3730,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve downwards and roll inwards. Also known as inrolled."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00146",
      "name": "Arched",
-     "definition": "The margins curve upwards between the edge and stem.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3747,14 +3747,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve upwards between the edge and stem."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00147",
      "name": "Uplifted",
-     "definition": "The margins curve upwards. Also known as elevated.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3764,14 +3764,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve upwards. Also known as elevated."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00148",
      "name": "Revolute",
-     "definition": "The margins curve inwards and also rolled back..",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3781,14 +3781,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins curve inwards and also rolled back.."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00149",
      "name": "Exceeding",
-     "definition": "The margins extend past the gills.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3798,7 +3798,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The margins extend past the gills."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     }
@@ -3870,7 +3870,7 @@
     {
      "code": "FCV00152",
      "name": "Appendiculate",
-     "definition": "Remnants of a partial veil hang from the edge of the cap.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -3880,7 +3880,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Remnants of a partial veil hang from the edge of the cap."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -3991,7 +3991,7 @@
     {
      "code": "FCV00160",
      "name": "Split",
-     "definition": "The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4001,7 +4001,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -4044,7 +4044,7 @@
     {
      "code": "FCV00164",
      "name": "Entire",
-     "definition": "There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4054,14 +4054,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00165",
      "name": "Striate",
-     "definition": "Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4071,14 +4071,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00166",
      "name": "Sulcate",
-     "definition": "Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4088,14 +4088,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00167",
      "name": "Plicate",
-     "definition": "Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4105,14 +4105,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00168",
      "name": "Eroded",
-     "definition": "Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4122,14 +4122,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00169",
      "name": "Lacerate",
-     "definition": "Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4139,14 +4139,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00170",
      "name": "Undulating - Hairy",
-     "definition": "Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4156,14 +4156,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00171",
      "name": "Crenate - Hairy",
-     "definition": "Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4173,14 +4173,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00172",
      "name": "Serrate - Hairy",
-     "definition": "Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -4190,7 +4190,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     }
@@ -5873,7 +5873,7 @@
     {
      "code": "FCV00200",
      "name": "Collared",
-     "definition": "Gills are attached to a collar or ring that encircles the stem.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -5883,7 +5883,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Gills are attached to a collar or ring that encircles the stem."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -7632,7 +7632,7 @@
     {
      "code": "FCV00240",
      "name": "Superior",
-     "definition": "Near the cap",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -7642,14 +7642,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Near the cap"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00241",
      "name": "Apical",
-     "definition": "upper half",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -7659,14 +7659,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "upper half"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00242",
      "name": "Median",
-     "definition": "in the middle",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -7676,14 +7676,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "in the middle"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00243",
      "name": "Inferior",
-     "definition": "Lower half",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -7693,14 +7693,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Lower half"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00244",
      "name": "Basal",
-     "definition": "Near the base",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -7710,7 +7710,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Near the base"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -8068,7 +8068,7 @@
     {
      "code": "FCV00261",
      "name": "Flaring",
-     "definition": "The annulus is flaring upwards.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8078,14 +8078,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The annulus is flaring upwards."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00262",
      "name": "Pendant",
-     "definition": "The veil is hanging downward from the stem.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8095,14 +8095,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The veil is hanging downward from the stem."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00263",
      "name": "Double Rings",
-     "definition": "Two visible veils..",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8112,14 +8112,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Two visible veils.."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00264",
      "name": "Ring Zone",
-     "definition": "The stem is marked with the remnants of the annulus",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8129,14 +8129,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The stem is marked with the remnants of the annulus"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00265",
      "name": "Cortinate",
-     "definition": "The partial veil is cobweb-like or tread-like (Fibrillose)..",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8146,14 +8146,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The partial veil is cobweb-like or tread-like (Fibrillose).."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00266",
      "name": "Stellate",
-     "definition": "The partial veil resembles a cogwheel.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8163,14 +8163,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The partial veil resembles a cogwheel."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00267",
      "name": "Floccose",
-     "definition": "The partial veil is fluffy and down-like.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8180,14 +8180,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The partial veil is fluffy and down-like."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00268",
      "name": "Peronate",
-     "definition": "The stem resembles a sheath-like boot or stocking",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -8197,7 +8197,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "The stem resembles a sheath-like boot or stocking"
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     }
@@ -9711,7 +9711,7 @@
     {
      "code": "FCV00305",
      "name": "Smooth",
-     "definition": "No defining features found on the surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9721,7 +9721,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "No defining features found on the surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -9919,7 +9919,7 @@
     {
      "code": "FCV00319",
      "name": "Uneven",
-     "definition": "A bumpy surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9929,14 +9929,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A bumpy surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00320",
      "name": "Rugose",
-     "definition": "A wrinkled or rough surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9946,14 +9946,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A wrinkled or rough surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00321",
      "name": "Rugulose",
-     "definition": "A slightly wrinkled surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9963,14 +9963,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A slightly wrinkled surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00322",
      "name": "Rivulose",
-     "definition": "A thinly wrinkled surface of branching wavy or crooked lines.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9980,14 +9980,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A thinly wrinkled surface of branching wavy or crooked lines."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00323",
      "name": "Scrobiculate",
-     "definition": "A pitted or furrowed surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -9997,14 +9997,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A pitted or furrowed surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00324",
      "name": "Warty",
-     "definition": "Remnants of the universal veil remain on the surface in small patches.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10014,14 +10014,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Remnants of the universal veil remain on the surface in small patches."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00325",
      "name": "Virgate",
-     "definition": "A streaked surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10031,14 +10031,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A streaked surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00326",
      "name": "Hygrophanous",
-     "definition": "A surface that is transparent when wet and opaque when dry.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10048,14 +10048,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface that is transparent when wet and opaque when dry."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00327",
      "name": "Sericeous",
-     "definition": "A silky surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10065,14 +10065,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A silky surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00328",
      "name": "Fibrillose",
-     "definition": "A surface covered in thread-like filaments.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10082,14 +10082,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in thread-like filaments."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00329",
      "name": "Squamose",
-     "definition": "A surface covered with scales.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10099,14 +10099,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered with scales."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00330",
      "name": "Squarrose",
-     "definition": "A ragged surface covered with small scales.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10116,14 +10116,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A ragged surface covered with small scales."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00331",
      "name": "Pulverulent",
-     "definition": "A surface covered with fine dust or powder.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10133,14 +10133,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered with fine dust or powder."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00332",
      "name": "Granulose",
-     "definition": "A surface covered in salt-like granulates.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10150,14 +10150,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in salt-like granulates."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00333",
      "name": "Furfuraceous",
-     "definition": "A surface covered in flaky bran-like particles; dandruff-like.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10167,14 +10167,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in flaky bran-like particles; dandruff-like."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00334",
      "name": "Zonate",
-     "definition": "A surface containing zones or bands that are distinguished by texture or color.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10184,14 +10184,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface containing zones or bands that are distinguished by texture or color."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00335",
      "name": "Areolate",
-     "definition": "A cracked surface resembling dried-mud or paint.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10201,14 +10201,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A cracked surface resembling dried-mud or paint."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00336",
      "name": "Rimose",
-     "definition": "A surface covered in cracks and crevices.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10218,14 +10218,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A surface covered in cracks and crevices."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00337",
      "name": "Laccate",
-     "definition": "A waxy or lacquered surface texture.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10235,14 +10235,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A waxy or lacquered surface texture."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00338",
      "name": "Viscid",
-     "definition": "A sticky glue-like surface texture.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10252,14 +10252,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A sticky glue-like surface texture."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00339",
      "name": "Glutinous",
-     "definition": "A slimy surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10269,14 +10269,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "A slimy surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00340",
      "name": "Glabrous - Hairy",
-     "definition": "Hairy - a bald surface.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10286,14 +10286,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - a bald surface."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00341",
      "name": "Velvety - Hairy",
-     "definition": "Hairy - A surface covered with very fine and soft hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10303,14 +10303,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with very fine and soft hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00342",
      "name": "Pubescent - Hairy",
-     "definition": "Hairy - A surface cover with fuzz or fine hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10320,14 +10320,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface cover with fuzz or fine hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00343",
      "name": "Canescent - Hairy",
-     "definition": "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10337,14 +10337,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00344",
      "name": "Floccose - Hairy",
-     "definition": "Hairy - A surface covered in Wooly or cotton-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10354,14 +10354,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered in Wooly or cotton-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00345",
      "name": "Tomentose - Hairy",
-     "definition": "Hairy - A surface covered densely with matted hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10371,14 +10371,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered densely with matted hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00346",
      "name": "Hispid - Hairy",
-     "definition": "Hairy - A surface covered with straight bristle-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10388,14 +10388,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with straight bristle-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00347",
      "name": "Hirsute - Hairy",
-     "definition": "Hairy - A surface covered with slightly stiff and shaggy hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10405,14 +10405,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with slightly stiff and shaggy hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00348",
      "name": "Villose - Hairy",
-     "definition": "Hairy - A surface covered with long soft hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10422,14 +10422,14 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with long soft hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
     {
      "code": "FCV00349",
      "name": "Strigose - Hairy",
-     "definition": "Hairy - A surface covered with long bristle-like hairs.",
+     "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
      "labels": [
       {
        "language": "en",
@@ -10439,7 +10439,7 @@
       {
        "language": "en",
        "type": "definition",
-       "text": "Hairy - A surface covered with long bristle-like hairs."
+       "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
       }
      ]
     },
@@ -29062,7 +29062,7 @@
    "code": "FCC00653",
    "name": "Endoperidium",
    "scientific_name": "Endoperidium",
-   "definition": "https://en.wikipedia.org/wiki/Geasteroides Geasteroides texensis has a fruit body that splits open in maturity in a star-like fashion to reveal a spherical inner spore sac (gleba). The ochre to whitish outer layer of skin, the exoperidium, is thick and leathery and often has a thin layer of adhering cobweb-like mycelium and debris that peels away as the fungus matures. The exoperidium splits open into four to seven rays that are curved backward overall, with tips curved inward. Expanded fruit bodies are 4–10 cm (1.6–3.9 in) in diameter. The inner surface of the exoperidum is dark brown, with deep cracks when dry. The special inner endoperidium rests upon a short stem that broadens to a top-shaped, corky base. The height of base and endoperidium is 1–3 cm (0.4–1.2 in), and it is roughly the same width. The fragile, whitish to brownish endoperidium opens irregularly near the top to reveal purplish-brown gleba. In some mature, weathered specimens, the gleba may be completely absent, with only the interior stem and corky base remaining in the endoperidium. The spores are spherical with faint warts on the surface, and measure 3–5 μm in diameter. Capillitium threads in the gleba are long and sparingly branched, measuring 7–10 μm thick.[1]\n",
+   "definition": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",
    "part": "Gasteroid Structures",
    "observation_method": "Macro",
    "data_type": "text_box_string",
@@ -29088,7 +29088,7 @@
     {
      "language": "en",
      "type": "definition",
-     "text": "https://en.wikipedia.org/wiki/Geasteroides Geasteroides texensis has a fruit body that splits open in maturity in a star-like fashion to reveal a spherical inner spore sac (gleba). The ochre to whitish outer layer of skin, the exoperidium, is thick and leathery and often has a thin layer of adhering cobweb-like mycelium and debris that peels away as the fungus matures. The exoperidium splits open into four to seven rays that are curved backward overall, with tips curved inward. Expanded fruit bodies are 4–10 cm (1.6–3.9 in) in diameter. The inner surface of the exoperidum is dark brown, with deep cracks when dry. The special inner endoperidium rests upon a short stem that broadens to a top-shaped, corky base. The height of base and endoperidium is 1–3 cm (0.4–1.2 in), and it is roughly the same width. The fragile, whitish to brownish endoperidium opens irregularly near the top to reveal purplish-brown gleba. In some mature, weathered specimens, the gleba may be completely absent, with only the interior stem and corky base remaining in the endoperidium. The spores are spherical with faint warts on the surface, and measure 3–5 μm in diameter. Capillitium threads in the gleba are long and sparingly branched, measuring 7–10 μm thick.[1]\n"
+     "text": "[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]"
     }
    ],
    "values": []

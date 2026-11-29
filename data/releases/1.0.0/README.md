@@ -1,5 +1,7 @@
 # Fungal Characters — release 1.0.0 (2026-11-25)
 
+> **Revised 2026-11-29.** Some definitions in this release matched pages that are not in the public domain. They have been replaced by a "withdrawn" note; codes and everything else are unchanged. Use release 1.3.0 or later.
+
 A reference list of characters (observable features) used to describe and identify fungi: 747 characters and 590 pick-list values.
 
 ## Files

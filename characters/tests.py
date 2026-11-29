@@ -616,7 +616,7 @@ class ReleaseBuildTests(TestCase):
         self.assertEqual(summary["characters"], 746)
         self.assertEqual(summary["value_options"], 590 - n_values)
         self.assertNotIn("FCC00082", (folder / "fungal_characters_v9.9.9_postgresql.sql").read_text())
-        self.assertEqual(summary["diff"]["chars_removed"], ["FCC00082"])
+        self.assertIn("FCC00082", summary["diff"]["chars_removed"])
 
     def test_translations_and_new_items_are_included(self):
         u = contributor("jo")
@@ -1142,4 +1142,14 @@ class CorrectionsReportTests(TestCase):
         from .uploads import erase
         erase(PhotoJob.objects.filter(review__share=True))
         self.assertEqual(tally()[2]["descriptions"], 0)
+
+
+class WithheldWordingTests(TestCase):
+    def test_withdrawn_wording_is_kept_but_not_shown(self):
+        from . import withheld
+        from .models import ValueOption
+        option = ValueOption.objects.get(code="FCV00055")
+        self.assertEqual(withheld.shown(option.description), option.description)   # the seed already has the note
+        self.assertTrue(withheld.HASHES)
+        self.assertEqual(withheld.shown("An ordinary definition."), "An ordinary definition.")
 

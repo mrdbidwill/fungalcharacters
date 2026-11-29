@@ -53,13 +53,13 @@
 52,FCV00052,16,Conical,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 53,FCV00053,16,Cylindric,bullet,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 54,FCV00054,16,Flat,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-55,FCV00055,16,Depressed,Saucer-shaped; The center is lower than the cap margin.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+55,FCV00055,16,Depressed,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 56,FCV00056,16,Funnel-Shaped,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 57,FCV00057,16,Campanulate,bell-shaped.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-58,FCV00058,16,Cuspidate,Umbonate with a pointy conical apex; Witch-hat shaped. also known as eye-tooth.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+58,FCV00058,16,Cuspidate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 59,FCV00059,16,Umbonate,w/bump,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 60,FCV00060,16,Papillate,w/nipple,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-61,FCV00061,16,Umbilicate,a navel-like depression in the center.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+61,FCV00061,16,Umbilicate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 62,FCV00062,16,Uplifted,From XDE,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 63,FCV00063,16,Parabolic,half-egg,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 64,FCV00064,16,Pulvinate,cushion,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -88,10 +88,10 @@
 87,FCV00087,36,Lighter,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 88,FCV00088,40,Downy-Wooly,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 89,FCV00089,40,Matted-Fibrillose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-90,FCV00090,40,Furfuraceous,A surface covered in flaky bran-like particles; dandruff-like.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-91,FCV00091,40,Granulose,A surface covered in salt-like granulates.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-92,FCV00092,40,Pruinose,A surface covered with a white powdery frostlike substance.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-93,FCV00093,40,Squamose,A surface covered with scales.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+90,FCV00090,40,Furfuraceous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+91,FCV00091,40,Granulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+92,FCV00092,40,Pruinose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+93,FCV00093,40,Squamose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 94,FCV00094,40,Squamulose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 95,FCV00095,40,Scaly,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 96,FCV00096,40,Hairy,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -102,55 +102,55 @@
 101,FCV00101,40,Appressed,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 102,FCV00102,40,Appressed-Fibrillose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 103,FCV00103,40,Tomentose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-104,FCV00104,40,Virgate,A streaked surface.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-105,FCV00105,40,Scrobiculate,A pitted or furrowed surface.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+104,FCV00104,40,Virgate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+105,FCV00105,40,Scrobiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 106,FCV00106,40,Alveolate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 107,FCV00107,40,Lacunose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 108,FCV00108,40,Lacinate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-109,FCV00109,40,Areolate,A cracked surface resembling dried-mud or paint.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+109,FCV00109,40,Areolate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 110,FCV00110,40,Atomate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 111,FCV00111,40,Micaceous,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 112,FCV00112,40,Superficial,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 113,FCV00113,40,Innate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 114,FCV00114,40,Venose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 115,FCV00115,40,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-116,FCV00116,40,Smooth,No defining features found on the surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-117,FCV00117,40,Uneven,A bumpy surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-118,FCV00118,40,Rugose,A wrinkled or rough surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-119,FCV00119,40,Rugulose,A slightly wrinkled surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-120,FCV00120,40,Rivulose,A thinly wrinkled surface of branching wavy or crooked lines.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-121,FCV00121,40,Warty,Remnants of the universal veil remain on the surface in small patches.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-122,FCV00122,40,Hygrophanous,A surface that is transparent when wet and opaque when dry.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-123,FCV00123,40,Sericeous,A silky surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-124,FCV00124,40,Fibrillose,A surface covered in thread-like filaments.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-125,FCV00125,40,Squarrose,A ragged surface covered with small scales.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-126,FCV00126,40,Pulverulent,A surface covered with fine dust or powder.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-127,FCV00127,40,Zonate,A surface containing zones or bands that are distinguished by texture or color.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-128,FCV00128,40,Rimose,A surface covered in cracks and crevices.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-129,FCV00129,40,Laccate,A waxy or lacquered surface texture.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-130,FCV00130,40,Viscid,A sticky glue-like surface texture.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-131,FCV00131,40,Glutinous,A slimy surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-132,FCV00132,40,Glabrous - Hairy,Hairy - a bald surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-133,FCV00133,40,Velvety - Hairy,Hairy - A surface covered with very fine and soft hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-134,FCV00134,40,Pubescent - Hairy,Hairy - A surface cover with fuzz or fine hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-135,FCV00135,40,Canescent - Hairy,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-136,FCV00136,40,Floccose - Hairy,Hairy - A surface covered in Wooly or cotton-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-137,FCV00137,40,Tomentose - Hairy,Hairy - A surface covered densely with matted hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-138,FCV00138,40,Hispid - Hairy,Hairy - A surface covered with straight bristle-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-139,FCV00139,40,Hirsute - Hairy,Hairy - A surface covered with slightly stiff and shaggy hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-140,FCV00140,40,Villose - Hairy,Hairy - A surface covered with long soft hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-141,FCV00141,40,Strigose - Hairy,Hairy - A surface covered with long bristle-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-142,FCV00142,41,Straight,The margins remain uniform and do not curve.,edited 3-8-2023,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-143,FCV00143,41,Decurved,The margins curve slightly downwards.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-144,FCV00144,41,Incurved,The margins curve down and inwards.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-145,FCV00145,41,Involute,The margins curve downwards and roll inwards. Also known as inrolled.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-146,FCV00146,41,Arched,The margins curve upwards between the edge and stem.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-147,FCV00147,41,Uplifted,The margins curve upwards. Also known as elevated.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-148,FCV00148,41,Revolute,The margins curve inwards and also rolled back..,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-149,FCV00149,41,Exceeding,The margins extend past the gills.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+116,FCV00116,40,Smooth,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+117,FCV00117,40,Uneven,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+118,FCV00118,40,Rugose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+119,FCV00119,40,Rugulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+120,FCV00120,40,Rivulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+121,FCV00121,40,Warty,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+122,FCV00122,40,Hygrophanous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+123,FCV00123,40,Sericeous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+124,FCV00124,40,Fibrillose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+125,FCV00125,40,Squarrose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+126,FCV00126,40,Pulverulent,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+127,FCV00127,40,Zonate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+128,FCV00128,40,Rimose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+129,FCV00129,40,Laccate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+130,FCV00130,40,Viscid,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+131,FCV00131,40,Glutinous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+132,FCV00132,40,Glabrous - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+133,FCV00133,40,Velvety - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+134,FCV00134,40,Pubescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+135,FCV00135,40,Canescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+136,FCV00136,40,Floccose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+137,FCV00137,40,Tomentose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+138,FCV00138,40,Hispid - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+139,FCV00139,40,Hirsute - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+140,FCV00140,40,Villose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+141,FCV00141,40,Strigose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+142,FCV00142,41,Straight,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],edited 3-8-2023,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+143,FCV00143,41,Decurved,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+144,FCV00144,41,Incurved,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+145,FCV00145,41,Involute,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+146,FCV00146,41,Arched,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+147,FCV00147,41,Uplifted,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+148,FCV00148,41,Revolute,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+149,FCV00149,41,Exceeding,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
 150,FCV00150,42,Straight,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 151,FCV00151,42,Undulating,Also called: Wavy,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-152,FCV00152,42,Appendiculate,Remnants of a partial veil hang from the edge of the cap.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+152,FCV00152,42,Appendiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 153,FCV00153,42,Incurved,Also called: Encurved,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 154,FCV00154,42,Decurved,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 155,FCV00155,42,Involute,Also called: Inrolled,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -158,19 +158,19 @@
 157,FCV00157,42,Arched,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 158,FCV00158,42,Uplifted,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 159,FCV00159,42,Revolute,Also called: Rolled Back,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-160,FCV00160,42,Split,The edges of the cap are split apart or full of large crevices. Also referred to as cracked or rimose.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+160,FCV00160,42,Split,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 161,FCV00161,42,Exceeding Gills,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 162,FCV00162,42,Serrate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 163,FCV00163,42,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-164,FCV00164,42,Entire,"There is a smooth transition from the top of the cap to its underside. No irregular attributes should be present on the edges. Also referred to as Smooth, Even, Seamless, Flush, or Regular.",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-165,FCV00165,42,Striate,"Fine and narrow stripes run parallel on the cap margins. The lines will often coincide with the gills underneath the cap. In some cases, the lines are only visible when the cap is wet. Also referred to as striped, furrowed, streaked, ribbed, lined,",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-166,FCV00166,42,Sulcate,Narrow parallel grooves that line the margins of the cap. Sulcate margins are more defined than striate but less ridged than plicated. Also referred to as plicate-striate.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-167,FCV00167,42,Plicate,Parallel pleated margins. They are best described as fan-like or umbrella-like as if the surface of the cap were folded. Plicate margins are more defined and ridged than Striate or Sulcate. Also referred to as pleated or ridged.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-168,FCV00168,42,Eroded,"Deteriorated, gnawed, or eaten away. The disfigured margins are usually found in older specimens and are the result of insects or deliquescence (common with Ink Caps). Also referred to as gnawed or ragged.",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-169,FCV00169,42,Lacerate,"Many tears mark the edge of the cap. Similar to split margins, however, the cuts are smaller and more frequent. Also referred to as torn.",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-170,FCV00170,42,Undulating - Hairy,Hairy - The edges of the cap form a wave-like pattern as they rise and fall. Also referred to as wavy irregular or festoony.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-171,FCV00171,42,Crenate - Hairy,Hairy - Semi-circle notches or round-toothed edges that are more blunted than serrate margins. Also referred to as scalloped.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-172,FCV00172,42,Serrate - Hairy,Hairy - The edges of the cap appear jagged and saw-toothed. More pronounced than crenate margins.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+164,FCV00164,42,Entire,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+165,FCV00165,42,Striate,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+166,FCV00166,42,Sulcate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+167,FCV00167,42,Plicate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+168,FCV00168,42,Eroded,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+169,FCV00169,42,Lacerate,"[Definition withdrawn 2026-11-29: see release 1.3.0 or later.]",,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+170,FCV00170,42,Undulating - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+171,FCV00171,42,Crenate - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+172,FCV00172,42,Serrate - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
 173,FCV00173,44,Tight,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 174,FCV00174,44,Broadly opened,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 175,FCV00175,61,Soft,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -198,7 +198,7 @@
 197,FCV00197,82,Adnexed,almost free,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 198,FCV00198,82,Sinuate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 199,FCV00199,82,Decurrent,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-200,FCV00200,82,Collared,Gills are attached to a collar or ring that encircles the stem.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+200,FCV00200,82,Collared,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 201,FCV00201,82,Free,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 202,FCV00202,82,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 203,FCV00203,82,Free - remote,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -238,11 +238,11 @@
 237,FCV00237,110,Absent,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 238,FCV00238,115,Persistent,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 239,FCV00239,115,Disappearing with age,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-240,FCV00240,117,Superior,Near the cap,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-241,FCV00241,117,Apical,upper half,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-242,FCV00242,117,Median,in the middle,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-243,FCV00243,117,Inferior,Lower half,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-244,FCV00244,117,Basal,Near the base,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+240,FCV00240,117,Superior,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+241,FCV00241,117,Apical,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+242,FCV00242,117,Median,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+243,FCV00243,117,Inferior,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+244,FCV00244,117,Basal,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
 245,FCV00245,117,None,Does not have annulus ring,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 246,FCV00246,119,Membranous (skin-like),,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 247,FCV00247,119,Cortinate (cobwebby),,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -259,14 +259,14 @@
 258,FCV00258,121,Pendant (hanging),,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 259,FCV00259,121,Subperonate,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 260,FCV00260,121,"Peronate (w/""boot"")",,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
-261,FCV00261,122,Flaring,The annulus is flaring upwards.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-262,FCV00262,122,Pendant,The veil is hanging downward from the stem.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-263,FCV00263,122,Double Rings,Two visible veils..,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-264,FCV00264,122,Ring Zone,The stem is marked with the remnants of the annulus,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-265,FCV00265,122,Cortinate,The partial veil is cobweb-like or tread-like (Fibrillose)..,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-266,FCV00266,122,Stellate,The partial veil resembles a cogwheel.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-267,FCV00267,122,Floccose,The partial veil is fluffy and down-like.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-268,FCV00268,122,Peronate,The stem resembles a sheath-like boot or stocking,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+261,FCV00261,122,Flaring,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+262,FCV00262,122,Pendant,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+263,FCV00263,122,Double Rings,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+264,FCV00264,122,Ring Zone,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+265,FCV00265,122,Cortinate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+266,FCV00266,122,Stellate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+267,FCV00267,122,Floccose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+268,FCV00268,122,Peronate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
 269,FCV00269,124,Weak,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 270,FCV00270,124,Moderate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 271,FCV00271,124,Strong,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -303,7 +303,7 @@
 302,FCV00302,146,Rounded,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 303,FCV00303,146,Oblique (angle),,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 304,FCV00304,146,Marginate,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
-305,FCV00305,155,Smooth,No defining features found on the surface.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+305,FCV00305,155,Smooth,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 306,FCV00306,155,Banded,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 307,FCV00307,155,Peronate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 308,FCV00308,155,Fibrose,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
@@ -317,37 +317,37 @@
 316,FCV00316,155,Glandular-Dotted,w/dark sticky dots,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 317,FCV00317,155,Reticulate,fishnet,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
 318,FCV00318,155,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
-319,FCV00319,155,Uneven,A bumpy surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-320,FCV00320,155,Rugose,A wrinkled or rough surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-321,FCV00321,155,Rugulose,A slightly wrinkled surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-322,FCV00322,155,Rivulose,A thinly wrinkled surface of branching wavy or crooked lines.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-323,FCV00323,155,Scrobiculate,A pitted or furrowed surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-324,FCV00324,155,Warty,Remnants of the universal veil remain on the surface in small patches.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-325,FCV00325,155,Virgate,A streaked surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-326,FCV00326,155,Hygrophanous,A surface that is transparent when wet and opaque when dry.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-327,FCV00327,155,Sericeous,A silky surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-328,FCV00328,155,Fibrillose,A surface covered in thread-like filaments.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-329,FCV00329,155,Squamose,A surface covered with scales.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-330,FCV00330,155,Squarrose,A ragged surface covered with small scales.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-331,FCV00331,155,Pulverulent,A surface covered with fine dust or powder.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-332,FCV00332,155,Granulose,A surface covered in salt-like granulates.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-333,FCV00333,155,Furfuraceous,A surface covered in flaky bran-like particles; dandruff-like.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-334,FCV00334,155,Zonate,A surface containing zones or bands that are distinguished by texture or color.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-335,FCV00335,155,Areolate,A cracked surface resembling dried-mud or paint.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-336,FCV00336,155,Rimose,A surface covered in cracks and crevices.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-337,FCV00337,155,Laccate,A waxy or lacquered surface texture.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-338,FCV00338,155,Viscid,A sticky glue-like surface texture.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-339,FCV00339,155,Glutinous,A slimy surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-340,FCV00340,155,Glabrous - Hairy,Hairy - a bald surface.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-341,FCV00341,155,Velvety - Hairy,Hairy - A surface covered with very fine and soft hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-342,FCV00342,155,Pubescent - Hairy,Hairy - A surface cover with fuzz or fine hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-343,FCV00343,155,Canescent - Hairy,Hairy - A surface covered in dense white or gray down-like hairs. Giving a frosted appearance.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-344,FCV00344,155,Floccose - Hairy,Hairy - A surface covered in Wooly or cotton-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-345,FCV00345,155,Tomentose - Hairy,Hairy - A surface covered densely with matted hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-346,FCV00346,155,Hispid - Hairy,Hairy - A surface covered with straight bristle-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-347,FCV00347,155,Hirsute - Hairy,Hairy - A surface covered with slightly stiff and shaggy hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-348,FCV00348,155,Villose - Hairy,Hairy - A surface covered with long soft hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
-349,FCV00349,155,Strigose - Hairy,Hairy - A surface covered with long bristle-like hairs.,,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+319,FCV00319,155,Uneven,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+320,FCV00320,155,Rugose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+321,FCV00321,155,Rugulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+322,FCV00322,155,Rivulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+323,FCV00323,155,Scrobiculate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+324,FCV00324,155,Warty,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+325,FCV00325,155,Virgate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+326,FCV00326,155,Hygrophanous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+327,FCV00327,155,Sericeous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+328,FCV00328,155,Fibrillose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+329,FCV00329,155,Squamose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+330,FCV00330,155,Squarrose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+331,FCV00331,155,Pulverulent,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+332,FCV00332,155,Granulose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+333,FCV00333,155,Furfuraceous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+334,FCV00334,155,Zonate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+335,FCV00335,155,Areolate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+336,FCV00336,155,Rimose,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+337,FCV00337,155,Laccate,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+338,FCV00338,155,Viscid,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+339,FCV00339,155,Glutinous,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+340,FCV00340,155,Glabrous - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+341,FCV00341,155,Velvety - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+342,FCV00342,155,Pubescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+343,FCV00343,155,Canescent - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+344,FCV00344,155,Floccose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+345,FCV00345,155,Tomentose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+346,FCV00346,155,Hispid - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+347,FCV00347,155,Hirsute - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+348,FCV00348,155,Villose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
+349,FCV00349,155,Strigose - Hairy,[Definition withdrawn 2026-11-29: see release 1.3.0 or later.],,7,2026-11-25T00:00:00,2026-11-25T00:00:00
 350,FCV00350,155,Fibrous,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 351,FCV00351,155,Ribbed/Costate,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
 352,FCV00352,156,Fragile,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00

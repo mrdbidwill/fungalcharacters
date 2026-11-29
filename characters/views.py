@@ -14,6 +14,7 @@ from django.utils.http import url_has_allowed_host_and_scheme
 from django.utils.translation import get_language, get_language_info, gettext as _, gettext_lazy, pgettext_lazy
 from django.views.decorators.http import require_POST
 
+from . import withheld
 from .forms import (
     CharacterForm, DisplayOptionForm, ReasonForm, SourceForm, ValueOptionForm,
     ensure_history_baseline, item_type_of,
@@ -689,6 +690,9 @@ def _history_page(request, model, pk, current):
             rows.append({"rec": rec, "changes": [(_("Core order"), "", f"{ft} #{rec.sequence} {sign}")]})
     if not rows and current is None:
         raise Http404
+    # Earlier wording that was not in the public domain is kept in the record but not shown.
+    for row in rows:
+        row["changes"] = [(label, withheld.shown(old), withheld.shown(new)) for label, old, new in row["changes"]]
     rows.sort(key=lambda r: (r["rec"].history_date, r["rec"].history_id), reverse=True)
     title = str(current) if current else str(records[-1].instance) if records else ""
     return render(request, "characters/history.html", {
