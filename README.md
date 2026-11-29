@@ -19,7 +19,7 @@ definitions, value types and value options, each with a permanent code.
 - **Not covered by either:**
   - `hosted/`: a page and photographs by Brian Hunt, hosted for their author; all rights remain with the author.
   - `characters/static/characters/fonts/`: Atkinson Hyperlegible, SIL Open Font License (`OFL.txt` there).
-- Data releases 1.0.0 and 1.1.0 contain a few definitions that matched pages not in the public domain; they were
+- Data releases 1.0.0 and 1.1.0 contain definitions that matched pages not in the public domain; they were
   rewritten on 2026-11-29. Please use release 1.2.0 or later.
 
 Please cite as: Johnston, W. & Fungal Characters contributors. Fungal Characters (data release <version>).
