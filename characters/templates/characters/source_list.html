@@ -8,7 +8,7 @@
 <div class="table-wrap">
 <table>
   <thead><tr><th>ID</th><th>{% translate "Title" %}</th><th>{% translate "Author" %}</th><th>{% translate "Type" %}</th><th>{% translate "Characters" %}</th><th>{% translate "By" %}</th></tr></thead>
-  <tbody>{% for o in items %}<tr><td>{{ o.id }}</td><td><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a>{% if o|consumption_note %}{% include "characters/_disclaimer_near.html" %}{% endif %}</td><td>{{ o.author }}</td><td>{{ o.source_type|default:"" }}</td><td>{{ o.n }}</td><td>{% if o.created_by_name %}{{ o.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td></tr>{% endfor %}</tbody>
+  <tbody>{% for o in items %}<tr><td>{{ o.id }}</td><td><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a></td><td>{{ o.author }}</td><td>{{ o.source_type|default:"" }}</td><td>{{ o.n }}</td><td>{% if o.created_by_name %}{{ o.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td></tr>{% endfor %}</tbody>
 </table>
 </div>
 {% endblock %}

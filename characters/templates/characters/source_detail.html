@@ -12,7 +12,6 @@
   <a href="{% url 'characters:history' 'source' obj.pk %}">{% translate "Edit history" %}</a>
   <a rel="nofollow" href="{% url 'characters:review_request' 'source' obj.pk %}">{% translate "Needs review" %}</a>
 </p>
-{% if obj|consumption_note %}{% include "characters/_disclaimer_near.html" %}{% endif %}
 <dl class="fields">
   <dt>{% translate "Author" %}</dt><dd>{{ obj.author|default:"—" }}</dd>
   <dt>{% translate "Reference / URL" %}</dt><dd>{{ obj.ref|default:"—" }}</dd>

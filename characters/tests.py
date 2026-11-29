@@ -327,7 +327,7 @@ class AccountTests(TestCase):
 
 
 class DisclaimerTests(TestCase):
-    """Shared disclaimer (Claude_AI/shared_reference/disclaimer/): bottom of every page (top removed, Will 2026-11-28), and beside
+    """Shared disclaimer: bottom of every page only (Will, 2026-11-28 and 2026-11-29). Not beside
     items about eating, using or handling fungi."""
 
     LEAD = "<strong>No advice about consumption.</strong>"
@@ -342,18 +342,12 @@ class DisclaimerTests(TestCase):
             last = main.rsplit('<p class="disclaimer foot">', 1)[1]
             self.assertTrue(last.startswith(self.LEAD) and last.rstrip().endswith('</p>') and last.count('<') == 3, url)  # last thing
 
-    def test_note_beside_chemistry_and_toxicity_items_only(self):
-        chem = Character.objects.filter(observation_method__name="Field Chemical Test").first()
-        self.assertContains(self.client.get(chem.get_absolute_url()), '<p class="disclaimer near">')
-        self.assertNotContains(self.client.get("/id/FCC00019"), '<p class="disclaimer near">')  # Cap Width
-        toxic = Character.objects.get(name="Toxic")
-        self.assertContains(self.client.get(toxic.get_absolute_url()), '<p class="disclaimer near">')
-
-    def test_note_beside_sources_about_eating_or_medicine(self):
-        s = Source.objects.get(title__startswith="The Fungal Pharmacy")
-        self.assertContains(self.client.get(reverse("characters:source_detail", args=[s.pk])), '<p class="disclaimer near">')
-        plain = Source.objects.get(title__startswith="Introductory Mycology")
-        self.assertNotContains(self.client.get(reverse("characters:source_detail", args=[plain.pk])), '<p class="disclaimer near">')
+    def test_no_note_anywhere_but_the_bottom(self):
+        toxic = Character.objects.get(code="FCC00014")
+        taste = Character.objects.get(code="FCC00285")
+        for url in [toxic.get_absolute_url(), taste.get_absolute_url(), "/sources/"]:
+            body = self.client.get(url).content.decode()
+            self.assertEqual(body.count('class="disclaimer'), 1, url)
 
 
 class LanguageTests(TestCase):
@@ -917,7 +911,6 @@ class BasicSetTests(TestCase):
         self.assertTemplateUsed(r, "characters/basic.html")
         for text in ["Spore-Bearing Surface", "Cap Width", "Taste", "?set=all", "We know this is a lot"]:
             self.assertContains(r, text)
-        self.assertNotContains(r, 'class="disclaimer near"')
         for url in ["/characters/?set=all", "/characters/?q=cap", "/characters/?page=2"]:
             self.assertTemplateUsed(self.client.get(url), "characters/list.html")
 
@@ -935,7 +928,7 @@ class BasicSetTests(TestCase):
         self.assertContains(r, "fieldform.js")
         self.assertIn('<form id="field-form" autocomplete="off">', body)
         form = body[body.index('<form id="field-form"'):body.index("</form>", body.index('<form id="field-form"'))]
-        for kind in ['type="radio"', 'type="checkbox"', 'inputmode="decimal"', '<p class="disclaimer near">']:
+        for kind in ['type="radio"', 'type="checkbox"', 'inputmode="decimal"']:
             self.assertIn(kind, form)
         self.assertNotIn(" name=\"note\"", form)
 
@@ -985,10 +978,8 @@ class PhotoExampleTests(TestCase):
         r = self.client.get(url)
         self.assertContains(r, "Removed: 1.")
         self.assertContains(r, "Taste: mild (collector)")
-        self.assertContains(r, "(No advice about consumption.)")
         self.client.post(url, {"action": "save"})
         self.assertContains(self.client.get(url), "Cap Width: about 6 cm")
-        self.assertContains(r, '<p class="disclaimer near">')
 
     def test_rules_applied_to_a_draft(self):
         from .describe import check

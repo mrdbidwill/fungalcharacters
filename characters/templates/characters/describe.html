@@ -7,6 +7,10 @@
 <h1>{% translate "Describe from your photos" %}</h1>
 <p class="lead">{% translate "An AI proposes values for the characters on this site from your photos of one mushroom, and lists what the photos cannot show. You check every value. It describes; it does not identify." %}</p>
 </div>
+{% if jobs %}
+  <h2>{% translate "Your descriptions" %}</h2>
+  <ul>{% for j in jobs %}<li><a href="{% url 'characters:describe_result' j.pk %}">{{ j.created_at|date:"Y-m-d H:i" }} UTC</a> ({{ j.n_photos }})</li>{% endfor %}</ul>
+{% endif %}
 {% if example %}
 <section class="example-card" aria-labelledby="ex-title">
   <p class="badge">{% translate "EXAMPLE" %}</p>
@@ -60,10 +64,6 @@
     <div class="actions"><button type="submit">{% translate "Describe my mushroom" %}</button></div>
     <p id="d-status" role="status"></p>
   </form>
-{% endif %}
-{% if jobs %}
-  <h2>{% translate "Your descriptions" %}</h2>
-  <ul>{% for j in jobs %}<li><a href="{% url 'characters:describe_result' j.pk %}">{{ j.created_at|date:"Y-m-d H:i" }} UTC</a> ({{ j.n_photos }})</li>{% endfor %}</ul>
 {% endif %}
 {% endblock %}
 {% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script>{% endblock %}

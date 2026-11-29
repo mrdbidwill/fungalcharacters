@@ -17,7 +17,6 @@
       if (!values.length) return;
       var unit = field.dataset.unit ? " " + field.dataset.unit : "";
       out.push(field.dataset.label + ": " + values.join(", ") + unit);
-      if (field.dataset.note) out.push("(" + document.getElementById("copy-text").dataset.note + ")");
     });
     return out;
   }

@@ -393,7 +393,6 @@ def field_form(request):
         c.control = kinds.get(key) or ("choice" if c.options and key == "radio" else "several" if c.options else "text")
         c.unit = {"text_box_number_mm": "mm", "text_box_number_um": "µm"}.get(key, "")
         c.is_color = key == "color"
-        c.is_taste = key == "taste"
     return render(request, "characters/field_form.html", {"groups": groups})
 
 

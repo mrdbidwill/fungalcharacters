@@ -16,10 +16,9 @@
 {% for key, title, characters in groups %}
   <h2>{{ title }}</h2>
   {% for c in characters %}
-  <fieldset class="field" data-label="{{ c.label }}" data-unit="{{ c.unit }}"{% if c.is_taste %} data-note="1"{% endif %}>
+  <fieldset class="field" data-label="{{ c.label }}" data-unit="{{ c.unit }}">
     <legend><span{% if c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{{ c.label }}</span>{% if c.unit %} ({{ c.unit }}){% endif %}</legend>
     <p class="about no-print"><a href="{{ c.get_absolute_url }}" target="_blank">{% blocktranslate trimmed with name=c.label %}About {{ name }} (opens in a new tab){% endblocktranslate %}</a></p>
-    {% if c.is_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}
     {% if c.control == "number" %}
       <input type="text" inputmode="decimal" size="8" aria-label="{{ c.label }} {{ c.unit }}">
     {% elif c.control == "yesno" %}
@@ -60,7 +59,7 @@
   <h2>{% translate "Your description" %}</h2>
   <label for="result-text">{% translate "You can edit it before copying." %}</label>
   <textarea id="result-text" rows="12" class="wide" autocomplete="off"></textarea>
-  <div class="actions"><button type="button" id="copy-text" data-done="{% translate "Copied." %}" data-failed="{% translate "Could not copy. Select the text and copy it yourself." %}" data-note="{% translate "No advice about consumption." %}">{% translate "Copy" %}</button> <span id="copy-status" role="status"></span></div>
+  <div class="actions"><button type="button" id="copy-text" data-done="{% translate "Copied." %}" data-failed="{% translate "Could not copy. Select the text and copy it yourself." %}">{% translate "Copy" %}</button> <span id="copy-status" role="status"></span></div>
 </section>
 <p id="nothing" role="status" data-message="{% translate "Nothing is filled in yet." %}"></p>
 {% endblock %}

@@ -64,15 +64,12 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
             lines.append((g["character"], f"{g['mine']} (collector)"))
     lines.sort(key=lambda line: (order.get(line[0].pk, 10_000), line[0].name or ""))
     text = "\n".join(f"{c.name}: {value}" for c, value in lines)
-    if any(c.display_option and c.display_option.name == "taste" for c, _value in lines):
-        text += "\n(No advice about consumption.)"
     text += f"\n\nAI proposal from photos; {status}. Lines marked (collector) were changed or added by them. " \
         "Characters: https://fungalcharacters.org/"
     return {
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
         "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
         "n_removed": counts["remove"], "n_added": counts["added"], "description_text": text,
-        "has_taste": any(g["character"].display_option and g["character"].display_option.name == "taste" for g in gaps),
     }
 
 
