@@ -139,4 +139,6 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 - "Arched" (Cap Margin Shape, FCV00146) removed; it can be added again if needed (Will). "Arched" under Cap Margin Form (FCV00157, no definition) is still there; asked. Superior and Apical stay separate, each described only from named sources (Will).
 - Release 1.3.0 (2026-11-29): GitHub data-v1.3.0; DOI 10.5281/zenodo.24657256.
 - Book-cited definitions (Will, 2026-11-29): rewritten in our own words, the book kept as the source of the term (precaution; not shown to be copied, so older releases and history are unchanged). nolo_mode's wording is used as is, including "Arched" under Cap Margin Form; no further comparison. "We need to move on from the original input to users edit."
+- Release 1.4.0: built but not published; Will (2026-11-29) waits, along with Facebook feedback. Set aside outside the repository; it will be rebuilt from live data when published.
+- Phone review, second batch (2026-11-29): a signed-in person sees the upload steps first (example and photo tips folded below); results are reviewed by part of the mushroom, and a closed part stays closed on that device. deploy.sh now waits for a running description before restarting.
 

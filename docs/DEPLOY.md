@@ -35,7 +35,7 @@ other sites is changed.
    site. Then Will signs in and confirms.
 
 ## Updates after launch
-`deploy/deploy.sh` (copies the code, rebuilds, restarts; migrations run at start). Claude runs it after tests pass.
+`deploy/deploy.sh` (copies the code, waits while a photo description is running, rebuilds, restarts; migrations run at start). Claude runs it after tests pass.
 
 ## Photo descriptions (2026-11-29)
 - A second container, `worker`, describes visitors' photos; only it has the Anthropic API key. Photos are in the Docker volume `uploads` (not backed up).

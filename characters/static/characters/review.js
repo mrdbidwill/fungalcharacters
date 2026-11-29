@@ -27,6 +27,19 @@
     });
   }
 
+  // Parts closed by the reader stay closed on this device.
+  var closedKey = "review-closed:" + location.pathname;
+  var closed = [];
+  try { closed = JSON.parse(localStorage.getItem(closedKey)) || []; } catch (e) {}
+  document.querySelectorAll("details.part").forEach(function (part) {
+    if (closed.indexOf(part.dataset.part) >= 0) part.open = false;
+    part.addEventListener("toggle", function () {
+      var now = Array.prototype.filter.call(document.querySelectorAll("details.part"), function (d) { return !d.open; })
+        .map(function (d) { return d.dataset.part; });
+      try { localStorage.setItem(closedKey, JSON.stringify(now)); } catch (e) {}
+    });
+  });
+
   var bar = document.querySelector(".savebar");
   if (!bar) return;
   var key = "review-place:" + location.pathname;

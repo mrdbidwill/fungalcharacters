@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 VERSION="$1"; NOTES="${2:-}"; DATE=$(date +%F)
+case "$NOTES" in *[\'\"\`\$]*) echo "Notes may not contain quotes, backticks or dollar signs."; exit 1;; esac
 . deploy/server.env   # DEPLOY_HOST and DEPLOY_KEY; not in git
 HOST=$DEPLOY_HOST
 SSH="ssh -i $DEPLOY_KEY -o BatchMode=yes"

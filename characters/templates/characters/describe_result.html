@@ -24,10 +24,13 @@
   <div class="reviewing" data-close="{% translate "Close" %}">
   <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
   <p>{% translate "Open “Change” beside any value to correct or remove it, and add what you observed yourself further down. Save. You can come back and change it again at any time; the AI’s proposal stays visible." %}</p>
-  <h3>{% translate "Basic set" %}</h3>
-  {% include "characters/_example_values.html" with rows=basic_values admin=True mine=True %}
-  <h3>{% translate "Further characters the photos show" %}</h3>
-  {% include "characters/_example_values.html" with rows=other_values admin=True mine=True %}
+  <p>{% translate "Grouped by part of the mushroom. Close a part when you are done with it; it stays closed when you come back." %}</p>
+  {% for part in parts %}
+  <details class="part" open data-part="{{ part.name }}">
+    <summary><h3>{{ part.name }}</h3> <span class="muted">{% blocktranslate trimmed with n=part.n changed=part.changed %}values: {{ n }}; your changes: {{ changed }}{% endblocktranslate %}</span></summary>
+    {% include "characters/_example_values.html" with rows=part.rows admin=True mine=True %}
+  </details>
+  {% endfor %}
   <h2>{% translate "What the photos could not show" %}</h2>
   {% include "characters/_gaps.html" with admin=True mine=True %}
   <h2>{% translate "Characters the list may be missing" %}</h2>

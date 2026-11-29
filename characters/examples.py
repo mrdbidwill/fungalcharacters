@@ -33,7 +33,7 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
     """The rows of a description, for the worked example and for visitors' own results."""
     from .views import visible
     codes = [i["code"] for i in draft["values"] + draft["gaps"]]
-    characters = {c.code: c for c in visible(Character, user).filter(code__in=codes).select_related("display_option")}
+    characters = {c.code: c for c in visible(Character, user).filter(code__in=codes).select_related("display_option", "part")}
     order = dict(CharacterSetItem.objects.filter(set__slug="basic").values_list("character_id", "position"))
     options = options_by_character(list(characters.values()), visible(ValueOption, user))
     decisions = normalized(review)
@@ -66,7 +66,13 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
     text = "\n".join(f"{c.name}: {value}" for c, value in lines)
     text += f"\n\nAI proposal from photos; {status}. Lines marked (collector) were changed or added by them. " \
         "Characters: https://fungalcharacters.org/"
+    # The same values, part by part, for reviewing a piece at a time (Basic set order first within the whole).
+    parts = {}
+    for v in values:
+        parts.setdefault(v["character"].part.name if v["character"].part else _("Other"), []).append(v)
     return {
+        "parts": [{"name": name, "rows": rows, "n": len(rows), "changed": sum(bool(r["decision"]) for r in rows)}
+                  for name, rows in parts.items()],
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
         "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
         "n_removed": counts["remove"], "n_added": counts["added"], "description_text": text,

@@ -1,0 +1,21 @@
+{% load i18n %}{% if example %}
+<section class="example-card" aria-labelledby="ex-title">
+  <p class="badge">{% translate "EXAMPLE" %}</p>
+  <h2 id="ex-title">{% translate "See the whole process on one mushroom" %}</h2>
+  {% if thumb %}<img src="{% url 'characters:example_photo' example.observation thumb %}" alt="{% translate "The mushroom used in the example" %}">{% endif %}
+  <p>{% translate "Photos, what the AI proposed, the collector’s check, and the finished description." %}</p>
+  <p><a class="button" href="{% url 'characters:example' example.observation %}">{% translate "See the example" %}</a></p>
+</section>
+{% endif %}
+<div class="prose">
+<h2>{% translate "Try it with your own photos" %}</h2>
+<p>{% blocktranslate trimmed %}This is complimentary while we test it: please try it with a couple of mushrooms ({{ per_person }} descriptions for each account). When the month’s complimentary descriptions run out, it pauses until the next month.{% endblocktranslate %}</p>
+<h3>{% translate "Good photos" %}</h3>
+<ul>
+  <li>{% translate "One kind of mushroom, from one place." %}</li>
+  <li>{% translate "The top, the underside, the side, and the base dug out." %}</li>
+  <li>{% translate "A lengthwise cut." %}</li>
+  <li>{% translate "A ruler in at least one photo, or no sizes can be given." %}</li>
+</ul>
+</div>
+{% include "characters/_hard.html" %}

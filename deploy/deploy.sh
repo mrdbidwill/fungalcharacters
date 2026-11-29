@@ -19,4 +19,12 @@ if [ "${1:-}" = "--restore" ]; then
   $SSH $HOST "cd /home/fc/app && $COMPOSE up -d --wait db"   # waits until the database is healthy
   $SSH $HOST "cd /home/fc/app && $COMPOSE exec -T db psql -v ON_ERROR_STOP=1 -q -U fungalcharacters -d fungalcharacters" < "$DUMP"
 fi
+# A restart would make a description in progress fail, so wait for it to finish (up to 6 minutes, then stop).
+BUSY='from characters.models import PhotoJob as P; print("busy", P.objects.filter(status__in=["queued", "running"]).count())'
+for attempt in $(seq 1 24); do
+  left=$(echo "$BUSY" | $SSH $HOST "cd /home/fc/app && if $COMPOSE ps --status running --services | grep -qx web; then $COMPOSE exec -T web python manage.py shell; else echo busy 0; fi" 2>/dev/null | grep -o 'busy [0-9]*' || true)
+  [ "$left" = "busy 0" ] && break
+  [ "$attempt" = 24 ] && { echo "A photo description is still running (or could not be checked): not restarting. Run again later."; exit 1; }
+  echo "Waiting for a photo description to finish..."; sleep 15
+done
 $SSH $HOST "cd /home/fc/app && $COMPOSE up -d --build && $COMPOSE ps"

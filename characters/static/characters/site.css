@@ -278,3 +278,8 @@ html:has(.savebar) { scroll-padding-bottom: 5rem; }  /* the bar never covers wha
   details.editor label { min-height: 2.75rem; }
   .editor { min-width: 0; }
 }
+details.part > summary, details.about-upload > summary { cursor: pointer; min-height: 2.75rem; padding: .5rem 0; }
+details.part > summary h3 { display: inline; margin-inline-end: .5rem; }
+details.part { border-bottom: 2px solid var(--line); }
+details.about-upload { margin: 1.5rem 0; }
+details.about-upload > summary { font-weight: 700; color: var(--link); }
