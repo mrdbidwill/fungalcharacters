@@ -29,7 +29,7 @@ def _rows(items, characters, order):
     return rows
 
 
-def result_context(user, draft, review, reviewed=False):
+def result_context(user, draft, review, status="NOT yet reviewed by the collector"):
     """The rows of a description, for the worked example and for visitors' own results."""
     from .views import visible
     codes = [i["code"] for i in draft["values"] + draft["gaps"]]
@@ -66,8 +66,8 @@ def result_context(user, draft, review, reviewed=False):
     text = "\n".join(f"{c.name}: {value}" for c, value in lines)
     if any(c.display_option and c.display_option.name == "taste" for c, _value in lines):
         text += "\n(No advice about consumption.)"
-    text += "\n\nAI proposal from photos; " + ("reviewed by the collector" if reviewed else "NOT yet reviewed") \
-        + ". Lines marked (collector) were changed or added by them. Characters: https://fungalcharacters.org/"
+    text += f"\n\nAI proposal from photos; {status}. Lines marked (collector) were changed or added by them. " \
+        "Characters: https://fungalcharacters.org/"
     return {
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
         "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
@@ -89,7 +89,8 @@ def page(request, observation):
         "example": example, "admin": admin, "meta": example.data["meta"],
         "photos": [p for p in example.data["photos"] if admin or p["number"] not in hidden],
         "shows": {p["number"]: p["shows"] for p in draft["photos"]}, "hidden_photos": hidden,
-        **result_context(request.user, draft, example.review, reviewed=example.published),
+        **result_context(request.user, draft, example.review,
+                         **({"status": "reviewed by the collector"} if example.published else {})),
         "collector_text": example.data.get("collector_text", "") if admin else "",
     })
 

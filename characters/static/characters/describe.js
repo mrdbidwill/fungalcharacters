@@ -74,24 +74,89 @@
     count.textContent = picked.length ? form.dataset.count + " " + picked.length + " / " + max : form.dataset.empty;
   }
 
-  function add(input) {
-    var found = Array.from(input.files)
-      .filter(function (f) { return /^image\//.test(f.type) || /\.(jpe?g|png|heic|webp)$/i.test(f.name); })
-      .sort(function (a, b) { return a.name.localeCompare(b.name, undefined, {numeric: true}); });
-    input.value = "";
-    note.textContent = "";
+  var left = new Map();   // folder name ("" = the folder chosen) -> files not added
+  var leftBox = document.getElementById("d-left");
+
+  function isPhoto(f) { return /^image\/(jpeg|png|webp|heic|heif)$/.test(f.type) || /\.(jpe?g|png|heic|webp)$/i.test(f.name); }
+
+  function inFolder(f) {
+    var parts = (f.webkitRelativePath || "").split("/");   // chosen folder / subfolders / file
+    return parts.length > 2 ? parts.slice(1, -1).join("/") : "";
+  }
+
+  function byName(a, b) { return a.name.localeCompare(b.name, undefined, {numeric: true}); }
+
+  function keyOf(f) { return [f.webkitRelativePath || f.name, f.size, f.lastModified].join("|"); }
+
+  // Adds as many as fit; the rest of a folder's photos wait under its name (group null: nothing is kept).
+  function take(group, found) {
     queue = queue.then(function () {
       var chain = Promise.resolve();
+      var over = [];
       found.forEach(function (file) {
         chain = chain.then(function () {
-          if (picked.length >= max) { note.textContent = form.dataset.many; return; }
+          var key = keyOf(file);
+          if (picked.some(function (p) { return p.key === key; })) return;   // already added
+          if (picked.length >= max) { over.push(file); return; }
           count.textContent = form.dataset.reading;
-          return shrink(file).then(function (photo) { picked.push(photo); },
+          return shrink(file).then(function (photo) { photo.key = key; picked.push(photo); },
                                    function () { note.textContent = form.dataset.unreadable; });
         });
       });
-      return chain.then(show);
+      return chain.then(function () {
+        if (over.length) {
+          if (group !== null) left.set(group, over);
+          note.textContent = form.dataset.many;
+        }
+        show();
+        showLeft();
+      });
     });
+  }
+
+  function showLeft() {
+    leftBox.textContent = "";
+    if (!left.size) return;
+    var title = document.createElement("p");
+    title.textContent = form.dataset.left;
+    var list = document.createElement("ul");
+    left.forEach(function (waiting, group) {
+      var item = document.createElement("li");
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "link";
+      button.textContent = form.dataset.add + " " + (group || form.dataset.main) + " (" + waiting.length + ")";
+      button.addEventListener("click", function () {
+        if (picked.length >= max) { note.textContent = form.dataset.full; return; }
+        left.delete(group);
+        showLeft();   // the button goes at once, so it cannot be pressed twice
+        document.getElementById("d-pick").focus();
+        note.textContent = "";
+        take(group, waiting);
+      });
+      item.append(button);
+      list.append(item);
+    });
+    leftBox.append(title, list);
+  }
+
+  function add(input) {
+    var found = Array.from(input.files).filter(isPhoto).sort(byName);
+    input.value = "";
+    note.textContent = "";
+    if (input === files) { take(null, found); return; }
+    left.clear();   // a newly chosen folder replaces what was offered from an earlier one
+    showLeft();
+    var groups = new Map();
+    found.forEach(function (f) {
+      var group = inFolder(f);
+      groups.set(group, (groups.get(group) || []).concat([f]));
+    });
+    // Only the photos in the chosen folder itself are added; its subfolders are offered.
+    groups.forEach(function (members, group) {
+      if (group) left.set(group, members);
+    });
+    take("", groups.get("") || []);
   }
 
   files.addEventListener("change", function () { add(files); });

@@ -1,0 +1,28 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Corrections report" %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<h1>{% translate "Corrections report" %}</h1>
+<p>{% blocktranslate trimmed %}Descriptions counted: {{ descriptions }}, of which reviewed in full: {{ complete }}. Only shared descriptions and the published example are counted. “Agreed” counts full reviews only.{% endblocktranslate %}</p>
+<h2>{% translate "Characters that were changed, removed or added" %}</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Proposed" %}</th><th>{% translate "Agreed" %}</th><th>{% translate "Changed" %}</th><th>{% translate "Removed" %}</th><th>{% translate "Added" %}</th><th>{% translate "Latest: AI proposed → collector said" %}</th></tr></thead>
+  <tbody>
+  {% for r in rows %}<tr><td><a href="{{ r.character.get_absolute_url }}">{{ r.character.name }}</a></td><td>{{ r.proposed }}</td><td>{{ r.agreed }}</td><td>{{ r.changed }}</td><td>{{ r.removed }}</td><td>{{ r.added }}</td>
+    <td lang="en">{% for was, now in r.examples %}{{ was|default:"—" }} → {{ now|default:"—" }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</td></tr>
+  {% empty %}<tr><td colspan="7">{% translate "No changes yet." %}</td></tr>{% endfor %}
+  </tbody>
+</table>
+</div>
+<h2>{% translate "Characters the AI suggested" %}</h2>
+<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }}</li>{% empty %}<li>{% translate "None." %}</li>{% endfor %}</ul>
+<h2>{% translate "Proposed and never changed" %}</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Proposed" %}</th><th>{% translate "Agreed" %}</th></tr></thead>
+  <tbody>{% for r in untouched %}<tr><td><a href="{{ r.character.get_absolute_url }}">{{ r.character.name }}</a></td><td>{{ r.proposed }}</td><td>{{ r.agreed }}</td></tr>{% empty %}<tr><td colspan="3">{% translate "None." %}</td></tr>{% endfor %}</tbody>
+</table>
+</div>
+{% endblock %}

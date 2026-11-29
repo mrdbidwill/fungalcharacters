@@ -15,11 +15,12 @@
 <form method="post">{% csrf_token %}
 <h2>{% translate "Step 1: The photos" %}</h2>
 <p>{% blocktranslate trimmed with n=example.data.photos|length %}{{ n }} photos of one collection.{% endblocktranslate %}{% if hidden_photos %} {% translate "Not all of them are shown here." %}{% endif %} <a href="https://www.inaturalist.org/observations/{{ example.observation }}">{% translate "The observation on iNaturalist" %}</a> ({% translate "photos CC0" %}).</p>
+{% if admin %}<p class="helptext">{% translate "A ticked photo is hidden from people viewing this example; you still see it here. Press Save at the bottom." %}</p>{% endif %}
 <div class="photo-grid">
 {% for p in photos %}
   <figure>
     <a href="{% url 'characters:example_photo' example.observation p.number %}"><img src="{% url 'characters:example_photo' example.observation p.number %}" alt="{% for number, text in shows.items %}{% if number == p.number %}{{ text }}{% endif %}{% endfor %}" loading="lazy"></a>
-    <figcaption>{% blocktranslate trimmed with n=p.number %}Photo {{ n }}{% endblocktranslate %}{% if admin %} <label><input type="checkbox" name="hide-{{ p.number }}"{% if p.number in hidden_photos %} checked{% endif %}> {% translate "Leave off the public page" %}</label>{% endif %}</figcaption>
+    <figcaption>{% blocktranslate trimmed with n=p.number %}Photo {{ n }}{% endblocktranslate %}{% if admin %} <label><input type="checkbox" name="hide-{{ p.number }}"{% if p.number in hidden_photos %} checked{% endif %}> {% translate "Hide this photo from visitors" %}</label>{% endif %}</figcaption>
   </figure>
 {% endfor %}
 </div>

@@ -5,7 +5,7 @@
 {% block content %}
 <p><a href="{% url 'characters:describe' %}">← {% translate "Describe from your photos" %}</a></p>
 <h1>{% translate "Your description" %}</h1>
-<p class="muted">{% translate "Private: this page is shown only to you. The site’s administrator, who runs the server, can access what is stored." %}</p>
+<p class="muted">{% translate "Private: this page is shown only to you. The site’s administrator, who runs the server, can access what is stored. If you choose to share your decisions, the administrator sees them in a report, without your name." %}</p>
 {% if job.status == "queued" or job.status == "running" %}
   <p class="note" role="status" id="waiting" data-status="{% url 'characters:describe_status' job.pk %}">{% translate "Working on your photos. This usually takes one to three minutes; the page updates by itself." %}</p>
   <p><a href="{% url 'characters:describe_result' job.pk %}">{% translate "Check now" %}</a></p>
@@ -33,6 +33,12 @@
   <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
   <h2>{% translate "Characters the list may be missing" %}</h2>
   {% include "characters/_suggestions.html" %}
+  <h2>{% translate "Your review" %}</h2>
+  <p>{% translate "A careful review takes time. You can save now and return later." %}</p>
+  <div><label><input type="checkbox" name="complete"{% if job.review.complete %} checked{% endif %}> {% translate "I have reviewed every value carefully" %}</label></div>
+  <div><label><input type="checkbox" name="share"{% if job.review.share %} checked{% endif %}> {% translate "Share my decisions to help improve the characters" %}</label></div>
+  <p class="helptext">{% translate "Shared: what the AI proposed, what you changed, removed or added (including your own words), and the suggested characters. Not your photos or your name. To stop sharing, untick and save." %}</p>
+  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
   <h2>{% translate "Your finished description" %}</h2>
   <label for="copy-area">{% translate "Text to copy. It shows what was last saved." %}</label>
   <textarea id="copy-area" rows="12" class="wide" readonly>{{ copy_text }}</textarea>

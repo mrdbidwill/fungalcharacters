@@ -36,17 +36,18 @@
   <noscript><p class="warn">{% translate "Sending photos needs JavaScript." %}</p></noscript>
   <form id="describe-form" class="form" data-new="{% url 'characters:describe_new' %}" data-max="{{ max_photos }}"
         data-sending="{% translate "Sending photo" %}" data-starting="{% translate "Starting…" %}" data-reading="{% translate "Reading photos…" %}"
-        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Only the first {{ max_photos }} photos were added.{% endblocktranslate %}"
+        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Only {{ max_photos }} photos can be sent.{% endblocktranslate %}" data-left="{% translate "Not added yet:" %}" data-add="{% translate "Add photos from" %}" data-main="{% translate "the folder itself" %}" data-full="{% translate "You already have the most that can be sent. Remove some photos first." %}"
         data-count="{% translate "Photos selected:" %}" data-empty="{% translate "No photos selected yet." %}" data-photo="{% translate "Photo" %}" data-remove="{% translate "Remove" %}"
         data-unreadable="{% translate "This browser cannot read one of the files. Try JPEG photos." %}" data-failed="{% translate "Something went wrong. Please try again." %}">
     {% csrf_token %}
     <h3>{% blocktranslate trimmed %}Step 1: Add photos of one mushroom (up to {{ max_photos }}){% endblocktranslate %}</h3>
     <p class="actions"><button type="button" id="d-pick">{% translate "Select photos" %}</button> <span class="helptext">{% translate "You can select several at once." %}</span></p>
-    <p id="d-folder-line">{% translate "On a computer you can also:" %} <button type="button" class="link" id="d-pick-folder">{% translate "select a whole folder" %}</button></p>
+    <p id="d-folder-line">{% translate "On a computer you can also:" %} <button type="button" class="link" id="d-pick-folder">{% translate "select a whole folder" %}</button> <span class="helptext">{% translate "Photos directly in the folder are added; you choose whether to add those in subfolders." %}</span></p>
     <input id="d-files" type="file" accept="image/*" multiple hidden>
     <input id="d-folder" type="file" webkitdirectory hidden>
     <p id="d-count" role="status">{% translate "No photos selected yet." %}</p>
     <p id="d-pick-status" role="status"></p>
+    <div id="d-left"></div>
     <ul id="d-list" class="photo-grid chosen"></ul>
     <h3>{% translate "Step 2: Agree" %}</h3>
     <div><label><input type="checkbox" name="agree" required> {% translate "These are my own photos. Send them to Anthropic’s AI to describe them." %}</label></div>

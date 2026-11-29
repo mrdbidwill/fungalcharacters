@@ -207,13 +207,17 @@ def result(request, pk):
         if action == "save" and job.status == PhotoJob.DONE:
             rows = result_context(request.user, job.data["draft"], job.review)
             job.review = dict(read_post(request.POST, rows["basic_values"] + rows["other_values"], rows["gaps"],
-                                        job.review), checked=True)
+                                        job.review),
+                              complete=bool(request.POST.get("complete")), share=bool(request.POST.get("share")))
             job.save(update_fields=["review"])
             messages.success(request, _("Saved. You can change it again at any time."))
         return redirect("characters:describe_result", pk=job.pk)
     context = {"job": job, "photo_numbers": [] if job.photos_removed else range(1, job.n_photos + 1),
                "keep_days": PhotoJob.KEEP_DAYS}
     if job.status == PhotoJob.DONE:
-        context.update(result_context(request.user, job.data["draft"], job.review, reviewed=bool(job.review)))
+        status = ("reviewed in full by the collector" if job.review.get("complete")
+                  else "partly reviewed by the collector" if job.review.get("changes") or job.review.get("added")
+                  else "NOT yet reviewed by the collector")
+        context.update(result_context(request.user, job.data["draft"], job.review, status=status))
         context["copy_text"] = context["description_text"]
     return render(request, "characters/describe_result.html", context)

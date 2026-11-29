@@ -1122,3 +1122,31 @@ class ReviewDecisionTests(TestCase):
                   "added": {"FCC00002": {"values": ["x"], "text": "", "at": "2026-11-01"}}}
         self.assertEqual(read_post(QueryDict(""), [], [], before), before)
 
+
+class CorrectionsReportTests(TestCase):
+    def job(self, **review):
+        from .models import PhotoJob
+        draft = {"values": [{"code": "FCC00019", "values": ["60"]}, {"code": "FCC00023", "values": ["orange"]}],
+                 "gaps": [], "suggestions": []}
+        return PhotoJob.objects.create(user=contributor(f"u{PhotoJob.objects.count()}"), status="done",
+                                       data={"draft": draft}, review=review)
+
+    def test_only_shared_counted_and_agreement_only_from_full_reviews(self):
+        from .report import tally
+        change = {"FCC00019": {"action": "change", "values": [], "text": "65", "at": ""}}
+        self.job(share=True, complete=False, changes=change, added={})
+        self.job(share=True, complete=True, changes={}, added={})
+        self.job(share=False, complete=True, changes=change, added={})
+        rows, _suggestions, totals = tally()
+        self.assertEqual(totals, {"descriptions": 2, "complete": 1})
+        self.assertEqual((rows["FCC00019"]["changed"], rows["FCC00019"]["agreed"]), (1, 1))
+        self.assertEqual((rows["FCC00023"]["proposed"], rows["FCC00023"]["agreed"]), (2, 1))
+        self.assertEqual(self.client.get("/corrections/").status_code, 404)
+        self.client.force_login(make_admin("boss"))
+        self.assertContains(self.client.get("/corrections/"), "60 → 65")
+        # Unticking, deleting and deleting the account all take a description out of the report.
+        from .models import PhotoJob
+        from .uploads import erase
+        erase(PhotoJob.objects.filter(review__share=True))
+        self.assertEqual(tally()[2]["descriptions"], 0)
+
