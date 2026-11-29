@@ -214,6 +214,8 @@ def result(request, pk):
         return redirect("characters:describe_result", pk=job.pk)
     context = {"job": job, "photo_numbers": [] if job.photos_removed else range(1, job.n_photos + 1),
                "keep_days": PhotoJob.KEEP_DAYS}
+    context["photo_base"] = reverse("characters:describe_photo", args=[job.pk, 0]).removesuffix("0.jpg")
+    context["linkable"] = list(context["photo_numbers"])
     if job.status == PhotoJob.DONE:
         status = ("reviewed in full by the collector" if job.review.get("complete")
                   else "partly reviewed by the collector" if job.review.get("changes") or job.review.get("added")

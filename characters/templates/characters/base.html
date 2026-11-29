@@ -68,7 +68,7 @@
 </header>
 {% endwith %}
 <main id="main" class="wrap">
-{% if messages %}<ul class="messages" role="status">{% for m in messages %}<li class="note">{{ m }}</li>{% endfor %}</ul>{% endif %}
+{% if messages %}<div role="status"><ul class="messages">{% for m in messages %}<li class="note">{{ m }}</li>{% endfor %}</ul></div>{% endif %}
 {% block content_before %}{% endblock %}{% block content %}{% endblock %}{% block content_after %}{% endblock %}
 {% include "characters/_disclaimer.html" %}
 </main>

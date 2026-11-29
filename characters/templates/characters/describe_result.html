@@ -21,16 +21,15 @@
 {% endif %}
 <form method="post">{% csrf_token %}
 {% if job.status == "done" %}
+  <div class="reviewing" data-close="{% translate "Close" %}">
   <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
   <p>{% translate "Open “Change” beside any value to correct or remove it, and add what you observed yourself further down. Save. You can come back and change it again at any time; the AI’s proposal stays visible." %}</p>
   <h3>{% translate "Basic set" %}</h3>
   {% include "characters/_example_values.html" with rows=basic_values admin=True mine=True %}
   <h3>{% translate "Further characters the photos show" %}</h3>
   {% include "characters/_example_values.html" with rows=other_values admin=True mine=True %}
-  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
   <h2>{% translate "What the photos could not show" %}</h2>
   {% include "characters/_gaps.html" with admin=True mine=True %}
-  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
   <h2>{% translate "Characters the list may be missing" %}</h2>
   {% include "characters/_suggestions.html" %}
   <h2>{% translate "Your review" %}</h2>
@@ -38,7 +37,8 @@
   <div><label><input type="checkbox" name="complete"{% if job.review.complete %} checked{% endif %}> {% translate "I have reviewed every value carefully" %}</label></div>
   <div><label><input type="checkbox" name="share"{% if job.review.share %} checked{% endif %}> {% translate "Share my decisions to help improve the characters" %}</label></div>
   <p class="helptext">{% translate "Shared: what the AI proposed, what you changed, removed or added (including your own words), and the suggested characters. Not your photos or your name. To stop sharing, untick and save." %}</p>
-  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
+  <div class="savebar"><button type="submit" name="action" value="save">{% translate "Save" %}</button> <span class="save-status" role="status" data-saved="{% translate "Saved." %}"></span></div>
+  </div>
   <h2>{% translate "Your finished description" %}</h2>
   <label for="copy-area">{% translate "Text to copy. It shows what was last saved." %}</label>
   <textarea id="copy-area" rows="12" class="wide" readonly>{{ copy_text }}</textarea>
@@ -49,4 +49,4 @@
 </form>
 <p><a href="{% url 'characters:feedback' %}?from=/describe/">{% translate "Tell us what would help" %}</a></p>
 {% endblock %}
-{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script>{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script><script src="{% static 'characters/review.js' %}" defer></script>{% endblock %}

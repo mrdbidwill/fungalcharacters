@@ -1,5 +1,5 @@
 {% extends "characters/base.html" %}
-{% load i18n %}
+{% load i18n static %}
 {% block title %}{% translate "Example: a description from photos" %} · Fungal Characters{% endblock %}
 {% block meta_description %}{% translate "A worked example: an AI proposes character values from photos of one mushroom, and the collector checks each one." %}{% endblock %}
 {% block robots %}{% if not example.published %}<meta name="robots" content="noindex, nofollow">{% endif %}{% endblock %}
@@ -34,6 +34,7 @@
 </ul>
 <p class="muted">{% blocktranslate trimmed with model=meta.model date=example.created_at|date:"Y-m-d" %}Model: {{ model }}. Drafted {{ date }}. One example is not a measure of accuracy.{% endblocktranslate %}</p>
 </div>
+<div class="reviewing" data-close="{% translate "Close" %}">
 <h2>{% blocktranslate trimmed with n=n_values %}Step 3: What the AI proposed ({{ n }} values){% endblocktranslate %}</h2>
 <h3>{% translate "Basic set" %}</h3>
 {% include "characters/_example_values.html" with rows=basic_values %}
@@ -44,6 +45,8 @@
 <p>{% blocktranslate trimmed %}Changed: {{ n_changed }}. Removed: {{ n_removed }}. Added by the collector: {{ n_added }}.{% endblocktranslate %}</p>
 <h2>{% translate "Step 5: What the photos could not show" %}</h2>
 {% include "characters/_gaps.html" %}
+{% if admin %}<div class="savebar"><button type="submit" name="action" value="save">{% translate "Save" %}</button> <span class="save-status" role="status" data-saved="{% translate "Saved." %}"></span></div>{% endif %}
+</div>
 <h2>{% translate "Step 6: Characters the list may be missing" %}</h2>
 {% include "characters/_suggestions.html" %}
 <h2>{% translate "Step 7: The finished description" %}</h2>
@@ -54,7 +57,6 @@
   <h2>{% translate "Save your decisions" %}</h2>
   <div><label><input type="checkbox" name="checked"> {% translate "I checked every value against the photos" %}</label></div>
   <div class="actions">
-    <button type="submit" name="action" value="save">{% translate "Save" %}</button>
     <button type="submit" name="action" value="publish">{% translate "Publish" %}</button>
     {% if example.published %}<button type="submit" name="action" value="unpublish">{% translate "Unpublish" %}</button>{% endif %}
   </div>
@@ -63,3 +65,4 @@
 <p><a class="button" href="{% url 'characters:describe' %}">{% translate "Try it with your own photos" %}</a></p>
 {% include "characters/_hard.html" %}
 {% endblock %}
+{% block extra_body %}<script src="{% static 'characters/review.js' %}" defer></script>{% endblock %}

@@ -1,14 +1,14 @@
-{% load i18n %}<div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "AI proposed" %}</th><th>{% translate "Photos" %}</th><th>{% translate "What shows it" %}</th><th>{% if mine %}{% translate "Your decision" %}{% else %}{% translate "Collector’s decision" %}{% endif %}</th></tr></thead>
-  <tbody>
+{% load i18n %}{% translate "AI proposed" as h_ai %}{% translate "Photos" as h_photos %}{% translate "What shows it" as h_cue %}{% if mine %}{% translate "Your decision" as h_mine %}{% else %}{% translate "Collector’s decision" as h_mine %}{% endif %}<div class="table-wrap">
+<table class="cards" role="table">
+  <thead role="rowgroup"><tr role="row"><th role="columnheader">{% translate "Character" %}</th><th role="columnheader">{{ h_ai }}</th><th role="columnheader">{{ h_photos }}</th><th role="columnheader">{{ h_cue }}</th><th role="columnheader">{{ h_mine }}</th></tr></thead>
+  <tbody role="rowgroup">
   {% for v in rows %}
-    <tr>
-      <td><a href="{{ v.character.get_absolute_url }}">{{ v.character.name }}</a></td>
-      <td>{% if v.decision %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="muted">({% translate "uncertain" %})</span>{% endif %}</td>
-      <td>{{ v.photo_list }}</td>
-      <td lang="en">{{ v.cue }}</td>
-      <td>
+    <tr role="row">
+      <td role="cell" class="name"><a href="{{ v.character.get_absolute_url }}">{{ v.character.name }}</a></td>
+      <td role="cell" data-label="{{ h_ai }}">{% if v.decision %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="muted">({% translate "uncertain" %})</span>{% endif %}</td>
+      <td role="cell" data-label="{{ h_photos }}" class="photos">{% include "characters/_photo_links.html" with numbers=v.photos %}</td>
+      <td role="cell" data-label="{{ h_cue }}" lang="en">{{ v.cue }}</td>
+      <td role="cell" data-label="{{ h_mine }}">
         {% if v.decision.action == "change" %}<strong>{% translate "Changed to" %}</strong> <span lang="en">{{ v.mine }}</span>
         {% elif v.decision.action == "remove" %}<strong>{% translate "Removed" %}</strong>
         {% else %}{% translate "As proposed" %}{% endif %}

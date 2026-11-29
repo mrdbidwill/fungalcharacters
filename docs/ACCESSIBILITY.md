@@ -35,7 +35,7 @@ How to run (Claude runs it): start Chrome headless with `--remote-debugging-port
 (pass a session id instead of `-` to audit signed-in pages).
 
 ## Checked by hand
-- Layout at phone width (no sideways scrolling except inside wide data tables, which scroll on their own).
+- Layout at phone width (390 px) on the main pages after each change (no sideways scrolling except inside wide data tables, which scroll on their own). Run the audit at phone width too where the layout differs.
 - Keyboard: every link, button and field reachable in order; focus always visible.
 
 ## Still to do

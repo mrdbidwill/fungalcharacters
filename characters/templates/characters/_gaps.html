@@ -1,9 +1,9 @@
-{% load i18n %}<div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Why the AI could not say" %}</th><th>{% translate "What would show it" %}</th><th>{% if mine %}{% translate "You observed" %}{% else %}{% translate "Collector observed" %}{% endif %}</th></tr></thead>
-  <tbody>{% for g in gaps %}<tr>
-    <td><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td lang="en">{{ g.why }}</td><td lang="en">{{ g.photo_needed }}</td>
-    <td>{% if g.decision %}<span lang="en">{{ g.mine }}</span> <span class="muted small">{{ g.decision.at }}</span>{% else %}—{% endif %}
+{% load i18n %}{% translate "Why the AI could not say" as h_why %}{% translate "What would show it" as h_need %}{% if mine %}{% translate "You observed" as h_mine %}{% else %}{% translate "Collector observed" as h_mine %}{% endif %}<div class="table-wrap">
+<table class="cards" role="table">
+  <thead role="rowgroup"><tr role="row"><th role="columnheader">{% translate "Character" %}</th><th role="columnheader">{{ h_why }}</th><th role="columnheader">{{ h_need }}</th><th role="columnheader">{{ h_mine }}</th></tr></thead>
+  <tbody role="rowgroup">{% for g in gaps %}<tr role="row">
+    <td role="cell" class="name"><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td role="cell" data-label="{{ h_why }}" lang="en">{{ g.why }}</td><td role="cell" data-label="{{ h_need }}" lang="en">{{ g.photo_needed }}</td>
+    <td role="cell" data-label="{{ h_mine }}">{% if g.decision %}<span lang="en">{{ g.mine }}</span> <span class="muted small">{{ g.decision.at }}</span>{% else %}—{% endif %}
       {% if admin %}{% include "characters/_editor.html" with row=g adding=True %}{% endif %}</td>
   </tr>{% endfor %}</tbody>
 </table>

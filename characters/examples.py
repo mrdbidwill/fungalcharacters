@@ -86,6 +86,8 @@ def page(request, observation):
         "example": example, "admin": admin, "meta": example.data["meta"],
         "photos": [p for p in example.data["photos"] if admin or p["number"] not in hidden],
         "shows": {p["number"]: p["shows"] for p in draft["photos"]}, "hidden_photos": hidden,
+        "photo_base": f"/examples/{observation}/photo/",
+        "linkable": [p["number"] for p in example.data["photos"] if admin or p["number"] not in hidden],
         **result_context(request.user, draft, example.review,
                          **({"status": "reviewed by the collector"} if example.published else {})),
         "collector_text": example.data.get("collector_text", "") if admin else "",
