@@ -117,4 +117,5 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 - "Describe a mushroom" (/characters/basic/form/): each Basic character as the control its value type calls for; copy the text or print a field sheet; nothing is sent or saved.
 - Site says openly that this is hard to use and present, that we are working on options, and asks for feedback (/feedback/, listed with the "Needs review" reports).
 - Next, in order: definitions and color lists for Basic (with sources, for Will's approval); one worked photo-description example from Will's own photos; then visitor photo folders, only after Will approves the example. Visitors are told to test with a couple of folders, "complimentary", no mention of cost; it pauses when the month's API credit is used up.
+- Direction (Will, 2026-11-29, stated as a view of the future): the list is a tool and a stepping stone. Its expected main use is as the source of specimen descriptions whose characters are determined by AI tools examining good images. Design choices should keep that use workable: permanent codes, clear definitions, controlled value options, and what each photo can and cannot show.
 
