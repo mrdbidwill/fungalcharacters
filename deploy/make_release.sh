@@ -4,8 +4,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 VERSION="$1"; NOTES="${2:-}"; DATE=$(date +%F)
-HOST=fc@85.31.233.192
-SSH="ssh -i $HOME/.ssh/fungalcharacters_deploy -o BatchMode=yes"
+. deploy/server.env   # DEPLOY_HOST and DEPLOY_KEY; not in git
+HOST=$DEPLOY_HOST
+SSH="ssh -i $DEPLOY_KEY -o BatchMode=yes"
 COMPOSE="docker compose -f docker-compose.prod.yml"
 [ -e "data/releases/$VERSION" ] && { echo "data/releases/$VERSION already exists"; exit 1; }
 # 1. Build from the live database, inside the running app container (nothing in the database changes yet).

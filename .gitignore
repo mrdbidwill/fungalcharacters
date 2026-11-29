@@ -66,3 +66,6 @@ node_modules/
 # Visitors' photos and server secrets
 /uploads/
 /secrets/
+
+# Server address and SSH key name
+/deploy/server.env

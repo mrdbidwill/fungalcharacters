@@ -9,3 +9,8 @@ Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 Please cite as (a request, not a requirement): Johnston, W. & Fungal Characters contributors. Fungal Characters (data release <version>). https://doi.org/10.5281/zenodo.24591613
 
 The software code in this repository is licensed separately under the MIT License (see LICENSE).
+
+## Not covered
+The files under `hosted/` (a page and photographs by their author, Brian Hunt) and the fonts (SIL Open Font License) are not part of the character data and are not dedicated to the public domain by this project.
+
+Releases 1.0.0 and 1.1.0 contain a few definitions that matched pages not in the public domain. They were rewritten on 2026-11-29; please use release 1.2.0 or later.

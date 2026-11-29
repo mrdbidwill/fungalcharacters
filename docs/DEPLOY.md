@@ -1,6 +1,6 @@
 # Deploying fungalcharacters.org
 
-Server: the shared Hostinger VPS (KVM 2, 85.31.233.192, Ubuntu 24.04) that also runs gulfcoastfungi.com.
+Server: a shared Hostinger VPS (Ubuntu 24.04). Its address and the SSH key to use are in `deploy/server.env` on the maintainer's computer (not in git, because the repository is public).
 nginx, certbot and Docker are already installed there. This site only adds its own pieces; nothing belonging to
 other sites is changed.
 
@@ -15,7 +15,7 @@ other sites is changed.
 | Certificate | Let's Encrypt for fungalcharacters.org, www, .com, www.com — Website Administrator |
 | Backups | nightly `deploy/backup.sh` → `/home/fc/backups/` (30 days), plus copies pulled to the Mac |
 | Email | Resend, sending domain `mail.fungalcharacters.org`, SMTP `smtp.resend.com:465` |
-| SSH key (Mac) | `~/.ssh/fungalcharacters_deploy` (comment `fungalcharacters-deploy`) |
+| Server address and SSH key | `deploy/server.env` (`DEPLOY_HOST`, `DEPLOY_KEY`), not in git |
 
 ## Who does what (2026-11-25)
 - **Website Administrator project:** server setup (deploy user, docker group, folders), nginx, DNS and the
@@ -25,7 +25,7 @@ other sites is changed.
 
 ## First launch (after the Website Administrator's setup)
 1. Confirm with the Website Administrator: deploy user and folders (assumed `fc`, `/home/fc/app`,
-   `/home/fc/backups`), and the SSH key to use (assumed `~/.ssh/fungalcharacters_deploy`). Adjust `deploy/deploy.sh`
+   `/home/fc/backups`), and the SSH key to use (`deploy/server.env`). Adjust `deploy/deploy.sh`
    and `deploy/backup.sh` if they differ.
 2. Write `.env` on the server (new secret key and database password; a Resend API key created for this domain only,
    sending access), back up the local database, and run `deploy/deploy.sh --restore <dump>` so the live site

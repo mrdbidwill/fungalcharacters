@@ -1,39 +1,43 @@
-# fungalcharacters
+# Fungal Characters
 
-A universal, free, publicly maintained source of fungal character names, value types, value options and descriptions.
+A free, publicly maintained list of the characters used to describe and identify fungi: names, scientific names,
+definitions, value types and value options, each with a permanent code.
 
-Main site (planned): fungalcharacters.org
+**Website: https://fungalcharacters.org/**
 
-## Free to use
+## Get the data
+- Browse and search on the site; every code has a permanent address, for example https://fungalcharacters.org/id/FCC00019.
+- Latest dated release (Excel, CSV, JSON, SQL for PostgreSQL and MySQL, SKOS, SDD): https://fungalcharacters.org/downloads/
+- Read-only API with the current data: https://fungalcharacters.org/api/
+- Releases are also in [data/releases/](data/releases/), as GitHub releases, and archived on Zenodo:
+  https://doi.org/10.5281/zenodo.24591613 (all releases; each release also has its own DOI).
 
-Everything here is free to use in any way.
+## Licenses
+- **Character data** (names, value types, value options, definitions, comments): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/),
+  public domain dedication. See [DATA_LICENSE.md](DATA_LICENSE.md).
+- **Code:** MIT. See [LICENSE](LICENSE).
+- **Not covered by either:**
+  - `hosted/`: a page and photographs by Brian Hunt, hosted for their author; all rights remain with the author.
+  - `characters/static/characters/fonts/`: Atkinson Hyperlegible, SIL Open Font License (`OFL.txt` there).
+- Data releases 1.0.0 and 1.1.0 contain a few definitions that matched pages not in the public domain; they were
+  rewritten on 2026-11-29. Please use release 1.2.0 or later.
 
-- **Character data** (names, value types, value options, descriptions, comments): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), public domain dedication. No permission or attribution required.
-  Please cite as: Johnston, W. & Fungal Characters contributors. Fungal Characters (data release <version>). https://doi.org/10.5281/zenodo.24591613 (all releases; each release also has its own DOI)
-- **Code**: MIT License. See [LICENSE](LICENSE).
+Please cite as: Johnston, W. & Fungal Characters contributors. Fungal Characters (data release <version>).
+https://doi.org/10.5281/zenodo.24591613
 
-## Project decisions
+## Credits
+Much of the list began with nolo_mode's work, used with permission. More: https://fungalcharacters.org/thanks/
 
-See [docs/DECISIONS.md](docs/DECISIONS.md), the authority for this project.
+## Run it yourself
+Needs Docker.
 
-## Character data
+1. `docker compose up -d`, then open http://localhost:8000/
+2. An empty database is filled from data release 1.0.0. To start from the newest data, load the latest release's
+   PostgreSQL file instead.
+3. Tests: `docker compose exec web python manage.py test characters`
 
-The data is maintained on https://fungalcharacters.org and published as dated releases (latest: 1.1.0, 747 characters, 590 value options) in [data/releases/](data/releases/), on the Downloads page, as GitHub releases and on Zenodo with a DOI. Every character has a permanent code (FCC#####) and every value option one too (FCV#####); codes are never changed or reused. Permanent address: https://fungalcharacters.org/id/FCC00019
+Photo descriptions need your own Anthropic API key (see [docs/DEPLOY.md](docs/DEPLOY.md)).
 
-## Translating
-
-Volunteers translate the site and the character data: see [docs/TRANSLATING.md](docs/TRANSLATING.md).
-
-## Downloads
-
-The release files are in [data/releases/](data/releases/) and on the site's Downloads page.
-
-## Status
-
-Local only so far. Accounts (sign up, log in); adding and editing characters, value options, value types and sources; duplicate and similar-name checks; ownership rules; public edit history and recent changes; English / scientific name toggle.
-
-## Running locally
-
-- `docker compose up -d`, then open http://localhost:8000/ (home) or http://localhost:8000/characters/
-- On an empty database, `migrate` (run automatically on start) loads the release file.
-- Tests: `docker compose exec web python manage.py test characters`
+## Documents
+- [docs/DECISIONS.md](docs/DECISIONS.md): project decisions, the authority for this project
+- [docs/RELEASING.md](docs/RELEASING.md), [docs/DEPLOY.md](docs/DEPLOY.md), [docs/TRANSLATING.md](docs/TRANSLATING.md), [docs/ACCESSIBILITY.md](docs/ACCESSIBILITY.md)
