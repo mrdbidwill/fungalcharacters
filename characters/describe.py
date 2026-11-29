@@ -120,7 +120,7 @@ def check(draft, characters):
                 notes.append(f"{c['name']}: the draft did not account for it.")
                 gaps.append({"code": code, "why": "Not reported.", "photo_needed": ""})
             else:
-                gaps.append({"code": code, "why": "Cannot be photographed.", "photo_needed": "Your own observation."})
+                gaps.append({"code": code, "why": "Cannot be photographed.", "photo_needed": ""})
     draft["values"], draft["gaps"] = values, gaps
     draft["suggestions"] = draft.get("suggestions", [])[:5]
     return draft, notes
