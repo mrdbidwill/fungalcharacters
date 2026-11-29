@@ -131,4 +131,8 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 - Universal mushroom glossary (Will, 2026-11-29): no action now. Mention it only as a totally separate future possibility.
 - nolo_mode is fully on board, public-domain dedication included (Will, 2026-11-29).
 - contact@fungalcharacters.org delivers (Proton, set up by the Website Administrator 2026-11-29; Will confirms).
-- mycologyst.art (2026-11-29): Will has no relationship with that site, which shows "© 2021". At least 16 value-option definitions citing it match its archived pages word for word (web.archive.org); one definition (Endoperidium, FCC00653) is copied from Wikipedia. Not yet rewritten: awaiting Will.
+- mycologyst.art (2026-11-29): Will has no relationship with that site, which shows "© 2021". At least 16 value-option definitions citing it match its archived pages word for word (web.archive.org); one definition (Endoperidium, FCC00653) is copied from Wikipedia. Rewritten 2026-11-29 (Will: go): see below.
+- Definitions rewritten (Will: go, 2026-11-29): all 87 value-option definitions citing mycologyst.art, 11 more citing nolo_mode's list whose wording also appears on that site (direction of copying unknown), and FCC00653 (Wikipedia). Checked for accuracy by a fresh-context reviewer; Superior/Apical keep their earlier meaning (sources disagree); "Arched" has no source found. Release 1.2.0 shares no 7-word passage with the archived pages fetched. Releases 1.0.0 and 1.1.0, their archives, and the public edit history still contain the old wording; removal not decided.
+- Release 1.2.0 (2026-11-29): GitHub data-v1.2.0; DOI 10.5281/zenodo.24655972.
+- Public repository: server address and SSH key name are in deploy/server.env (not in git); no personal email addresses in tracked files (2026-11-29).
+
