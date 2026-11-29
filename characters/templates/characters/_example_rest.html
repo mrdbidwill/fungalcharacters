@@ -1,0 +1,13 @@
+{% load i18n %}<h2>{% translate "What the photos could not show" %}</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Why" %}</th><th>{% translate "What would show it" %}</th></tr></thead>
+  <tbody>{% for g in gaps %}<tr><td><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td lang="en">{{ g.why }}</td><td lang="en">{{ g.photo_needed }}</td></tr>{% endfor %}</tbody>
+</table>
+</div>
+{% if has_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}
+{% if suggestions %}
+<h2>{% translate "Characters the list may be missing" %}</h2>
+<p>{% translate "Suggestions only. A person decides whether to add them." %}</p>
+<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }} {{ s.why }}</li>{% endfor %}</ul>
+{% endif %}

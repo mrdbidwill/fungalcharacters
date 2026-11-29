@@ -1,0 +1,42 @@
+{% extends "characters/base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Your description" %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<p><a href="{% url 'characters:describe' %}">← {% translate "Describe from your photos" %}</a></p>
+<h1>{% translate "Your description" %}</h1>
+<p class="muted">{% translate "Private: this page is shown only to you. The site’s administrator, who runs the server, can access what is stored." %}</p>
+{% if job.status == "queued" or job.status == "running" %}
+  <p class="note" role="status" id="waiting" data-status="{% url 'characters:describe_status' job.pk %}">{% translate "Working on your photos. This usually takes one to three minutes; the page updates by itself." %}</p>
+  <p><a href="{% url 'characters:describe_result' job.pk %}">{% translate "Check now" %}</a></p>
+{% elif job.status == "failed" %}
+  <p class="warn">{% if job.problem == "credit" %}{% translate "This month’s complimentary descriptions are used up. This one did not count against yours." %}{% elif job.problem == "not_fungus" %}{% translate "These photos do not appear to show a fungus. This one did not count against yours." %}{% else %}{% translate "We could not describe these photos. This one did not count against yours." %}{% endif %}</p>
+{% elif job.status == "done" %}
+  <p class="warn">{% translate "Proposed by AI. It can be wrong: check every value against your mushroom." %}</p>
+{% endif %}
+{% if photo_numbers %}
+<div class="photo-grid">
+{% for n in photo_numbers %}<figure><a href="{% url 'characters:describe_photo' job.pk n %}"><img src="{% url 'characters:describe_photo' job.pk n %}" alt="{% blocktranslate trimmed %}Your photo {{ n }}{% endblocktranslate %}" loading="lazy"></a><figcaption>{% blocktranslate trimmed %}Photo {{ n }}{% endblocktranslate %}</figcaption></figure>{% endfor %}
+</div>
+{% endif %}
+<form method="post">{% csrf_token %}
+{% if job.status == "done" %}
+  <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
+  <p>{% translate "Tick “Wrong” and type the right value where needed, then save." %}</p>
+  <h3>{% translate "Basic set" %}</h3>
+  {% include "characters/_example_values.html" with rows=basic_values admin=True mine=True %}
+  <h3>{% translate "Further characters the photos show" %}</h3>
+  {% include "characters/_example_values.html" with rows=other_values admin=True mine=True %}
+  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
+  {% include "characters/_example_rest.html" %}
+  <h2>{% translate "Text to copy" %}</h2>
+  <label for="copy-area">{% translate "Wrong values are left out or replaced by your correction. Save first." %}</label>
+  <textarea id="copy-area" rows="12" class="wide" readonly>{{ copy_text }}</textarea>
+{% endif %}
+  <h2>{% translate "Delete" %}</h2>
+  <p>{% blocktranslate trimmed %}Photos are deleted after {{ keep_days }} days. Deleting now removes the photos and the description from the site; database backups keep the description up to 30 days, and it does not recall what was already sent to Anthropic.{% endblocktranslate %}</p>
+  <div class="actions"><button type="submit" name="action" value="delete">{% translate "Delete these photos and this description" %}</button></div>
+</form>
+<p><a href="{% url 'characters:feedback' %}?from=/describe/">{% translate "Tell us what would help" %}</a></p>
+{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script>{% endblock %}

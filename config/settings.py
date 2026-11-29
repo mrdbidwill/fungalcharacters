@@ -200,3 +200,7 @@ LOGGING = {
 
 # Photo descriptions (characters/describe.py): the API key is read from a file, never from the environment or git.
 ANTHROPIC_KEY_FILE = os.environ.get("ANTHROPIC_KEY_FILE", "/run/secrets/anthropic_key")
+UPLOADS_DIR = os.environ.get("UPLOADS_DIR", str(BASE_DIR / "uploads"))
+DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
+DESCRIBE_CREDIT_DAY = int(os.environ.get("DESCRIBE_CREDIT_DAY", "11"))           # the API credit renews on the 11th
+DESCRIBE_MONTH_LIMIT_USD = float(os.environ.get("DESCRIBE_MONTH_LIMIT_USD", "95"))  # of the $100 monthly credit

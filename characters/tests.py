@@ -1,6 +1,8 @@
 """Tests run against a database built by the migrations, which load release 1.0.0."""
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+import io
+
+from django.test import TestCase, override_settings
 from django.urls import reverse
 
 from .models import (
@@ -987,3 +989,116 @@ class PhotoExampleTests(TestCase):
         self.assertEqual(draft["values"], [{"code": "A", "values": ["Yes"], "photos": [1]}])
         self.assertEqual([g["code"] for g in draft["gaps"]], ["B"])
         self.assertEqual(len(notes), 2)
+
+
+@override_settings(DESCRIBE_ENABLED=True, UPLOADS_DIR="/tmp/test-uploads")
+class PhotoJobTests(TestCase):
+    """Visitors' own photos (2026-11-29): private, two per account, paused when the month's credit is used."""
+
+    DRAFT = ({"shows_fungus": True, "photos": [], "suggestions": [], "gaps": [],
+              "values": [{"code": "FCC00019", "values": ["60"], "photos": [1], "cue": "ruler", "confidence": "clear"}]},
+             {"model": "m", "cost_usd": 0.3})
+
+    def photo(self, name="a.jpg"):
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from PIL import Image
+        out = io.BytesIO()
+        exif = Image.Exif()
+        exif[0x010F] = "SecretCamera"
+        Image.new("RGB", (2000, 1000), "red").save(out, "JPEG", exif=exif)
+        return SimpleUploadedFile(name, out.getvalue(), "image/jpeg")
+
+    def send(self):
+        r = self.client.post("/describe/new/", {"agree": "on"})
+        if r.status_code != 200:
+            return r
+        urls = r.json()
+        self.assertEqual(self.client.post(urls["upload"], {"photo": self.photo()}).status_code, 200)
+        return self.client.post(urls["start"])
+
+    def run_worker(self, **kwargs):
+        from unittest import mock
+        from .management.commands import describe_worker
+        with mock.patch.object(describe_worker, "describe", **(kwargs or {"return_value": self.DRAFT})):
+            while describe_worker.run_one():
+                pass
+
+    def test_flow_privacy_and_limit_of_two(self):
+        from PIL import Image
+        from .models import PhotoJob
+        from .uploads import folder
+        self.assertContains(self.client.get("/describe/"), "Sign up to try it")
+        self.assertEqual(self.client.post("/describe/new/", {"agree": "on"}).status_code, 302)
+        self.client.force_login(contributor("ann"))
+        self.assertEqual(self.client.post("/describe/new/").status_code, 400)       # box not ticked
+        result = self.send().json()["result"]
+        job = PhotoJob.objects.get()
+        with Image.open(folder(job) / "1.jpg") as stored:
+            self.assertEqual(stored.size, (1600, 800))
+            self.assertEqual(dict(stored.getexif()), {})
+        self.run_worker()
+        self.assertContains(self.client.get(result), "Proposed by AI")
+        self.assertContains(self.client.get(result), "NOT yet checked")
+        self.client.post(result, {"action": "save", "wrong-FCC00019": "on", "note-FCC00019": "65"})
+        self.assertContains(self.client.get(result), "Cap Width: 65")
+        self.client.force_login(contributor("bob"))
+        for url in [result, result + "status/", result + "photo/1.jpg"]:
+            self.assertEqual(self.client.get(url).status_code, 404, url)
+        self.assertEqual(self.client.post(result, {"action": "delete"}).status_code, 404)
+        self.client.force_login(job.user)
+        self.send()
+        self.assertEqual(self.send().status_code, 400)                              # a third is refused
+        self.client.post(result, {"action": "delete"})
+        self.assertFalse(folder(job).exists())
+        self.assertEqual(self.send().status_code, 400)                              # deleting does not reset the count
+
+    def test_failures_are_counted_and_limited(self):
+        from .describe import DescribeFailed
+        from .models import PhotoJob
+        self.client.force_login(contributor("fay"))
+        for _try in range(4):
+            self.assertEqual(self.send().status_code, 200)
+            self.run_worker(side_effect=DescribeFailed("refusal", 0.2))
+        self.assertEqual(self.send().status_code, 400)
+        self.assertEqual(sum(float(j.cost_usd) for j in PhotoJob.objects.all()), 0.8)
+
+    def test_oversized_picture_refused(self):
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from PIL import Image
+        self.client.force_login(contributor("gil"))
+        urls = self.client.post("/describe/new/", {"agree": "on"}).json()
+        out = io.BytesIO()
+        Image.new("1", (8000, 6000)).save(out, "PNG")
+        big = SimpleUploadedFile("big.png", out.getvalue(), "image/png")
+        self.assertEqual(self.client.post(urls["upload"], {"photo": big}).status_code, 400)
+
+    def test_not_a_picture_and_credit_used_up(self):
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from .models import PhotoJob
+        self.client.force_login(contributor("cat"))
+        urls = self.client.post("/describe/new/", {"agree": "on"}).json()
+        bad = SimpleUploadedFile("x.jpg", b"<script>", "image/jpeg")
+        self.assertEqual(self.client.post(urls["upload"], {"photo": bad}).status_code, 400)
+        self.send()
+        self.run_worker(side_effect=RuntimeError("Your credit balance is too low"))
+        self.assertEqual(PhotoJob.objects.get(status="failed").problem, "credit")
+        self.assertContains(self.client.get("/describe/"), "used up")
+        self.assertEqual(self.send().status_code, 400)
+
+    def test_month_budget(self):
+        from .models import PhotoJob
+        user = contributor("dan")
+        PhotoJob.objects.create(user=user, status="done", cost_usd=94.5)
+        self.client.force_login(contributor("eve"))
+        self.assertContains(self.client.get("/describe/"), "used up")
+
+
+class DescriberRulesTests(TestCase):
+    def test_nothing_about_eating_or_toxicity_goes_out_or_comes_back(self):
+        from .describe import FORBIDDEN, character_list, check, list_text
+        characters = character_list()
+        self.assertNotIn("FCC00014", characters)           # "Toxic"
+        self.assertIsNone(FORBIDDEN.search(list_text(characters)), FORBIDDEN.search(list_text(characters)))
+        draft, _ = check({"values": [{"code": "FCC00019", "values": ["edible size"], "photos": [1], "cue": "x"}],
+                          "gaps": [], "suggestions": [{"name": "Toxicity", "definition": "", "why": ""}]}, characters)
+        self.assertEqual((draft["values"], draft["suggestions"]), ([], []))

@@ -1,6 +1,6 @@
 {% load i18n %}<div class="table-wrap">
 <table>
-  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Proposed value" %}</th><th>{% translate "Photos" %}</th><th>{% translate "What shows it" %}</th><th>{% translate "Collector’s check" %}</th></tr></thead>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Proposed value" %}</th><th>{% translate "Photos" %}</th><th>{% translate "What shows it" %}</th><th>{% if mine %}{% translate "Your check" %}{% else %}{% translate "Collector’s check" %}{% endif %}</th></tr></thead>
   <tbody>
   {% for v in rows %}
     <tr>

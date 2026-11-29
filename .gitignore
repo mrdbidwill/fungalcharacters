@@ -62,3 +62,7 @@ node_modules/
 
 # Drafted photo descriptions and their photos: unchecked AI output is never published to the public repository
 /data/examples/
+
+# Visitors' photos and server secrets
+/uploads/
+/secrets/

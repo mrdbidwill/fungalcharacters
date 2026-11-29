@@ -28,21 +28,13 @@ def _rows(items, characters, order):
     return rows
 
 
-def page(request, observation):
+def result_context(user, draft, review):
+    """The rows of a description, for the worked example and for visitors' own results."""
     from .views import visible
-    example = _get(request, observation)
-    admin = is_admin(request.user)
-    draft = example.data["draft"]
-    if request.method == "POST":
-        if not admin:
-            raise Http404
-        return _review(request, example)
     codes = [i["code"] for i in draft["values"] + draft["gaps"]]
-    characters = {c.code: c for c in visible(Character, request.user).filter(code__in=codes)
-                  .select_related("display_option")}
+    characters = {c.code: c for c in visible(Character, user).filter(code__in=codes).select_related("display_option")}
     order = dict(CharacterSetItem.objects.filter(set__slug="basic").values_list("character_id", "position"))
-    wrong = example.review.get("wrong", {})
-    hidden = example.review.get("hidden_photos", [])
+    wrong = review.get("wrong", {})
     values = _rows(draft["values"], characters, order)
     for v in values:
         v["text"] = ", ".join(v["values"])
@@ -50,13 +42,27 @@ def page(request, observation):
         v["note"] = wrong.get(v["code"], "")
         v["photo_list"] = ", ".join(str(n) for n in v["photos"])
     gaps = _rows(draft["gaps"], characters, order)
+    return {
+        "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
+        "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_wrong": len(wrong),
+        "has_taste": any(g["character"].display_option and g["character"].display_option.name == "taste" for g in gaps),
+    }
+
+
+def page(request, observation):
+    example = _get(request, observation)
+    admin = is_admin(request.user)
+    draft = example.data["draft"]
+    if request.method == "POST":
+        if not admin:
+            raise Http404
+        return _review(request, example)
+    hidden = example.review.get("hidden_photos", [])
     return render(request, "characters/example.html", {
         "example": example, "admin": admin, "meta": example.data["meta"],
         "photos": [p for p in example.data["photos"] if admin or p["number"] not in hidden],
         "shows": {p["number"]: p["shows"] for p in draft["photos"]}, "hidden_photos": hidden,
-        "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
-        "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_wrong": len(wrong),
-        "has_taste": any(g["character"].display_option and g["character"].display_option.name == "taste" for g in gaps),
+        **result_context(request.user, draft, example.review),
         "collector_text": example.data.get("collector_text", "") if admin else "",
     })
 

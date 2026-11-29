@@ -24,6 +24,8 @@
   <li>{% translate "If you send a “Needs review” report: your note, the page, the time and, if you are signed in, your username. It is not stored with your IP address." %}</li>
   <li>{% translate "If you use the accessibility form: your message, the page it is about, what you use (if you say) and, if you are signed in, your username. Nothing else; no email address is asked for." %}</li>
   <li>{% translate "If you send feedback: your words, the page you came from, the time and, if you are signed in, your username. The “Describe a mushroom” form sends and saves nothing." %}</li>
+  <li>{% translate "If you use “Describe from your photos”: your photos (location and other hidden data removed), the AI’s description and your corrections. They are shown only to you; the site’s administrator, who runs the server, can access them. The photos are sent to Anthropic, whose AI describes them under Anthropic’s terms." %} <a href="https://www.anthropic.com/legal/commercial-terms">{% translate "Anthropic’s terms" %}</a></li>
+  <li>{% translate "Photos are deleted after 30 days. You can delete photos and description sooner, and deleting your account deletes them. Database backups keep descriptions up to 30 days; deleting does not recall what was sent to Anthropic. A record that a description was made (your account, when, how many photos, how it went) is kept." %}</li>
   <li>{% translate "To limit heavy use of the report, accessibility and feedback forms and of the API, your IP address is used only in scrambled form, as a counter that is deleted after an hour or less." %}</li>
   <li>{% translate "Cookies: for signing in and security, for one-time notices on the next page, and to remember your choice of language and of common or scientific names. No advertising, analytics or tracking cookies; no scripts or fonts from other companies." %}</li>
 </ul>
@@ -39,7 +41,7 @@
 <h2>{% translate "Your choices" %}</h2>
 <ul>
   <li>{% url 'characters:account' as account_url %}{% blocktranslate trimmed %}See and change your email addresses and password, turn on two-factor sign-in, and sign out other devices on <a href="{{ account_url }}">your account page</a>.{% endblocktranslate %}</li>
-  <li>{% translate "Delete your account from your account page (“Delete my account”; your password is asked again). Your email addresses, password, two-factor settings and signed-in sessions are deleted at once, and your username is replaced. The dates you joined, last signed in and agreed to the terms stay with your contributions. Copies made before then (backups, and emails already sent) are not changed; the server's backups expire after 30 days." %}</li>
+  <li>{% translate "Delete your account from your account page (“Delete my account”; your password is asked again). Your email addresses, password, two-factor settings, signed-in sessions, photos and photo descriptions are deleted at once, and your username is replaced. The dates you joined, last signed in and agreed to the terms stay with your contributions. Copies made before then (backups, and emails already sent) are not changed; the server's backups expire after 30 days." %}</li>
   <li>{% blocktranslate trimmed %}Questions about your data: <a href="mailto:contact@fungalcharacters.org">contact@fungalcharacters.org</a>.{% endblocktranslate %}</li>
 </ul>
 <p class="muted">{% translate "If the contribution terms change, the date above changes and you are asked to agree again before adding anything." %}</p>

@@ -9,7 +9,7 @@ COPY . .
 RUN DJANGO_SECRET_KEY=build-only python manage.py compilemessages -v 0
 # Every file readable by the unprivileged app user, whatever its mode on the Mac.
 RUN useradd --system --uid 10001 --home /app app && chmod -R a+rX /app && chmod +x deploy/entrypoint.sh \
-    && mkdir -p /app/staticfiles && chown -R app /app/staticfiles
+    && mkdir -p /app/staticfiles /app/uploads && chown -R app /app/staticfiles /app/uploads
 EXPOSE 8000
 # Development (docker-compose.yml) overrides this with runserver.
 CMD ["deploy/entrypoint.sh"]

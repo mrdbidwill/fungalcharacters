@@ -21,6 +21,21 @@ class CharacterSetAdmin(admin.ModelAdmin):
     inlines = [CharacterSetItemInline]
 
 
+@admin.register(models.PhotoJob)
+class PhotoJobAdmin(admin.ModelAdmin):
+    """What visitors' descriptions cost and how they went. Their photos are not shown here."""
+    list_display = ("created_at", "user", "status", "problem", "n_photos", "cost_usd", "deleted")
+    list_filter = ("status", "problem")
+    exclude = ("data", "review")  # visitors' descriptions and corrections are not shown here
+    readonly_fields = [f.name for f in models.PhotoJob._meta.fields if f.name not in ("data", "review")]
+
+    def has_delete_permission(self, request, obj=None):
+        return False  # the rows are what the month's credit is counted from
+
+    def has_add_permission(self, request):
+        return False
+
+
 # Groups (bundles of permissions for several users) are not used: Will is the only admin (docs/DECISIONS.md).
 admin.site.unregister(Group)
 

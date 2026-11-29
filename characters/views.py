@@ -934,6 +934,8 @@ def delete_account(request):
             user = request.user
             with transaction.atomic():
                 logout(request)
+                from .uploads import erase
+                erase(user.photo_jobs.all())
                 _anonymize(user)
             messages.success(request, _("Your account has been deleted. Your contributions stay on the site, credited to a former contributor."))
             return redirect("characters:home")

@@ -1,0 +1,47 @@
+{% extends "characters/base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Describe from your photos" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% translate "Try a complimentary AI description of your mushroom from your own photos, using the characters on this site. You check every value." %}{% endblock %}
+{% block content %}
+<div class="prose">
+<h1>{% translate "Describe from your photos" %}</h1>
+<p class="lead">{% translate "An AI proposes values for the characters on this site from your photos of one mushroom, and lists what the photos cannot show. You check every value. It describes; it does not identify." %}</p>
+{% if example %}<p><a href="{% url 'characters:example' example.observation %}">{% translate "See a worked example" %}</a></p>{% endif %}
+<p>{% blocktranslate trimmed %}This is complimentary while we test it: please try it with a couple of mushrooms ({{ per_person }} descriptions for each account). When the month’s complimentary descriptions run out, it pauses until the next month.{% endblocktranslate %}</p>
+<h2>{% translate "Good photos" %}</h2>
+<ul>
+  <li>{% translate "One kind of mushroom, from one place." %}</li>
+  <li>{% translate "The top, the underside, the side, and the base dug out." %}</li>
+  <li>{% translate "A lengthwise cut." %}</li>
+  <li>{% translate "A ruler in at least one photo, or no sizes can be given." %}</li>
+</ul>
+</div>
+{% include "characters/_hard.html" %}
+{% if not user.is_authenticated %}
+  <p><a class="button" href="{% url 'account_signup' %}">{% translate "Sign up to try it" %}</a> <a href="{% url 'account_login' %}?next={% url 'characters:describe' %}">{% translate "Sign in" %}</a></p>
+{% elif why_not %}
+  <p class="note" role="status">{{ why_not }}</p>
+{% else %}
+  <h2>{% translate "Your photos" %}</h2>
+  <noscript><p class="warn">{% translate "Sending photos needs JavaScript." %}</p></noscript>
+  <form id="describe-form" class="form" data-new="{% url 'characters:describe_new' %}" data-max="{{ max_photos }}"
+        data-sending="{% translate "Sending photo" %}" data-starting="{% translate "Starting…" %}"
+        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Choose no more than {{ max_photos }} photos.{% endblocktranslate %}"
+        data-unreadable="{% translate "This browser cannot read one of the files. Try JPEG photos." %}" data-failed="{% translate "Something went wrong. Please try again." %}">
+    {% csrf_token %}
+    <div><label for="d-files">{% blocktranslate trimmed %}Choose up to {{ max_photos }} photos{% endblocktranslate %}</label>
+      <input id="d-files" type="file" accept="image/*" multiple></div>
+    <div><label for="d-folder">{% translate "Or choose a folder of photos (computers)" %}</label>
+      <input id="d-folder" type="file" webkitdirectory></div>
+    <div><label><input type="checkbox" name="agree" required> {% blocktranslate trimmed %}These are my photos. Send them to Anthropic’s AI to describe them.{% endblocktranslate %}</label></div>
+    <p class="helptext">{% blocktranslate trimmed %}Location and other hidden data are removed. Do not include people or anything private. Photos are deleted after {{ keep_days }} days; you can delete them sooner.{% endblocktranslate %} <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a></p>
+    <div class="actions"><button type="submit">{% translate "Describe these photos" %}</button></div>
+    <p id="d-status" role="status"></p>
+  </form>
+{% endif %}
+{% if jobs %}
+  <h2>{% translate "Your descriptions" %}</h2>
+  <ul>{% for j in jobs %}<li><a href="{% url 'characters:describe_result' j.pk %}">{{ j.created_at|date:"Y-m-d H:i" }} UTC</a> ({{ j.n_photos }})</li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script>{% endblock %}

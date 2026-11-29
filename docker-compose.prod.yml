@@ -22,6 +22,8 @@ services:
     restart: unless-stopped
   web:
     build: .
+    image: fungalcharacters-web
+    mem_limit: 1500m   # the server is shared
     user: "10001"   # unprivileged user inside the container
     env_file: .env
     environment:
@@ -29,6 +31,9 @@ services:
       DATABASE_HOST: db
       DATABASE_NAME: fungalcharacters
       DATABASE_USER: fungalcharacters
+      DESCRIBE_ENABLED: "1"
+    volumes:
+      - uploads:/app/uploads
     ports:
       - "127.0.0.1:8030:8000"   # nginx on the host proxies to this; gulfcoastfungi uses 8010, mrdbid.com 8020
     depends_on:
@@ -40,5 +45,29 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
+  worker:   # describes visitors' photos; the only container that holds the Anthropic API key
+    image: fungalcharacters-web
+    command: python manage.py describe_worker
+    mem_limit: 768m
+    user: "10001"
+    env_file: .env
+    environment:
+      DJANGO_DEBUG: "0"
+      DATABASE_HOST: db
+      DATABASE_NAME: fungalcharacters
+      DATABASE_USER: fungalcharacters
+    volumes:
+      - uploads:/app/uploads
+      - ./secrets/anthropic_key:/run/secrets/anthropic_key:ro
+    depends_on:
+      web:
+        condition: service_started
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
 volumes:
+  uploads:
   pgdata:

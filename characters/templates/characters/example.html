@@ -34,19 +34,7 @@
 {% include "characters/_example_values.html" with rows=basic_values %}
 <h3>{% translate "Further characters the photos show" %}</h3>
 {% include "characters/_example_values.html" with rows=other_values %}
-<h2>{% translate "What the photos could not show" %}</h2>
-<div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Why" %}</th><th>{% translate "What would show it" %}</th></tr></thead>
-  <tbody>{% for g in gaps %}<tr><td><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td lang="en">{{ g.why }}</td><td lang="en">{{ g.photo_needed }}</td></tr>{% endfor %}</tbody>
-</table>
-</div>
-{% if has_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}
-{% if suggestions %}
-<h2>{% translate "Characters the list may be missing" %}</h2>
-<p>{% translate "Suggestions only. A person decides whether to add them." %}</p>
-<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }} {{ s.why }}</li>{% endfor %}</ul>
-{% endif %}
+{% include "characters/_example_rest.html" %}
 {% if admin %}
   {% if collector_text %}<h2>{% translate "What you had written (only you see this; the AI did not)" %}</h2><p class="note" lang="en">{{ collector_text }}</p>{% endif %}
   <h2>{% translate "Your check" %}</h2>
@@ -58,5 +46,6 @@
   </div>
 {% endif %}
 </form>
+<p><a class="button" href="{% url 'characters:describe' %}">{% translate "Try it with your own photos" %}</a></p>
 {% include "characters/_hard.html" %}
 {% endblock %}

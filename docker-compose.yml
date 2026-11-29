@@ -25,6 +25,7 @@ services:
       DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-localdev}
       EMAIL_HOST: mail
       EMAIL_PORT: "1025"
+      DESCRIBE_ENABLED: "1"
     volumes:
       - .:/app
     ports:

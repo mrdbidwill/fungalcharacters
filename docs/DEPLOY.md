@@ -36,3 +36,9 @@ other sites is changed.
 
 ## Updates after launch
 `deploy/deploy.sh` (copies the code, rebuilds, restarts; migrations run at start). Claude runs it after tests pass.
+
+## Photo descriptions (2026-11-29)
+- A second container, `worker`, describes visitors' photos; only it has the Anthropic API key. Photos are in the Docker volume `uploads` (not backed up).
+- The key is on the server only, at `/home/fc/app/secrets/anthropic_key`; deploy.sh does not copy or touch `secrets/`. It must exist **before** `up` (otherwise Docker makes a directory there). Folder `secrets` mode 700 (other users on the shared server cannot enter it); file mode 644 (the container's user can read the mounted file).
+- To replace the key (expires 2027-03-31): copy the new file over it, then `docker compose -f docker-compose.prod.yml restart worker`.
+- Off switch: set `DESCRIBE_ENABLED` to "0" in docker-compose.prod.yml and deploy. Monthly limit: `DESCRIBE_MONTH_LIMIT_USD` (default 95).
