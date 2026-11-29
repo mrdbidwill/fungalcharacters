@@ -1,0 +1,6 @@
+{% load i18n %}<nav aria-label="{% translate "Which characters" %}">
+<ul class="tabs">
+  <li><a href="{% url 'characters:list' %}"{% if current == "basic" %} aria-current="true"{% endif %}>{% translate "Basic" context "character set" %}</a></li>
+  <li><a href="{% url 'characters:list' %}?set=all"{% if current == "all" %} aria-current="true"{% endif %}>{% blocktranslate trimmed %}All {{ total }} characters{% endblocktranslate %}</a></li>
+</ul>
+</nav>

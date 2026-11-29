@@ -9,6 +9,18 @@ for m in (models.Part, models.ObservationMethod, models.FungusType, models.Sourc
 admin.site.register(models.ItemMeta, list_display=("item_type", "item_id", "created_by", "is_hidden"),
                     list_filter=("item_type", "is_hidden"))
 
+class CharacterSetItemInline(admin.TabularInline):
+    model = models.CharacterSetItem
+    raw_id_fields = ("character",)
+    extra = 1
+
+
+@admin.register(models.CharacterSet)
+class CharacterSetAdmin(admin.ModelAdmin):
+    list_display = ("name", "slug", "position")
+    inlines = [CharacterSetItemInline]
+
+
 # Groups (bundles of permissions for several users) are not used: Will is the only admin (docs/DECISIONS.md).
 admin.site.unregister(Group)
 

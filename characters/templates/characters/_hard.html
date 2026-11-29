@@ -1,0 +1,3 @@
+{% load i18n %}<div class="note invite">
+<p><strong>{% translate "We know this is a lot to work with." %}</strong> {% translate "Describing fungi with hundreds of characters is difficult to use and to present. We are working on ways to make it easier, and your feedback will help." %} <a href="{% url 'characters:feedback' %}?from={{ request.get_full_path|urlencode }}">{% translate "Tell us what would help" %}</a></p>
+</div>

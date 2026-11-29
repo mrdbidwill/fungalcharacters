@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 00:10+0000\n"
+"POT-Creation-Date: 2026-11-29 12:31+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -59,7 +59,7 @@ msgid ""
 msgstr ""
 
 #: characters/forms.py:156 characters/templates/characters/detail.html:28
-#: characters/templates/characters/list.html:31 characters/views.py:31
+#: characters/templates/characters/list.html:17 characters/views.py:31
 msgid "Scientific name"
 msgstr ""
 
@@ -76,7 +76,7 @@ msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
 #: characters/forms.py:162 characters/templates/characters/detail.html:35
-#: characters/views.py:594
+#: characters/views.py:684
 msgid "Applies to"
 msgstr ""
 
@@ -87,7 +87,7 @@ msgstr ""
 #: characters/forms.py:171
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:26
-#: characters/templates/characters/list.html:31 characters/views.py:31
+#: characters/templates/characters/list.html:17 characters/views.py:31
 msgid "Name"
 msgstr ""
 
@@ -98,9 +98,9 @@ msgstr ""
 msgid "Definition"
 msgstr ""
 
-#: characters/forms.py:171 characters/templates/characters/detail.html:32
-#: characters/templates/characters/list.html:15
-#: characters/templates/characters/list.html:31
+#: characters/forms.py:171 characters/templates/characters/_filter.html:5
+#: characters/templates/characters/detail.html:32
+#: characters/templates/characters/list.html:17
 msgid "Part"
 msgstr ""
 
@@ -110,7 +110,7 @@ msgstr ""
 
 #: characters/forms.py:172 characters/forms.py:243
 #: characters/templates/characters/detail.html:34
-#: characters/templates/characters/list.html:31
+#: characters/templates/characters/list.html:17
 #: characters/templates/characters/value_type_list.html:9
 msgid "Value type"
 msgstr ""
@@ -196,6 +196,7 @@ msgstr ""
 #. Translators: a required notice. Translate the meaning exactly; keep it short and plain. gettext(u'No advice about consumption.') XXXXXXXXX  gettext(u'fungalcharacters.org reports how sources describe fungi. It is not a guide to eating, using or handling any fungus, and nothing here says whether any fungus is safe. Values about chemistry or toxicity are reported only as their source states them.') XXXX
 #: characters/hosted.py:47
 #: characters/templates/characters/_disclaimer_near.html:1
+#: characters/templates/characters/field_form.html:63
 msgid "No advice about consumption."
 msgstr ""
 
@@ -207,7 +208,7 @@ msgid ""
 "their source states them."
 msgstr ""
 
-#: characters/models.py:69 characters/models.py:176
+#: characters/models.py:69 characters/models.py:176 characters/models.py:395
 msgid "name"
 msgstr ""
 
@@ -269,6 +270,42 @@ msgstr ""
 
 #: characters/models.py:238 characters/views.py:33
 msgid "value option"
+msgstr ""
+
+#: characters/models.py:406
+msgid "Where and how it grows"
+msgstr ""
+
+#: characters/models.py:406
+msgid "Cap"
+msgstr ""
+
+#: characters/models.py:406
+msgid "Under the cap"
+msgstr ""
+
+#: characters/models.py:407
+msgid "Stem"
+msgstr ""
+
+#: characters/models.py:407
+msgid "Veils and ring"
+msgstr ""
+
+#: characters/models.py:407
+msgid "Latex (milk)"
+msgstr ""
+
+#: characters/models.py:408
+msgid "Smell and taste"
+msgstr ""
+
+#: characters/models.py:408
+msgid "Spores"
+msgstr ""
+
+#: characters/models.py:408
+msgid "Other"
 msgstr ""
 
 #: characters/permissions.py:43
@@ -359,12 +396,69 @@ msgid ""
 "use or handle any fungus."
 msgstr ""
 
+#: characters/templates/characters/_filter.html:3
+msgid "Search characters"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:4
+msgid "Search name, scientific name, definition or code"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:7
+msgid "All parts"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:10
+msgid "Fungus type"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:12
+msgid "Any fungus type"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:13
+msgid "Applies to all fungi"
+msgstr ""
+
+#: characters/templates/characters/_filter.html:16
+msgid "Filter"
+msgstr ""
+
+#: characters/templates/characters/_hard.html:2
+msgid "We know this is a lot to work with."
+msgstr ""
+
+#: characters/templates/characters/_hard.html:2
+msgid ""
+"Describing fungi with hundreds of characters is difficult to use and to "
+"present. We are working on ways to make it easier, and your feedback will "
+"help."
+msgstr ""
+
+#: characters/templates/characters/_hard.html:2
+msgid "Tell us what would help"
+msgstr ""
+
 #: characters/templates/characters/_translate_field.html:3
 msgid "English:"
 msgstr ""
 
 #: characters/templates/characters/_translate_field.html:8
 msgid "(written by someone else; only they or the admin can change it)"
+msgstr ""
+
+#: characters/templates/characters/_views.html:1
+msgid "Which characters"
+msgstr ""
+
+#: characters/templates/characters/_views.html:3
+msgctxt "character set"
+msgid "Basic"
+msgstr ""
+
+#: characters/templates/characters/_views.html:4
+#, python-format
+msgid "All %(total)s characters"
 msgstr ""
 
 #: characters/templates/characters/accessibility.html:3
@@ -555,6 +649,7 @@ msgid "What happened, or what do you need?"
 msgstr ""
 
 #: characters/templates/characters/accessibility.html:68
+#: characters/templates/characters/feedback.html:17
 msgid "Send"
 msgstr ""
 
@@ -687,7 +782,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:25
-#: characters/templates/characters/list.html:11 characters/views.py:407
+#: characters/templates/characters/list.html:12 characters/views.py:497
 msgid "Add a character"
 msgstr ""
 
@@ -851,6 +946,10 @@ msgid "Home"
 msgstr ""
 
 #: characters/templates/characters/base.html:44
+#: characters/templates/characters/basic.html:3
+#: characters/templates/characters/basic.html:5
+#: characters/templates/characters/basic.html:7
+#: characters/templates/characters/field_form.html:6
 #: characters/templates/characters/list.html:3
 #: characters/templates/characters/list.html:5
 #: characters/templates/characters/list.html:9
@@ -951,7 +1050,35 @@ msgid "Please cite as: Fungal Characters, https://fungalcharacters.org/"
 msgstr ""
 
 #: characters/templates/characters/base.html:80
+#: characters/templates/characters/feedback.html:3
+#: characters/templates/characters/feedback.html:7
+msgid "Feedback"
+msgstr ""
+
+#: characters/templates/characters/base.html:80
 msgid "Help translate this site"
+msgstr ""
+
+#: characters/templates/characters/basic.html:4
+#, python-format
+msgid ""
+"A Basic set of %(n_basic)s characters for describing mushrooms, and all "
+"%(total)s characters with definitions and value options. Free to use (CC0)."
+msgstr ""
+
+#: characters/templates/characters/basic.html:9
+#, python-format
+msgid ""
+"Start here: %(n_basic)s characters that most descriptions of a mushroom can "
+"use. This is a first draft of the list; tell us what to add or remove."
+msgstr ""
+
+#: characters/templates/characters/basic.html:10
+msgid "Describe a mushroom with these"
+msgstr ""
+
+#: characters/templates/characters/basic.html:12
+msgid "Search every character"
 msgstr ""
 
 #: characters/templates/characters/confirm_delete.html:4
@@ -1079,7 +1206,7 @@ msgstr ""
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:600
+#: characters/templates/characters/detail.html:38 characters/views.py:690
 msgid "Core order"
 msgstr ""
 
@@ -1092,12 +1219,12 @@ msgid "Add a value option"
 msgstr ""
 
 #: characters/templates/characters/detail.html:47
-#: characters/templates/characters/list.html:31
+#: characters/templates/characters/list.html:17
 msgid "Code"
 msgstr ""
 
 #: characters/templates/characters/detail.html:47
-#: characters/templates/characters/list.html:31
+#: characters/templates/characters/list.html:17
 #: characters/templates/characters/source_list.html:10
 #: characters/templates/characters/value_type_list.html:9
 msgid "By"
@@ -1113,7 +1240,7 @@ msgid "hidden"
 msgstr ""
 
 #: characters/templates/characters/detail.html:54
-#: characters/templates/characters/list.html:42
+#: characters/templates/characters/list.html:28
 #: characters/templates/characters/source_list.html:11
 #: characters/templates/characters/value_type_list.html:10
 msgid "release"
@@ -1208,6 +1335,142 @@ msgstr ""
 
 #: characters/templates/characters/downloads.html:34
 msgid "One CSV file per database table"
+msgstr ""
+
+#: characters/templates/characters/feedback.html:8
+msgid ""
+"What would make these characters easier to use? Which ones belong in the "
+"Basic set, and which do not? What is wrong or missing?"
+msgstr ""
+
+#: characters/templates/characters/feedback.html:9
+msgid ""
+"No account needed. Only the site's administrator sees what you send. To get "
+"a reply, include your email address or write to contact@fungalcharacters.org."
+msgstr ""
+
+#: characters/templates/characters/feedback.html:14
+msgid "Your feedback"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:3
+#: characters/templates/characters/field_form.html:7
+msgid "Describe a mushroom"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:4
+msgid ""
+"Fill in the basic characters of a mushroom, then copy the description or "
+"print a field sheet. Free, no account needed; nothing is saved."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:9
+msgid ""
+"Fill in what you can observe and leave the rest empty. Then copy the "
+"description, for example into your iNaturalist observation, or print the "
+"page as a field sheet."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:10
+msgid "Nothing you enter here is sent to us or saved."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:12
+msgid "Copying, and printing the long lists of options, need JavaScript."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:14
+msgid "Name or number:"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:14
+msgid "Date:"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:14
+msgid "Place:"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:21
+#, python-format
+msgid "About %(name)s (opens in a new tab)"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:26
+msgid "Yes"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:27
+msgid "No"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:28
+#: characters/templates/characters/field_form.html:32
+#: characters/templates/characters/field_form.html:41
+msgid "Not observed"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:30
+msgid "Present"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:31
+msgid "Absent"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:34
+msgid "Color, in your own words"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:36
+#, python-format
+msgid "Choose from %(n)s options"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:48
+msgid "Anything else"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:49
+#: characters/templates/characters/field_form.html:50
+#: characters/templates/characters/field_form.html:51
+msgid "Notes"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:54
+msgid "Make the description"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:55
+msgid "Print as a field sheet"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:56
+msgid "Clear"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:60
+msgid "Your description"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:61
+msgid "You can edit it before copying."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:63
+msgid "Copied."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:63
+msgid "Could not copy. Select the text and copy it yourself."
+msgstr ""
+
+#: characters/templates/characters/field_form.html:63
+msgid "Copy"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:65
+msgid "Nothing is filled in yet."
 msgstr ""
 
 #: characters/templates/characters/form.html:11
@@ -1458,7 +1721,7 @@ msgid ""
 "(CC0)."
 msgstr ""
 
-#: characters/templates/characters/list.html:10
+#: characters/templates/characters/list.html:11
 msgid ""
 "Characters are listed in alphabetical order, with names that begin with "
 "numbers first. Don't be alarmed by the chemical names: the list is meant to "
@@ -1466,67 +1729,39 @@ msgid ""
 "character."
 msgstr ""
 
-#: characters/templates/characters/list.html:13
-msgid "Search characters"
-msgstr ""
-
 #: characters/templates/characters/list.html:14
-msgid "Search name, scientific name, definition or code"
-msgstr ""
-
-#: characters/templates/characters/list.html:17
-msgid "All parts"
-msgstr ""
-
-#: characters/templates/characters/list.html:20
-msgid "Fungus type"
-msgstr ""
-
-#: characters/templates/characters/list.html:22
-msgid "Any fungus type"
-msgstr ""
-
-#: characters/templates/characters/list.html:23
-msgid "Applies to all fungi"
-msgstr ""
-
-#: characters/templates/characters/list.html:26
-msgid "Filter"
-msgstr ""
-
-#: characters/templates/characters/list.html:28
 #, python-format
 msgid "Showing %(shown)s of %(total)s characters."
 msgstr ""
 
-#: characters/templates/characters/list.html:31
+#: characters/templates/characters/list.html:17
 msgid "Observation"
 msgstr ""
 
-#: characters/templates/characters/list.html:31
+#: characters/templates/characters/list.html:17
 #: characters/templates/characters/translate.html:23
 msgid "Value options"
 msgstr ""
 
-#: characters/templates/characters/list.html:45
+#: characters/templates/characters/list.html:31
 msgid "No characters found."
 msgstr ""
 
-#: characters/templates/characters/list.html:52
+#: characters/templates/characters/list.html:38
 msgid "Previous"
 msgstr ""
 
-#: characters/templates/characters/list.html:53
+#: characters/templates/characters/list.html:39
 #, python-format
 msgid "Page %(number)s of %(pages)s"
 msgstr ""
 
-#: characters/templates/characters/list.html:54
+#: characters/templates/characters/list.html:40
 msgid "Next"
 msgstr ""
 
 #: characters/templates/characters/privacy.html:7
-msgid "Last updated 25 November 2026."
+msgid "Last updated 29 November 2026."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:11
@@ -1609,11 +1844,19 @@ msgstr ""
 
 #: characters/templates/characters/privacy.html:26
 msgid ""
-"To limit heavy use of the report form and the API, your IP address is used "
-"only in scrambled form, as a counter that is deleted after an hour or less."
+"If you send feedback: your words, the page you came from, the time and, if "
+"you are signed in, your username. The “Describe a mushroom” form sends and "
+"saves nothing."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:27
+msgid ""
+"To limit heavy use of the report, accessibility and feedback forms and of "
+"the API, your IP address is used only in scrambled form, as a counter that "
+"is deleted after an hour or less."
+msgstr ""
+
+#: characters/templates/characters/privacy.html:28
 msgid ""
 "Cookies: for signing in and security, for one-time notices on the next page, "
 "and to remember your choice of language and of common or scientific names. "
@@ -1621,30 +1864,30 @@ msgid ""
 "other companies."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:30
+#: characters/templates/characters/privacy.html:31
 msgid "Where it is kept"
 msgstr ""
 
-#: characters/templates/characters/privacy.html:32
+#: characters/templates/characters/privacy.html:33
 msgid ""
 "The site runs on a server rented from Hostinger, in the United States. Email "
 "is sent through Resend, in the United States."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:33
+#: characters/templates/characters/privacy.html:34
 msgid ""
 "The server's web logs (IP address, page requested, browser) are kept for 14 "
 "days. The site's own logs (time, page requested, browser) are limited in "
 "size and overwritten as new entries arrive."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:34
+#: characters/templates/characters/privacy.html:35
 msgid ""
 "The database is backed up every night; the server keeps 30 days of backups, "
 "and the administrator keeps a copy off the server."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:35
+#: characters/templates/characters/privacy.html:36
 msgid ""
 "When something goes wrong, the site emails an error report to its "
 "administrator through Resend. It can include your username, IP address, "
@@ -1652,11 +1895,11 @@ msgid ""
 "are hidden)."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:38
+#: characters/templates/characters/privacy.html:39
 msgid "Your choices"
 msgstr ""
 
-#: characters/templates/characters/privacy.html:40
+#: characters/templates/characters/privacy.html:41
 #, python-format
 msgid ""
 "See and change your email addresses and password, turn on two-factor sign-"
@@ -1664,7 +1907,7 @@ msgid ""
 "page</a>."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:41
+#: characters/templates/characters/privacy.html:42
 msgid ""
 "Delete your account from your account page (“Delete my account”; your "
 "password is asked again). Your email addresses, password, two-factor "
@@ -1674,14 +1917,14 @@ msgid ""
 "already sent) are not changed; the server's backups expire after 30 days."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:42
+#: characters/templates/characters/privacy.html:43
 msgid ""
 "Questions about your data: <a "
 "href=\"mailto:contact@fungalcharacters.org\">contact@fungalcharacters.org</"
 "a>."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:44
+#: characters/templates/characters/privacy.html:45
 msgid ""
 "If the contribution terms change, the date above changes and you are asked "
 "to agree again before adding anything."
@@ -1750,7 +1993,7 @@ msgstr ""
 msgid "Published sources anyone can cite or add to."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:498
+#: characters/templates/characters/source_list.html:7 characters/views.py:588
 msgid "Add a source"
 msgstr ""
 
@@ -1889,7 +2132,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:460
+#: characters/views.py:550
 msgid "Add a value type"
 msgstr ""
 
@@ -1991,109 +2234,123 @@ msgstr ""
 msgid "What changed in each release."
 msgstr ""
 
-#: characters/views.py:376
+#: characters/views.py:409
+msgid "Please write a few words first."
+msgstr ""
+
+#: characters/views.py:413
+msgid "Thank you. Your feedback will help."
+msgstr ""
+
+#: characters/views.py:417
+msgid ""
+"Not sent: too many messages from you in the last hour. Your text is still "
+"below; try again later or email contact@fungalcharacters.org."
+msgstr ""
+
+#: characters/views.py:466
 msgid "A character used to describe fungi."
 msgstr ""
 
-#: characters/views.py:377
+#: characters/views.py:467
 #, python-format
 msgid "Part: %(part)s."
 msgstr ""
 
-#: characters/views.py:378
+#: characters/views.py:468
 #, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:434
+#: characters/views.py:524
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:524
+#: characters/views.py:614
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:524
+#: characters/views.py:614
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:593 characters/views.py:599
+#: characters/views.py:683 characters/views.py:689
 msgid "added"
 msgstr ""
 
-#: characters/views.py:593 characters/views.py:599
+#: characters/views.py:683 characters/views.py:689
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:593 characters/views.py:599
+#: characters/views.py:683 characters/views.py:689
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:770
+#: characters/views.py:860
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:770
+#: characters/views.py:860
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:790
+#: characters/views.py:880
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:841
+#: characters/views.py:931
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:848
+#: characters/views.py:938
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:891
+#: characters/views.py:981
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:934
+#: characters/views.py:1025
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:935
+#: characters/views.py:1026
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:936
+#: characters/views.py:1027
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:937
+#: characters/views.py:1028
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:938
+#: characters/views.py:1029
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:939
+#: characters/views.py:1030
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:940
+#: characters/views.py:1031
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:963
+#: characters/views.py:1054
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:965
+#: characters/views.py:1056
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

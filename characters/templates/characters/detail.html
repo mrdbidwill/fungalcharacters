@@ -7,7 +7,7 @@
 {% block og_description %}{{ meta_description }}{% endblock %}
 {% block structured_data %}{{ structured_data }}{% endblock %}
 {% block content %}
-<p><a href="{% url 'characters:list' %}">← {% translate "All characters" %}</a></p>
+<p><a href="{% url 'characters:list' %}?set=all">← {% translate "All characters" %}</a></p>
 <h1{% if heading_lang %} lang="{{ heading_lang }}"{% endif %}>{{ heading }}</h1>
 {% if heading != c.name %}<p class="tagline" lang="en">{{ c.name }}</p>{% endif %}
 <p class="muted"><code>{{ c.code }}</code> · {% translate "permanent address" %} https://fungalcharacters.org/id/{{ c.code }}

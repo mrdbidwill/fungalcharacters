@@ -216,3 +216,28 @@ fieldset.plain label { display: inline; font-weight: 400; }
 /* "More characters for this part" on character pages. */
 .related { columns: 2 16rem; padding-inline-start: 1.2rem; }
 .related li { break-inside: avoid; margin-bottom: .25rem; }
+
+/* ---------- character sets and the field form (2026-11-29) ---------- */
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; }
+.tabs a { display: inline-block; padding: .45rem 1rem; border: 2px solid var(--primary); border-radius: 6px; font-weight: 700; }
+.tabs a[aria-current="true"], .tabs a[aria-current="true"]:visited { background: var(--primary); color: var(--on-primary); }
+.invite { max-width: 42rem; background: var(--stripe); border-inline-start: 4px solid var(--primary); padding: .6rem 1rem; margin: 1rem 0; }
+.invite p { margin: 0; }
+.set-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0 2rem; }
+.set-groups ul { list-style: none; padding: 0; }
+.set-groups li { padding: .2rem 0; }
+fieldset.field { border: 1px solid var(--line); border-radius: 8px; padding: .4rem 1rem .7rem; margin: 0 0 .75rem; max-width: 52rem; }
+fieldset.field legend { font-weight: 700; padding: 0 .4rem; }
+fieldset.field .about { font-size: .85rem; margin: 0 0 .3rem; }
+fieldset.field label { display: inline-block; font-weight: 400; margin: 0; margin-inline-end: 1rem; min-height: 1.75rem; }
+fieldset.field .choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+fieldset.field summary { cursor: pointer; font-weight: 700; }
+.wide { width: 100%; max-width: 40rem; }
+.print-only { display: none; }
+@media print {
+  .no-print, .site-header, .site-footer, .skip-links { display: none !important; }
+  .print-only { display: block; }
+  fieldset.field { break-inside: avoid; margin-bottom: .3rem; padding: .1rem .6rem .3rem; }
+  fieldset.field .choices { grid-template-columns: repeat(4, 1fr); font-size: .8rem; }
+  fieldset.field textarea.wide { height: 6rem; }
+}

@@ -19,7 +19,7 @@ from .forms import (
     ensure_history_baseline, item_type_of,
 )
 from .models import (
-    Consent, CHARACTER_TYPE, VALUE_TYPE, Character, CharacterFungusType, CoreSequence, DisplayOption, FungusType, ItemMeta,
+    CharacterSet, CharacterSetItem, Consent, CHARACTER_TYPE, VALUE_TYPE, Character, CharacterFungusType, CoreSequence, DisplayOption, FungusType, ItemMeta,
     Label, Part, Release, Source, ValueOption,
 )
 from .permissions import can_edit, delete_blockers, is_admin
@@ -290,10 +290,53 @@ def download_file(request, version, name):
 
 # ---------- characters and values ----------
 
+def decorate(request, characters):
+    """Add the names to show (scientific, translated) to a list of characters."""
+    ids = [c.pk for c in characters]
+    sci = labels_for(CHARACTER_TYPE, ids, "scientific_name")
+    lang = data_language()
+    translated = labels_for(CHARACTER_TYPE, ids, "name", lang) if lang != "en" else {}
+    DisplayOption.attach_names([c.display_option for c in characters])
+    for c in characters:
+        c.scientific = sci.get(c.pk, "")
+        c.display_name = translated.get(c.pk) or c.name
+        c.name_lang = "en" if lang != "en" and c.pk not in translated else ""
+
+
+def set_groups(request, slug):
+    """[(group title, [characters])] for a character set, in its order; [] if the set is not there."""
+    items = list(CharacterSetItem.objects.filter(set__slug=slug).order_by("position", "id"))
+    found = {c.pk: c for c in visible(Character, request.user).filter(pk__in=[i.character_id for i in items])
+             .select_related("part", "observation_method", "display_option")
+             .annotate(n_values=Count("value_options"))}
+    decorate(request, list(found.values()))
+    titles = dict(CharacterSetItem.GROUPS)
+    groups = []
+    for item in items:
+        character = found.get(item.character_id)
+        if character is None:
+            continue
+        if not groups or groups[-1][0] != item.group:
+            groups.append((item.group, titles.get(item.group, item.group), []))
+        groups[-1][2].append(character)
+    return groups
+
+
 def character_list(request):
     q = request.GET.get("q", "").strip()
     part = request.GET.get("part", "")
     fungus = request.GET.get("fungus", "")
+    show = request.GET.get("set", "")
+    total = visible(Character, request.user).count()
+    # Browsing starts with the Basic set; searching, filtering or paging always covers every character.
+    if not (q or part or fungus or show == "all" or request.GET.get("page")):
+        groups = set_groups(request, "basic")
+        if groups:
+            return render(request, "characters/basic.html", {
+                "groups": groups, "n_basic": sum(len(g[2]) for g in groups), "total": total,
+                "parts": Part.objects.order_by("name"), "fungus_types": FungusType.objects.order_by("name"),
+                "scientific": scientific_mode(request),
+            })
     qs = (
         visible(Character, request.user)
         .select_related("part", "observation_method", "display_option")
@@ -310,23 +353,70 @@ def character_list(request):
     elif fungus.isdigit():
         qs = qs.filter(fungus_type_tags__fungus_type_id=int(fungus))
     page = Paginator(qs, 50).get_page(request.GET.get("page"))
-    ids = [c.pk for c in page]
-    sci = labels_for(CHARACTER_TYPE, ids, "scientific_name")
-    by = creators(Character, ids)
-    lang = data_language()
-    translated = labels_for(CHARACTER_TYPE, ids, "name", lang) if lang != "en" else {}
-    DisplayOption.attach_names([c.display_option for c in page])
+    by = creators(Character, [c.pk for c in page])
+    decorate(request, list(page))
     for c in page:
-        c.scientific = sci.get(c.pk, "")
         c.created_by_name = by.get(c.pk)
-        c.display_name = translated.get(c.pk) or c.name
-        c.name_lang = "en" if lang != "en" and c.pk not in translated else ""
     return render(request, "characters/list.html", {
         "noindex": bool(q or part or fungus),
+        "has_basic": CharacterSet.objects.filter(slug="basic").exists(),
         "page": page, "q": q, "part": part, "fungus": fungus,
         "parts": Part.objects.order_by("name"), "fungus_types": FungusType.objects.order_by("name"),
-        "total": visible(Character, request.user).count(), "scientific": scientific_mode(request),
+        "total": total, "scientific": scientific_mode(request),
     })
+
+
+def field_form(request):
+    """The Basic set as a form: each character as the control its value type calls for. Nothing is sent or saved;
+    the browser builds the text to copy, and the page prints as a field sheet."""
+    groups = set_groups(request, "basic")
+    if not groups:
+        raise Http404
+    characters = [c for g in groups for c in g[2]]
+    options = {}
+    for option in visible(ValueOption, request.user).filter(character_id__in=[c.pk for c in characters]).order_by("id"):
+        options.setdefault(option.character_id, []).append(option)
+    lang = data_language()
+    names = labels_for(VALUE_TYPE, [o.pk for found in options.values() for o in found], "name", lang) if lang != "en" else {}
+    scientific = scientific_mode(request)
+    kinds = {"text_box_number": "number", "text_box_number_mm": "number", "text_box_number_um": "number",
+             "boolean_yes_no": "yesno", "boolean_present_absent": "presence"}
+    for c in characters:
+        c.options = options.get(c.pk, [])
+        for o in c.options:
+            o.shown = names.get(o.pk) or o.name
+            o.lang = "en" if lang != "en" and o.pk not in names else ""
+        c.label = (c.scientific or c.display_name) if scientific else c.display_name
+        if scientific and c.scientific:
+            c.name_lang = ""
+        key = c.display_option.name if c.display_option else ""
+        c.control = kinds.get(key) or ("choice" if c.options and key == "radio" else "several" if c.options else "text")
+        c.unit = {"text_box_number_mm": "mm", "text_box_number_um": "µm"}.get(key, "")
+        c.is_color = key == "color"
+        c.is_taste = key == "taste"
+    return render(request, "characters/field_form.html", {"groups": groups})
+
+
+def feedback(request):
+    """Comments from anyone about the characters and the site; listed for the admin as item type "Feedback"."""
+    from .models import ReviewRequest
+    page = request.POST.get("page") or request.GET.get("from") or ""
+    if not url_has_allowed_host_and_scheme(page, allowed_hosts={request.get_host()}) or not page.startswith("/"):
+        page = ""
+    if request.method == "POST":
+        note = request.POST.get("note", "").strip()[:1000]
+        if not note:
+            messages.error(request, _("Please write a few words first."))
+        elif _review_allowed(request):
+            ReviewRequest.objects.create(item_type="Feedback", item_id=0, item_label="Feedback", page=(page or "/")[:300],
+                                         note=note, reporter=request.user if request.user.is_authenticated else None)
+            messages.success(request, _("Thank you. Your feedback will help."))
+            return redirect(reverse("characters:feedback"))
+        else:
+            # Unlike a one-line report, typed feedback is worth keeping on screen.
+            messages.error(request, _("Not sent: too many messages from you in the last hour. Your text is still below; "
+                                      "try again later or email contact@fungalcharacters.org."))
+    return render(request, "characters/feedback.html", {"page": page, "note": request.POST.get("note", "")[:1000]})
 
 
 def by_code(request, code):
@@ -908,6 +998,7 @@ Disallow: /admin/
 Disallow: /i18n/
 Disallow: /names/
 Disallow: /review/
+Disallow: /feedback/
 Disallow: /hide/
 Disallow: /api/v1/
 Disallow: /characters/new/

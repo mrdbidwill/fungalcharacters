@@ -1,0 +1,67 @@
+{% extends "characters/base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Describe a mushroom" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% translate "Fill in the basic characters of a mushroom, then copy the description or print a field sheet. Free, no account needed; nothing is saved." %}{% endblock %}
+{% block content %}
+<p class="no-print"><a href="{% url 'characters:list' %}">← {% translate "Characters" %}</a></p>
+<h1>{% translate "Describe a mushroom" %}</h1>
+<div class="no-print">
+<p>{% translate "Fill in what you can observe and leave the rest empty. Then copy the description, for example into your iNaturalist observation, or print the page as a field sheet." %}</p>
+<p><strong>{% translate "Nothing you enter here is sent to us or saved." %}</strong></p>
+{% include "characters/_hard.html" %}
+<noscript><p class="warn">{% translate "Copying, and printing the long lists of options, need JavaScript." %}</p></noscript>
+</div>
+<p class="print-only">{% translate "Name or number:" %} ______________________ &nbsp; {% translate "Date:" %} ______________ &nbsp; {% translate "Place:" %} ______________________</p>
+<form id="field-form" autocomplete="off">
+{% for key, title, characters in groups %}
+  <h2>{{ title }}</h2>
+  {% for c in characters %}
+  <fieldset class="field" data-label="{{ c.label }}" data-unit="{{ c.unit }}"{% if c.is_taste %} data-note="1"{% endif %}>
+    <legend><span{% if c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{{ c.label }}</span>{% if c.unit %} ({{ c.unit }}){% endif %}</legend>
+    <p class="about no-print"><a href="{{ c.get_absolute_url }}" target="_blank">{% blocktranslate trimmed with name=c.label %}About {{ name }} (opens in a new tab){% endblocktranslate %}</a></p>
+    {% if c.is_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}
+    {% if c.control == "number" %}
+      <input type="text" inputmode="decimal" size="8" aria-label="{{ c.label }} {{ c.unit }}">
+    {% elif c.control == "yesno" %}
+      <label><input type="radio" name="c{{ c.pk }}" value="{% translate "Yes" %}"> {% translate "Yes" %}</label>
+      <label><input type="radio" name="c{{ c.pk }}" value="{% translate "No" %}"> {% translate "No" %}</label>
+      <label class="no-print"><input type="radio" name="c{{ c.pk }}" value="" checked> {% translate "Not observed" %}</label>
+    {% elif c.control == "presence" %}
+      <label><input type="radio" name="c{{ c.pk }}" value="{% translate "Present" %}"> {% translate "Present" %}</label>
+      <label><input type="radio" name="c{{ c.pk }}" value="{% translate "Absent" %}"> {% translate "Absent" %}</label>
+      <label class="no-print"><input type="radio" name="c{{ c.pk }}" value="" checked> {% translate "Not observed" %}</label>
+    {% elif c.control == "text" %}
+      <input type="text" class="wide" aria-label="{{ c.label }}"{% if c.is_color %} placeholder="{% translate "Color, in your own words" %}"{% endif %}>
+    {% else %}
+      {% if c.options|length > 8 %}<details><summary>{% blocktranslate trimmed with n=c.options|length %}Choose from {{ n }} options{% endblocktranslate %}</summary>{% endif %}
+      <div class="choices">
+      {% for o in c.options %}
+        <label><input type="{% if c.control == "choice" %}radio{% else %}checkbox{% endif %}" name="c{{ c.pk }}" value="{{ o.shown }}"> <span{% if o.lang %} lang="{{ o.lang }}"{% endif %}>{{ o.shown }}</span>{% if o.description and c.options|length <= 8 %} <span class="helptext" lang="en">{{ o.description }}</span>{% endif %}</label>
+      {% endfor %}
+      {% if c.control == "choice" %}<label class="no-print"><input type="radio" name="c{{ c.pk }}" value="" checked> {% translate "Not observed" %}</label>{% endif %}
+      </div>
+      {% if c.options|length > 8 %}</details>{% endif %}
+    {% endif %}
+  </fieldset>
+  {% endfor %}
+{% endfor %}
+  <h2>{% translate "Anything else" %}</h2>
+  <fieldset class="field" data-label="{% translate "Notes" %}">
+    <legend>{% translate "Notes" %}</legend>
+    <textarea rows="3" class="wide" aria-label="{% translate "Notes" %}"></textarea>
+  </fieldset>
+  <div class="actions no-print">
+    <button type="button" id="make-text">{% translate "Make the description" %}</button>
+    <button type="button" id="print-sheet">{% translate "Print as a field sheet" %}</button>
+    <button type="reset">{% translate "Clear" %}</button>
+  </div>
+</form>
+<section class="no-print" id="result" hidden>
+  <h2>{% translate "Your description" %}</h2>
+  <label for="result-text">{% translate "You can edit it before copying." %}</label>
+  <textarea id="result-text" rows="12" class="wide" autocomplete="off"></textarea>
+  <div class="actions"><button type="button" id="copy-text" data-done="{% translate "Copied." %}" data-failed="{% translate "Could not copy. Select the text and copy it yourself." %}" data-note="{% translate "No advice about consumption." %}">{% translate "Copy" %}</button> <span id="copy-status" role="status"></span></div>
+</section>
+<p id="nothing" role="status" data-message="{% translate "Nothing is filled in yet." %}"></p>
+{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/fieldform.js' %}" defer></script>{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Feedback" %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+<div class="prose">
+<h1>{% translate "Feedback" %}</h1>
+<p>{% translate "What would make these characters easier to use? Which ones belong in the Basic set, and which do not? What is wrong or missing?" %}</p>
+<p>{% translate "No account needed. Only the site's administrator sees what you send. To get a reply, include your email address or write to contact@fungalcharacters.org." %}</p>
+<form class="form" method="post" action="{% url 'characters:feedback' %}">
+  {% csrf_token %}
+  <input type="hidden" name="page" value="{{ page }}">
+  <div>
+    <label for="fb-note">{% translate "Your feedback" %}</label>
+    <textarea id="fb-note" name="note" rows="7" maxlength="1000" required>{{ note }}</textarea>
+  </div>
+  <div class="actions"><button type="submit">{% translate "Send" %}</button></div>
+</form>
+</div>
+{% endblock %}

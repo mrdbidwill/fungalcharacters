@@ -898,3 +898,47 @@ class ReleaseDoiTests(TestCase):
         from django.test import override_settings
         with override_settings(RELEASE_DOIS={"1.0.0": "10.5281/zenodo.1"}, DATA_CONCEPT_DOI="10.5281/zenodo.2"):
             self.assertContains(self.client.get("/downloads/"), "https://doi.org/10.5281/zenodo.2")
+
+
+class BasicSetTests(TestCase):
+    """Basic set, its browse page, the field form and feedback (Will, 2026-11-29)."""
+
+    @classmethod
+    def setUpTestData(cls):
+        from django.contrib.auth import get_user_model
+        from django.core.management import call_command
+        get_user_model().objects.create_user("will", "will@example.org", "x")
+        call_command("setup_basic", "--as", "will", verbosity=0, stdout=__import__("io").StringIO())
+
+    def test_browse_starts_with_basic_and_full_list_is_one_link_away(self):
+        r = self.client.get("/characters/")
+        self.assertTemplateUsed(r, "characters/basic.html")
+        for text in ["Spore-Bearing Surface", "Cap Width", "Taste", "?set=all", "We know this is a lot"]:
+            self.assertContains(r, text)
+        for url in ["/characters/?set=all", "/characters/?q=cap", "/characters/?page=2"]:
+            self.assertTemplateUsed(self.client.get(url), "characters/list.html")
+
+    def test_setup_is_repeatable(self):
+        from django.core.management import call_command
+        from .models import Character, CharacterSetItem
+        call_command("setup_basic", "--as", "will", stdout=__import__("io").StringIO())
+        self.assertEqual(Character.objects.filter(name="Spore-Bearing Surface").count(), 1)
+        self.assertEqual(CharacterSetItem.objects.count(), 36)
+        self.assertEqual(Character.objects.get(name="Spore-Bearing Surface").value_options.count(), 7)
+
+    def test_field_form_controls_and_nothing_submitted(self):
+        r = self.client.get("/characters/basic/form/")
+        body = r.content.decode()
+        self.assertContains(r, "fieldform.js")
+        self.assertIn('<form id="field-form" autocomplete="off">', body)
+        form = body[body.index('<form id="field-form"'):body.index("</form>", body.index('<form id="field-form"'))]
+        for kind in ['type="radio"', 'type="checkbox"', 'inputmode="decimal"', '<p class="disclaimer near">']:
+            self.assertIn(kind, form)
+        self.assertNotIn(" name=\"note\"", form)
+
+    def test_feedback_is_listed_for_the_admin(self):
+        from .models import ReviewRequest
+        r = self.client.post("/feedback/", {"note": "Add odor first", "page": "/characters/"})
+        self.assertRedirects(r, "/feedback/")
+        got = ReviewRequest.objects.get()
+        self.assertEqual((got.item_type, got.note, got.page), ("Feedback", "Add odor first", "/characters/"))

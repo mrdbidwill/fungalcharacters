@@ -385,3 +385,33 @@ class ReviewRequest(models.Model):
 
     def __str__(self):
         return f"{self.item_label} ({self.created_at:%Y-%m-%d})"
+
+
+class CharacterSet(models.Model):
+    """A named, ordered list of characters for one purpose ("Basic", later "Boletes", …). Website table: it points to
+    characters and changes nothing in them, so a character stays in its own Part (docs/DECISIONS.md, 2026-11-29)."""
+
+    slug = models.SlugField(max_length=40, unique=True)
+    name = models.CharField(_("name"), max_length=100)
+    position = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ["position", "name"]
+
+    def __str__(self):
+        return self.name
+
+
+class CharacterSetItem(models.Model):
+    GROUPS = [("where", _("Where and how it grows")), ("cap", _("Cap")), ("under", _("Under the cap")),
+              ("stem", _("Stem")), ("veil", _("Veils and ring")), ("latex", _("Latex (milk)")),
+              ("smell", _("Smell and taste")), ("spores", _("Spores")), ("other", _("Other"))]
+
+    set = models.ForeignKey(CharacterSet, on_delete=models.CASCADE, related_name="items")
+    character = models.ForeignKey(Character, on_delete=models.CASCADE, related_name="+", db_constraint=False)
+    group = models.CharField(max_length=20, choices=GROUPS, default="other")
+    position = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ["set", "position", "id"]
+        constraints = [models.UniqueConstraint(fields=["set", "character"], name="unique_set_character")]

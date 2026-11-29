@@ -40,7 +40,7 @@ def describe(*parts, limit=158):
 
 class StaticSitemap(Sitemap):
     protocol = "https"
-    pages = ["characters:home", "characters:list", "characters:value_type_list", "characters:source_list",
+    pages = ["characters:home", "characters:list", "characters:field_form", "characters:value_type_list", "characters:source_list",
              "characters:downloads", "characters:api_docs", "characters:documents", "characters:thanks",
              "characters:languages", "characters:accessibility", "characters:privacy"]
 

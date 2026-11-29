@@ -1,0 +1,27 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Characters" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% blocktranslate trimmed %}A Basic set of {{ n_basic }} characters for describing mushrooms, and all {{ total }} characters with definitions and value options. Free to use (CC0).{% endblocktranslate %}{% endblock %}
+{% block og_title %}{% translate "Characters" %} — Fungal Characters{% endblock %}
+{% block content %}
+<h1>{% translate "Characters" %}</h1>
+{% include "characters/_views.html" with current="basic" %}
+<p class="lead">{% blocktranslate trimmed %}Start here: {{ n_basic }} characters that most descriptions of a mushroom can use. This is a first draft of the list; tell us what to add or remove.{% endblocktranslate %}</p>
+<p><a class="button" href="{% url 'characters:field_form' %}">{% translate "Describe a mushroom with these" %}</a></p>
+{% include "characters/_hard.html" %}
+<h2>{% translate "Search every character" %}</h2>
+{% include "characters/_filter.html" %}
+<div class="set-groups">
+{% for key, title, characters in groups %}
+<section>
+  <h2>{{ title }}</h2>
+  <ul>
+  {% for c in characters %}
+    <li><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></li>
+  {% endfor %}
+  </ul>
+  {% if key == "smell" %}{% include "characters/_disclaimer_near.html" %}{% endif %}
+</section>
+{% endfor %}
+</div>
+{% endblock %}

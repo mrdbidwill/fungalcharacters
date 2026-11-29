@@ -17,6 +17,8 @@ SOURCE_TITLE_WORDS = re.compile(r"edib|forag|healing|medicin|pharmac|psilocyb|cu
 
 def needs_consumption_note(obj):
     if isinstance(obj, Character):
+        if obj.display_option_id and obj.display_option.name == "taste":
+            return True
         if obj.observation_method_id and obj.observation_method.name in CHEMISTRY_METHODS:
             return True
         if obj.part_id and obj.part.name in CHEMISTRY_PARTS:

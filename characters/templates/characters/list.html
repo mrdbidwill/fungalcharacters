@@ -3,28 +3,14 @@
 {% block title %}{% translate "Characters" %}{% if page.number > 1 %} — {% blocktranslate trimmed with number=page.number %}page {{ number }}{% endblocktranslate %}{% endif %} · Fungal Characters{% endblock %}
 {% block meta_description %}{% blocktranslate trimmed %}All {{ total }} characters used to describe and identify fungi, with scientific names, definitions, value types and value options. Free to use (CC0).{% endblocktranslate %}{% endblock %}
 {% block og_title %}{% translate "Characters" %} — Fungal Characters{% endblock %}
-{% block canonical %}{{ canonical_url }}{% if page.number > 1 and not noindex %}?page={{ page.number }}{% endif %}{% endblock %}
+{% block canonical %}{{ canonical_url }}{% if not noindex %}?set=all{% if page.number > 1 %}&page={{ page.number }}{% endif %}{% endif %}{% endblock %}
 {% block robots %}{% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
 {% block content %}
 <h1>{% translate "Characters" %}</h1>
+{% if has_basic %}{% include "characters/_views.html" with current="all" %}{% endif %}
 <p class="muted">{% translate "Characters are listed in alphabetical order, with names that begin with numbers first. Don't be alarmed by the chemical names: the list is meant to include everything, on the understanding that no one will use every character." %}</p>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:create' %}">+ {% translate "Add a character" %}</a></p>{% endif %}
-<form class="filter" method="get">
-  <label class="visually-hidden" for="f-q">{% translate "Search characters" %}</label>
-  <input id="f-q" type="search" name="q" value="{{ q }}" placeholder="{% translate "Search name, scientific name, definition or code" %}">
-  <label class="visually-hidden" for="f-part">{% translate "Part" %}</label>
-  <select id="f-part" name="part">
-    <option value="">{% translate "All parts" %}</option>
-    {% for p in parts %}<option value="{{ p.id }}"{% if part == p.id|stringformat:"s" %} selected{% endif %}>{{ p.name }}</option>{% endfor %}
-  </select>
-  <label class="visually-hidden" for="f-fungus">{% translate "Fungus type" %}</label>
-  <select id="f-fungus" name="fungus">
-    <option value="">{% translate "Any fungus type" %}</option>
-    <option value="all"{% if fungus == "all" %} selected{% endif %}>{% translate "Applies to all fungi" %}</option>
-    {% for f in fungus_types %}<option value="{{ f.id }}"{% if fungus == f.id|stringformat:"s" %} selected{% endif %}>{{ f.name }}</option>{% endfor %}
-  </select>
-  <button type="submit">{% translate "Filter" %}</button>
-</form>
+{% include "characters/_filter.html" %}
 <p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}</p>
 <div class="table-wrap">
 <table>
@@ -49,9 +35,9 @@
 </div>
 {% if page.has_other_pages %}
 <p>
-  {% if page.has_previous %}<a href="?q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.previous_page_number }}">← {% translate "Previous" %}</a>{% endif %}
+  {% if page.has_previous %}<a href="?set=all&q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.previous_page_number }}">← {% translate "Previous" %}</a>{% endif %}
   {% blocktranslate trimmed with number=page.number pages=page.paginator.num_pages %}Page {{ number }} of {{ pages }}{% endblocktranslate %}
-  {% if page.has_next %}<a href="?q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.next_page_number }}">{% translate "Next" %} →</a>{% endif %}
+  {% if page.has_next %}<a href="?set=all&q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.next_page_number }}">{% translate "Next" %} →</a>{% endif %}
 </p>
 {% endif %}
 {% endblock %}
