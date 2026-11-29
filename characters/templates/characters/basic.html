@@ -20,7 +20,6 @@
     <li><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></li>
   {% endfor %}
   </ul>
-  {% if key == "smell" %}{% include "characters/_disclaimer_near.html" %}{% endif %}
 </section>
 {% endfor %}
 </div>

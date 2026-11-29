@@ -917,6 +917,7 @@ class BasicSetTests(TestCase):
         self.assertTemplateUsed(r, "characters/basic.html")
         for text in ["Spore-Bearing Surface", "Cap Width", "Taste", "?set=all", "We know this is a lot"]:
             self.assertContains(r, text)
+        self.assertNotContains(r, 'class="disclaimer near"')
         for url in ["/characters/?set=all", "/characters/?q=cap", "/characters/?page=2"]:
             self.assertTemplateUsed(self.client.get(url), "characters/list.html")
 

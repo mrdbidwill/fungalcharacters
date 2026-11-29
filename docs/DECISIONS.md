@@ -111,7 +111,7 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 
 ## Basic set and ease of use (Will, 2026-11-29)
 - Prompted by Alan Rockefeller's Facebook comment (put popular characters first, with a way to the full list).
-- Character sets are website tables pointing at characters; a character keeps its Part. Admin can edit them in the Django admin. `manage.py setup_basic --as will` builds "Basic" (the list in that file is its starting point; Claude improves it as seen fit, Will). Taste is included, with the short consumption note beside it (browse page, form and copied text). A set that already has entries is not overwritten (`--reset` rebuilds it).
+- Character sets are website tables pointing at characters; a character keeps its Part. Admin can edit them in the Django admin. `manage.py setup_basic --as will` builds "Basic" (the list in that file is its starting point; Claude improves it as seen fit, Will). Taste is included, with the short consumption note beside it on the form and in copied text (removed from the browse page, Will 2026-11-29: the quiet bottom notice covers that page). A set that already has entries is not overwritten (`--reset` rebuilds it).
 - /characters/ opens on Basic; "All characters" is one click away; searching, filtering and paging cover everything.
 - New character "Spore-Bearing Surface" (gills, pores, teeth, folds or ridges, smooth, spores inside, other), definition after Wikipedia "Hymenophore"; "Spores develop inside" after Wikipedia "Gasteroid fungi".
 - "Describe a mushroom" (/characters/basic/form/): each Basic character as the control its value type calls for; copy the text or print a field sheet; nothing is sent or saved.
