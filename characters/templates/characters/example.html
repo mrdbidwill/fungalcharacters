@@ -1,25 +1,20 @@
 {% extends "characters/base.html" %}
 {% load i18n %}
-{% block title %}{% translate "A description from photos" %} · Fungal Characters{% endblock %}
+{% block title %}{% translate "Example: a description from photos" %} · Fungal Characters{% endblock %}
 {% block meta_description %}{% translate "A worked example: an AI proposes character values from photos of one mushroom, and the collector checks each one." %}{% endblock %}
 {% block robots %}{% if not example.published %}<meta name="robots" content="noindex, nofollow">{% endif %}{% endblock %}
 {% block content %}
-<h1>{% translate "A description from photos" %}</h1>
-{% if admin and not example.published %}<p class="warn">{% translate "Private draft: only you can see this page. Tick “Wrong” where a value is wrong, then publish at the bottom." %}</p>{% endif %}
-<div class="prose">
-<p class="lead">{% translate "An AI proposes values for the characters on this site from photos of one mushroom. The person who collected it then checks each value. It describes; it does not identify." %}</p>
-<h2>{% translate "How it was done" %}</h2>
-<ol>
-  <li>{% blocktranslate trimmed with n=example.data.photos|length %}{{ n }} photos of one collection were given to the AI.{% endblocktranslate %} <a href="https://www.inaturalist.org/observations/{{ example.observation }}">{% translate "The observation on iNaturalist" %}</a> ({% translate "photos CC0" %}).</li>
-  <li>{% blocktranslate trimmed with n=meta.characters_offered %}It was given {{ n }} characters from this site, with their definitions and value options.{% endblocktranslate %}</li>
-  <li>{% translate "It was not given the observation’s name, notes or location. Photo 3, a field slip, has handwriting on it, including a possible genus, which the AI could read." %}</li>
-  <li>{% translate "It had to say what shows each value, and list what the photos cannot show." %}</li>
-  <li>{% translate "The collector checked the values. Wrong ones are struck through, not removed." %}</li>
-</ol>
-<p class="muted">{% blocktranslate trimmed with model=meta.model date=example.created_at|date:"Y-m-d" %}Model: {{ model }}. Drafted {{ date }}. One example is not a measure of accuracy.{% endblocktranslate %}</p>
+<div class="example-card">
+  <p class="badge">{% translate "EXAMPLE" %}</p>
+  <h1>{% translate "A description from photos, step by step" %}</h1>
+  <p>{% translate "This is a finished example on one mushroom, not your own. An AI proposed values for the characters on this site; the person who collected it then checked them. It describes; it does not identify." %}</p>
+  <p><a class="button" href="{% url 'characters:describe' %}">{% translate "Try it with your own photos" %}</a></p>
 </div>
+{% if admin and not example.published %}<p class="warn">{% translate "Private draft: only you can see this page. Change any value that is wrong, then publish at the bottom." %}</p>{% endif %}
+{% if admin and example.published %}<p class="note">{% translate "You can change any value at any time: open “Change”, then press Save at the bottom." %}</p>{% endif %}
 <form method="post">{% csrf_token %}
-<h2>{% translate "Photos" %}</h2>
+<h2>{% translate "Step 1: The photos" %}</h2>
+<p>{% blocktranslate trimmed with n=example.data.photos|length %}{{ n }} photos of one collection.{% endblocktranslate %}{% if hidden_photos %} {% translate "Not all of them are shown here." %}{% endif %} <a href="https://www.inaturalist.org/observations/{{ example.observation }}">{% translate "The observation on iNaturalist" %}</a> ({% translate "photos CC0" %}).</p>
 <div class="photo-grid">
 {% for p in photos %}
   <figure>
@@ -28,16 +23,34 @@
   </figure>
 {% endfor %}
 </div>
-<h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
-{% if example.published %}<p>{% blocktranslate trimmed with n=n_wrong %}Marked wrong by the collector: {{ n }}.{% endblocktranslate %}</p>{% endif %}
+<h2>{% translate "Step 2: What the AI was given" %}</h2>
+<div class="prose">
+<ul>
+  <li>{% translate "The photos." %}</li>
+  <li>{% blocktranslate trimmed with n=meta.characters_offered %}{{ n }} characters from this site, with their definitions and value options.{% endblocktranslate %}</li>
+  <li>{% translate "Not the observation’s name, notes or location. One photo shows a field slip with handwriting, including a possible genus, which the AI could read." %}</li>
+  <li>{% translate "Instructions to say what shows each value, and to list what the photos cannot show." %}</li>
+</ul>
+<p class="muted">{% blocktranslate trimmed with model=meta.model date=example.created_at|date:"Y-m-d" %}Model: {{ model }}. Drafted {{ date }}. One example is not a measure of accuracy.{% endblocktranslate %}</p>
+</div>
+<h2>{% blocktranslate trimmed with n=n_values %}Step 3: What the AI proposed ({{ n }} values){% endblocktranslate %}</h2>
 <h3>{% translate "Basic set" %}</h3>
 {% include "characters/_example_values.html" with rows=basic_values %}
 <h3>{% translate "Further characters the photos show" %}</h3>
 {% include "characters/_example_values.html" with rows=other_values %}
-{% include "characters/_example_rest.html" %}
+<h2>{% translate "Step 4: The collector’s check" %}</h2>
+<p>{% translate "The collector reads each value against the mushroom and can change it, remove it, or add what only they observed, then and at any later time. The AI’s proposal stays visible." %}</p>
+<p>{% blocktranslate trimmed %}Changed: {{ n_changed }}. Removed: {{ n_removed }}. Added by the collector: {{ n_added }}.{% endblocktranslate %}</p>
+<h2>{% translate "Step 5: What the photos could not show" %}</h2>
+{% include "characters/_gaps.html" %}
+<h2>{% translate "Step 6: Characters the list may be missing" %}</h2>
+{% include "characters/_suggestions.html" %}
+<h2>{% translate "Step 7: The finished description" %}</h2>
+<label for="final">{% translate "As it would be copied, for example into an observation." %}</label>
+<textarea id="final" rows="12" class="wide" readonly>{{ description_text }}</textarea>
 {% if admin %}
   {% if collector_text %}<h2>{% translate "What you had written (only you see this; the AI did not)" %}</h2><p class="note" lang="en">{{ collector_text }}</p>{% endif %}
-  <h2>{% translate "Your check" %}</h2>
+  <h2>{% translate "Save your decisions" %}</h2>
   <div><label><input type="checkbox" name="checked"> {% translate "I checked every value against the photos" %}</label></div>
   <div class="actions">
     <button type="submit" name="action" value="save">{% translate "Save" %}</button>

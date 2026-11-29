@@ -6,8 +6,9 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
 from django.utils.translation import gettext as _
 
-from .models import Character, CharacterSetItem, PhotoExample
+from .models import Character, CharacterSetItem, PhotoExample, ValueOption
 from .permissions import is_admin
+from .review import chosen, normalized, options_by_character, read_post
 
 EXAMPLES_DIR = settings.BASE_DIR / "data" / "examples"
 
@@ -28,23 +29,49 @@ def _rows(items, characters, order):
     return rows
 
 
-def result_context(user, draft, review):
+def result_context(user, draft, review, reviewed=False):
     """The rows of a description, for the worked example and for visitors' own results."""
     from .views import visible
     codes = [i["code"] for i in draft["values"] + draft["gaps"]]
     characters = {c.code: c for c in visible(Character, user).filter(code__in=codes).select_related("display_option")}
     order = dict(CharacterSetItem.objects.filter(set__slug="basic").values_list("character_id", "position"))
-    wrong = review.get("wrong", {})
+    options = options_by_character(list(characters.values()), visible(ValueOption, user))
+    decisions = normalized(review)
     values = _rows(draft["values"], characters, order)
-    for v in values:
-        v["text"] = ", ".join(v["values"])
-        v["is_wrong"] = v["code"] in wrong
-        v["note"] = wrong.get(v["code"], "")
-        v["photo_list"] = ", ".join(str(n) for n in v["photos"])
     gaps = _rows(draft["gaps"], characters, order)
+    lines, counts = [], {"change": 0, "remove": 0, "added": 0}
+
+    def offered(row, decision):
+        """The character's options, plus any chosen earlier that has since been renamed or hidden."""
+        allowed = options.get(row["character"].pk, [])
+        return allowed + [v for v in (decision or {}).get("values", []) if v not in allowed]
+    for v in values:
+        v["options"] = offered(v, decisions["changes"].get(v["code"]))
+        v["text"] = ", ".join(v["values"])
+        v["photo_list"] = ", ".join(str(n) for n in v["photos"])
+        v["decision"] = d = decisions["changes"].get(v["code"])
+        if d:
+            counts[d["action"]] += 1
+            v["mine"] = chosen(d)
+        if not d or d["action"] == "change":
+            lines.append((v["character"], f"{v['mine']} (collector)" if d else v["text"]))
+    for g in gaps:
+        g["options"] = offered(g, decisions["added"].get(g["code"]))
+        g["decision"] = d = decisions["added"].get(g["code"])
+        if d:
+            counts["added"] += 1
+            g["mine"] = chosen(d)
+            lines.append((g["character"], f"{g['mine']} (collector)"))
+    lines.sort(key=lambda line: (order.get(line[0].pk, 10_000), line[0].name or ""))
+    text = "\n".join(f"{c.name}: {value}" for c, value in lines)
+    if any(c.display_option and c.display_option.name == "taste" for c, _value in lines):
+        text += "\n(No advice about consumption.)"
+    text += "\n\nAI proposal from photos; " + ("reviewed by the collector" if reviewed else "NOT yet reviewed") \
+        + ". Lines marked (collector) were changed or added by them. Characters: https://fungalcharacters.org/"
     return {
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
-        "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_wrong": len(wrong),
+        "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
+        "n_removed": counts["remove"], "n_added": counts["added"], "description_text": text,
         "has_taste": any(g["character"].display_option and g["character"].display_option.name == "taste" for g in gaps),
     }
 
@@ -62,7 +89,7 @@ def page(request, observation):
         "example": example, "admin": admin, "meta": example.data["meta"],
         "photos": [p for p in example.data["photos"] if admin or p["number"] not in hidden],
         "shows": {p["number"]: p["shows"] for p in draft["photos"]}, "hidden_photos": hidden,
-        **result_context(request.user, draft, example.review),
+        **result_context(request.user, draft, example.review, reviewed=example.published),
         "collector_text": example.data.get("collector_text", "") if admin else "",
     })
 
@@ -74,12 +101,13 @@ def _review(request, example):
         example.save()
         messages.success(request, _("Unpublished. Only you can see it."))
     else:
-        codes = {v["code"] for v in example.data["draft"]["values"]}
-        wrong = {code: request.POST.get(f"note-{code}", "").strip()[:300]
-                 for code in codes if request.POST.get(f"wrong-{code}")}
+        rows = result_context(request.user, example.data["draft"], example.review)
         hidden = [p["number"] for p in example.data["photos"] if request.POST.get(f"hide-{p['number']}")]
-        example.review = {"wrong": wrong, "hidden_photos": hidden}
-        if action == "publish" and not request.POST.get("checked"):
+        example.review = dict(read_post(request.POST, rows["basic_values"] + rows["other_values"], rows["gaps"],
+                                        example.review), hidden_photos=hidden)
+        if example.published:
+            messages.success(request, _("Saved. The page is public, so the change shows at once."))
+        elif action == "publish" and not request.POST.get("checked"):
             messages.error(request, _("Saved, not published: first tick that you checked every value."))
         elif action == "publish":
             example.published, example.published_at = True, timezone.now()

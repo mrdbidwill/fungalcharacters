@@ -427,7 +427,7 @@ class PhotoExample(models.Model):
 
     observation = models.BigIntegerField(unique=True)
     data = models.JSONField()                      # the file written by `manage.py draft_example`
-    review = models.JSONField(default=dict)        # {"wrong": {code: note}, "hidden_photos": [numbers]}
+    review = models.JSONField(default=dict)        # decisions (characters/review.py) and "hidden_photos": [numbers]
     published = models.BooleanField(default=False)
     published_at = models.DateTimeField(null=True, blank=True)
     created_at = models.DateTimeField(default=timezone.now)
@@ -449,7 +449,7 @@ class PhotoJob(models.Model):
     status = models.CharField(max_length=10, default=UPLOADING)
     n_photos = models.PositiveIntegerField(default=0)
     data = models.JSONField(default=dict)    # {"draft": ..., "meta": ...}
-    review = models.JSONField(default=dict)  # {"wrong": {code: note}}
+    review = models.JSONField(default=dict)  # the owner's decisions (characters/review.py)
     problem = models.CharField(max_length=20, blank=True)  # "credit", "not_fungus", "error"
     cost_usd = models.DecimalField(max_digits=7, decimal_places=3, default=0)
     created_at = models.DateTimeField(default=timezone.now)

@@ -1,0 +1,9 @@
+{% load i18n %}<details class="editor">
+  <summary>{% if adding %}{% translate "Add what you observed" %}{% else %}{% translate "Change" context "edit a value" %}{% endif %}<span class="visually-hidden">: {{ row.character.name }}</span></summary>
+  {% if not adding %}<label><input type="checkbox" name="rm-{{ row.code }}"{% if row.decision.action == "remove" %} checked{% endif %}> {% translate "Remove this value" %}<span class="visually-hidden">: {{ row.character.name }}</span></label>{% endif %}
+  {% if row.options %}<fieldset class="plain"><legend>{% translate "Choose instead" %}<span class="visually-hidden">: {{ row.character.name }}</span></legend>
+    <div class="choices">{% for o in row.options %}<label><input type="checkbox" name="opt-{{ row.code }}" value="{{ o }}"{% if o in row.decision.values %} checked{% endif %}> <span lang="en">{{ o }}</span></label>
+    {% endfor %}</div>
+  </fieldset>{% endif %}
+  <label>{% translate "In your own words" %}<span class="visually-hidden">: {{ row.character.name }}</span> <input type="text" name="txt-{{ row.code }}" value="{{ row.decision.text|default:"" }}" maxlength="300"></label>
+</details>

@@ -965,18 +965,28 @@ class PhotoExampleTests(TestCase):
         self.assertEqual(self.client.get("/examples/1/photo/1.jpg").status_code, 404)
         self.client.force_login(make_admin("boss"))
         self.assertContains(self.client.get(url), "secret Genus notes")
-        self.client.post(url, {"action": "publish", "wrong-FCC00019": "on", "note-FCC00019": "5 cm"})
+        self.client.post(url, {"action": "publish", "txt-FCC00019": "5 cm"})
         self.example.refresh_from_db()
         self.assertFalse(self.example.published)   # the "I checked" box was not ticked
-        self.client.post(url, {"action": "publish", "checked": "on", "wrong-FCC00019": "on",
-                               "note-FCC00019": "5 cm", "hide-2": "on"})
+        self.client.post(url, {"action": "publish", "checked": "on", "txt-FCC00019": "5 cm", "hide-2": "on"})
         self.client.logout()
         r = self.client.get(url)
         self.assertContains(r, "<del lang=\"en\">about 6 cm</del>")
         self.assertContains(r, "5 cm")
         self.assertNotContains(r, "secret Genus notes")
         self.assertNotContains(r, "photo/2.jpg")
-        self.assertNotContains(r, 'name="wrong-')
+        self.assertNotContains(r, 'name="txt-')
+        self.assertContains(r, "EXAMPLE")
+        self.assertContains(r, "Cap Width: 5 cm (collector)")
+        # The decision can be changed again after publishing: removed, then back to the AI's value.
+        self.client.force_login(User.objects.get(username="boss"))
+        self.client.post(url, {"action": "save", "rm-FCC00019": "on", "txt-FCC00285": "mild"})
+        r = self.client.get(url)
+        self.assertContains(r, "Removed: 1.")
+        self.assertContains(r, "Taste: mild (collector)")
+        self.assertContains(r, "(No advice about consumption.)")
+        self.client.post(url, {"action": "save"})
+        self.assertContains(self.client.get(url), "Cap Width: about 6 cm")
         self.assertContains(r, '<p class="disclaimer near">')
 
     def test_rules_applied_to_a_draft(self):
@@ -1038,9 +1048,9 @@ class PhotoJobTests(TestCase):
             self.assertEqual(dict(stored.getexif()), {})
         self.run_worker()
         self.assertContains(self.client.get(result), "Proposed by AI")
-        self.assertContains(self.client.get(result), "NOT yet checked")
-        self.client.post(result, {"action": "save", "wrong-FCC00019": "on", "note-FCC00019": "65"})
-        self.assertContains(self.client.get(result), "Cap Width: 65")
+        self.assertContains(self.client.get(result), "NOT yet reviewed")
+        self.client.post(result, {"action": "save", "txt-FCC00019": "65"})
+        self.assertContains(self.client.get(result), "Cap Width: 65 (collector)")
         self.client.force_login(contributor("bob"))
         for url in [result, result + "status/", result + "photo/1.jpg"]:
             self.assertEqual(self.client.get(url).status_code, 404, url)
@@ -1102,3 +1112,13 @@ class DescriberRulesTests(TestCase):
         draft, _ = check({"values": [{"code": "FCC00019", "values": ["edible size"], "photos": [1], "cue": "x"}],
                           "gaps": [], "suggestions": [{"name": "Toxicity", "definition": "", "why": ""}]}, characters)
         self.assertEqual((draft["values"], draft["suggestions"]), ([], []))
+
+
+class ReviewDecisionTests(TestCase):
+    def test_decisions_survive_what_is_no_longer_on_the_form(self):
+        from django.http import QueryDict
+        from .review import read_post
+        before = {"changes": {"FCC00001": {"action": "remove", "values": [], "text": "", "at": "2026-11-01"}},
+                  "added": {"FCC00002": {"values": ["x"], "text": "", "at": "2026-11-01"}}}
+        self.assertEqual(read_post(QueryDict(""), [], [], before), before)
+

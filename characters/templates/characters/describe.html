@@ -6,9 +6,20 @@
 <div class="prose">
 <h1>{% translate "Describe from your photos" %}</h1>
 <p class="lead">{% translate "An AI proposes values for the characters on this site from your photos of one mushroom, and lists what the photos cannot show. You check every value. It describes; it does not identify." %}</p>
-{% if example %}<p><a href="{% url 'characters:example' example.observation %}">{% translate "See a worked example" %}</a></p>{% endif %}
+</div>
+{% if example %}
+<section class="example-card" aria-labelledby="ex-title">
+  <p class="badge">{% translate "EXAMPLE" %}</p>
+  <h2 id="ex-title">{% translate "See the whole process on one mushroom" %}</h2>
+  {% if thumb %}<img src="{% url 'characters:example_photo' example.observation thumb %}" alt="{% translate "The mushroom used in the example" %}">{% endif %}
+  <p>{% translate "Photos, what the AI proposed, the collector’s check, and the finished description." %}</p>
+  <p><a class="button" href="{% url 'characters:example' example.observation %}">{% translate "See the example" %}</a></p>
+</section>
+{% endif %}
+<div class="prose">
+<h2>{% translate "Try it with your own photos" %}</h2>
 <p>{% blocktranslate trimmed %}This is complimentary while we test it: please try it with a couple of mushrooms ({{ per_person }} descriptions for each account). When the month’s complimentary descriptions run out, it pauses until the next month.{% endblocktranslate %}</p>
-<h2>{% translate "Good photos" %}</h2>
+<h3>{% translate "Good photos" %}</h3>
 <ul>
   <li>{% translate "One kind of mushroom, from one place." %}</li>
   <li>{% translate "The top, the underside, the side, and the base dug out." %}</li>
@@ -22,20 +33,30 @@
 {% elif why_not %}
   <p class="note" role="status">{{ why_not }}</p>
 {% else %}
-  <h2>{% translate "Your photos" %}</h2>
   <noscript><p class="warn">{% translate "Sending photos needs JavaScript." %}</p></noscript>
   <form id="describe-form" class="form" data-new="{% url 'characters:describe_new' %}" data-max="{{ max_photos }}"
-        data-sending="{% translate "Sending photo" %}" data-starting="{% translate "Starting…" %}"
-        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Choose no more than {{ max_photos }} photos.{% endblocktranslate %}"
+        data-sending="{% translate "Sending photo" %}" data-starting="{% translate "Starting…" %}" data-reading="{% translate "Reading photos…" %}"
+        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Only the first {{ max_photos }} photos were added.{% endblocktranslate %}"
+        data-count="{% translate "Photos selected:" %}" data-empty="{% translate "No photos selected yet." %}" data-photo="{% translate "Photo" %}" data-remove="{% translate "Remove" %}"
         data-unreadable="{% translate "This browser cannot read one of the files. Try JPEG photos." %}" data-failed="{% translate "Something went wrong. Please try again." %}">
     {% csrf_token %}
-    <div><label for="d-files">{% blocktranslate trimmed %}Choose up to {{ max_photos }} photos{% endblocktranslate %}</label>
-      <input id="d-files" type="file" accept="image/*" multiple></div>
-    <div><label for="d-folder">{% translate "Or choose a folder of photos (computers)" %}</label>
-      <input id="d-folder" type="file" webkitdirectory></div>
-    <div><label><input type="checkbox" name="agree" required> {% blocktranslate trimmed %}These are my photos. Send them to Anthropic’s AI to describe them.{% endblocktranslate %}</label></div>
-    <p class="helptext">{% blocktranslate trimmed %}Location and other hidden data are removed. Do not include people or anything private. Photos are deleted after {{ keep_days }} days; you can delete them sooner.{% endblocktranslate %} <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a></p>
-    <div class="actions"><button type="submit">{% translate "Describe these photos" %}</button></div>
+    <h3>{% blocktranslate trimmed %}Step 1: Add photos of one mushroom (up to {{ max_photos }}){% endblocktranslate %}</h3>
+    <p class="actions"><button type="button" id="d-pick">{% translate "Select photos" %}</button> <span class="helptext">{% translate "You can select several at once." %}</span></p>
+    <p id="d-folder-line">{% translate "On a computer you can also:" %} <button type="button" class="link" id="d-pick-folder">{% translate "select a whole folder" %}</button></p>
+    <input id="d-files" type="file" accept="image/*" multiple hidden>
+    <input id="d-folder" type="file" webkitdirectory hidden>
+    <p id="d-count" role="status">{% translate "No photos selected yet." %}</p>
+    <p id="d-pick-status" role="status"></p>
+    <ul id="d-list" class="photo-grid chosen"></ul>
+    <h3>{% translate "Step 2: Agree" %}</h3>
+    <div><label><input type="checkbox" name="agree" required> {% translate "These are my own photos. Send them to Anthropic’s AI to describe them." %}</label></div>
+    <ul class="helptext">
+      <li>{% translate "Location and other hidden data are removed." %}</li>
+      <li>{% translate "Do not include people or anything private." %}</li>
+      <li>{% blocktranslate trimmed %}Photos are deleted after {{ keep_days }} days; you can delete them sooner.{% endblocktranslate %} <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a></li>
+    </ul>
+    <h3>{% translate "Step 3: Describe" %}</h3>
+    <div class="actions"><button type="submit">{% translate "Describe my mushroom" %}</button></div>
     <p id="d-status" role="status"></p>
   </form>
 {% endif %}

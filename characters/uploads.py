@@ -20,6 +20,7 @@ from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 
 from .models import Character, CharacterSetItem, PhotoExample, PhotoJob
+from .review import read_post
 
 MAX_FILE_BYTES = 4 * 1024 * 1024
 MAX_PIXELS = 40_000_000
@@ -83,11 +84,16 @@ def erase(jobs):
 
 def home(request):
     user = request.user
+    example = PhotoExample.objects.filter(published=True).order_by("published_at").first()
+    thumb = None
+    if example:
+        hidden = example.review.get("hidden_photos", [])
+        thumb = next((p["number"] for p in example.data["photos"] if p["number"] not in hidden), None)
     return render(request, "characters/describe.html", {
         "why_not": unavailable(user) if user.is_authenticated else "",
         "jobs": PhotoJob.objects.filter(user=user, deleted=False).exclude(status=PhotoJob.UPLOADING) if user.is_authenticated else [],
         "max_photos": PhotoJob.MAX_PHOTOS, "per_person": PhotoJob.PER_PERSON, "keep_days": PhotoJob.KEEP_DAYS,
-        "example": PhotoExample.objects.filter(published=True).order_by("published_at").first(),
+        "example": example, "thumb": thumb,
     })
 
 
@@ -199,19 +205,15 @@ def result(request, pk):
             messages.success(request, _("Deleted: the photos and the description are gone."))
             return redirect("characters:describe")
         if action == "save" and job.status == PhotoJob.DONE:
-            codes = {v["code"] for v in job.data["draft"]["values"]}
-            job.review = {"wrong": {c: request.POST.get(f"note-{c}", "").strip()[:300]
-                                    for c in codes if request.POST.get(f"wrong-{c}")}}
+            rows = result_context(request.user, job.data["draft"], job.review)
+            job.review = dict(read_post(request.POST, rows["basic_values"] + rows["other_values"], rows["gaps"],
+                                        job.review), checked=True)
             job.save(update_fields=["review"])
-            messages.success(request, _("Saved."))
+            messages.success(request, _("Saved. You can change it again at any time."))
         return redirect("characters:describe_result", pk=job.pk)
     context = {"job": job, "photo_numbers": [] if job.photos_removed else range(1, job.n_photos + 1),
                "keep_days": PhotoJob.KEEP_DAYS}
     if job.status == PhotoJob.DONE:
-        context.update(result_context(request.user, job.data["draft"], job.review))
-        context["copy_text"] = "\n".join(
-            f"{v['character'].name}: {v['note'] if v['is_wrong'] else v['text']}"
-            for v in context["basic_values"] + context["other_values"] if not v["is_wrong"] or v["note"]
-        ) + "\n\nProposed by AI from photos, " + ("checked by the collector" if job.review else "NOT yet checked") \
-            + ". Characters: https://fungalcharacters.org/"
+        context.update(result_context(request.user, job.data["draft"], job.review, reviewed=bool(job.review)))
+        context["copy_text"] = context["description_text"]
     return render(request, "characters/describe_result.html", context)

@@ -1,0 +1,11 @@
+{% load i18n %}<div class="table-wrap">
+<table>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Why the AI could not say" %}</th><th>{% translate "What would show it" %}</th><th>{% if mine %}{% translate "You observed" %}{% else %}{% translate "Collector observed" %}{% endif %}</th></tr></thead>
+  <tbody>{% for g in gaps %}<tr>
+    <td><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td lang="en">{{ g.why }}</td><td lang="en">{{ g.photo_needed }}</td>
+    <td>{% if g.decision %}<span lang="en">{{ g.mine }}</span> <span class="muted small">{{ g.decision.at }}</span>{% else %}—{% endif %}
+      {% if admin %}{% include "characters/_editor.html" with row=g adding=True %}{% endif %}</td>
+  </tr>{% endfor %}</tbody>
+</table>
+</div>
+{% if has_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}

@@ -1,19 +1,19 @@
 {% load i18n %}<div class="table-wrap">
 <table>
-  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Proposed value" %}</th><th>{% translate "Photos" %}</th><th>{% translate "What shows it" %}</th><th>{% if mine %}{% translate "Your check" %}{% else %}{% translate "Collector’s check" %}{% endif %}</th></tr></thead>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "AI proposed" %}</th><th>{% translate "Photos" %}</th><th>{% translate "What shows it" %}</th><th>{% if mine %}{% translate "Your decision" %}{% else %}{% translate "Collector’s decision" %}{% endif %}</th></tr></thead>
   <tbody>
   {% for v in rows %}
     <tr>
       <td><a href="{{ v.character.get_absolute_url }}">{{ v.character.name }}</a></td>
-      <td>{% if v.is_wrong %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="muted">({% translate "uncertain" %})</span>{% endif %}</td>
+      <td>{% if v.decision %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="muted">({% translate "uncertain" %})</span>{% endif %}</td>
       <td>{{ v.photo_list }}</td>
       <td lang="en">{{ v.cue }}</td>
       <td>
-        {% if admin %}
-          <label><input type="checkbox" name="wrong-{{ v.code }}"{% if v.is_wrong %} checked{% endif %}> {% translate "Wrong" %}<span class="visually-hidden">: {{ v.character.name }}</span></label>
-          <input type="text" name="note-{{ v.code }}" value="{{ v.note }}" maxlength="300" aria-label="{% blocktranslate trimmed with name=v.character.name %}Correction for {{ name }}{% endblocktranslate %}">
-        {% elif v.is_wrong %}<strong>{% translate "Wrong" %}</strong>{% if v.note %}: <span lang="en">{{ v.note }}</span>{% endif %}
-        {% else %}{% translate "Accepted" %}{% endif %}
+        {% if v.decision.action == "change" %}<strong>{% translate "Changed to" %}</strong> <span lang="en">{{ v.mine }}</span>
+        {% elif v.decision.action == "remove" %}<strong>{% translate "Removed" %}</strong>
+        {% else %}{% translate "As proposed" %}{% endif %}
+        {% if v.decision.at %}<span class="muted small">{{ v.decision.at }}</span>{% endif %}
+        {% if admin %}{% include "characters/_editor.html" with row=v %}{% endif %}
       </td>
     </tr>
   {% endfor %}

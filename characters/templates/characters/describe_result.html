@@ -22,15 +22,19 @@
 <form method="post">{% csrf_token %}
 {% if job.status == "done" %}
   <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
-  <p>{% translate "Tick “Wrong” and type the right value where needed, then save." %}</p>
+  <p>{% translate "Open “Change” beside any value to correct or remove it, and add what you observed yourself further down. Save. You can come back and change it again at any time; the AI’s proposal stays visible." %}</p>
   <h3>{% translate "Basic set" %}</h3>
   {% include "characters/_example_values.html" with rows=basic_values admin=True mine=True %}
   <h3>{% translate "Further characters the photos show" %}</h3>
   {% include "characters/_example_values.html" with rows=other_values admin=True mine=True %}
   <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
-  {% include "characters/_example_rest.html" %}
-  <h2>{% translate "Text to copy" %}</h2>
-  <label for="copy-area">{% translate "Wrong values are left out or replaced by your correction. Save first." %}</label>
+  <h2>{% translate "What the photos could not show" %}</h2>
+  {% include "characters/_gaps.html" with admin=True mine=True %}
+  <div class="actions"><button type="submit" name="action" value="save">{% translate "Save" %}</button></div>
+  <h2>{% translate "Characters the list may be missing" %}</h2>
+  {% include "characters/_suggestions.html" %}
+  <h2>{% translate "Your finished description" %}</h2>
+  <label for="copy-area">{% translate "Text to copy. It shows what was last saved." %}</label>
   <textarea id="copy-area" rows="12" class="wide" readonly>{{ copy_text }}</textarea>
 {% endif %}
   <h2>{% translate "Delete" %}</h2>
