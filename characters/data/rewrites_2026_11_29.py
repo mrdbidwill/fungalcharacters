@@ -84,6 +84,22 @@ for number, name, text in [
 ]:
     OPTIONS[f"FCV{number:05d}"] = (name, text)
 
+# Options citing nolo_mode's list whose wording also appears on the same site (which copied which is not known).
+for number, name, text in [
+    (55, "Depressed", "The central part of the cap is broadly sunken below the surface around it."),
+    (58, "Cuspidate", "Rising to a sharp, pointed peak at the center."),
+    (61, "Umbilicate", "Having a small pit at the center, shaped like a navel."),
+    (90, "Furfuraceous", "Scurfy: sprinkled with small flakes like bran."),
+    (91, "Granulose", "Roughened by a covering of tiny grains."),
+    (92, "Pruinose", "Having a very fine, frost-like bloom, usually whitish."),
+    (109, "Areolate", "Divided by cracks into a pattern of small blocks."),
+    (152, "Appendiculate", "Shreds of veil stay attached and hang from the cap edge."),
+    (160, "Split", "The edge has deep cracks or clefts."),
+    (200, "Collared", "The gills join a small ring of tissue around the stem and do not reach the stem itself."),
+    (305, "Smooth", "Even and plain, with no relief or noticeable texture."),
+]:
+    OPTIONS[f"FCV{number:05d}"] = (name, text)
+
 CHARACTERS = {
     "FCC00653": ("Endoperidium", "In a fruit body with a wall of more than one layer, such as an earthstar, the innermost "
                                  "layer: the sac that directly encloses the spore mass (gleba)."),
