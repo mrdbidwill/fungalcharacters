@@ -59,3 +59,6 @@ node_modules/
 
 # Compiled translations (built from the .po files)
 *.mo
+
+# Drafted photo descriptions and their photos: unchecked AI output is never published to the public repository
+/data/examples/

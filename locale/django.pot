@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 12:31+0000\n"
+"POT-Creation-Date: 2026-11-29 12:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,6 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: characters/examples.py:69
+msgid "Unpublished. Only you can see it."
+msgstr ""
+
+#: characters/examples.py:77
+msgid "Saved, not published: first tick that you checked every value."
+msgstr ""
+
+#: characters/examples.py:80
+msgid "Published."
+msgstr ""
+
+#: characters/examples.py:82 characters/views.py:124
+msgid "Saved."
+msgstr ""
 
 #: characters/forms.py:14
 msgid ""
@@ -394,6 +410,47 @@ msgstr ""
 msgid ""
 "This is listed for how it describes fungi. Listing it is not advice to eat, "
 "use or handle any fungus."
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:3
+#: characters/templates/characters/example.html:40
+#: characters/templates/characters/translate.html:19
+msgid "Character"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:3
+msgid "Proposed value"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:3
+#: characters/templates/characters/example.html:22
+msgid "Photos"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:3
+msgid "What shows it"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:3
+msgid "Collector’s check"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:8
+msgid "uncertain"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:13
+#: characters/templates/characters/_example_values.html:15
+msgid "Wrong"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:14
+#, python-format
+msgid "Correction for %(name)s"
+msgstr ""
+
+#: characters/templates/characters/_example_values.html:16
+msgid "Accepted"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:3
@@ -1337,6 +1394,150 @@ msgstr ""
 msgid "One CSV file per database table"
 msgstr ""
 
+#: characters/templates/characters/example.html:3
+#: characters/templates/characters/example.html:7
+msgid "A description from photos"
+msgstr ""
+
+#: characters/templates/characters/example.html:4
+msgid ""
+"A worked example: an AI proposes character values from photos of one "
+"mushroom, and the collector checks each one."
+msgstr ""
+
+#: characters/templates/characters/example.html:8
+msgid ""
+"Private draft: only you can see this page. Tick “Wrong” where a value is "
+"wrong, then publish at the bottom."
+msgstr ""
+
+#: characters/templates/characters/example.html:10
+msgid ""
+"An AI proposes values for the characters on this site from photos of one "
+"mushroom. The person who collected it then checks each value. It describes; "
+"it does not identify."
+msgstr ""
+
+#: characters/templates/characters/example.html:11
+msgid "How it was done"
+msgstr ""
+
+#: characters/templates/characters/example.html:13
+#, python-format
+msgid "%(n)s photos of one collection were given to the AI."
+msgstr ""
+
+#: characters/templates/characters/example.html:13
+msgid "The observation on iNaturalist"
+msgstr ""
+
+#: characters/templates/characters/example.html:13
+msgid "photos CC0"
+msgstr ""
+
+#: characters/templates/characters/example.html:14
+#, python-format
+msgid ""
+"It was given %(n)s characters from this site, with their definitions and "
+"value options."
+msgstr ""
+
+#: characters/templates/characters/example.html:15
+msgid ""
+"It was not given the observation’s name, notes or location. Photo 3, a field "
+"slip, has handwriting on it, including a possible genus, which the AI could "
+"read."
+msgstr ""
+
+#: characters/templates/characters/example.html:16
+msgid ""
+"It had to say what shows each value, and list what the photos cannot show."
+msgstr ""
+
+#: characters/templates/characters/example.html:17
+msgid ""
+"The collector checked the values. Wrong ones are struck through, not removed."
+msgstr ""
+
+#: characters/templates/characters/example.html:19
+#, python-format
+msgid ""
+"Model: %(model)s. Drafted %(date)s. One example is not a measure of accuracy."
+msgstr ""
+
+#: characters/templates/characters/example.html:27
+#, python-format
+msgid "Photo %(n)s"
+msgstr ""
+
+#: characters/templates/characters/example.html:27
+msgid "Leave off the public page"
+msgstr ""
+
+#: characters/templates/characters/example.html:31
+#, python-format
+msgid "Proposed values (%(n)s)"
+msgstr ""
+
+#: characters/templates/characters/example.html:32
+#, python-format
+msgid "Marked wrong by the collector: %(n)s."
+msgstr ""
+
+#: characters/templates/characters/example.html:33
+msgid "Basic set"
+msgstr ""
+
+#: characters/templates/characters/example.html:35
+msgid "Further characters the photos show"
+msgstr ""
+
+#: characters/templates/characters/example.html:37
+msgid "What the photos could not show"
+msgstr ""
+
+#: characters/templates/characters/example.html:40
+msgid "Why"
+msgstr ""
+
+#: characters/templates/characters/example.html:40
+msgid "What would show it"
+msgstr ""
+
+#: characters/templates/characters/example.html:46
+msgid "Characters the list may be missing"
+msgstr ""
+
+#: characters/templates/characters/example.html:47
+msgid "Suggestions only. A person decides whether to add them."
+msgstr ""
+
+#: characters/templates/characters/example.html:51
+msgid "What you had written (only you see this; the AI did not)"
+msgstr ""
+
+#: characters/templates/characters/example.html:52
+msgid "Your check"
+msgstr ""
+
+#: characters/templates/characters/example.html:53
+msgid "I checked every value against the photos"
+msgstr ""
+
+#: characters/templates/characters/example.html:55
+#: characters/templates/characters/form.html:29
+#: characters/templates/characters/translate.html:41
+msgid "Save"
+msgstr ""
+
+#: characters/templates/characters/example.html:56
+msgid "Publish"
+msgstr ""
+
+#: characters/templates/characters/example.html:57
+msgid "Unpublish"
+msgstr ""
+
 #: characters/templates/characters/feedback.html:8
 msgid ""
 "What would make these characters easier to use? Which ones belong in the "
@@ -1483,11 +1684,6 @@ msgstr ""
 msgid ""
 "What you save is public and dedicated to the public domain (CC0). <a "
 "href=\"%(privacy_url)s\">Contributions and privacy</a>."
-msgstr ""
-
-#: characters/templates/characters/form.html:29
-#: characters/templates/characters/translate.html:41
-msgid "Save"
 msgstr ""
 
 #: characters/templates/characters/history.html:3
@@ -2084,10 +2280,6 @@ msgid ""
 "empty if you are unsure. Scientific names are not translated."
 msgstr ""
 
-#: characters/templates/characters/translate.html:19
-msgid "Character"
-msgstr ""
-
 #: characters/templates/characters/translate.html:34
 msgid "Reason or note (optional)"
 msgstr ""
@@ -2134,10 +2326,6 @@ msgstr ""
 #: characters/templates/characters/value_type_list.html:7
 #: characters/views.py:550
 msgid "Add a value type"
-msgstr ""
-
-#: characters/views.py:124
-msgid "Saved."
 msgstr ""
 
 #: characters/views.py:133

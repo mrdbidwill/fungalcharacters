@@ -1,0 +1,62 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "A description from photos" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% translate "A worked example: an AI proposes character values from photos of one mushroom, and the collector checks each one." %}{% endblock %}
+{% block robots %}{% if not example.published %}<meta name="robots" content="noindex, nofollow">{% endif %}{% endblock %}
+{% block content %}
+<h1>{% translate "A description from photos" %}</h1>
+{% if admin and not example.published %}<p class="warn">{% translate "Private draft: only you can see this page. Tick “Wrong” where a value is wrong, then publish at the bottom." %}</p>{% endif %}
+<div class="prose">
+<p class="lead">{% translate "An AI proposes values for the characters on this site from photos of one mushroom. The person who collected it then checks each value. It describes; it does not identify." %}</p>
+<h2>{% translate "How it was done" %}</h2>
+<ol>
+  <li>{% blocktranslate trimmed with n=example.data.photos|length %}{{ n }} photos of one collection were given to the AI.{% endblocktranslate %} <a href="https://www.inaturalist.org/observations/{{ example.observation }}">{% translate "The observation on iNaturalist" %}</a> ({% translate "photos CC0" %}).</li>
+  <li>{% blocktranslate trimmed with n=meta.characters_offered %}It was given {{ n }} characters from this site, with their definitions and value options.{% endblocktranslate %}</li>
+  <li>{% translate "It was not given the observation’s name, notes or location. Photo 3, a field slip, has handwriting on it, including a possible genus, which the AI could read." %}</li>
+  <li>{% translate "It had to say what shows each value, and list what the photos cannot show." %}</li>
+  <li>{% translate "The collector checked the values. Wrong ones are struck through, not removed." %}</li>
+</ol>
+<p class="muted">{% blocktranslate trimmed with model=meta.model date=example.created_at|date:"Y-m-d" %}Model: {{ model }}. Drafted {{ date }}. One example is not a measure of accuracy.{% endblocktranslate %}</p>
+</div>
+<form method="post">{% csrf_token %}
+<h2>{% translate "Photos" %}</h2>
+<div class="photo-grid">
+{% for p in photos %}
+  <figure>
+    <a href="{% url 'characters:example_photo' example.observation p.number %}"><img src="{% url 'characters:example_photo' example.observation p.number %}" alt="{% for number, text in shows.items %}{% if number == p.number %}{{ text }}{% endif %}{% endfor %}" loading="lazy"></a>
+    <figcaption>{% blocktranslate trimmed with n=p.number %}Photo {{ n }}{% endblocktranslate %}{% if admin %} <label><input type="checkbox" name="hide-{{ p.number }}"{% if p.number in hidden_photos %} checked{% endif %}> {% translate "Leave off the public page" %}</label>{% endif %}</figcaption>
+  </figure>
+{% endfor %}
+</div>
+<h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
+{% if example.published %}<p>{% blocktranslate trimmed with n=n_wrong %}Marked wrong by the collector: {{ n }}.{% endblocktranslate %}</p>{% endif %}
+<h3>{% translate "Basic set" %}</h3>
+{% include "characters/_example_values.html" with rows=basic_values %}
+<h3>{% translate "Further characters the photos show" %}</h3>
+{% include "characters/_example_values.html" with rows=other_values %}
+<h2>{% translate "What the photos could not show" %}</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>{% translate "Character" %}</th><th>{% translate "Why" %}</th><th>{% translate "What would show it" %}</th></tr></thead>
+  <tbody>{% for g in gaps %}<tr><td><a href="{{ g.character.get_absolute_url }}">{{ g.character.name }}</a></td><td lang="en">{{ g.why }}</td><td lang="en">{{ g.photo_needed }}</td></tr>{% endfor %}</tbody>
+</table>
+</div>
+{% if has_taste %}{% include "characters/_disclaimer_near.html" %}{% endif %}
+{% if suggestions %}
+<h2>{% translate "Characters the list may be missing" %}</h2>
+<p>{% translate "Suggestions only. A person decides whether to add them." %}</p>
+<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }} {{ s.why }}</li>{% endfor %}</ul>
+{% endif %}
+{% if admin %}
+  {% if collector_text %}<h2>{% translate "What you had written (only you see this; the AI did not)" %}</h2><p class="note" lang="en">{{ collector_text }}</p>{% endif %}
+  <h2>{% translate "Your check" %}</h2>
+  <div><label><input type="checkbox" name="checked"> {% translate "I checked every value against the photos" %}</label></div>
+  <div class="actions">
+    <button type="submit" name="action" value="save">{% translate "Save" %}</button>
+    <button type="submit" name="action" value="publish">{% translate "Publish" %}</button>
+    {% if example.published %}<button type="submit" name="action" value="unpublish">{% translate "Unpublish" %}</button>{% endif %}
+  </div>
+{% endif %}
+</form>
+{% include "characters/_hard.html" %}
+{% endblock %}

@@ -415,3 +415,18 @@ class CharacterSetItem(models.Model):
     class Meta:
         ordering = ["set", "position", "id"]
         constraints = [models.UniqueConstraint(fields=["set", "character"], name="unique_set_character")]
+
+
+class PhotoExample(models.Model):
+    """A worked photo description of one iNaturalist observation. The draft is what the AI proposed, never edited;
+    `review` holds the owner's check. Private until the owner publishes it (docs/DECISIONS.md, 2026-11-29)."""
+
+    observation = models.BigIntegerField(unique=True)
+    data = models.JSONField()                      # the file written by `manage.py draft_example`
+    review = models.JSONField(default=dict)        # {"wrong": {code: note}, "hidden_photos": [numbers]}
+    published = models.BooleanField(default=False)
+    published_at = models.DateTimeField(null=True, blank=True)
+    created_at = models.DateTimeField(default=timezone.now)
+
+    def __str__(self):
+        return f"Photo description of iNaturalist {self.observation}"

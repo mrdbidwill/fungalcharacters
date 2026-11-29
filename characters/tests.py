@@ -942,3 +942,48 @@ class BasicSetTests(TestCase):
         self.assertRedirects(r, "/feedback/")
         got = ReviewRequest.objects.get()
         self.assertEqual((got.item_type, got.note, got.page), ("Feedback", "Add odor first", "/characters/"))
+
+
+class PhotoExampleTests(TestCase):
+    """The worked photo description is private until the admin has checked and published it (2026-11-29)."""
+
+    def setUp(self):
+        from .models import PhotoExample
+        self.example = PhotoExample.objects.create(observation=1, data={
+            "observation": 1, "photos": [{"number": 1}, {"number": 2}], "collector_text": "secret Genus notes",
+            "meta": {"model": "m", "characters_offered": 3},
+            "draft": {"photos": [{"number": 1, "shows": "top"}], "suggestions": [],
+                      "values": [{"code": "FCC00019", "values": ["about 6 cm"], "photos": [1], "cue": "ruler", "confidence": "clear"}],
+                      "gaps": [{"code": "FCC00285", "why": "Cannot be photographed.", "photo_needed": ""}]}})
+
+    def test_private_then_published_after_check(self):
+        url = "/examples/1/"
+        self.assertEqual(self.client.get(url).status_code, 404)
+        self.assertEqual(self.client.post(url, {"action": "publish", "checked": "on"}).status_code, 404)
+        self.assertEqual(self.client.get("/examples/1/photo/1.jpg").status_code, 404)
+        self.client.force_login(make_admin("boss"))
+        self.assertContains(self.client.get(url), "secret Genus notes")
+        self.client.post(url, {"action": "publish", "wrong-FCC00019": "on", "note-FCC00019": "5 cm"})
+        self.example.refresh_from_db()
+        self.assertFalse(self.example.published)   # the "I checked" box was not ticked
+        self.client.post(url, {"action": "publish", "checked": "on", "wrong-FCC00019": "on",
+                               "note-FCC00019": "5 cm", "hide-2": "on"})
+        self.client.logout()
+        r = self.client.get(url)
+        self.assertContains(r, "<del lang=\"en\">about 6 cm</del>")
+        self.assertContains(r, "5 cm")
+        self.assertNotContains(r, "secret Genus notes")
+        self.assertNotContains(r, "photo/2.jpg")
+        self.assertNotContains(r, 'name="wrong-')
+        self.assertContains(r, '<p class="disclaimer near">')
+
+    def test_rules_applied_to_a_draft(self):
+        from .describe import check
+        characters = {"A": {"name": "A", "options": ["Yes", "No"], "basic": True, "photographable": True},
+                      "B": {"name": "B", "options": [], "basic": True, "photographable": False}}
+        draft, notes = check({"values": [{"code": "A", "values": ["yes", "maybe"], "photos": [1]},
+                                         {"code": "Z", "values": ["x"], "photos": [1]}], "gaps": [], "suggestions": []},
+                             characters)
+        self.assertEqual(draft["values"], [{"code": "A", "values": ["Yes"], "photos": [1]}])
+        self.assertEqual([g["code"] for g in draft["gaps"]], ["B"])
+        self.assertEqual(len(notes), 2)

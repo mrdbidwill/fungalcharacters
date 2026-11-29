@@ -1,6 +1,6 @@
 from django.urls import path, register_converter
 
-from . import api, hosted, views
+from . import api, examples, hosted, views
 
 
 class CodeConverter:
@@ -23,6 +23,8 @@ urlpatterns = [
     path("characters/", views.character_list, name="list"),
     path("characters/basic/form/", views.field_form, name="field_form"),
     path("feedback/", views.feedback, name="feedback"),
+    path("examples/<int:observation>/", examples.page, name="example"),
+    path("examples/<int:observation>/photo/<int:number>.jpg", examples.photo, name="example_photo"),
     path("thanks/", views.thanks, name="thanks"),
     path("downloads/", views.downloads, name="downloads"),
     path("documents/", hosted.index, name="documents"),
