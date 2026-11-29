@@ -129,3 +129,6 @@ Mushroom Character Vocabulary and Revive MRDBID. Those two projects are removed 
 - Phone review, first batch (Will agreed, 2026-11-29): on narrow screens each value is a card; "Photo n" opens the photo over the page and returns to the same spot; one Save stays on screen and keeps your place. Next batch: "Select photos" near the top for signed-in users, and review by part with sections that fold away.
 
 - Universal mushroom glossary (Will, 2026-11-29): no action now. Mention it only as a totally separate future possibility.
+- nolo_mode is fully on board, public-domain dedication included (Will, 2026-11-29).
+- contact@fungalcharacters.org delivers (Proton, set up by the Website Administrator 2026-11-29; Will confirms).
+- mycologyst.art (2026-11-29): Will has no relationship with that site, which shows "© 2021". At least 16 value-option definitions citing it match its archived pages word for word (web.archive.org); one definition (Endoperidium, FCC00653) is copied from Wikipedia. Not yet rewritten: awaiting Will.
