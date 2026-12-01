@@ -1,0 +1,8588 @@
+[
+ {
+  "code": "FCV00028",
+  "name": "Low",
+  "character_code": "FCC00012",
+  "character_name": "Abundance",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Low",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "High",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00029",
+  "name": "Moderate",
+  "character_code": "FCC00012",
+  "character_name": "Abundance",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Low",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "High",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00030",
+  "name": "High",
+  "character_code": "FCC00012",
+  "character_name": "Abundance",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Low",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "High",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00035",
+  "name": "Not Toxic",
+  "character_code": "FCC00014",
+  "character_name": "Toxic",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Not Toxic",
+    "definition": null
+   },
+   {
+    "name": "Toxic",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00036",
+  "name": "Toxic",
+  "character_code": "FCC00014",
+  "character_name": "Toxic",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Not Toxic",
+    "definition": null
+   },
+   {
+    "name": "Toxic",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00083",
+  "name": "Indented",
+  "character_code": "FCC00034",
+  "character_name": "Cap Center Indentation",
+  "character_definition": "The presence of an indented, nearly perforated, or perforated pileus center",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Indented",
+    "definition": null
+   },
+   {
+    "name": "Nearly perforated",
+    "definition": null
+   },
+   {
+    "name": "Perforated",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00084",
+  "name": "Nearly perforated",
+  "character_code": "FCC00034",
+  "character_name": "Cap Center Indentation",
+  "character_definition": "The presence of an indented, nearly perforated, or perforated pileus center",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Indented",
+    "definition": null
+   },
+   {
+    "name": "Nearly perforated",
+    "definition": null
+   },
+   {
+    "name": "Perforated",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00085",
+  "name": "Perforated",
+  "character_code": "FCC00034",
+  "character_name": "Cap Center Indentation",
+  "character_definition": "The presence of an indented, nearly perforated, or perforated pileus center",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Indented",
+    "definition": null
+   },
+   {
+    "name": "Nearly perforated",
+    "definition": null
+   },
+   {
+    "name": "Perforated",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00086",
+  "name": "Darker",
+  "character_code": "FCC00036",
+  "character_name": "Cap Central Disc Tone",
+  "character_definition": "The presence or absence of a darker/lighter colored central disc in the pileus center",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Darker",
+    "definition": null
+   },
+   {
+    "name": "Lighter",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00087",
+  "name": "Lighter",
+  "character_code": "FCC00036",
+  "character_name": "Cap Central Disc Tone",
+  "character_definition": "The presence or absence of a darker/lighter colored central disc in the pileus center",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Darker",
+    "definition": null
+   },
+   {
+    "name": "Lighter",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00150",
+  "name": "Straight",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00154",
+  "name": "Decurved",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00157",
+  "name": "Arched",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00158",
+  "name": "Uplifted",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00161",
+  "name": "Exceeding Gills",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00162",
+  "name": "Serrate",
+  "character_code": "FCC00042",
+  "character_name": "Cap Margin Form",
+  "character_definition": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Undulating",
+    "definition": "Also called: Wavy"
+   },
+   {
+    "name": "Appendiculate",
+    "definition": "Shreds of veil stay attached and hang from the cap edge."
+   },
+   {
+    "name": "Incurved",
+    "definition": "Also called: Encurved"
+   },
+   {
+    "name": "Decurved",
+    "definition": null
+   },
+   {
+    "name": "Involute",
+    "definition": "Also called: Inrolled"
+   },
+   {
+    "name": "Ciliate",
+    "definition": "Also called: Fringed"
+   },
+   {
+    "name": "Arched",
+    "definition": null
+   },
+   {
+    "name": "Uplifted",
+    "definition": null
+   },
+   {
+    "name": "Revolute",
+    "definition": "Also called: Rolled Back"
+   },
+   {
+    "name": "Split",
+    "definition": "The edge has deep cracks or clefts."
+   },
+   {
+    "name": "Exceeding Gills",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Entire",
+    "definition": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+   },
+   {
+    "name": "Striate",
+    "definition": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+   },
+   {
+    "name": "Sulcate",
+    "definition": "Grooved near the edge, more deeply than striate but not folded like plicate."
+   },
+   {
+    "name": "Plicate",
+    "definition": "Folded into radial pleats, like a fan."
+   },
+   {
+    "name": "Eroded",
+    "definition": "Irregularly worn or nibbled, as from age or insects."
+   },
+   {
+    "name": "Lacerate",
+    "definition": "Torn into many small ragged splits."
+   },
+   {
+    "name": "Undulating - Hairy",
+    "definition": "Wavy, rising and falling around the edge."
+   },
+   {
+    "name": "Crenate - Hairy",
+    "definition": "Scalloped, with small rounded teeth."
+   },
+   {
+    "name": "Serrate - Hairy",
+    "definition": "Toothed like a saw, with sharp points."
+   }
+  ]
+ },
+ {
+  "code": "FCV00173",
+  "name": "Tight",
+  "character_code": "FCC00044",
+  "character_name": "Cap Margin Cleft Fold Width",
+  "character_definition": "Pileus margin exhibiting a smooth but sudden cleft-like fold that is in-turning. This feature can range from a tight fold to a more broadly opened fold. (See: Mushroom Observer List)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tight",
+    "definition": null
+   },
+   {
+    "name": "Broadly opened",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00174",
+  "name": "Broadly opened",
+  "character_code": "FCC00044",
+  "character_name": "Cap Margin Cleft Fold Width",
+  "character_definition": "Pileus margin exhibiting a smooth but sudden cleft-like fold that is in-turning. This feature can range from a tight fold to a more broadly opened fold. (See: Mushroom Observer List)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tight",
+    "definition": null
+   },
+   {
+    "name": "Broadly opened",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00175",
+  "name": "Soft",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00176",
+  "name": "Spongy",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00177",
+  "name": "Firm",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00178",
+  "name": "Compact",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00179",
+  "name": "Rigid",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00180",
+  "name": "Brittle",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00181",
+  "name": "Corky",
+  "character_code": "FCC00061",
+  "character_name": "Cap Flesh Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Spongy",
+    "definition": null
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Compact",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Brittle",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00188",
+  "name": "Average",
+  "character_code": "FCC00079",
+  "character_name": "Gill Thickness",
+  "character_definition": "Gill thickness (Average, Thick, Tapering, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Average",
+    "definition": null
+   },
+   {
+    "name": "Thick",
+    "definition": null
+   },
+   {
+    "name": "Tapering",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00189",
+  "name": "Thick",
+  "character_code": "FCC00079",
+  "character_name": "Gill Thickness",
+  "character_definition": "Gill thickness (Average, Thick, Tapering, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Average",
+    "definition": null
+   },
+   {
+    "name": "Thick",
+    "definition": null
+   },
+   {
+    "name": "Tapering",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00190",
+  "name": "Tapering",
+  "character_code": "FCC00079",
+  "character_name": "Gill Thickness",
+  "character_definition": "Gill thickness (Average, Thick, Tapering, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Average",
+    "definition": null
+   },
+   {
+    "name": "Thick",
+    "definition": null
+   },
+   {
+    "name": "Tapering",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00192",
+  "name": "Narrow",
+  "character_code": "FCC00080",
+  "character_name": "Gill Breadth",
+  "character_definition": "Breadth of gill blades (Narrow, Broad, Ventricose, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Narrow",
+    "definition": null
+   },
+   {
+    "name": "Broad",
+    "definition": null
+   },
+   {
+    "name": "Ventricose",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00193",
+  "name": "Broad",
+  "character_code": "FCC00080",
+  "character_name": "Gill Breadth",
+  "character_definition": "Breadth of gill blades (Narrow, Broad, Ventricose, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Narrow",
+    "definition": null
+   },
+   {
+    "name": "Broad",
+    "definition": null
+   },
+   {
+    "name": "Ventricose",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00194",
+  "name": "Ventricose",
+  "character_code": "FCC00080",
+  "character_name": "Gill Breadth",
+  "character_definition": "Breadth of gill blades (Narrow, Broad, Ventricose, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Narrow",
+    "definition": null
+   },
+   {
+    "name": "Broad",
+    "definition": null
+   },
+   {
+    "name": "Ventricose",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00212",
+  "name": "Light",
+  "character_code": "FCC00084",
+  "character_name": "Spore Print Deposit Heaviness",
+  "character_definition": "Spore print color(s) and heaviness of deposit",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Light",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Heavy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00213",
+  "name": "Moderate",
+  "character_code": "FCC00084",
+  "character_name": "Spore Print Deposit Heaviness",
+  "character_definition": "Spore print color(s) and heaviness of deposit",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Light",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Heavy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00214",
+  "name": "Heavy",
+  "character_code": "FCC00084",
+  "character_name": "Spore Print Deposit Heaviness",
+  "character_definition": "Spore print color(s) and heaviness of deposit",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Light",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Heavy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00215",
+  "name": "Random",
+  "character_code": "FCC00091",
+  "character_name": "Short Gill Arrangement",
+  "character_definition": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Random",
+    "definition": null
+   },
+   {
+    "name": "In tiers",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Only near the cap margin",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00216",
+  "name": "In tiers",
+  "character_code": "FCC00091",
+  "character_name": "Short Gill Arrangement",
+  "character_definition": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Random",
+    "definition": null
+   },
+   {
+    "name": "In tiers",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Only near the cap margin",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00570",
+  "name": "Only near the cap margin",
+  "character_code": "FCC00091",
+  "character_name": "Short Gill Arrangement",
+  "character_definition": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Random",
+    "definition": null
+   },
+   {
+    "name": "In tiers",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Only near the cap margin",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00218",
+  "name": "Serrated",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00220",
+  "name": "Sinuate",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00221",
+  "name": "Wrinkled",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00223",
+  "name": "Even - entire",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00224",
+  "name": "Serrate",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00225",
+  "name": "Serrulate",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00226",
+  "name": "Fimbriate (fringed)",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00227",
+  "name": "Marginate (diff. color)",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00228",
+  "name": "Crenate (scalloped)",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00229",
+  "name": "Acute",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00230",
+  "name": "Obtuse (blunt)",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00231",
+  "name": "Crisped (crinkled)",
+  "character_code": "FCC00097",
+  "character_name": "Gill Edge Texture",
+  "character_definition": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Serrated",
+    "definition": null
+   },
+   {
+    "name": "Eroded",
+    "definition": "\"gnawed\""
+   },
+   {
+    "name": "Sinuate",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Even - entire",
+    "definition": null
+   },
+   {
+    "name": "Serrate",
+    "definition": null
+   },
+   {
+    "name": "Serrulate",
+    "definition": null
+   },
+   {
+    "name": "Fimbriate (fringed)",
+    "definition": null
+   },
+   {
+    "name": "Marginate (diff. color)",
+    "definition": null
+   },
+   {
+    "name": "Crenate (scalloped)",
+    "definition": null
+   },
+   {
+    "name": "Acute",
+    "definition": null
+   },
+   {
+    "name": "Obtuse (blunt)",
+    "definition": null
+   },
+   {
+    "name": "Crisped (crinkled)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00233",
+  "name": "Partially",
+  "character_code": "FCC00101",
+  "character_name": "Gill Edge Pigmented (Not Cystidia)",
+  "character_definition": "Partially or completely pigmented lamellar edges (nuanced from rest of lamellae) NOT as a result of cystidia appearance",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Partially",
+    "definition": null
+   },
+   {
+    "name": "Completely",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00234",
+  "name": "Completely",
+  "character_code": "FCC00101",
+  "character_name": "Gill Edge Pigmented (Not Cystidia)",
+  "character_definition": "Partially or completely pigmented lamellar edges (nuanced from rest of lamellae) NOT as a result of cystidia appearance",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Partially",
+    "definition": null
+   },
+   {
+    "name": "Completely",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00237",
+  "name": "Absent",
+  "character_code": "FCC00110",
+  "character_name": "Annulus or Annular Zone",
+  "character_definition": "Presence or absence (and development) of an annulus or annular zone",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Annulus",
+    "definition": "A ring of tissue on the stem, left from the partial veil."
+   },
+   {
+    "name": "Annular zone",
+    "definition": "Only a faint band or traces where a ring was; no distinct ring."
+   },
+   {
+    "name": "Absent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00238",
+  "name": "Persistent",
+  "character_code": "FCC00115",
+  "character_name": "Annulus Persistence",
+  "character_definition": "The stipe annulus is persistent or disappearing with age",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Persistent",
+    "definition": null
+   },
+   {
+    "name": "Disappearing with age",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00239",
+  "name": "Disappearing with age",
+  "character_code": "FCC00115",
+  "character_name": "Annulus Persistence",
+  "character_definition": "The stipe annulus is persistent or disappearing with age",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Persistent",
+    "definition": null
+   },
+   {
+    "name": "Disappearing with age",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00246",
+  "name": "Membranous (skin-like)",
+  "character_code": "FCC00119",
+  "character_name": "Partial Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00247",
+  "name": "Cortinate (cobwebby)",
+  "character_code": "FCC00119",
+  "character_name": "Partial Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00248",
+  "name": "Fibrillose (thready)",
+  "character_code": "FCC00119",
+  "character_name": "Partial Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00249",
+  "name": "Gelatinous (slimy)",
+  "character_code": "FCC00119",
+  "character_name": "Partial Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00252",
+  "name": "Two Rings (from 2 veils)",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00253",
+  "name": "Doubly-flared Ring",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00254",
+  "name": "Cogwheel Stellate",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00255",
+  "name": "Floccose (downy tufts)",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00256",
+  "name": "Cortinate PV & Fibrillose Annular Zone",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00257",
+  "name": "Single Ring thick on edge",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00258",
+  "name": "Pendant (hanging)",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00259",
+  "name": "Subperonate",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00260",
+  "name": "Peronate (w/\"boot\")",
+  "character_code": "FCC00121",
+  "character_name": "Partial Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00269",
+  "name": "Weak",
+  "character_code": "FCC00124",
+  "character_name": "Veil Relative Strength",
+  "character_definition": "The thickness and relative strength of a veil, and the overall developments that occur during the lifespan of the veil",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Weak",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Strong",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00270",
+  "name": "Moderate",
+  "character_code": "FCC00124",
+  "character_name": "Veil Relative Strength",
+  "character_definition": "The thickness and relative strength of a veil, and the overall developments that occur during the lifespan of the veil",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Weak",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Strong",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00271",
+  "name": "Strong",
+  "character_code": "FCC00124",
+  "character_name": "Veil Relative Strength",
+  "character_definition": "The thickness and relative strength of a veil, and the overall developments that occur during the lifespan of the veil",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Weak",
+    "definition": null
+   },
+   {
+    "name": "Moderate",
+    "definition": null
+   },
+   {
+    "name": "Strong",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00272",
+  "name": "Two Rings (from 2 veils)",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00273",
+  "name": "Doubly-flared Ring",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00274",
+  "name": "Cogwheel Stellate",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00275",
+  "name": "Floccose (downy tufts)",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00276",
+  "name": "Cortinate PV & Fibrillose Annular Zone",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00277",
+  "name": "Single Ring thick on edge",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00278",
+  "name": "Pendant (hanging)",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00279",
+  "name": "Subperonate",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00280",
+  "name": "Peronate (w/\"boot\")",
+  "character_code": "FCC00129",
+  "character_name": "Universal Veil Appearance",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Two Rings (from 2 veils)",
+    "definition": null
+   },
+   {
+    "name": "Doubly-flared Ring",
+    "definition": null
+   },
+   {
+    "name": "Cogwheel Stellate",
+    "definition": null
+   },
+   {
+    "name": "Floccose (downy tufts)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate PV & Fibrillose Annular Zone",
+    "definition": null
+   },
+   {
+    "name": "Single Ring thick on edge",
+    "definition": null
+   },
+   {
+    "name": "Pendant (hanging)",
+    "definition": null
+   },
+   {
+    "name": "Subperonate",
+    "definition": null
+   },
+   {
+    "name": "Peronate (w/\"boot\")",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00281",
+  "name": "Disappearing",
+  "character_code": "FCC00130",
+  "character_name": "Universal Veil Fate",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Disappearing",
+    "definition": null
+   },
+   {
+    "name": "Leaving fragments on cap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00282",
+  "name": "Leaving fragments on cap",
+  "character_code": "FCC00130",
+  "character_name": "Universal Veil Fate",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Disappearing",
+    "definition": null
+   },
+   {
+    "name": "Leaving fragments on cap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00283",
+  "name": "Membranous (skin-like)",
+  "character_code": "FCC00131",
+  "character_name": "Universal Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00284",
+  "name": "Cortinate (cobwebby)",
+  "character_code": "FCC00131",
+  "character_name": "Universal Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00285",
+  "name": "Fibrillose (thready)",
+  "character_code": "FCC00131",
+  "character_name": "Universal Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00286",
+  "name": "Gelatinous (slimy)",
+  "character_code": "FCC00131",
+  "character_name": "Universal Veil Texture",
+  "character_definition": null,
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Membranous (skin-like)",
+    "definition": null
+   },
+   {
+    "name": "Cortinate (cobwebby)",
+    "definition": null
+   },
+   {
+    "name": "Fibrillose (thready)",
+    "definition": null
+   },
+   {
+    "name": "Gelatinous (slimy)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00287",
+  "name": "Evanescent",
+  "character_code": "FCC00135",
+  "character_name": "Volva Persistence",
+  "character_definition": "Presence of volva and its evanescence and persistence",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Evanescent",
+    "definition": null
+   },
+   {
+    "name": "Persistent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00288",
+  "name": "Persistent",
+  "character_code": "FCC00135",
+  "character_name": "Volva Persistence",
+  "character_definition": "Presence of volva and its evanescence and persistence",
+  "part": "Veil",
+  "sibling_options": [
+   {
+    "name": "Evanescent",
+    "definition": null
+   },
+   {
+    "name": "Persistent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00289",
+  "name": "Central",
+  "character_code": "FCC00138",
+  "character_name": "Stem Location",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Central",
+    "definition": null
+   },
+   {
+    "name": "Eccentric - off-center",
+    "definition": null
+   },
+   {
+    "name": "Lateral - attached at margin",
+    "definition": null
+   },
+   {
+    "name": "Sessile - missing",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00290",
+  "name": "Eccentric - off-center",
+  "character_code": "FCC00138",
+  "character_name": "Stem Location",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Central",
+    "definition": null
+   },
+   {
+    "name": "Eccentric - off-center",
+    "definition": null
+   },
+   {
+    "name": "Lateral - attached at margin",
+    "definition": null
+   },
+   {
+    "name": "Sessile - missing",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00291",
+  "name": "Lateral - attached at margin",
+  "character_code": "FCC00138",
+  "character_name": "Stem Location",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Central",
+    "definition": null
+   },
+   {
+    "name": "Eccentric - off-center",
+    "definition": null
+   },
+   {
+    "name": "Lateral - attached at margin",
+    "definition": null
+   },
+   {
+    "name": "Sessile - missing",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00292",
+  "name": "Sessile - missing",
+  "character_code": "FCC00138",
+  "character_name": "Stem Location",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Central",
+    "definition": null
+   },
+   {
+    "name": "Eccentric - off-center",
+    "definition": null
+   },
+   {
+    "name": "Lateral - attached at margin",
+    "definition": null
+   },
+   {
+    "name": "Sessile - missing",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00352",
+  "name": "Fragile",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00353",
+  "name": "Pliable",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00354",
+  "name": "Chalky",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00355",
+  "name": "Rigid",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00358",
+  "name": "Firm",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00359",
+  "name": "Woody",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00360",
+  "name": "Corky",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00361",
+  "name": "Leathery (coriaceous)",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00362",
+  "name": "Breaking with a snap",
+  "character_code": "FCC00156",
+  "character_name": "Stem Texture (Consistency)",
+  "character_definition": null,
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Pliable",
+    "definition": null
+   },
+   {
+    "name": "Chalky",
+    "definition": null
+   },
+   {
+    "name": "Rigid",
+    "definition": null
+   },
+   {
+    "name": "Fibrous (Fleshy-Fibrous)",
+    "definition": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
+   },
+   {
+    "name": "Cartilaginous",
+    "definition": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
+   },
+   {
+    "name": "Firm",
+    "definition": null
+   },
+   {
+    "name": "Woody",
+    "definition": null
+   },
+   {
+    "name": "Corky",
+    "definition": null
+   },
+   {
+    "name": "Leathery (coriaceous)",
+    "definition": null
+   },
+   {
+    "name": "Breaking with a snap",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00381",
+  "name": "Amyloid",
+  "character_code": "FCC00175",
+  "character_name": "Basal Mycelium Amyloidity",
+  "character_definition": "Amyloidity of the basal mycelium cells",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00383",
+  "name": "Dextrinoid",
+  "character_code": "FCC00175",
+  "character_name": "Basal Mycelium Amyloidity",
+  "character_definition": "Amyloidity of the basal mycelium cells",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00384",
+  "name": "Flexuose",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00385",
+  "name": "Straight",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00386",
+  "name": "Multiple forms",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00387",
+  "name": "Extremely flexuose",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00388",
+  "name": "Somewhat flexuose",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00389",
+  "name": "Consistently straight",
+  "character_code": "FCC00178",
+  "character_name": "Stem Form",
+  "character_definition": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Flexuose",
+    "definition": null
+   },
+   {
+    "name": "Straight",
+    "definition": null
+   },
+   {
+    "name": "Multiple forms",
+    "definition": null
+   },
+   {
+    "name": "Extremely flexuose",
+    "definition": null
+   },
+   {
+    "name": "Somewhat flexuose",
+    "definition": null
+   },
+   {
+    "name": "Consistently straight",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00391",
+  "name": "Strict",
+  "character_code": "FCC00185",
+  "character_name": "Stem Longitudinal Lines",
+  "character_definition": "Stipe possesses strict or relaxed longitudinal lines",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Strict",
+    "definition": null
+   },
+   {
+    "name": "Relaxed",
+    "definition": null
+   },
+   {
+    "name": "Absent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00392",
+  "name": "Relaxed",
+  "character_code": "FCC00185",
+  "character_name": "Stem Longitudinal Lines",
+  "character_definition": "Stipe possesses strict or relaxed longitudinal lines",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Strict",
+    "definition": null
+   },
+   {
+    "name": "Relaxed",
+    "definition": null
+   },
+   {
+    "name": "Absent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00393",
+  "name": "Absent",
+  "character_code": "FCC00185",
+  "character_name": "Stem Longitudinal Lines",
+  "character_definition": "Stipe possesses strict or relaxed longitudinal lines",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Strict",
+    "definition": null
+   },
+   {
+    "name": "Relaxed",
+    "definition": null
+   },
+   {
+    "name": "Absent",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00394",
+  "name": "Peeling up",
+  "character_code": "FCC00189",
+  "character_name": "Stem Surface Tissue Peeling",
+  "character_definition": "Stipe surface tissue peeling up or down. (See: Mushroom Observer List)",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Peeling up",
+    "definition": null
+   },
+   {
+    "name": "Peeling down",
+    "definition": null
+   },
+   {
+    "name": "None",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00395",
+  "name": "Peeling down",
+  "character_code": "FCC00189",
+  "character_name": "Stem Surface Tissue Peeling",
+  "character_definition": "Stipe surface tissue peeling up or down. (See: Mushroom Observer List)",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Peeling up",
+    "definition": null
+   },
+   {
+    "name": "Peeling down",
+    "definition": null
+   },
+   {
+    "name": "None",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00397",
+  "name": "Tapered upward",
+  "character_code": "FCC00196",
+  "character_name": "Stem Taper",
+  "character_definition": "Stipe is tapered upward or downward",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Tapered upward",
+    "definition": null
+   },
+   {
+    "name": "Tapered downward",
+    "definition": null
+   },
+   {
+    "name": "Equal",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00398",
+  "name": "Tapered downward",
+  "character_code": "FCC00196",
+  "character_name": "Stem Taper",
+  "character_definition": "Stipe is tapered upward or downward",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Tapered upward",
+    "definition": null
+   },
+   {
+    "name": "Tapered downward",
+    "definition": null
+   },
+   {
+    "name": "Equal",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00399",
+  "name": "Equal",
+  "character_code": "FCC00196",
+  "character_name": "Stem Taper",
+  "character_definition": "Stipe is tapered upward or downward",
+  "part": "Stem",
+  "sibling_options": [
+   {
+    "name": "Tapered upward",
+    "definition": null
+   },
+   {
+    "name": "Tapered downward",
+    "definition": null
+   },
+   {
+    "name": "Equal",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00420",
+  "name": "Saprophytic",
+  "character_code": "FCC00211",
+  "character_name": "Nutrition Mode",
+  "character_definition": "Mode Of Nutrition (Saprophytic, Parasitic, Endophytic, Ectomycorrhizal, Symbiotic, etc.)",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Saprophytic",
+    "definition": null
+   },
+   {
+    "name": "Parasitic",
+    "definition": null
+   },
+   {
+    "name": "Endophytic",
+    "definition": null
+   },
+   {
+    "name": "Ectomycorrhizal",
+    "definition": null
+   },
+   {
+    "name": "Symbiotic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00421",
+  "name": "Parasitic",
+  "character_code": "FCC00211",
+  "character_name": "Nutrition Mode",
+  "character_definition": "Mode Of Nutrition (Saprophytic, Parasitic, Endophytic, Ectomycorrhizal, Symbiotic, etc.)",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Saprophytic",
+    "definition": null
+   },
+   {
+    "name": "Parasitic",
+    "definition": null
+   },
+   {
+    "name": "Endophytic",
+    "definition": null
+   },
+   {
+    "name": "Ectomycorrhizal",
+    "definition": null
+   },
+   {
+    "name": "Symbiotic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00422",
+  "name": "Endophytic",
+  "character_code": "FCC00211",
+  "character_name": "Nutrition Mode",
+  "character_definition": "Mode Of Nutrition (Saprophytic, Parasitic, Endophytic, Ectomycorrhizal, Symbiotic, etc.)",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Saprophytic",
+    "definition": null
+   },
+   {
+    "name": "Parasitic",
+    "definition": null
+   },
+   {
+    "name": "Endophytic",
+    "definition": null
+   },
+   {
+    "name": "Ectomycorrhizal",
+    "definition": null
+   },
+   {
+    "name": "Symbiotic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00423",
+  "name": "Ectomycorrhizal",
+  "character_code": "FCC00211",
+  "character_name": "Nutrition Mode",
+  "character_definition": "Mode Of Nutrition (Saprophytic, Parasitic, Endophytic, Ectomycorrhizal, Symbiotic, etc.)",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Saprophytic",
+    "definition": null
+   },
+   {
+    "name": "Parasitic",
+    "definition": null
+   },
+   {
+    "name": "Endophytic",
+    "definition": null
+   },
+   {
+    "name": "Ectomycorrhizal",
+    "definition": null
+   },
+   {
+    "name": "Symbiotic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00424",
+  "name": "Symbiotic",
+  "character_code": "FCC00211",
+  "character_name": "Nutrition Mode",
+  "character_definition": "Mode Of Nutrition (Saprophytic, Parasitic, Endophytic, Ectomycorrhizal, Symbiotic, etc.)",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Saprophytic",
+    "definition": null
+   },
+   {
+    "name": "Parasitic",
+    "definition": null
+   },
+   {
+    "name": "Endophytic",
+    "definition": null
+   },
+   {
+    "name": "Ectomycorrhizal",
+    "definition": null
+   },
+   {
+    "name": "Symbiotic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00426",
+  "name": "Unknown",
+  "character_code": "FCC00220",
+  "character_name": "Soil Type",
+  "character_definition": null,
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Unknown",
+    "definition": null
+   },
+   {
+    "name": "Loam",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00427",
+  "name": "Loam",
+  "character_code": "FCC00220",
+  "character_name": "Soil Type",
+  "character_definition": null,
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "Unknown",
+    "definition": null
+   },
+   {
+    "name": "Loam",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00428",
+  "name": "January",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00429",
+  "name": "February",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00430",
+  "name": "March",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00431",
+  "name": "April",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00432",
+  "name": "May",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00433",
+  "name": "June",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00434",
+  "name": "July",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00435",
+  "name": "August",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00436",
+  "name": "September",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00437",
+  "name": "October",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00438",
+  "name": "November",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00439",
+  "name": "December",
+  "character_code": "FCC00225",
+  "character_name": "Natural Fruiting Time of Year",
+  "character_definition": "Time of year of natural fruiting",
+  "part": "Habitat and Ecology",
+  "sibling_options": [
+   {
+    "name": "January",
+    "definition": null
+   },
+   {
+    "name": "February",
+    "definition": null
+   },
+   {
+    "name": "March",
+    "definition": null
+   },
+   {
+    "name": "April",
+    "definition": null
+   },
+   {
+    "name": "May",
+    "definition": null
+   },
+   {
+    "name": "June",
+    "definition": null
+   },
+   {
+    "name": "July",
+    "definition": null
+   },
+   {
+    "name": "August",
+    "definition": null
+   },
+   {
+    "name": "September",
+    "definition": null
+   },
+   {
+    "name": "October",
+    "definition": null
+   },
+   {
+    "name": "November",
+    "definition": null
+   },
+   {
+    "name": "December",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00440",
+  "name": "Fragile",
+  "character_code": "FCC00233",
+  "character_name": "Fruitbody Build",
+  "character_definition": "Basidiocarps are fragile, of normal build, or tough",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Normal",
+    "definition": null
+   },
+   {
+    "name": "Tough",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00441",
+  "name": "Normal",
+  "character_code": "FCC00233",
+  "character_name": "Fruitbody Build",
+  "character_definition": "Basidiocarps are fragile, of normal build, or tough",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Normal",
+    "definition": null
+   },
+   {
+    "name": "Tough",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00442",
+  "name": "Tough",
+  "character_code": "FCC00233",
+  "character_name": "Fruitbody Build",
+  "character_definition": "Basidiocarps are fragile, of normal build, or tough",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Fragile",
+    "definition": null
+   },
+   {
+    "name": "Normal",
+    "definition": null
+   },
+   {
+    "name": "Tough",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00444",
+  "name": "Subtle",
+  "character_code": "FCC00234",
+  "character_name": "Handling Color Change",
+  "character_definition": "No – or subtle – or drastic color change upon handling specimens and the color(s)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Subtle",
+    "definition": null
+   },
+   {
+    "name": "Drastic",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00445",
+  "name": "Drastic",
+  "character_code": "FCC00234",
+  "character_name": "Handling Color Change",
+  "character_definition": "No – or subtle – or drastic color change upon handling specimens and the color(s)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "None",
+    "definition": null
+   },
+   {
+    "name": "Subtle",
+    "definition": null
+   },
+   {
+    "name": "Drastic",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00446",
+  "name": "Common",
+  "character_code": "FCC00260",
+  "character_name": "Commonness or Rarity",
+  "character_definition": "Commonness or rarity",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Common",
+    "definition": null
+   },
+   {
+    "name": "Occasional",
+    "definition": null
+   },
+   {
+    "name": "Rare",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00447",
+  "name": "Occasional",
+  "character_code": "FCC00260",
+  "character_name": "Commonness or Rarity",
+  "character_definition": "Commonness or rarity",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Common",
+    "definition": null
+   },
+   {
+    "name": "Occasional",
+    "definition": null
+   },
+   {
+    "name": "Rare",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00448",
+  "name": "Rare",
+  "character_code": "FCC00260",
+  "character_name": "Commonness or Rarity",
+  "character_definition": "Commonness or rarity",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Common",
+    "definition": null
+   },
+   {
+    "name": "Occasional",
+    "definition": null
+   },
+   {
+    "name": "Rare",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00449",
+  "name": "Thin",
+  "character_code": "FCC00261",
+  "character_name": "Fleshiness When Fresh",
+  "character_definition": "How fleshy the freshly harvested mushrooms are",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Thin",
+    "definition": null
+   },
+   {
+    "name": "Moderately fleshy",
+    "definition": null
+   },
+   {
+    "name": "Very fleshy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00450",
+  "name": "Moderately fleshy",
+  "character_code": "FCC00261",
+  "character_name": "Fleshiness When Fresh",
+  "character_definition": "How fleshy the freshly harvested mushrooms are",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Thin",
+    "definition": null
+   },
+   {
+    "name": "Moderately fleshy",
+    "definition": null
+   },
+   {
+    "name": "Very fleshy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00451",
+  "name": "Very fleshy",
+  "character_code": "FCC00261",
+  "character_name": "Fleshiness When Fresh",
+  "character_definition": "How fleshy the freshly harvested mushrooms are",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Thin",
+    "definition": null
+   },
+   {
+    "name": "Moderately fleshy",
+    "definition": null
+   },
+   {
+    "name": "Very fleshy",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00452",
+  "name": "Ammonia (NH4OH, Ammonium Hydroxide)",
+  "character_code": "FCC00281",
+  "character_name": "Field Chemical Reaction Test (General)",
+  "character_definition": "Field chemical reaction test (KOH, etc.) [See dedicated section further down]",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Ammonia (NH4OH, Ammonium Hydroxide)",
+    "definition": null
+   },
+   {
+    "name": "KOH (Potassium Hydroxide) - 3%",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00453",
+  "name": "KOH (Potassium Hydroxide) - 3%",
+  "character_code": "FCC00281",
+  "character_name": "Field Chemical Reaction Test (General)",
+  "character_definition": "Field chemical reaction test (KOH, etc.) [See dedicated section further down]",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Ammonia (NH4OH, Ammonium Hydroxide)",
+    "definition": null
+   },
+   {
+    "name": "KOH (Potassium Hydroxide) - 3%",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00499",
+  "name": "Cutis",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00500",
+  "name": "Dry Cutis",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00501",
+  "name": "Ixocutis",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00502",
+  "name": "Hymeniderm",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00503",
+  "name": "Pluristratous Hymeniderm",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00504",
+  "name": "Hymeniform",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00505",
+  "name": "Trichoderm",
+  "character_code": "FCC00287",
+  "character_name": "Pileipellis Pattern",
+  "character_definition": "Pileipellis pattern (Cutis, Dry Cutis, Ixocutis, Hymeniderm, Trichoderm, etc.)",
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Cutis",
+    "definition": null
+   },
+   {
+    "name": "Dry Cutis",
+    "definition": null
+   },
+   {
+    "name": "Ixocutis",
+    "definition": null
+   },
+   {
+    "name": "Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Pluristratous Hymeniderm",
+    "definition": null
+   },
+   {
+    "name": "Hymeniform",
+    "definition": null
+   },
+   {
+    "name": "Trichoderm",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00507",
+  "name": "Manual",
+  "character_code": "FCC00313",
+  "character_name": "Spore Measurement Method",
+  "character_definition": "How the spore sizes were measured. Spore sizes are only as reliable as the sample behind them: software measurement of many spores and hand measurement of a few are not equally precise. Record Spore Measurement Method and Number of Spores Measured with every spore size.",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Manual",
+    "definition": null
+   },
+   {
+    "name": "Software-assisted (e.g. Piximètre, ImageJ)",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00508",
+  "name": "Software-assisted (e.g. Piximètre, ImageJ)",
+  "character_code": "FCC00313",
+  "character_name": "Spore Measurement Method",
+  "character_definition": "How the spore sizes were measured. Spore sizes are only as reliable as the sample behind them: software measurement of many spores and hand measurement of a few are not equally precise. Record Spore Measurement Method and Number of Spores Measured with every spore size.",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Manual",
+    "definition": null
+   },
+   {
+    "name": "Software-assisted (e.g. Piximètre, ImageJ)",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00510",
+  "name": "Parallel",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00511",
+  "name": "Subregular",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00512",
+  "name": "Interwoven",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00514",
+  "name": "Divergent (Bilateral) & Multi-Sized",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00515",
+  "name": "Convergent",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00516",
+  "name": "Subcellular",
+  "character_code": "FCC00358",
+  "character_name": "Gill Trama Pattern",
+  "character_definition": "Gill trama pattern (Parallel, Interwoven, Divergent [Bilateral], etc.)",
+  "part": "Gills",
+  "sibling_options": [
+   {
+    "name": "Parallel",
+    "definition": null
+   },
+   {
+    "name": "Subregular",
+    "definition": null
+   },
+   {
+    "name": "Interwoven",
+    "definition": null
+   },
+   {
+    "name": "Divergent",
+    "definition": "Also called: Bilateral; Bilateral"
+   },
+   {
+    "name": "Divergent (Bilateral) & Multi-Sized",
+    "definition": null
+   },
+   {
+    "name": "Convergent",
+    "definition": null
+   },
+   {
+    "name": "Subcellular",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00518",
+  "name": "Amyloid",
+  "character_code": "FCC00397",
+  "character_name": "Cell Reaction Melzer's",
+  "character_definition": "Cell chemical reaction test (KOH, Lugol’s, Melzer’s, etc)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00520",
+  "name": "Dextrinoid",
+  "character_code": "FCC00397",
+  "character_name": "Cell Reaction Melzer's",
+  "character_definition": "Cell chemical reaction test (KOH, Lugol’s, Melzer’s, etc)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00521",
+  "name": "Amyloid",
+  "character_code": "FCC00407",
+  "character_name": "Spore Reaction Melzer's",
+  "character_definition": "Melzer’s Reagent: Used to test whether spores are amyloid, nonamyloid, or dextrinoid.",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00523",
+  "name": "Dextrinoid",
+  "character_code": "FCC00407",
+  "character_name": "Spore Reaction Melzer's",
+  "character_definition": "Melzer’s Reagent: Used to test whether spores are amyloid, nonamyloid, or dextrinoid.",
+  "part": "Spores",
+  "sibling_options": [
+   {
+    "name": "Amyloid",
+    "definition": null
+   },
+   {
+    "name": "Inamyloid",
+    "definition": "Also called: Nonamyloid"
+   },
+   {
+    "name": "Dextrinoid",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00524",
+  "name": "LC-MS",
+  "character_code": "FCC00408",
+  "character_name": "Lab Analysis Method",
+  "character_definition": "This generally refers to Liquid Chromatography/Mass Spectrometry (LC-MS), Gas Chromatography (GC), or High-Performance Liquid Chromatography (HPLC).",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "LC-MS",
+    "definition": null
+   },
+   {
+    "name": "GC",
+    "definition": null
+   },
+   {
+    "name": "HPLC",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00525",
+  "name": "GC",
+  "character_code": "FCC00408",
+  "character_name": "Lab Analysis Method",
+  "character_definition": "This generally refers to Liquid Chromatography/Mass Spectrometry (LC-MS), Gas Chromatography (GC), or High-Performance Liquid Chromatography (HPLC).",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "LC-MS",
+    "definition": null
+   },
+   {
+    "name": "GC",
+    "definition": null
+   },
+   {
+    "name": "HPLC",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00526",
+  "name": "HPLC",
+  "character_code": "FCC00408",
+  "character_name": "Lab Analysis Method",
+  "character_definition": "This generally refers to Liquid Chromatography/Mass Spectrometry (LC-MS), Gas Chromatography (GC), or High-Performance Liquid Chromatography (HPLC).",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "LC-MS",
+    "definition": null
+   },
+   {
+    "name": "GC",
+    "definition": null
+   },
+   {
+    "name": "HPLC",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00528",
+  "name": "Cap",
+  "character_code": "FCC00409",
+  "character_name": "Tissue Tested",
+  "character_definition": "Testing caps, stems, gill tissue, and mycelium separately.",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Cap",
+    "definition": null
+   },
+   {
+    "name": "Stem",
+    "definition": null
+   },
+   {
+    "name": "Gill Tissue",
+    "definition": null
+   },
+   {
+    "name": "Mycelium",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00529",
+  "name": "Stem",
+  "character_code": "FCC00409",
+  "character_name": "Tissue Tested",
+  "character_definition": "Testing caps, stems, gill tissue, and mycelium separately.",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Cap",
+    "definition": null
+   },
+   {
+    "name": "Stem",
+    "definition": null
+   },
+   {
+    "name": "Gill Tissue",
+    "definition": null
+   },
+   {
+    "name": "Mycelium",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00530",
+  "name": "Gill Tissue",
+  "character_code": "FCC00409",
+  "character_name": "Tissue Tested",
+  "character_definition": "Testing caps, stems, gill tissue, and mycelium separately.",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Cap",
+    "definition": null
+   },
+   {
+    "name": "Stem",
+    "definition": null
+   },
+   {
+    "name": "Gill Tissue",
+    "definition": null
+   },
+   {
+    "name": "Mycelium",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00531",
+  "name": "Mycelium",
+  "character_code": "FCC00409",
+  "character_name": "Tissue Tested",
+  "character_definition": "Testing caps, stems, gill tissue, and mycelium separately.",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Cap",
+    "definition": null
+   },
+   {
+    "name": "Stem",
+    "definition": null
+   },
+   {
+    "name": "Gill Tissue",
+    "definition": null
+   },
+   {
+    "name": "Mycelium",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00532",
+  "name": "Compatible",
+  "character_code": "FCC00419",
+  "character_name": "Mating Compatibility (Agar)",
+  "character_definition": "Agar petri dishes showing compatibility or incompatibility between strains.",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Compatible",
+    "definition": null
+   },
+   {
+    "name": "Incompatible",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00533",
+  "name": "Incompatible",
+  "character_code": "FCC00419",
+  "character_name": "Mating Compatibility (Agar)",
+  "character_definition": "Agar petri dishes showing compatibility or incompatibility between strains.",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Compatible",
+    "definition": null
+   },
+   {
+    "name": "Incompatible",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00534",
+  "name": "Thin-walled",
+  "character_code": "FCC00426",
+  "character_name": "Hyphal Wall Thickness",
+  "character_definition": "The presence or absence of thin or thick-walled hyphae",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Thin-walled",
+    "definition": null
+   },
+   {
+    "name": "Thick-walled",
+    "definition": null
+   },
+   {
+    "name": "Both",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00535",
+  "name": "Thick-walled",
+  "character_code": "FCC00426",
+  "character_name": "Hyphal Wall Thickness",
+  "character_definition": "The presence or absence of thin or thick-walled hyphae",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Thin-walled",
+    "definition": null
+   },
+   {
+    "name": "Thick-walled",
+    "definition": null
+   },
+   {
+    "name": "Both",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00536",
+  "name": "Both",
+  "character_code": "FCC00426",
+  "character_name": "Hyphal Wall Thickness",
+  "character_definition": "The presence or absence of thin or thick-walled hyphae",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Thin-walled",
+    "definition": null
+   },
+   {
+    "name": "Thick-walled",
+    "definition": null
+   },
+   {
+    "name": "Both",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00537",
+  "name": "Circular",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00538",
+  "name": "Filamentous",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00539",
+  "name": "Rhizomorphic",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00571",
+  "name": "Aerial",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00572",
+  "name": "Appressed",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00573",
+  "name": "Cottony",
+  "character_code": "FCC00437",
+  "character_name": "Colony Shape",
+  "character_definition": "Shape-Form (Circular, Filamentous, Rhizomorphic, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Circular",
+    "definition": null
+   },
+   {
+    "name": "Filamentous",
+    "definition": null
+   },
+   {
+    "name": "Rhizomorphic",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "Aerial",
+    "definition": null
+   },
+   {
+    "name": "Appressed",
+    "definition": null
+   },
+   {
+    "name": "Cottony",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00574",
+  "name": "Smooth",
+  "character_code": "FCC00441",
+  "character_name": "Colony Surface",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Glistening",
+    "definition": null
+   },
+   {
+    "name": "Rough",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Dull",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00575",
+  "name": "Glistening",
+  "character_code": "FCC00441",
+  "character_name": "Colony Surface",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Glistening",
+    "definition": null
+   },
+   {
+    "name": "Rough",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Dull",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00576",
+  "name": "Rough",
+  "character_code": "FCC00441",
+  "character_name": "Colony Surface",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Glistening",
+    "definition": null
+   },
+   {
+    "name": "Rough",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Dull",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00577",
+  "name": "Wrinkled",
+  "character_code": "FCC00441",
+  "character_name": "Colony Surface",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Glistening",
+    "definition": null
+   },
+   {
+    "name": "Rough",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Dull",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00578",
+  "name": "Dull",
+  "character_code": "FCC00441",
+  "character_name": "Colony Surface",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Glistening",
+    "definition": null
+   },
+   {
+    "name": "Rough",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Dull",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00580",
+  "name": "Transparent",
+  "character_code": "FCC00442",
+  "character_name": "Colony Opacity",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Transparent",
+    "definition": null
+   },
+   {
+    "name": "Translucent",
+    "definition": null
+   },
+   {
+    "name": "Opaque",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00581",
+  "name": "Translucent",
+  "character_code": "FCC00442",
+  "character_name": "Colony Opacity",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Transparent",
+    "definition": null
+   },
+   {
+    "name": "Translucent",
+    "definition": null
+   },
+   {
+    "name": "Opaque",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00582",
+  "name": "Opaque",
+  "character_code": "FCC00442",
+  "character_name": "Colony Opacity",
+  "character_definition": "Size, Elevation, Margin, Surface, and Opacity of the colony",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Transparent",
+    "definition": null
+   },
+   {
+    "name": "Translucent",
+    "definition": null
+   },
+   {
+    "name": "Opaque",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00541",
+  "name": "Gravitropism",
+  "character_code": "FCC00447",
+  "character_name": "Mycelium Tropisms",
+  "character_definition": "Presence of tropisms (gravitropism, phototropism, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Gravitropism",
+    "definition": null
+   },
+   {
+    "name": "Phototropism",
+    "definition": null
+   },
+   {
+    "name": "Thigmotropism",
+    "definition": null
+   },
+   {
+    "name": "Aerotropism",
+    "definition": null
+   },
+   {
+    "name": "Galvanotropism",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00542",
+  "name": "Phototropism",
+  "character_code": "FCC00447",
+  "character_name": "Mycelium Tropisms",
+  "character_definition": "Presence of tropisms (gravitropism, phototropism, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Gravitropism",
+    "definition": null
+   },
+   {
+    "name": "Phototropism",
+    "definition": null
+   },
+   {
+    "name": "Thigmotropism",
+    "definition": null
+   },
+   {
+    "name": "Aerotropism",
+    "definition": null
+   },
+   {
+    "name": "Galvanotropism",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00543",
+  "name": "Thigmotropism",
+  "character_code": "FCC00447",
+  "character_name": "Mycelium Tropisms",
+  "character_definition": "Presence of tropisms (gravitropism, phototropism, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Gravitropism",
+    "definition": null
+   },
+   {
+    "name": "Phototropism",
+    "definition": null
+   },
+   {
+    "name": "Thigmotropism",
+    "definition": null
+   },
+   {
+    "name": "Aerotropism",
+    "definition": null
+   },
+   {
+    "name": "Galvanotropism",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00544",
+  "name": "Aerotropism",
+  "character_code": "FCC00447",
+  "character_name": "Mycelium Tropisms",
+  "character_definition": "Presence of tropisms (gravitropism, phototropism, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Gravitropism",
+    "definition": null
+   },
+   {
+    "name": "Phototropism",
+    "definition": null
+   },
+   {
+    "name": "Thigmotropism",
+    "definition": null
+   },
+   {
+    "name": "Aerotropism",
+    "definition": null
+   },
+   {
+    "name": "Galvanotropism",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00545",
+  "name": "Galvanotropism",
+  "character_code": "FCC00447",
+  "character_name": "Mycelium Tropisms",
+  "character_definition": "Presence of tropisms (gravitropism, phototropism, etc.)",
+  "part": "Mycelium",
+  "sibling_options": [
+   {
+    "name": "Gravitropism",
+    "definition": null
+   },
+   {
+    "name": "Phototropism",
+    "definition": null
+   },
+   {
+    "name": "Thigmotropism",
+    "definition": null
+   },
+   {
+    "name": "Aerotropism",
+    "definition": null
+   },
+   {
+    "name": "Galvanotropism",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00547",
+  "name": "RPB1",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00548",
+  "name": "RPB2",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00549",
+  "name": "LSU",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00550",
+  "name": "SSU",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00551",
+  "name": "tef1-α",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00584",
+  "name": "CO1",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00585",
+  "name": "COX1",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00586",
+  "name": "RPB1-intron 2",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00587",
+  "name": "18S",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00588",
+  "name": "25S",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00589",
+  "name": "β-tubulin II (TUB2)",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00590",
+  "name": "γ-actin (ACT)",
+  "character_code": "FCC00452",
+  "character_name": "Additional Region Sequences",
+  "character_definition": "Additional regions for comparative studies (RPB1, RPB2, LSU, SSU, tef1-α, etc.)",
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "RPB1",
+    "definition": null
+   },
+   {
+    "name": "RPB2",
+    "definition": null
+   },
+   {
+    "name": "LSU",
+    "definition": null
+   },
+   {
+    "name": "SSU",
+    "definition": null
+   },
+   {
+    "name": "tef1-α",
+    "definition": null
+   },
+   {
+    "name": "Other",
+    "definition": null
+   },
+   {
+    "name": "CO1",
+    "definition": null
+   },
+   {
+    "name": "COX1",
+    "definition": null
+   },
+   {
+    "name": "RPB1-intron 2",
+    "definition": null
+   },
+   {
+    "name": "18S",
+    "definition": null
+   },
+   {
+    "name": "25S",
+    "definition": null
+   },
+   {
+    "name": "β-tubulin II (TUB2)",
+    "definition": null
+   },
+   {
+    "name": "γ-actin (ACT)",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00553",
+  "name": "Perennial",
+  "character_code": "FCC00720",
+  "character_name": "Perennial or Annual",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Perennial",
+    "definition": null
+   },
+   {
+    "name": "Annual",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00554",
+  "name": "Annual",
+  "character_code": "FCC00720",
+  "character_name": "Perennial or Annual",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Perennial",
+    "definition": null
+   },
+   {
+    "name": "Annual",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00555",
+  "name": "Uniform",
+  "character_code": "FCC00732",
+  "character_name": "Flesh Layer Uniform or Duplex",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Uniform",
+    "definition": null
+   },
+   {
+    "name": "Duplex",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00556",
+  "name": "Duplex",
+  "character_code": "FCC00732",
+  "character_name": "Flesh Layer Uniform or Duplex",
+  "character_definition": null,
+  "part": "Whole Fungus",
+  "sibling_options": [
+   {
+    "name": "Uniform",
+    "definition": null
+   },
+   {
+    "name": "Duplex",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00557",
+  "name": "Single",
+  "character_code": "FCC00736",
+  "character_name": "Tube Layer Single or Stratified",
+  "character_definition": null,
+  "part": "Pores and Tubes",
+  "sibling_options": [
+   {
+    "name": "Single",
+    "definition": null
+   },
+   {
+    "name": "Stratified",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00558",
+  "name": "Stratified",
+  "character_code": "FCC00736",
+  "character_name": "Tube Layer Single or Stratified",
+  "character_definition": null,
+  "part": "Pores and Tubes",
+  "sibling_options": [
+   {
+    "name": "Single",
+    "definition": null
+   },
+   {
+    "name": "Stratified",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00559",
+  "name": "Smooth",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00560",
+  "name": "Wrinkled",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00561",
+  "name": "Concentrically Zoned",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00562",
+  "name": "Sulcate",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00563",
+  "name": "Soft",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00564",
+  "name": "Hard",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00565",
+  "name": "Encrusted",
+  "character_code": "FCC00738",
+  "character_name": "Upper Surface Features",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Smooth",
+    "definition": null
+   },
+   {
+    "name": "Wrinkled",
+    "definition": null
+   },
+   {
+    "name": "Concentrically Zoned",
+    "definition": null
+   },
+   {
+    "name": "Sulcate",
+    "definition": null
+   },
+   {
+    "name": "Soft",
+    "definition": null
+   },
+   {
+    "name": "Hard",
+    "definition": null
+   },
+   {
+    "name": "Encrusted",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00566",
+  "name": "Tufted",
+  "character_code": "FCC00739",
+  "character_name": "Upper Surface Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tufted",
+    "definition": null
+   },
+   {
+    "name": "Glabrous",
+    "definition": null
+   },
+   {
+    "name": "Tomentose",
+    "definition": null
+   },
+   {
+    "name": "Hirsute",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00567",
+  "name": "Glabrous",
+  "character_code": "FCC00739",
+  "character_name": "Upper Surface Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tufted",
+    "definition": null
+   },
+   {
+    "name": "Glabrous",
+    "definition": null
+   },
+   {
+    "name": "Tomentose",
+    "definition": null
+   },
+   {
+    "name": "Hirsute",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00568",
+  "name": "Tomentose",
+  "character_code": "FCC00739",
+  "character_name": "Upper Surface Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tufted",
+    "definition": null
+   },
+   {
+    "name": "Glabrous",
+    "definition": null
+   },
+   {
+    "name": "Tomentose",
+    "definition": null
+   },
+   {
+    "name": "Hirsute",
+    "definition": null
+   }
+  ]
+ },
+ {
+  "code": "FCV00569",
+  "name": "Hirsute",
+  "character_code": "FCC00739",
+  "character_name": "Upper Surface Texture",
+  "character_definition": null,
+  "part": "Cap",
+  "sibling_options": [
+   {
+    "name": "Tufted",
+    "definition": null
+   },
+   {
+    "name": "Glabrous",
+    "definition": null
+   },
+   {
+    "name": "Tomentose",
+    "definition": null
+   },
+   {
+    "name": "Hirsute",
+    "definition": null
+   }
+  ]
+ }
+]
