@@ -1,0 +1,1613 @@
+[
+ {
+  "code": "FCC00413",
+  "name": "Novel Anticancer Chemical",
+  "scientific_name": "Novel Anticancer Compound",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00414",
+  "name": "Novel Antimosquito Chemical",
+  "scientific_name": "Novel Antimosquito Compound",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00415",
+  "name": "Novel Antinematode Chemical",
+  "scientific_name": "Novel Antinematode Compound",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00416",
+  "name": "Novel Antitick Chemical",
+  "scientific_name": "Novel Antitick Compound",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00417",
+  "name": "Novel Antiprotozoal Chemical",
+  "scientific_name": "Novel Antiprotozoal Compound",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00461",
+  "name": "Cyanescin Present",
+  "scientific_name": "Cyanescin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00462",
+  "name": "Cyanescin Quantity",
+  "scientific_name": "Cyanescin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00467",
+  "name": "1-Methylpsilocin Present",
+  "scientific_name": "1-Methylpsilocin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00468",
+  "name": "1-Methylpsilocin Quantity",
+  "scientific_name": "1-Methylpsilocin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00469",
+  "name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Present",
+  "scientific_name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00470",
+  "name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Quantity",
+  "scientific_name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00471",
+  "name": "4-Hydroxytryptophan Present",
+  "scientific_name": "4-Hydroxytryptophan Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00472",
+  "name": "4-Hydroxytryptophan Quantity",
+  "scientific_name": "4-Hydroxytryptophan Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00473",
+  "name": "4-Hydroxytryptamine Present",
+  "scientific_name": "4-Hydroxytryptamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00474",
+  "name": "4-Hydroxytryptamine Quantity",
+  "scientific_name": "4-Hydroxytryptamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00475",
+  "name": "4-Hydroxy-L-Tryptophan Present",
+  "scientific_name": "4-Hydroxy-L-Tryptophan Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00476",
+  "name": "4-Hydroxy-L-Tryptophan Quantity",
+  "scientific_name": "4-Hydroxy-L-Tryptophan Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00477",
+  "name": "4-Hydroxyindole Present",
+  "scientific_name": "4-Hydroxyindole Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00478",
+  "name": "4-Hydroxyindole Quantity",
+  "scientific_name": "4-Hydroxyindole Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00479",
+  "name": "4-HO-MET Present",
+  "scientific_name": "4-HO-MET Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00480",
+  "name": "4-HO-MET Quantity",
+  "scientific_name": "4-HO-MET Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00481",
+  "name": "4-HO-MiPT Present",
+  "scientific_name": "4-HO-MiPT Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00482",
+  "name": "4-HO-MiPT Quantity",
+  "scientific_name": "4-HO-MiPT Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00483",
+  "name": "5-Hydroxyindoleacetic Acid Present",
+  "scientific_name": "5-Hydroxyindoleacetic Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00484",
+  "name": "5-Hydroxyindoleacetic Acid Quantity",
+  "scientific_name": "5-Hydroxyindoleacetic Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00485",
+  "name": "5-Hydroxytryptamine Present",
+  "scientific_name": "5-Hydroxytryptamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00486",
+  "name": "5-Hydroxytryptamine Quantity",
+  "scientific_name": "5-Hydroxytryptamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00487",
+  "name": "5-Hydroxytryptophan Present",
+  "scientific_name": "5-Hydroxytryptophan Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00488",
+  "name": "5-Hydroxytryptophan Quantity",
+  "scientific_name": "5-Hydroxytryptophan Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00489",
+  "name": "5,6-Dihydroxyindole (DHI) Present",
+  "scientific_name": "5,6-Dihydroxyindole (DHI) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00490",
+  "name": "5,6-Dihydroxyindole (DHI) Quantity",
+  "scientific_name": "5,6-Dihydroxyindole (DHI) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00491",
+  "name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Present",
+  "scientific_name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00492",
+  "name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Quantity",
+  "scientific_name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00493",
+  "name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Present",
+  "scientific_name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00494",
+  "name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Quantity",
+  "scientific_name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00495",
+  "name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Present",
+  "scientific_name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00496",
+  "name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Quantity",
+  "scientific_name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00497",
+  "name": "15-Hydroxy-3,6-Dihydrolactarazulene Present",
+  "scientific_name": "15-Hydroxy-3,6-Dihydrolactarazulene Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00498",
+  "name": "15-Hydroxy-3,6-Dihydrolactarazulene Quantity",
+  "scientific_name": "15-Hydroxy-3,6-Dihydrolactarazulene Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00499",
+  "name": "15-Hydroxy-6,7-Dihydrolactarazulene Present",
+  "scientific_name": "15-Hydroxy-6,7-Dihydrolactarazulene Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00500",
+  "name": "15-Hydroxy-6,7-Dihydrolactarazulene Quantity",
+  "scientific_name": "15-Hydroxy-6,7-Dihydrolactarazulene Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00503",
+  "name": "Amanitins Present",
+  "scientific_name": "Amanitins Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00504",
+  "name": "Amanitins Quantity",
+  "scientific_name": "Amanitins Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00505",
+  "name": "Azulene Present",
+  "scientific_name": "Azulene Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00506",
+  "name": "Azulene Quantity",
+  "scientific_name": "Azulene Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00507",
+  "name": "β-Carbolines Present",
+  "scientific_name": "β-Carbolines Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00508",
+  "name": "β-Carbolines Quantity",
+  "scientific_name": "β-Carbolines Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00511",
+  "name": "Bis-Trimethyl-Silyl-Psilocybin Present",
+  "scientific_name": "Bis-Trimethyl-Silyl-Psilocybin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00512",
+  "name": "Bis-Trimethyl-Silyl-Psilocybin Quantity",
+  "scientific_name": "Bis-Trimethyl-Silyl-Psilocybin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00513",
+  "name": "Bis-Trimethyl-Silyl-Psilocin Present",
+  "scientific_name": "Bis-Trimethyl-Silyl-Psilocin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00514",
+  "name": "Bis-Trimethyl-Silyl-Psilocin Quantity",
+  "scientific_name": "Bis-Trimethyl-Silyl-Psilocin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00515",
+  "name": "Bufotenin Present",
+  "scientific_name": "Bufotenin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00516",
+  "name": "Bufotenin Quantity",
+  "scientific_name": "Bufotenin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00517",
+  "name": "Bufotenidine Present",
+  "scientific_name": "Bufotenidine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00518",
+  "name": "Bufotenidine Quantity",
+  "scientific_name": "Bufotenidine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00519",
+  "name": "Cathinone Present",
+  "scientific_name": "Cathinone Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00520",
+  "name": "Cathinone Quantity",
+  "scientific_name": "Cathinone Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00521",
+  "name": "Chamazulene Present",
+  "scientific_name": "Chamazulene Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00522",
+  "name": "Chamazulene Quantity",
+  "scientific_name": "Chamazulene Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00523",
+  "name": "D-Lysergic Acid Present",
+  "scientific_name": "D-Lysergic Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00524",
+  "name": "D-Lysergic Acid Quantity",
+  "scientific_name": "D-Lysergic Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00525",
+  "name": "Dopa Present",
+  "scientific_name": "Dopa Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00526",
+  "name": "Dopa Quantity",
+  "scientific_name": "Dopa Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00527",
+  "name": "Dopamine Present",
+  "scientific_name": "Dopamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00528",
+  "name": "Dopamine Quantity",
+  "scientific_name": "Dopamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00529",
+  "name": "Dopaminechrome Present",
+  "scientific_name": "Dopaminechrome Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00530",
+  "name": "Dopaminechrome Quantity",
+  "scientific_name": "Dopaminechrome Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00531",
+  "name": "Dopamine Quinone Present",
+  "scientific_name": "Dopamine Quinone Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00532",
+  "name": "Dopamine Quinone Quantity",
+  "scientific_name": "Dopamine Quinone Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00533",
+  "name": "Guaiazulene Present",
+  "scientific_name": "Guaiazulene Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00534",
+  "name": "Guaiazulene Quantity",
+  "scientific_name": "Guaiazulene Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00535",
+  "name": "Gyrocyanin Present",
+  "scientific_name": "Gyrocyanin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00536",
+  "name": "Gyrocyanin Quantity",
+  "scientific_name": "Gyrocyanin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00537",
+  "name": "Harmane Present",
+  "scientific_name": "Harmane Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00538",
+  "name": "Harmane Quantity",
+  "scientific_name": "Harmane Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00539",
+  "name": "Harmine Present",
+  "scientific_name": "Harmine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00540",
+  "name": "Harmine Quantity",
+  "scientific_name": "Harmine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00541",
+  "name": "Harmol Present",
+  "scientific_name": "Harmol Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00542",
+  "name": "Harmol Quantity",
+  "scientific_name": "Harmol Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00543",
+  "name": "Hispidin Present",
+  "scientific_name": "Hispidin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00544",
+  "name": "Hispidin Quantity",
+  "scientific_name": "Hispidin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00545",
+  "name": "Indigoidine Present",
+  "scientific_name": "Indigoidine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00546",
+  "name": "Indigoidine Quantity",
+  "scientific_name": "Indigoidine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00547",
+  "name": "Indole Present",
+  "scientific_name": "Indole Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00548",
+  "name": "Indole Quantity",
+  "scientific_name": "Indole Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00549",
+  "name": "Indole-3-Acetic Acid Present",
+  "scientific_name": "Indole-3-Acetic Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00550",
+  "name": "Indole-3-Acetic Acid Quantity",
+  "scientific_name": "Indole-3-Acetic Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00551",
+  "name": "Indole-3-Butyric Acid Present",
+  "scientific_name": "Indole-3-Butyric Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00552",
+  "name": "Indole-3-Butyric Acid Quantity",
+  "scientific_name": "Indole-3-Butyric Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00553",
+  "name": "Indolyl Present",
+  "scientific_name": "Indolyl Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00554",
+  "name": "Indolyl Quantity",
+  "scientific_name": "Indolyl Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00555",
+  "name": "Isatin Present",
+  "scientific_name": "Isatin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00556",
+  "name": "Isatin Quantity",
+  "scientific_name": "Isatin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00557",
+  "name": "Leucochrome Present",
+  "scientific_name": "Leucochrome Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00558",
+  "name": "Leucochrome Quantity",
+  "scientific_name": "Leucochrome Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00559",
+  "name": "Luciferin Present",
+  "scientific_name": "Luciferin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00560",
+  "name": "Luciferin Quantity",
+  "scientific_name": "Luciferin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00561",
+  "name": "Luciferase Present",
+  "scientific_name": "Luciferase Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00562",
+  "name": "Luciferase Quantity",
+  "scientific_name": "Luciferase Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00563",
+  "name": "Matricin Present",
+  "scientific_name": "Matricin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00564",
+  "name": "Matricin Quantity",
+  "scientific_name": "Matricin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00565",
+  "name": "Melatonin Present",
+  "scientific_name": "Melatonin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00566",
+  "name": "Melatonin Quantity",
+  "scientific_name": "Melatonin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00567",
+  "name": "Monoamine Oxidase Inhibitors Present",
+  "scientific_name": "Monoamine Oxidase Inhibitors Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00568",
+  "name": "Monoamine Oxidase Inhibitors Quantity",
+  "scientific_name": "Monoamine Oxidase Inhibitors Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00571",
+  "name": "N-Methyltryptamine Present",
+  "scientific_name": "N-Methyltryptamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00572",
+  "name": "N-Methyltryptamine Quantity",
+  "scientific_name": "N-Methyltryptamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00573",
+  "name": "N,N-Dimethyltryptamine Present",
+  "scientific_name": "N,N-Dimethyltryptamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00574",
+  "name": "N,N-Dimethyltryptamine Quantity",
+  "scientific_name": "N,N-Dimethyltryptamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00575",
+  "name": "N-Acetylserotonin (NAS, Normelatonin) Present",
+  "scientific_name": "N-Acetylserotonin (NAS, Normelatonin) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00576",
+  "name": "N-Acetylserotonin (NAS, Normelatonin) Quantity",
+  "scientific_name": "N-Acetylserotonin (NAS, Normelatonin) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00577",
+  "name": "Nitric Oxide Present",
+  "scientific_name": "Nitric Oxide Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00578",
+  "name": "Nitric Oxide Quantity",
+  "scientific_name": "Nitric Oxide Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00579",
+  "name": "Norepinephrine Present",
+  "scientific_name": "Norepinephrine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00580",
+  "name": "Norepinephrine Quantity",
+  "scientific_name": "Norepinephrine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00581",
+  "name": "Norharmine Present",
+  "scientific_name": "Norharmine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00582",
+  "name": "Norharmine Quantity",
+  "scientific_name": "Norharmine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00583",
+  "name": "Norpsilocin Present",
+  "scientific_name": "Norpsilocin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00584",
+  "name": "Norpsilocin Quantity",
+  "scientific_name": "Norpsilocin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00585",
+  "name": "Oxindole (2-Indolone) Present",
+  "scientific_name": "Oxindole (2-Indolone) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00586",
+  "name": "Oxindole (2-Indolone) Quantity",
+  "scientific_name": "Oxindole (2-Indolone) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00587",
+  "name": "Oxytocin Present",
+  "scientific_name": "Oxytocin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00588",
+  "name": "Oxytocin Quantity",
+  "scientific_name": "Oxytocin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00589",
+  "name": "Phallotoxins and Phalloidins Present",
+  "scientific_name": "Phallotoxins and Phalloidins Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00590",
+  "name": "Phallotoxins and Phalloidins Quantity",
+  "scientific_name": "Phallotoxins and Phalloidins Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00591",
+  "name": "Phenylethylamine Present",
+  "scientific_name": "Phenylethylamine Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00592",
+  "name": "Phenylethylamine Quantity",
+  "scientific_name": "Phenylethylamine Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00593",
+  "name": "Prolactin Present",
+  "scientific_name": "Prolactin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00594",
+  "name": "Prolactin Quantity",
+  "scientific_name": "Prolactin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00595",
+  "name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Present",
+  "scientific_name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00596",
+  "name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Quantity",
+  "scientific_name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00597",
+  "name": "Psilocybin(1-) Present",
+  "scientific_name": "Psilocybin(1-) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00598",
+  "name": "Psilocybin(1-) Quantity",
+  "scientific_name": "Psilocybin(1-) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00599",
+  "name": "Pulvinic Acids Present",
+  "scientific_name": "Pulvinic Acids Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00600",
+  "name": "Pulvinic Acids Quantity",
+  "scientific_name": "Pulvinic Acids Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00601",
+  "name": "Quinone Methide Present",
+  "scientific_name": "Quinone Methide Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00602",
+  "name": "Quinone Methide Quantity",
+  "scientific_name": "Quinone Methide Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00603",
+  "name": "Sanguinone A Present",
+  "scientific_name": "Sanguinone A Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00604",
+  "name": "Sanguinone A Quantity",
+  "scientific_name": "Sanguinone A Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00605",
+  "name": "Sanguinone B Present",
+  "scientific_name": "Sanguinone B Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00606",
+  "name": "Sanguinone B Quantity",
+  "scientific_name": "Sanguinone B Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00607",
+  "name": "Serotonin (5-HT) Present",
+  "scientific_name": "Serotonin (5-HT) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00608",
+  "name": "Serotonin (5-HT) Quantity",
+  "scientific_name": "Serotonin (5-HT) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00611",
+  "name": "Tryptophan Variegatic Acid Present",
+  "scientific_name": "Tryptophan Variegatic Acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00612",
+  "name": "Tryptophan Variegatic Acid Quantity",
+  "scientific_name": "Tryptophan Variegatic Acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00613",
+  "name": "Vasopressin Present",
+  "scientific_name": "Vasopressin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00614",
+  "name": "Vasopressin Quantity",
+  "scientific_name": "Vasopressin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00615",
+  "name": "Novel Monoamine Oxidase Inhibitors Present",
+  "scientific_name": "Novel Monoamine Oxidase Inhibitors Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00616",
+  "name": "Novel Monoamine Oxidase Inhibitors Quantity",
+  "scientific_name": "Novel Monoamine Oxidase Inhibitors Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00621",
+  "name": "Antamanide Present",
+  "scientific_name": "Antamanide Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00622",
+  "name": "Antamanide Quantity",
+  "scientific_name": "Antamanide Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00623",
+  "name": "Novel Amatoxins Present",
+  "scientific_name": "Novel Amatoxins Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00624",
+  "name": "Novel Amatoxins Quantity",
+  "scientific_name": "Novel Amatoxins Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00627",
+  "name": "Phallolysin Present",
+  "scientific_name": "Phallolysin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00628",
+  "name": "Phallolysin Quantity",
+  "scientific_name": "Phallolysin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00629",
+  "name": "Virotoxins Present",
+  "scientific_name": "Virotoxins Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00630",
+  "name": "Virotoxins Quantity",
+  "scientific_name": "Virotoxins Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00631",
+  "name": "α-Amanitin Present",
+  "scientific_name": "α-Amanitin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00632",
+  "name": "α-Amanitin Quantity",
+  "scientific_name": "α-Amanitin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00633",
+  "name": "β-Amanitin Present",
+  "scientific_name": "β-Amanitin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00634",
+  "name": "β-Amanitin Quantity",
+  "scientific_name": "β-Amanitin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00635",
+  "name": "δ-Amanitin Present",
+  "scientific_name": "δ-Amanitin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00636",
+  "name": "δ-Amanitin Quantity",
+  "scientific_name": "δ-Amanitin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00637",
+  "name": "ε-Amanitin Present",
+  "scientific_name": "ε-Amanitin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00638",
+  "name": "ε-Amanitin Quantity",
+  "scientific_name": "ε-Amanitin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00639",
+  "name": "γ-Amanitin Present",
+  "scientific_name": "γ-Amanitin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00640",
+  "name": "γ-Amanitin Quantity",
+  "scientific_name": "γ-Amanitin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00641",
+  "name": "Amanullin Present",
+  "scientific_name": "Amanullin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00642",
+  "name": "Amanullin Quantity",
+  "scientific_name": "Amanullin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00643",
+  "name": "Amanullinic acid Present",
+  "scientific_name": "Amanullinic acid Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00644",
+  "name": "Amanullinic acid Quantity",
+  "scientific_name": "Amanullinic acid Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00645",
+  "name": "Amaninamide Present",
+  "scientific_name": "Amaninamide Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00646",
+  "name": "Amaninamide Quantity",
+  "scientific_name": "Amaninamide Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00647",
+  "name": "Amanin Present",
+  "scientific_name": "Amanin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00648",
+  "name": "Amanin Quantity",
+  "scientific_name": "Amanin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00649",
+  "name": "Proamanullin Present",
+  "scientific_name": "Proamanullin Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00650",
+  "name": "Proamanullin Quantity",
+  "scientific_name": "Proamanullin Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00743",
+  "name": "Baeocystin(1-) Present",
+  "scientific_name": "Baeocystin(1-) Present",
+  "value_type": "boolean_present_absent",
+  "unit": null,
+  "part": "Whole Fungus",
+  "value_options": []
+ },
+ {
+  "code": "FCC00744",
+  "name": "Baeocystin(1-) Quantity",
+  "scientific_name": "Baeocystin(1-) Quantity",
+  "value_type": "text_box_number",
+  "unit": "mg/g dry weight",
+  "part": "Whole Fungus",
+  "value_options": []
+ }
+]
