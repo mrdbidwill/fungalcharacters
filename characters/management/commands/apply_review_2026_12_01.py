@@ -19,67 +19,66 @@ SOURCE_REASON = "Source record corrected (Will, 2026-12-01)."
 ADMIN_ONLY_KEY = "Do Not Display"
 TEXT_KEY = "text_box_string"
 
-# id: (expected current title, {field: new value})
-SOURCES = {
-    1: ("Introductory Mycology", {"author": "C. J. Alexopoulos, C. W. Mims and M. Blackwell"}),
-    2: ("Ainsworth & Bisbys Dictionary of the Fungi 10th Edition",
+# (current title, {field: new value}); matched by title, since source numbers differ between databases.
+SOURCES = [
+    ("Introductory Mycology", {"author": "C. J. Alexopoulos, C. W. Mims and M. Blackwell"}),
+    ("Ainsworth & Bisbys Dictionary of the Fungi 10th Edition",
         {"title": "Ainsworth & Bisby's Dictionary of the Fungi, 10th Edition",
          "author": "P. M. Kirk, P. F. Cannon, D. W. Minter and J. A. Stalpers"}),
-    3: ("Illustrated Dictionary of Mycology Second Edition", {"title": "Illustrated Dictionary of Mycology, Second Edition"}),
-    4: ("Mushrooms Demystified Second Edition", {"title": "Mushrooms Demystified, Second Edition"}),
-    10: ("How to Know the Non-Gilled Fleshy Fungi", {"author": "Helen V. Smith and Alexander H. Smith"}),
-    11: ("How to Know the gilled mushrooms", {"title": "How to Know the Gilled Mushrooms",
+    ("Illustrated Dictionary of Mycology Second Edition", {"title": "Illustrated Dictionary of Mycology, Second Edition"}),
+    ("Mushrooms Demystified Second Edition", {"title": "Mushrooms Demystified, Second Edition"}),
+    ("How to Know the Non-Gilled Fleshy Fungi", {"author": "Helen V. Smith and Alexander H. Smith"}),
+    ("How to Know the gilled mushrooms", {"title": "How to Know the Gilled Mushrooms",
                                           "author": "Alexander H. Smith, Helen V. Smith and Nancy S. Weber"}),
-    13: ("How to Identify Mushrooms to Genus I:  Macroscopic Features",
+    ("How to Identify Mushrooms to Genus I:  Macroscopic Features",
          {"title": "How to Identify Mushrooms to Genus I: Macroscopic Features"}),
-    14: ("How to Identify Mushrooms to Genus III:  Microscopic Features",
+    ("How to Identify Mushrooms to Genus III:  Microscopic Features",
          {"title": "How to Identify Mushrooms to Genus III: Microscopic Features",
           "author": "David Largent, David Johnson and Roy Watling (consultant)"}),
-    15: ("Identification of the Larger Fungi Kindle Edition", {"title": "Identification of the Larger Fungi"}),
-    16: ("North American Mushrooms A Field Guide to Edible and Inedible Fungi",
+    ("Identification of the Larger Fungi Kindle Edition", {"title": "Identification of the Larger Fungi"}),
+    ("North American Mushrooms A Field Guide to Edible and Inedible Fungi",
          {"title": "North American Mushrooms: A Field Guide to Edible and Inedible Fungi",
           "author": "Orson K. Miller Jr. and Hope H. Miller"}),
-    18: ("Mushrooms of the Gulf Coast States A Field Guide to Texas, Louisiana, Mississippi, Alabama, and Florida",
+    ("Mushrooms of the Gulf Coast States A Field Guide to Texas, Louisiana, Mississippi, Alabama, and Florida",
          {"title": "Mushrooms of the Gulf Coast States: A Field Guide to Texas, Louisiana, Mississippi, Alabama, and Florida",
           "author": "Alan E. Bessette, Arleen R. Bessette and David P. Lewis"}),
-    19: ("Mushrooms How to Identify and Gather Wild Mushrooms and Other Fungi",
+    ("Mushrooms How to Identify and Gather Wild Mushrooms and Other Fungi",
          {"title": "Mushrooms: How to Identify and Gather Wild Mushrooms and Other Fungi", "author": "Thomas Læssøe"}),
-    21: ("North American Boletes A Color Guide to the Fleshy Pored Mushrooms",
+    ("North American Boletes A Color Guide to the Fleshy Pored Mushrooms",
          {"title": "North American Boletes: A Color Guide to the Fleshy Pored Mushrooms"}),
-    23: ("Will Johnston", {"title": "Unpublished observations"}),
-    24: ("Comparison of Different Drying Methods for Recovery of Mushroom DNA",
+    ("Will Johnston", {"title": "Unpublished observations"}),
+    ("Comparison of Different Drying Methods for Recovery of Mushroom DNA",
          {"author": "Shouxian Wang, Yu Liu and Jianping Xu"}),
-    26: ("The Beginners Guide to Mushrooms", {"title": "The Beginner's Guide to Mushrooms"}),
-    27: ("The Lives of Fungi A Natural History of Our Planets Decomposers",
+    ("The Beginners Guide to Mushrooms", {"title": "The Beginner's Guide to Mushrooms"}),
+    ("The Lives of Fungi A Natural History of Our Planets Decomposers",
          {"title": "The Lives of Fungi: A Natural History of Our Planet's Decomposers"}),
-    28: ("An Introductory To The Taxonomy And Nomenclature Of Fungi",
+    ("An Introductory To The Taxonomy And Nomenclature Of Fungi",
          {"title": "An Introduction to the Taxonomy and Nomenclature of Fungi", "author": "G. R. Bisby"}),
-    31: ("Healing Mushrooms A Practical Guide to Medicinal Mushrooms",
+    ("Healing Mushrooms A Practical Guide to Medicinal Mushrooms",
          {"title": "Healing Mushrooms: A Practical Guide to Medicinal Mushrooms"}),
-    33: ("Methuen Handbook of Colour", {"author": "A. Kornerup and J. H. Wanscher"}),
-    35: ("The Mushroom Hunters Field Guide", {"title": "The Mushroom Hunter's Field Guide"}),
-    36: ("Biodiversity of FUNGI Inventory and Monitoring Methods",
+    ("Methuen Handbook of Colour", {"author": "A. Kornerup and J. H. Wanscher"}),
+    ("The Mushroom Hunters Field Guide", {"title": "The Mushroom Hunter's Field Guide"}),
+    ("Biodiversity of FUNGI Inventory and Monitoring Methods",
          {"title": "Biodiversity of Fungi: Inventory and Monitoring Methods",
           "author": "Gregory M. Mueller, Gerald F. Bills and Mercedes S. Foster (editors)"}),
-    37: ("AGARICUS of NORTH AMERICA", {"title": "Agaricus of North America"}),
-    38: ("how to know the lichens", {"title": "How to Know the Lichens"}),
-    42: ("Mushrooms Of Mississippi and Other Fungi and Protists", {"title": "Mushrooms of Mississippi and Other Fungi and Protists"}),
-    43: ("Molecular Markers in Mycology", {"title": "Molecular Markers in Mycology: Diagnostics and Marker Developments",
+    ("AGARICUS of NORTH AMERICA", {"title": "Agaricus of North America"}),
+    ("how to know the lichens", {"title": "How to Know the Lichens"}),
+    ("Mushrooms Of Mississippi and Other Fungi and Protists", {"title": "Mushrooms of Mississippi and Other Fungi and Protists"}),
+    ("Molecular Markers in Mycology", {"title": "Molecular Markers in Mycology: Diagnostics and Marker Developments",
                                        "author": "Bhim Pratap Singh and Vijai Kumar Gupta (editors)"}),
-    44: ("Observation List: Characters With Taxonomic Value For Stipitate-Lamellate Mushrooms ",
+    ("Observation List: Characters With Taxonomic Value For Stipitate-Lamellate Mushrooms ",
          {"title": "Observation List: Characters With Taxonomic Value For Stipitate-Lamellate Mushrooms"}),
-    46: ("The Fifth Kingdom An Introduction to Mycology Fourth Edition",
+    ("The Fifth Kingdom An Introduction to Mycology Fourth Edition",
          {"title": "The Fifth Kingdom: An Introduction to Mycology, Fourth Edition"}),
-    47: ("Puffballs, Earthstars, Stinkhorns, and Other Gasteroid Fungi of Eastern North America",
+    ("Puffballs, Earthstars, Stinkhorns, and Other Gasteroid Fungi of Eastern North America",
          {"author": "Alan E. Bessette, Arleen R. Bessette, William C. Roody and Dianna G. Smith"}),
-    49: ("Shanleya's Quest A Botany Adventure for Kids Ages 9 to 99 ",
+    ("Shanleya's Quest A Botany Adventure for Kids Ages 9 to 99 ",
          {"title": "Shanleya's Quest: A Botany Adventure for Kids Ages 9 to 99"}),
-    50: ("Shanleys's Quest Patterns in Plants Card Game", {"title": "Shanleya's Quest: Patterns in Plants Card Game"}),
-    51: ("Methods in Microbiology Volume 4",
+    ("Shanleys's Quest Patterns in Plants Card Game", {"title": "Shanleya's Quest: Patterns in Plants Card Game"}),
+    ("Methods in Microbiology Volume 4",
          {"author": "C. Booth (editor), Commonwealth Mycological Institute, Kew, Surrey, England"}),
-    57: ("Hymenophore (Wikipedia)", {"author": "Wikipedia contributors"}),
-    58: ("Annulus (mycology) (Wikipedia)", {"author": "Wikipedia contributors"}),
-}
+]
+WIKIPEDIA_AUTHOR = "Wikipedia contributors"   # every "(Wikipedia)" source with no author
 
 
 class Command(BaseCommand):
@@ -114,20 +113,30 @@ class Command(BaseCommand):
                 meta.is_hidden = True
                 meta.save()
                 hidden += 1
-        # C. Sources.
-        fixed = 0
-        for pk, (expected, changes) in SOURCES.items():
-            source = Source.objects.filter(pk=pk).first()
-            if source is None:
-                continue
-            if all(getattr(source, k) == v for k, v in changes.items()):
-                continue                       # already done
-            if source.title != expected:
-                raise CommandError(f"Source {pk} is {source.title!r}, expected {expected!r}. Nothing was changed.")
+        # C. Sources, matched by title. A title already corrected is skipped; a title not found is reported.
+        fixed, missing = 0, []
+
+        def correct(source, changes):
             ensure_history_baseline(source)
             for k, v in changes.items():
                 setattr(source, k, v)
             source._change_reason, source._history_user = SOURCE_REASON, user
             source.save()
+
+        for expected, changes in SOURCES:
+            source = Source.objects.filter(title=expected).first()
+            if source is None:
+                if "title" not in changes or not Source.objects.filter(title=changes["title"]).exists():
+                    missing.append(expected)
+                continue
+            if all(getattr(source, k) == v for k, v in changes.items()):
+                continue
+            correct(source, changes)
             fixed += 1
+        for source in Source.objects.filter(title__endswith="(Wikipedia)"):
+            if not source.author or source.author.strip() in ("", "None"):
+                correct(source, {"author": WIKIPEDIA_AUTHOR})
+                fixed += 1
+        if missing:
+            self.stdout.write("Not found (left alone): " + "; ".join(missing))
         self.stdout.write(f"Value type changed: {moved}. Hidden: {hidden}. Sources corrected: {fixed}.")
