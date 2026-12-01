@@ -1,0 +1,2693 @@
+{
+ "batch": 3,
+ "approved": "Reviewed by independent reviewers, 2026-12-01 (Will: batches after the first go in once reviewed)",
+ "hide": [],
+ "blank_to_null": [],
+ "clear_units": [],
+ "sources": {
+  "halling": {
+   "title": "Glossary of terminology (Boletineae project)",
+   "author": "R. E. Halling",
+   "ref": "https://sweetgum.nybg.org/science/projects/boletineae/wp-content/uploads/sites/6/2016/08/Glossary.pdf",
+   "type": "Website",
+   "comments": "New York Botanical Garden, (c) 2013."
+  },
+  "evora": {
+   "title": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "author": "Universidade de Évora",
+   "ref": "https://gume.dbio.uevora.pt/Glossary.html",
+   "type": "Website"
+  },
+  "usask": {
+   "title": "Fungi of Saskatchewan: Glossary",
+   "author": "University of Saskatchewan",
+   "ref": "https://biolwww.usask.ca/fungi/glossary.html",
+   "type": "Website"
+  },
+  "firstnature": {
+   "title": "Glossary of Mycological Terminology",
+   "author": "First Nature (after P. O'Reilly, Fascinated by Fungi)",
+   "ref": "https://www.first-nature.com/fungi/~glossary.php",
+   "type": "Website"
+  },
+  "mykoweb": {
+   "title": "California Fungi: Glossary",
+   "author": "MykoWeb",
+   "ref": "https://www.mykoweb.com/CAF/glossary.html",
+   "type": "Website"
+  },
+  "wikipedia": {
+   "title": "Wikipedia",
+   "author": "Wikipedia contributors",
+   "ref": "https://en.wikipedia.org/",
+   "type": "Website"
+  },
+  "wiktionary": {
+   "title": "Wiktionary",
+   "author": "Wiktionary contributors",
+   "ref": "https://en.wiktionary.org/",
+   "type": "Website"
+  },
+  "mushroomexpert": {
+   "match_title": "MushroomExpert.com"
+  },
+  "mushroomjournal": {
+   "title": "Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms",
+   "author": "Mushroom, the Journal",
+   "ref": "https://mushroomthejournal.com/greatlakesdata/",
+   "type": "Website"
+  },
+  "pearson": {
+   "title": "Colony Morphology: Describing Microbial Colonies on Agar (study guide)",
+   "author": "Pearson",
+   "ref": "https://www.pearson.com/channels/microbiology/study-guides/colony-morphology-describing-microbial-colonies-on-agar",
+   "type": "Website"
+  },
+  "qldfungi": {
+   "title": "Fungi Key: Earthstars (glossary)",
+   "author": "Queensland Mycological Society",
+   "ref": "https://qldfungi.org.au/fungi-key-earthstars",
+   "type": "Website"
+  },
+  "adelaide": {
+   "title": "Mycology Online: Glossary of mycological terms",
+   "author": "University of Adelaide",
+   "ref": "https://mycology.adelaide.edu.au/glossary",
+   "type": "Website"
+  },
+  "naturemap": {
+   "title": "Canberra Nature Map",
+   "author": "Canberra Nature Map contributors",
+   "ref": "https://canberra.naturemapr.org/",
+   "type": "Website"
+  },
+  "clark": {
+   "title": "PolyPEET project: primer information",
+   "author": "Clark University",
+   "ref": "https://wordpress.clarku.edu/polypeet/datasets/primer-information/",
+   "type": "Website"
+  }
+ },
+ "items": [
+  {
+   "code": "FCC00010",
+   "name": "Weight Before Drying",
+   "definition": "Weight of the fresh fruiting body or collection, before it is dried.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00011",
+   "name": "Weight After Drying",
+   "definition": "Weight of the fruiting body or collection after it has been fully dried.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00012",
+   "name": "Abundance",
+   "definition": "How plentiful the fungus is at the site, from none to many fruiting bodies.",
+   "source": "Wikipedia, Abundance (ecology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Abundance_(ecology)"
+  },
+  {
+   "code": "FCC00017",
+   "name": "Cap Shape Top View",
+   "definition": "The outline of the cap seen from above, such as petal-, spatula- or fan-shaped, or semicircular.",
+   "source": "Fungi of Saskatchewan, Glossary",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCC00021",
+   "name": "Cap Flesh Thickness at Disc",
+   "definition": "Thickness of the cap flesh at the center of the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00022",
+   "name": "Cap Flesh Thickness at Margin",
+   "definition": "Thickness of the cap flesh near the cap's edge.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00024",
+   "name": "Cap Color at Disc",
+   "definition": "The color of the cap surface at its center.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00025",
+   "name": "Cap Color at Margin",
+   "definition": "The color of the cap surface at its edge.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00026",
+   "name": "Cap Background Color",
+   "definition": "The color of the cap surface beneath any scales, fibrils or other ornamentation.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00027",
+   "name": "Cap Fibril Color",
+   "definition": "The color of the fine threads (fibrils) lying on the cap surface.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00041",
+   "name": "Cap Margin Shape",
+   "definition": "The shape of the cap's edge, seen from the side or below.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00058",
+   "name": "Cap Flesh Color Moist",
+   "definition": "The color of the cap flesh when fresh and moist.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00059",
+   "name": "Cap Flesh Color Dry",
+   "definition": "The color of the cap flesh when the fungus is dry rather than moist.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00060",
+   "name": "Cap Flesh Color Under Cuticle",
+   "definition": "The color of the cap flesh just beneath the cap's skin (cuticle).",
+   "source": "Fungi of Saskatchewan, Glossary",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCC00061",
+   "name": "Cap Flesh Texture",
+   "definition": "How the cap flesh feels and breaks, from soft or spongy to firm, brittle or corky.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00069",
+   "name": "Cap Latex Taste",
+   "definition": "The taste of the latex (milk) that oozes from the cut cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00071",
+   "name": "Stem Latex Color After Exposure",
+   "definition": "The color the latex from a cut stem turns after some time in the air.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00072",
+   "name": "Stem Latex Taste",
+   "definition": "The taste of the latex (milk) that oozes from the cut stem.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00073",
+   "name": "Stem Latex Abundance",
+   "definition": "How much latex flows from the stem when it is cut, from none to copious.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00103",
+   "name": "Gills Arid Dry",
+   "definition": "Whether the gills are dry to the touch, rather than moist or slimy.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00104",
+   "name": "Gills Deliquescent",
+   "definition": "Whether the gills dissolve into liquid as the fruiting body matures.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00118",
+   "name": "Partial Veil Color",
+   "definition": "The color of the partial veil, the tissue that shields a young mushroom's gills or pores.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00119",
+   "name": "Partial Veil Texture",
+   "definition": "The texture of the partial veil: skin-like, cobwebby, thready or slimy.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00120",
+   "name": "Partial Veil Fate",
+   "definition": "Whether the partial veil soon vanishes or stays on the mature mushroom.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00121",
+   "name": "Partial Veil Appearance",
+   "definition": "The form the partial veil's remains take, such as a single, double or star-like ring, or downy tufts.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00122",
+   "name": "Veil Type",
+   "definition": "The form of the ring or veil remnant on the stem, such as flaring, pendant, sheathing, cobwebby or a ring zone.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00128",
+   "name": "Universal Veil Description",
+   "definition": "Free description of the universal veil, the tissue that encloses the whole young fruiting body.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00129",
+   "name": "Universal Veil Appearance",
+   "definition": "The form of the universal veil's remains on the cap, stem or base.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00130",
+   "name": "Universal Veil Fate",
+   "definition": "Whether the universal veil vanishes or leaves fragments on the cap.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00131",
+   "name": "Universal Veil Texture",
+   "definition": "The texture of the universal veil: skin-like, cobwebby, thready or slimy.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00138",
+   "name": "Stem Location",
+   "definition": "Where the stem joins the cap: in the center, off-center, at the edge, or no stem at all.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00141",
+   "name": "Stem Width at Apex",
+   "definition": "Width of the stem measured at its top, just below the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00148",
+   "name": "Stem Apex Color",
+   "definition": "The color of the top of the stem, just below the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00149",
+   "name": "Stem Interior Color",
+   "definition": "The color of the flesh inside the stem, seen when it is cut lengthwise.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00150",
+   "name": "Stem Exterior Color",
+   "definition": "The color of the stem's outer surface.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00152",
+   "name": "Stem Color Change",
+   "definition": "The color the stem turns where it is cut, bruised or handled.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00156",
+   "name": "Stem Texture (Consistency)",
+   "definition": "How the stem feels and breaks, from fragile or pliable to fibrous, cartilaginous, leathery or woody.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00210",
+   "name": "Plant Association",
+   "definition": "The plants, especially trees, that the fungus grows with or near, including likely mycorrhizal partners.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00220",
+   "name": "Soil Type",
+   "definition": "The kind of soil the fungus grows in.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00221",
+   "name": "Soil pH",
+   "definition": "How acid or alkaline the soil is where the fungus grows, on the pH scale.",
+   "source": "Wikipedia, Soil pH",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Soil_pH"
+  },
+  {
+   "code": "FCC00222",
+   "name": "Soil Temperature",
+   "definition": "Temperature of the soil where the fungus is growing, at the time of collection.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00223",
+   "name": "Air Temperature",
+   "definition": "Temperature of the air where the fungus is growing, at the time of collection.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00263",
+   "name": "Rhizomorph Color",
+   "definition": "The color of the rhizomorphs, root-like cords of hyphae, often at the stem base.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00264",
+   "name": "Rhizomorph Texture",
+   "definition": "The surface and feel of the rhizomorphs.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00265",
+   "name": "Mycelium Color (Field)",
+   "definition": "The color of the mycelium, the mass of fungal threads in the substrate, as seen in the field.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00266",
+   "name": "Mycelium Texture (Field)",
+   "definition": "The texture of the mycelium as seen in the field.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00297",
+   "name": "Pileipellis End Hyphae",
+   "definition": "Whether distinct end cells (terminal hyphae) are present in the cap skin, seen with a microscope.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00298",
+   "name": "Pileipellis End Hyphae Length",
+   "definition": "Length of the end cells of the hyphae in the cap skin (pileipellis).",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00299",
+   "name": "Pileipellis End Hyphae Width",
+   "definition": "Width of the end cells of the hyphae in the cap skin (pileipellis).",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00300",
+   "name": "Cap Setae",
+   "definition": "Whether setae, thick-walled sterile cells often dark brown, are present on the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00301",
+   "name": "Cap Setae Length",
+   "definition": "Length of the setae on the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00302",
+   "name": "Cap Setae Width",
+   "definition": "Width of the setae on the cap.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00303",
+   "name": "Circumcystidia",
+   "definition": "Whether circumcystidia, cystidia at the edge of the cap, are present.",
+   "source": "Wikipedia, Cystidium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cystidium"
+  },
+  {
+   "code": "FCC00304",
+   "name": "Circumcystidia Length",
+   "definition": "Length of the circumcystidia, the cystidia at the edge of the cap.",
+   "source": "Wikipedia, Cystidium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cystidium"
+  },
+  {
+   "code": "FCC00305",
+   "name": "Circumcystidia Width",
+   "definition": "Width of the circumcystidia, the cystidia at the edge of the cap.",
+   "source": "Wikipedia, Cystidium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cystidium"
+  },
+  {
+   "code": "FCC00306",
+   "name": "Circumcystidia Form",
+   "definition": "The shape of the circumcystidia, the cystidia at the edge of the cap.",
+   "source": "Wikipedia, Cystidium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cystidium"
+  },
+  {
+   "code": "FCC00324",
+   "name": "Spore Attachment (Hilar Appendix)",
+   "definition": "The small projection at the spore base where it was attached to the sterigma of the basidium, and how it looks.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00325",
+   "name": "Spore Perispore Membrane",
+   "definition": "Whether the spore has a perispore, an extra outer layer of the spore wall.",
+   "source": "Wikipedia, Basidiospore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Basidiospore"
+  },
+  {
+   "code": "FCC00331",
+   "name": "Cheilocystidia Color",
+   "definition": "The color of the cheilocystidia, the sterile cells on the gill edge, under the microscope.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00332",
+   "name": "Cheilocystidia Ornamentation",
+   "definition": "Any ornament on the surface of the cheilocystidia.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00333",
+   "name": "Cheilocystidia Crystals",
+   "definition": "Whether the cheilocystidia bear crystals, usually at their tips.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00334",
+   "name": "Cheilocystidia Encrustation",
+   "definition": "Any crust of crystalline or shapeless deposit on the cheilocystidia.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00335",
+   "name": "Cheilocystidia Wall Thickness",
+   "definition": "Thickness of the cheilocystidia walls.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00336",
+   "name": "Cheilocystidia Individual Variation",
+   "definition": "How much the cheilocystidia differ in shape and size from one to another.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00337",
+   "name": "Cheilocystidia Contents",
+   "definition": "What the cheilocystidia contain, such as colored, refractive or granular matter.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00342",
+   "name": "Pleurocystidia Color",
+   "definition": "The color of the pleurocystidia, the sterile cells on the gill faces, under the microscope.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00343",
+   "name": "Pleurocystidia Ornamentation",
+   "definition": "Any ornament on the surface of the pleurocystidia.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00344",
+   "name": "Pleurocystidia Crystals",
+   "definition": "Whether the pleurocystidia bear crystals, usually at their tips.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00345",
+   "name": "Pleurocystidia Encrustation",
+   "definition": "Any crust of crystalline or shapeless deposit on the pleurocystidia.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00346",
+   "name": "Pleurocystidia Wall Thickness",
+   "definition": "Thickness of the pleurocystidia walls.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00347",
+   "name": "Pleurocystidia Individual Variation",
+   "definition": "How much the pleurocystidia differ in shape and size from one to another.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00348",
+   "name": "Pleurocystidia Contents",
+   "definition": "What the pleurocystidia contain, such as colored, refractive or granular matter.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00353",
+   "name": "Other Hymenial Cystidia Capitulum Width",
+   "definition": "Width of the rounded head (capitulum) at the tip of other cystidia in the hymenium.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00423",
+   "name": "Mating Types Count",
+   "definition": "The number of mating types known in the species.",
+   "source": "Wikipedia, Mating in fungi",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mating_in_fungi"
+  },
+  {
+   "code": "FCC00455",
+   "name": "Exome Sequence",
+   "definition": "The DNA sequence of the protein-coding parts of the genome (the exome).",
+   "source": "Wikipedia, Exome sequencing",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Exome_sequencing"
+  },
+  {
+   "code": "FCC00456",
+   "name": "All Sequences",
+   "definition": "Every DNA sequence obtained from the specimen, of any gene or region.",
+   "source": "Wikipedia, DNA sequencing",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/DNA_sequencing"
+  },
+  {
+   "code": "FCC00652",
+   "name": "Peridium",
+   "definition": "The outer wall that encloses the spore mass of a puffball, earthstar or similar fungus, and how it looks.",
+   "source": "Wikipedia, Peridium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Peridium"
+  },
+  {
+   "code": "FCC00654",
+   "name": "Peristome Color",
+   "definition": "The color of the peristome, the edging around the mouth of an earthstar or puffball.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00657",
+   "name": "Exoperidium",
+   "definition": "The outer layer of the peridium, which in earthstars splits into rays, and how it looks.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00658",
+   "name": "Exoperidium Color",
+   "definition": "The color of the exoperidium, the outer layer of the peridium.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00659",
+   "name": "Apophysis",
+   "definition": "A bulge beneath an earthstar's spore sac, where it meets the stalk, and how it looks.",
+   "source": "Wikipedia, Geastrum quadrifidum",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Geastrum_quadrifidum"
+  },
+  {
+   "code": "FCC00660",
+   "name": "Apophysis Color",
+   "definition": "The color of the apophysis, the bulge beneath an earthstar's spore sac.",
+   "source": "Wikipedia, Geastrum quadrifidum",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Geastrum_quadrifidum"
+  },
+  {
+   "code": "FCC00661",
+   "name": "Ostiole",
+   "definition": "The opening at the top of the spore sac of a puffball or earthstar through which spores escape, and how it looks.",
+   "source": "Wikipedia, Gasteroid fungi",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gasteroid_fungi"
+  },
+  {
+   "code": "FCC00662",
+   "name": "Peridium Pedicellatum",
+   "definition": "Pedicellate peridium: a spore sac raised on a short stalk (pedicel), as in some earthstars, and how it looks.",
+   "source": "Wikipedia, Geastrum",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Geastrum"
+  },
+  {
+   "code": "FCC00664",
+   "name": "Gleba",
+   "definition": "The spore-producing tissue inside a puffball or similar fungus, and how it looks.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00665",
+   "name": "Gleba Color",
+   "definition": "The color of the gleba, the spore-producing tissue or spore mass.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00666",
+   "name": "Subgleba",
+   "definition": "The sterile tissue beneath the gleba at the base of some puffballs, and how it looks.",
+   "source": "Wikipedia, Gleba",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gleba"
+  },
+  {
+   "code": "FCC00667",
+   "name": "Subgleba Color",
+   "definition": "The color of the subgleba, the sterile tissue beneath the gleba.",
+   "source": "Wikipedia, Gleba",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gleba"
+  },
+  {
+   "code": "FCC00668",
+   "name": "Stinkhorn Gleba",
+   "definition": "Stinkhorn gleba: the sticky, foul-smelling spore slime carried on a stinkhorn, and how it looks.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00669",
+   "name": "Stinkhorn Gleba Color",
+   "definition": "The color of a stinkhorn's gleba, its spore slime.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00670",
+   "name": "Blumenavia Gleba",
+   "definition": "Blumenavia gleba: the spore slime of Blumenavia, borne on flaps of tissue (glebifers) on the inner sides of its arms, and how it looks.",
+   "source": "M. Kuo, MushroomExpert.Com, Blumenavia rhacodes",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/blumenavia_rhacodes.html"
+  },
+  {
+   "code": "FCC00671",
+   "name": "Blumenavia Gleba Color",
+   "definition": "The color of the spore slime of Blumenavia.",
+   "source": "M. Kuo, MushroomExpert.Com, Blumenavia rhacodes",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/blumenavia_rhacodes.html"
+  },
+  {
+   "code": "FCC00673",
+   "name": "Rays",
+   "definition": "The star-like arms formed when an earthstar's outer layer splits open, and how they look.",
+   "source": "Queensland Mycological Society, Fungi Key – Earthstars (glossary)",
+   "source_key": "qldfungi",
+   "locator": ""
+  },
+  {
+   "code": "FCC00674",
+   "name": "Ray Color",
+   "definition": "The color of an earthstar's rays.",
+   "source": "Queensland Mycological Society, Fungi Key – Earthstars (glossary)",
+   "source_key": "qldfungi",
+   "locator": ""
+  },
+  {
+   "code": "FCC00676",
+   "name": "Sand Case",
+   "definition": "Sand case: a casing of sand or soil grains bound by hyphae around the lower part of some puffballs, such as Disciseda, and how it looks.",
+   "source": "Canberra Nature Map, Disciseda candida",
+   "source_key": "naturemap",
+   "locator": "https://canberra.naturemapr.org/species/4364"
+  },
+  {
+   "code": "FCC00677",
+   "name": "Tramal Plates",
+   "definition": "Tramal plates: the sterile walls running through the gleba of gasteroid and secotioid fungi, and how they look.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00678",
+   "name": "Receptaculum",
+   "definition": "The stalk or framework of a stinkhorn that carries the gleba, and how it looks.",
+   "source": "Wikipedia, Phallaceae",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Phallaceae"
+  },
+  {
+   "code": "FCC00679",
+   "name": "Peridioles",
+   "definition": "The egg-like spore packets inside the cup of a bird's nest fungus, and how they look.",
+   "source": "Wikipedia, Bird's nest fungus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Bird%27s_nest_fungus"
+  },
+  {
+   "code": "FCC00680",
+   "name": "Stinkhorn Eggs",
+   "definition": "Stinkhorn eggs: the egg-like young stage from which a stinkhorn bursts, and how they look.",
+   "source": "Wikipedia, Clathrus ruber",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Clathrus_ruber"
+  },
+  {
+   "code": "FCC00681",
+   "name": "Peridiolum",
+   "definition": "A single peridiole, the hard-walled spore packet of a bird's nest fungus, and how it looks.",
+   "source": "Wikipedia, Bird's nest fungus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Bird%27s_nest_fungus"
+  },
+  {
+   "code": "FCC00682",
+   "name": "Funiculus",
+   "definition": "The cord that ties each peridiole to the inside of a bird's nest fungus cup, and how it looks.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00684",
+   "name": "Mesoperidium",
+   "definition": "The middle layer of a three-layered peridium, between the outer and inner layers, and how it looks.",
+   "source": "Wikipedia, Peridium",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Peridium"
+  },
+  {
+   "code": "FCC00685",
+   "name": "Epiphragm",
+   "definition": "The thin membrane over the mouth of a young bird's nest fungus cup, and how it looks.",
+   "source": "Wikipedia, Nidula",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Nidula"
+  },
+  {
+   "code": "FCC00686",
+   "name": "Stipe-Columella",
+   "definition": "Stipe-columella: a stem that continues up through the whole gleba to the top of the spore sac, as in Podaxis, and how it looks.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCC00687",
+   "name": "Pseudocolumella",
+   "definition": "A column of sterile tissue in the gleba that is not joined to the stalk, as in some earthstars, and how it looks.",
+   "source": "Wikipedia, Geastrum triplex",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Geastrum_triplex"
+  },
+  {
+   "code": "FCC00688",
+   "name": "Columella",
+   "definition": "The column of sterile tissue running up into the gleba, and how it looks.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCC00689",
+   "name": "Percurrent Columella",
+   "definition": "Percurrent columella: a columella that runs the full height of the gleba, from its base to the top of the peridium, and how it looks.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCC00690",
+   "name": "Gasteroid Volva",
+   "definition": "Gasteroid volva: the cup or sac left at the base of a stinkhorn or other gasteroid fungus when its egg or outer wall breaks, and how it looks.",
+   "source": "Wikipedia, Clathrus ruber",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Clathrus_ruber"
+  },
+  {
+   "code": "FCC00691",
+   "name": "Gasteroid Setae",
+   "definition": "Gasteroid setae: stiff bristles on a gasteroid fruiting body, such as on the rim of some bird's nest fungus cups, and how they look.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00692",
+   "name": "Mycelial Chords",
+   "definition": "Mycelial cords: strands of hyphae, often joining a gasteroid fruiting body to the substrate, and how they look.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCC00693",
+   "name": "Spore Mass",
+   "definition": "The mass of ripe spores inside a gasteroid fruiting body, often powdery, and how it looks.",
+   "source": "Wikipedia, Gasteroid fungi",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gasteroid_fungi"
+  },
+  {
+   "code": "FCC00694",
+   "name": "Pseudoperidioles",
+   "definition": "The pea-like spore-containing pockets in the gleba of Pisolithus, and how they look.",
+   "source": "Wikipedia, Pisolithus arhizus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pisolithus_arhizus"
+  },
+  {
+   "code": "FCC00695",
+   "name": "Stinkhorn Stem",
+   "definition": "The stem of a stinkhorn, often hollow and spongy, and how it looks.",
+   "source": "M. Kuo, MushroomExpert.Com, Pseudocolus fusiformis",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/pseudocolus_fusiformis.html"
+  },
+  {
+   "code": "FCC00696",
+   "name": "Stinkhorn Cap",
+   "definition": "The cap-like head on top of a stinkhorn stem that carries the gleba, and how it looks.",
+   "source": "Queensland Mycological Society, Fungi Key – Queensland's Stinkhorns",
+   "source_key": "qldfungi",
+   "locator": "https://qldfungi.org.au/fungi-id/fungi-keys/fungi-key-queenslands-stinkhorns"
+  },
+  {
+   "code": "FCC00697",
+   "name": "Stinkhorn Columns",
+   "definition": "The upright columns of some stinkhorns, joined at the top, and how they look.",
+   "source": "Wikipedia, Clathrus ruber",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Clathrus_ruber"
+  },
+  {
+   "code": "FCC00698",
+   "name": "Stinkhorn Arms",
+   "definition": "The arms of a stinkhorn's receptacle, which carry the gleba, and how they look.",
+   "source": "Queensland Mycological Society, Fungi Key – Queensland's Stinkhorns",
+   "source_key": "qldfungi",
+   "locator": "https://qldfungi.org.au/fungi-id/fungi-keys/fungi-key-queenslands-stinkhorns"
+  },
+  {
+   "code": "FCC00699",
+   "name": "Glebifers",
+   "definition": "The structures on a stinkhorn that bear the gleba, and how they look.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00701",
+   "name": "Middle Piece",
+   "definition": "Middle piece: the middle part of the funiculus of a bird's nest fungus, between its base and the purse, and how it looks.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00702",
+   "name": "Pedicel",
+   "definition": "A small, slender stalk, such as the one bearing an earthstar's spore sac, and how it looks.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCC00703",
+   "name": "Purse",
+   "definition": "The upper sheath of the funiculus, joined to the underside of the peridiole in a bird's nest fungus, and how it looks.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00704",
+   "name": "Sheath",
+   "definition": "The sheath of the funiculus in a bird's nest fungus, also called the purse (the same structure as Purse), and how it looks.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00705",
+   "name": "Hapteron",
+   "definition": "The sticky mass of hyphae at the end of the funicular cord of a bird's nest fungus, which catches on objects, and how it looks.",
+   "source": "Wikipedia, Cyathus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cyathus"
+  },
+  {
+   "code": "FCC00706",
+   "name": "Calyptra",
+   "definition": "A cap of whitish tissue covering the top of the head in some stinkhorns, such as Itajahya, and how it looks.",
+   "source": "Wikipedia, Phallaceae",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Phallaceae"
+  },
+  {
+   "code": "FCC00708",
+   "name": "Tentacles",
+   "definition": "Long, free, tentacle-like arms that spread from the base of stinkhorns such as Clathrus archeri, and how they look.",
+   "source": "Wikipedia, Pseudocolus fusiformis",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pseudocolus_fusiformis"
+  },
+  {
+   "code": "FCC00709",
+   "name": "Arches",
+   "definition": "Stinkhorn arms that curve over and meet at their tips, and how they look.",
+   "source": "Wikipedia, Phallaceae",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Phallaceae"
+  },
+  {
+   "code": "FCC00710",
+   "name": "Cages",
+   "definition": "A stinkhorn receptacle whose arms join into a hollow lattice, as in Clathrus, and how it looks.",
+   "source": "Queensland Mycological Society, Fungi Key – Queensland's Stinkhorns",
+   "source_key": "qldfungi",
+   "locator": "https://qldfungi.org.au/fungi-id/fungi-keys/fungi-key-queenslands-stinkhorns"
+  },
+  {
+   "code": "FCC00711",
+   "name": "Fruitbody Shape",
+   "definition": "The overall shape of a polypore or bracket fruitbody, such as shelf-like, hoof-shaped or fan-shaped.",
+   "source": "Wikipedia, Fomitopsis pinicola",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomitopsis_pinicola"
+  },
+  {
+   "code": "FCC00712",
+   "name": "Fruitbody Style",
+   "definition": "The growth form of the fruitbody: flat on the wood, flat with a small cap, capped, or stalked.",
+   "source": "Universidade de Évora, Glossary of Mycological Terms (crust fungi)",
+   "source_key": "evora",
+   "locator": "https://gume.dbio.uevora.pt/Glossary_Crust_Fungi.html"
+  },
+  {
+   "code": "FCC00713",
+   "name": "Rosettes on Top of Fallen Logs",
+   "definition": "Whether the fruitbodies grow as rosettes on the upper side of fallen logs.",
+   "source": "M. Kuo, MushroomExpert.Com, Polypores",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/polypores.html"
+  },
+  {
+   "code": "FCC00714",
+   "name": "Form of Attachment",
+   "definition": "How the fruitbody is attached to the wood, such as broadly, by a narrow base, or by a stalk.",
+   "source": "Wikipedia, Fomes fomentarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+   "code": "FCC00715",
+   "name": "Stalk Present",
+   "definition": "Whether the fruitbody has a stalk.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCC00716",
+   "name": "Zonation Color Bands",
+   "definition": "The colors of the concentric bands (zones) on the upper surface.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00717",
+   "name": "Raised Ridges Between Zones",
+   "definition": "Whether raised ridges separate the zones on the upper surface.",
+   "source": "Wikipedia, Fomes fomentarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+   "code": "FCC00718",
+   "name": "Surface Angular Cracks",
+   "definition": "Whether the upper surface is cracked into angular patches.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00719",
+   "name": "Surface Radial Lines",
+   "definition": "Whether fine lines or grooves radiate across the upper surface toward the margin.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00720",
+   "name": "Perennial or Annual",
+   "definition": "Whether the fruitbody lasts one season (annual) or keeps growing for several years (perennial).",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCC00723",
+   "name": "Tubes Laterally Fused",
+   "definition": "Whether the tubes are joined to one another side by side.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCC00725",
+   "name": "Fruitbody Width",
+   "definition": "Width of the fruitbody, measured side to side across its widest part.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00726",
+   "name": "Fruitbody Depth",
+   "definition": "How far the fruitbody projects from the wood, measured from its attachment to its front edge.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00727",
+   "name": "Fertile Surface Color",
+   "definition": "The color of the spore-bearing surface (pores) on the underside.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00728",
+   "name": "Pore Shape",
+   "definition": "The shape of the pores, such as round, angular, elongated or maze-like.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00729",
+   "name": "Pores per mm",
+   "definition": "The number of pores counted along one millimetre of the pore surface.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00730",
+   "name": "Flesh Color",
+   "definition": "The color of the flesh (context) between the upper surface and the tubes.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCC00731",
+   "name": "Flesh Consistency",
+   "definition": "How the flesh (context) feels and breaks, such as soft, corky or woody.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCC00732",
+   "name": "Flesh Layer Uniform or Duplex",
+   "definition": "Whether the flesh is one uniform layer or two distinct layers (duplex).",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes terms: black line / duplex",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/black289.html"
+  },
+  {
+   "code": "FCC00733",
+   "name": "Thin Black Line in Flesh",
+   "definition": "Whether a thin black line shows in the flesh when the fruitbody is cut through.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes terms: black line / duplex",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/black289.html"
+  },
+  {
+   "code": "FCC00734",
+   "name": "Tube Layer Depth",
+   "definition": "Depth of the tube layer, from the pore surface to the flesh.",
+   "source": "Wikipedia, Fomes fomentarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+   "code": "FCC00735",
+   "name": "Tube Layer Color",
+   "definition": "The color of the tube layer seen in a cut section.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00736",
+   "name": "Tube Layer Single or Stratified",
+   "definition": "Whether there is a single tube layer or several stacked layers, one added each growing season.",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00737",
+   "name": "Margin Thickness",
+   "definition": "Thickness of the fruitbody at its outer edge.",
+   "source": "Universidade de Évora, Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCC00738",
+   "name": "Upper Surface Features",
+   "definition": "Features of the upper (sterile) surface, such as smooth, wrinkled, zoned, grooved or crusted.",
+   "source": "Universidade de Évora, Glossary of Mycological Terms (crust fungi)",
+   "source_key": "evora",
+   "locator": "https://gume.dbio.uevora.pt/Glossary_Crust_Fungi.html"
+  },
+  {
+   "code": "FCC00739",
+   "name": "Upper Surface Texture",
+   "definition": "The texture of the upper surface: hairless, tufted, woolly (tomentose) or coarsely hairy.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCC00740",
+   "name": "Hyphal System",
+   "definition": "Which kinds of hyphae make up the fruitbody: generative only (monomitic), or also skeletal and/or binding (dimitic, trimitic).",
+   "source": "M. Kuo, MushroomExpert.Com, Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCC00741",
+   "name": "Simple Septa",
+   "definition": "Whether the hyphae have simple cross walls, without clamp connections.",
+   "source": "Universidade de Évora, Glossary of Mycological Terms (crust fungi)",
+   "source_key": "evora",
+   "locator": "https://gume.dbio.uevora.pt/Glossary_Crust_Fungi.html"
+  },
+  {
+   "code": "FCC00742",
+   "name": "Fruitbody Texture",
+   "definition": "How the whole fruitbody feels, such as soft, leathery, corky or woody.",
+   "source": "M. Kuo, MushroomExpert.Com, Major groups of mushrooms",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/major_groups.html"
+  },
+  {
+   "code": "FCV00083",
+   "name": "Indented",
+   "definition": "The cap center is pressed in, forming a hollow.",
+   "source": "Wiktionary, indent",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/indent"
+  },
+  {
+   "code": "FCV00084",
+   "name": "Nearly perforated",
+   "definition": "The central hollow is so deep that the cap is almost pierced through.",
+   "source": "Wiktionary, perforated",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/perforated"
+  },
+  {
+   "code": "FCV00085",
+   "name": "Perforated",
+   "definition": "The cap center is pierced right through, leaving an opening.",
+   "source": "Wiktionary, perforated",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/perforated"
+  },
+  {
+   "code": "FCV00150",
+   "name": "Straight",
+   "definition": "Seen from the side, the edge is not bent: neither curved down, rolled in nor turned up.",
+   "source": "Wiktionary, straight",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/straight"
+  },
+  {
+   "code": "FCV00154",
+   "name": "Decurved",
+   "definition": "The cap edge bends downward.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00158",
+   "name": "Uplifted",
+   "definition": "The cap edge is turned markedly upward, relative to the center.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00161",
+   "name": "Exceeding Gills",
+   "definition": "The cap edge projects past the outer ends of the gills.",
+   "source": "Wiktionary, exceed",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/exceed"
+  },
+  {
+   "code": "FCV00162",
+   "name": "Serrate",
+   "definition": "The cap edge is cut into sharp, saw-like teeth.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00175",
+   "name": "Soft",
+   "definition": "The flesh yields readily when pressed.",
+   "source": "Wiktionary, soft",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/soft"
+  },
+  {
+   "code": "FCV00176",
+   "name": "Spongy",
+   "definition": "The flesh is springy and porous, like a sponge.",
+   "source": "Wiktionary, spongy",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/spongy"
+  },
+  {
+   "code": "FCV00177",
+   "name": "Firm",
+   "definition": "The flesh is solid and holds its shape when pressed.",
+   "source": "Wiktionary, firm",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/firm"
+  },
+  {
+   "code": "FCV00178",
+   "name": "Compact",
+   "definition": "The flesh is dense and close-textured, with no loose or hollow areas.",
+   "source": "Wiktionary, compact",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/compact"
+  },
+  {
+   "code": "FCV00179",
+   "name": "Rigid",
+   "definition": "The flesh is stiff and does not bend.",
+   "source": "Wiktionary, rigid",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/rigid"
+  },
+  {
+   "code": "FCV00180",
+   "name": "Brittle",
+   "definition": "The flesh snaps or crumbles easily instead of bending.",
+   "source": "Wiktionary, brittle",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/brittle"
+  },
+  {
+   "code": "FCV00181",
+   "name": "Corky",
+   "definition": "The flesh is dry and tough, with the texture of cork.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00189",
+   "name": "Thick",
+   "definition": "Gills are noticeably thick from one face to the other.",
+   "source": "Wiktionary, thick",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/thick"
+  },
+  {
+   "code": "FCV00190",
+   "name": "Tapering",
+   "definition": "Gills thin out gradually from where they join the cap toward the edge.",
+   "source": "Wiktionary, taper",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/taper"
+  },
+  {
+   "code": "FCV00192",
+   "name": "Narrow",
+   "definition": "Gills are shallow: short from the cap flesh to the edge, relative to the cap.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: gill depth (broad, deep, shallow)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/deep371.html"
+  },
+  {
+   "code": "FCV00193",
+   "name": "Broad",
+   "definition": "Gills are deep: wide from the cap flesh to the edge, relative to the cap.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: gill depth (broad, deep, shallow)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/deep371.html"
+  },
+  {
+   "code": "FCV00194",
+   "name": "Ventricose",
+   "definition": "Gills are deepest in the middle, swelling downward and narrowing toward both ends.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00215",
+   "name": "Random",
+   "definition": "Short gills are scattered irregularly between the full-length gills, with no set pattern.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00216",
+   "name": "In tiers",
+   "definition": "Short gills come in two or more set lengths, arranged in regular ranks between the full-length gills.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00570",
+   "name": "Only near the cap margin",
+   "definition": "Short gills occur only close to the cap edge and stay very short.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00218",
+   "name": "Serrated",
+   "definition": "Gill edges notched with saw-like teeth; same meaning as Serrate.",
+   "source": "Wiktionary, serrated",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/serrated"
+  },
+  {
+   "code": "FCV00220",
+   "name": "Sinuate",
+   "definition": "Gill edges wavy, curving in and out along their length.",
+   "source": "Wiktionary, sinuate",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/sinuate"
+  },
+  {
+   "code": "FCV00221",
+   "name": "Wrinkled",
+   "definition": "Gill edges with small creases or folds.",
+   "source": "Wiktionary, wrinkled",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/wrinkled"
+  },
+  {
+   "code": "FCV00223",
+   "name": "Even - entire",
+   "definition": "Gill edges smooth and unbroken, with no teeth, notches or fringe.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00224",
+   "name": "Serrate",
+   "definition": "Gill edges cut into sharp teeth like a saw blade.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00225",
+   "name": "Serrulate",
+   "definition": "Gill edges lined with very small, fine saw-like teeth.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00226",
+   "name": "Fimbriate (fringed)",
+   "definition": "Gill edges finely torn into a ragged fringe.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00227",
+   "name": "Marginate (diff. color)",
+   "definition": "Gill edges a different color from the gill faces.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00228",
+   "name": "Crenate (scalloped)",
+   "definition": "Gill edges cut into a row of shallow, rounded scallops.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00229",
+   "name": "Acute",
+   "definition": "Gill edges thin and sharp in cross-section.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00230",
+   "name": "Obtuse (blunt)",
+   "definition": "Gill edges thick and rounded in cross-section, not sharp.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00231",
+   "name": "Crisped (crinkled)",
+   "definition": "Gill edges finely curled, like a frizzy fringe.",
+   "source": "Wikipedia, Glossary of botanical terms",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_botanical_terms"
+  },
+  {
+   "code": "FCV00238",
+   "name": "Persistent",
+   "definition": "The ring lasts and is still present on mature specimens.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: universal veil, volva (peronate)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/peron490.html"
+  },
+  {
+   "code": "FCV00239",
+   "name": "Disappearing with age",
+   "definition": "The ring is lost as the mushroom matures, falling away or fading into the stem.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00246",
+   "name": "Membranous (skin-like)",
+   "definition": "The partial veil is a thin, flexible sheet of tissue, like skin.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00247",
+   "name": "Cortinate (cobwebby)",
+   "definition": "The partial veil is a cortina: a web of fine, silky threads.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00248",
+   "name": "Fibrillose (thready)",
+   "definition": "The partial veil is made of loose fibers or threads rather than a sheet.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00249",
+   "name": "Gelatinous (slimy)",
+   "definition": "The partial veil is slimy or jelly-like.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00252",
+   "name": "Two Rings (from 2 veils)",
+   "definition": "Two separate rings on the stem, one left by each veil (partial and universal).",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00253",
+   "name": "Doubly-flared Ring",
+   "definition": "A double ring whose layers both flare outward away from the stem.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00254",
+   "name": "Cogwheel Stellate",
+   "definition": "The underside of the ring is split into tooth-like points, so it looks like a cogwheel or star.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00255",
+   "name": "Floccose (downy tufts)",
+   "definition": "The veil is woolly, breaking into soft cottony tufts.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00256",
+   "name": "Cortinate PV & Fibrillose Annular Zone",
+   "definition": "A cobwebby partial veil (cortina) that leaves only a fibrous ring zone on the stem.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00257",
+   "name": "Single Ring thick on edge",
+   "definition": "One ring only, with its free edge noticeably thickened.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00258",
+   "name": "Pendant (hanging)",
+   "definition": "The ring hangs down from where it is attached, like a skirt.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00259",
+   "name": "Subperonate",
+   "definition": "Partly peronate: the veil sheathes the lower stem only in part or only weakly.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00260",
+   "name": "Peronate (w/\"boot\")",
+   "definition": "The veil forms a sheath around the lower stem, like a boot or stocking.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00272",
+   "name": "Two Rings (from 2 veils)",
+   "definition": "Two separate rings on the stem, one left by each veil (universal and partial).",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00273",
+   "name": "Doubly-flared Ring",
+   "definition": "Universal veil remains form a double ring whose layers both flare outward from the stem.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00274",
+   "name": "Cogwheel Stellate",
+   "definition": "Universal veil remains on the stem are split into tooth-like points, like a cogwheel or star.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00275",
+   "name": "Floccose (downy tufts)",
+   "definition": "The universal veil is woolly, breaking into soft cottony tufts.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00277",
+   "name": "Single Ring thick on edge",
+   "definition": "Universal veil remains form one ring only, with its free edge noticeably thickened.",
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
+  },
+  {
+   "code": "FCV00278",
+   "name": "Pendant (hanging)",
+   "definition": "Universal veil remains hang down from where they are attached, like a skirt.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00279",
+   "name": "Subperonate",
+   "definition": "Partly peronate: universal veil remains sheathe the lower stem only in part or only weakly.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00280",
+   "name": "Peronate (w/\"boot\")",
+   "definition": "Universal veil remains form a sheath around the lower stem, like a boot or stocking.",
+   "source": "MushroomExpert.com (M. Kuo), Glossary",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/glossary.html"
+  },
+  {
+   "code": "FCV00281",
+   "name": "Disappearing",
+   "definition": "The universal veil leaves no lasting remains on the mature mushroom.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00282",
+   "name": "Leaving fragments on cap",
+   "definition": "Pieces of the universal veil stay on the cap as patches or warts.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: universal veil, volva (peronate)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/peron490.html"
+  },
+  {
+   "code": "FCV00283",
+   "name": "Membranous (skin-like)",
+   "definition": "The universal veil holds together as a thin, skin-like sheet.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: universal veil, volva (peronate)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/peron490.html"
+  },
+  {
+   "code": "FCV00284",
+   "name": "Cortinate (cobwebby)",
+   "definition": "The universal veil is cobwebby, made of fine silky threads.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00285",
+   "name": "Fibrillose (thready)",
+   "definition": "The universal veil is made of loose fibers or threads rather than a sheet.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00286",
+   "name": "Gelatinous (slimy)",
+   "definition": "The universal veil is a layer of slime.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: universal veil, volva (peronate)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/peron490.html"
+  },
+  {
+   "code": "FCV00287",
+   "name": "Evanescent",
+   "definition": "The volva is short-lived and soon breaks down or disappears.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00288",
+   "name": "Persistent",
+   "definition": "The volva lasts and is still present at the stem base on mature specimens.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: universal veil, volva (peronate)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/peron490.html"
+  },
+  {
+   "code": "FCV00289",
+   "name": "Central",
+   "definition": "The stem joins the cap at its center.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00290",
+   "name": "Eccentric - off-center",
+   "definition": "The stem joins the cap away from the center but not at the edge.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00291",
+   "name": "Lateral - attached at margin",
+   "definition": "The stem joins the cap at its edge or side.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00292",
+   "name": "Sessile - missing",
+   "definition": "There is no stem; the cap sits directly on what it grows from.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00352",
+   "name": "Fragile",
+   "definition": "The stem breaks very easily.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00353",
+   "name": "Pliable",
+   "definition": "The stem bends easily without breaking.",
+   "source": "Wiktionary, pliable",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/pliable"
+  },
+  {
+   "code": "FCV00354",
+   "name": "Chalky",
+   "definition": "The stem crumbles when broken, like a stick of chalk.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00355",
+   "name": "Rigid",
+   "definition": "The stem is stiff and does not bend.",
+   "source": "Wiktionary, rigid",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/rigid"
+  },
+  {
+   "code": "FCV00358",
+   "name": "Firm",
+   "definition": "The stem is solid and holds its shape when squeezed.",
+   "source": "Wiktionary, firm",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/firm"
+  },
+  {
+   "code": "FCV00359",
+   "name": "Woody",
+   "definition": "The stem is hard and tough like wood.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00360",
+   "name": "Corky",
+   "definition": "The stem is dry and tough, with the texture of cork.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00361",
+   "name": "Leathery (coriaceous)",
+   "definition": "The stem is tough and flexible like leather.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00381",
+   "name": "Amyloid",
+   "definition": "Hyphae of the basal mycelium turn blue to blue-black in Melzer's reagent.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00383",
+   "name": "Dextrinoid",
+   "definition": "Hyphae of the basal mycelium turn reddish brown in Melzer's reagent.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00384",
+   "name": "Flexuose",
+   "definition": "The stem is wavy, bending one way and then another.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00385",
+   "name": "Straight",
+   "definition": "The stem runs straight, without bends.",
+   "source": "Wiktionary, straight",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/straight"
+  },
+  {
+   "code": "FCV00387",
+   "name": "Extremely flexuose",
+   "definition": "The stem is strongly wavy, with many pronounced bends.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00388",
+   "name": "Somewhat flexuose",
+   "definition": "The stem is slightly wavy, with only gentle bends.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00389",
+   "name": "Consistently straight",
+   "definition": "Every stem in the collection is straight, without bends.",
+   "source": "Wiktionary, straight",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/straight"
+  },
+  {
+   "code": "FCV00391",
+   "name": "Strict",
+   "definition": "The lengthwise lines on the stem run straight and evenly parallel.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00392",
+   "name": "Relaxed",
+   "definition": "The lengthwise lines on the stem run loosely, wavering rather than perfectly straight.",
+   "source": "Wiktionary, relaxed",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/relaxed"
+  },
+  {
+   "code": "FCV00394",
+   "name": "Peeling up",
+   "definition": "Strips of the stem's surface tissue lift away and curl upward, toward the cap.",
+   "source": "Wiktionary, peel",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/peel"
+  },
+  {
+   "code": "FCV00395",
+   "name": "Peeling down",
+   "definition": "Strips of the stem's surface tissue lift away and curl downward, toward the base.",
+   "source": "Wiktionary, peel",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/peel"
+  },
+  {
+   "code": "FCV00397",
+   "name": "Tapered upward",
+   "definition": "The stem narrows toward the top and is widest at the base.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00398",
+   "name": "Tapered downward",
+   "definition": "The stem narrows toward the base and is widest at the top.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00399",
+   "name": "Equal",
+   "definition": "The stem is the same width from top to bottom.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00420",
+   "name": "Saprophytic",
+   "definition": "Feeding on dead organic matter such as wood, leaves or dung.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00421",
+   "name": "Parasitic",
+   "definition": "Feeding on a living host and harming it.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00422",
+   "name": "Endophytic",
+   "definition": "Living inside plant tissues without visibly harming the plant.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00423",
+   "name": "Ectomycorrhizal",
+   "definition": "Living in partnership with tree or shrub roots, forming a sheath around the root tips.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00424",
+   "name": "Symbiotic",
+   "definition": "Living in close association with another organism, often to the benefit of both.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00427",
+   "name": "Loam",
+   "definition": "Soil with a mix of sand and silt and a smaller amount of clay.",
+   "source": "Wikipedia, Loam",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Loam"
+  },
+  {
+   "code": "FCV00440",
+   "name": "Fragile",
+   "definition": "The fruitbody breaks very easily.",
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
+  },
+  {
+   "code": "FCV00442",
+   "name": "Tough",
+   "definition": "The fruitbody is strong and resilient, hard to tear or break.",
+   "source": "Wiktionary, tough",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/tough"
+  },
+  {
+   "code": "FCV00452",
+   "name": "Ammonia (NH4OH, Ammonium Hydroxide)",
+   "definition": "A drop or two of ammonia solution is put on the tissue to watch for a color change.",
+   "source": "Wikipedia, Chemical tests in mushroom identification",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Chemical_tests_in_mushroom_identification"
+  },
+  {
+   "code": "FCV00453",
+   "name": "KOH (Potassium Hydroxide) - 3%",
+   "definition": "A 3% potassium hydroxide solution is put on the tissue to watch for a color change.",
+   "source": "Wikipedia, Chemical tests in mushroom identification",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Chemical_tests_in_mushroom_identification"
+  },
+  {
+   "code": "FCV00499",
+   "name": "Cutis",
+   "definition": "Cap skin made of hyphae lying flat, parallel to the cap surface.",
+   "source": "Wikipedia, Pileipellis",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pileipellis"
+  },
+  {
+   "code": "FCV00500",
+   "name": "Dry Cutis",
+   "definition": "A cutis whose hyphae are not gelatinized, so the cap surface is dry.",
+   "source": "Wikipedia, Pileipellis",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pileipellis"
+  },
+  {
+   "code": "FCV00501",
+   "name": "Ixocutis",
+   "definition": "A cutis whose flat-lying hyphae are embedded in gelatin, making the cap sticky or slimy.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00502",
+   "name": "Hymeniderm",
+   "definition": "Cap skin built like a hymenium: a palisade of upright cells all arising at the same level.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00504",
+   "name": "Hymeniform",
+   "definition": "Cap skin of upright cells, swollen at the tip or rounded, set side by side in one even layer as in a hymenium; close to Hymeniderm.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00505",
+   "name": "Trichoderm",
+   "definition": "Cap skin of hyphae that stand up from the surface like hairs.",
+   "source": "Wikipedia, Pileipellis",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pileipellis"
+  },
+  {
+   "code": "FCV00510",
+   "name": "Parallel",
+   "definition": "Trama hyphae run side by side down the gill, roughly parallel.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00511",
+   "name": "Subregular",
+   "definition": "Trama hyphae nearly parallel, but less strictly so than in a Parallel trama.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00512",
+   "name": "Interwoven",
+   "definition": "Trama hyphae tangled together with no clear direction.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00514",
+   "name": "Divergent (Bilateral) & Multi-Sized",
+   "definition": "A divergent (bilateral) trama whose hyphae vary noticeably in width.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00515",
+   "name": "Convergent",
+   "definition": "Trama hyphae slant inward from the gill faces toward the center (also called inverse).",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: trama (flesh)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/trama312.html"
+  },
+  {
+   "code": "FCV00518",
+   "name": "Amyloid",
+   "definition": "Cells turn blue to blue-black in Melzer's reagent.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00520",
+   "name": "Dextrinoid",
+   "definition": "Cells turn reddish brown in Melzer's reagent.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00521",
+   "name": "Amyloid",
+   "definition": "Spores, or their ornaments, turn blue to blue-black in Melzer's reagent.",
+   "source": "MykoWeb, California Fungi: Glossary",
+   "source_key": "mykoweb",
+   "locator": ""
+  },
+  {
+   "code": "FCV00523",
+   "name": "Dextrinoid",
+   "definition": "Spores turn reddish brown in Melzer's reagent.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00524",
+   "name": "LC-MS",
+   "definition": "Liquid chromatography–mass spectrometry: compounds are separated by liquid chromatography, then identified by their mass.",
+   "source": "Wikipedia, Liquid chromatography–mass spectrometry",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Liquid_chromatography%E2%80%93mass_spectrometry"
+  },
+  {
+   "code": "FCV00525",
+   "name": "GC",
+   "definition": "Gas chromatography: separates and measures compounds that can be turned into vapor.",
+   "source": "Wikipedia, Gas chromatography",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gas_chromatography"
+  },
+  {
+   "code": "FCV00526",
+   "name": "HPLC",
+   "definition": "High-performance liquid chromatography: liquid chromatography run at high pressure to separate, identify and measure compounds.",
+   "source": "Wikipedia, High-performance liquid chromatography",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/High-performance_liquid_chromatography"
+  },
+  {
+   "code": "FCV00532",
+   "name": "Compatible",
+   "definition": "The two strains mate: their hyphae fuse and form a dikaryotic mycelium.",
+   "source": "Wikipedia, Mating in fungi",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mating_in_fungi"
+  },
+  {
+   "code": "FCV00533",
+   "name": "Incompatible",
+   "definition": "The two strains fail to mate, so no dikaryotic mycelium forms where they meet.",
+   "source": "Wikipedia, Mating in fungi",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mating_in_fungi"
+  },
+  {
+   "code": "FCV00537",
+   "name": "Circular",
+   "definition": "The colony grows outward evenly into a round shape.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00538",
+   "name": "Filamentous",
+   "definition": "The colony spreads out as thread-like strands.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00539",
+   "name": "Rhizomorphic",
+   "definition": "The colony grows out in root-like cords of massed hyphae.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00571",
+   "name": "Aerial",
+   "definition": "Much of the mycelium rises up off the agar surface.",
+   "source": "University of Adelaide, Mycology Online: Glossary of mycological terms",
+   "source_key": "adelaide",
+   "locator": ""
+  },
+  {
+   "code": "FCV00572",
+   "name": "Appressed",
+   "definition": "The mycelium lies flat and close against the agar.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00573",
+   "name": "Cottony",
+   "definition": "The mycelium is loose and fluffy, like cotton wool.",
+   "source": "University of Adelaide, Mycology Online: Glossary of mycological terms",
+   "source_key": "adelaide",
+   "locator": ""
+  },
+  {
+   "code": "FCV00574",
+   "name": "Smooth",
+   "definition": "The colony surface is even, without bumps or folds.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00575",
+   "name": "Glistening",
+   "definition": "The colony surface is shiny, as if wet.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00576",
+   "name": "Rough",
+   "definition": "The colony surface is uneven and coarse.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00577",
+   "name": "Wrinkled",
+   "definition": "The colony surface is creased into folds or ridges.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00578",
+   "name": "Dull",
+   "definition": "The colony surface is matte, without shine.",
+   "source": "Wiktionary, dull",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/dull"
+  },
+  {
+   "code": "FCV00580",
+   "name": "Transparent",
+   "definition": "Light passes straight through the colony; it is clear.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00581",
+   "name": "Translucent",
+   "definition": "Some light passes through the colony, but it is not clear.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00582",
+   "name": "Opaque",
+   "definition": "No light passes through the colony.",
+   "source": "Pearson, Colony Morphology: Describing Microbial Colonies on Agar (microbiology study guide)",
+   "source_key": "pearson",
+   "locator": ""
+  },
+  {
+   "code": "FCV00541",
+   "name": "Gravitropism",
+   "definition": "Growth that turns in response to gravity.",
+   "source": "Wikipedia, Gravitropism",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Gravitropism"
+  },
+  {
+   "code": "FCV00542",
+   "name": "Phototropism",
+   "definition": "Growth that bends toward or away from light.",
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
+  },
+  {
+   "code": "FCV00543",
+   "name": "Thigmotropism",
+   "definition": "Growth that changes direction in response to touch or contact.",
+   "source": "Wikipedia, Thigmotropism",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Thigmotropism"
+  },
+  {
+   "code": "FCV00544",
+   "name": "Aerotropism",
+   "definition": "Growth that turns toward or away from air or oxygen.",
+   "source": "Wikipedia, Aerotropism",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Aerotropism"
+  },
+  {
+   "code": "FCV00545",
+   "name": "Galvanotropism",
+   "definition": "Growth that turns in response to an electric field.",
+   "source": "Wikipedia, Galvanotropism (Electrotropism)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Galvanotropism"
+  },
+  {
+   "code": "FCV00547",
+   "name": "RPB1",
+   "definition": "Gene for RNA polymerase II's largest subunit, the enzyme that copies genes into messenger RNA.",
+   "source": "Wikipedia, POLR2A",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/POLR2A"
+  },
+  {
+   "code": "FCV00548",
+   "name": "RPB2",
+   "definition": "Gene for RNA polymerase II's second-largest subunit.",
+   "source": "Wikipedia, POLR2B",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/POLR2B"
+  },
+  {
+   "code": "FCV00549",
+   "name": "LSU",
+   "definition": "Large-subunit nuclear ribosomal RNA gene (also called 28S or 25S), lying beside the ITS region.",
+   "source": "Wikipedia, Fungal DNA barcoding",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fungal_DNA_barcoding"
+  },
+  {
+   "code": "FCV00550",
+   "name": "SSU",
+   "definition": "Small-subunit nuclear ribosomal RNA gene (also called 18S), lying beside the ITS region.",
+   "source": "Wikipedia, Fungal DNA barcoding",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fungal_DNA_barcoding"
+  },
+  {
+   "code": "FCV00551",
+   "name": "tef1-α",
+   "definition": "Gene for translation elongation factor 1-alpha, which helps lengthen protein chains as they are made.",
+   "source": "Wikipedia, Fungal DNA barcoding",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fungal_DNA_barcoding"
+  },
+  {
+   "code": "FCV00584",
+   "name": "CO1",
+   "definition": "Mitochondrial gene for cytochrome c oxidase subunit I; the same gene as COX1, under another abbreviation.",
+   "source": "Wikipedia, Cytochrome c oxidase subunit I",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I"
+  },
+  {
+   "code": "FCV00585",
+   "name": "COX1",
+   "definition": "Mitochondrial gene for subunit I of cytochrome c oxidase; the same gene as CO1.",
+   "source": "Wikipedia, Cytochrome c oxidase subunit I",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I"
+  },
+  {
+   "code": "FCV00586",
+   "name": "RPB1-intron 2",
+   "definition": "The stretch of the RPB1 gene around its second intron, between conserved domains A and B.",
+   "source": "Clark University PolyPEET project, Primer information: RNA Polymerase II Largest Subunit (RPB1)",
+   "source_key": "clark",
+   "locator": ""
+  },
+  {
+   "code": "FCV00587",
+   "name": "18S",
+   "definition": "Gene for the 18S ribosomal RNA of the small ribosomal subunit; the same region as SSU.",
+   "source": "Wikipedia, 18S ribosomal RNA",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/18S_ribosomal_RNA"
+  },
+  {
+   "code": "FCV00588",
+   "name": "25S",
+   "definition": "Gene for the 25S ribosomal RNA of the large ribosomal subunit; the same region as LSU.",
+   "source": "Wikipedia, 28S ribosomal RNA",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/28S_ribosomal_RNA"
+  },
+  {
+   "code": "FCV00589",
+   "name": "β-tubulin II (TUB2)",
+   "definition": "Gene for beta-tubulin, a protein that builds microtubules.",
+   "source": "Wikipedia, Tubulin",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Tubulin"
+  },
+  {
+   "code": "FCV00590",
+   "name": "γ-actin (ACT)",
+   "definition": "Gene for actin, the protein that forms the cell's microfilaments (listed here as γ-actin).",
+   "source": "Wikipedia, Actin",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Actin"
+  },
+  {
+   "code": "FCV00553",
+   "name": "Perennial",
+   "definition": "The fruitbody lives for several years, adding new growth each year.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCV00554",
+   "name": "Annual",
+   "definition": "The fruitbody lasts a single season and is replaced by new ones.",
+   "source": "Wikipedia, Polypore",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Polypore"
+  },
+  {
+   "code": "FCV00555",
+   "name": "Uniform",
+   "definition": "The flesh is alike throughout, without separate layers.",
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
+  },
+  {
+   "code": "FCV00556",
+   "name": "Duplex",
+   "definition": "The flesh has two clearly different layers, often with a dark line between them.",
+   "source": "Mushroom, the Journal of Wild Mushrooming, Great Lakes data glossary: black line (duplex)",
+   "source_key": "mushroomjournal",
+   "locator": "https://mushroomthejournal.com/greatlakesdata/Terms/black289.html"
+  },
+  {
+   "code": "FCV00557",
+   "name": "Single",
+   "definition": "One layer of tubes only, with no older layers stacked above it.",
+   "source": "Wikipedia, Fomes fomentarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+   "code": "FCV00558",
+   "name": "Stratified",
+   "definition": "Tubes in several stacked layers, a new one added each growing season.",
+   "source": "Wikipedia, Fomes fomentarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Fomes_fomentarius"
+  },
+  {
+   "code": "FCV00559",
+   "name": "Smooth",
+   "definition": "The upper surface is even and plain, without ornament.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00560",
+   "name": "Wrinkled",
+   "definition": "The upper surface is creased with many small furrows.",
+   "source": "Wiktionary, wrinkled",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/wrinkled"
+  },
+  {
+   "code": "FCV00561",
+   "name": "Concentrically Zoned",
+   "definition": "The upper surface shows bands of color or texture set one inside another.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00562",
+   "name": "Sulcate",
+   "definition": "The upper surface is marked with distinct grooves.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00563",
+   "name": "Soft",
+   "definition": "The upper surface gives when pressed.",
+   "source": "Wiktionary, soft",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/soft"
+  },
+  {
+   "code": "FCV00564",
+   "name": "Hard",
+   "definition": "The upper surface is firm and does not give when pressed.",
+   "source": "Wiktionary, hard",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/hard"
+  },
+  {
+   "code": "FCV00565",
+   "name": "Encrusted",
+   "definition": "The upper surface is covered by a hard crust.",
+   "source": "Wiktionary, encrusted",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/encrusted"
+  },
+  {
+   "code": "FCV00566",
+   "name": "Tufted",
+   "definition": "The upper surface bears small tufts of hairs or fibers.",
+   "source": "Wiktionary, tufted",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/tufted"
+  },
+  {
+   "code": "FCV00567",
+   "name": "Glabrous",
+   "definition": "The upper surface is bald, with no hairs or fibers.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  },
+  {
+   "code": "FCV00568",
+   "name": "Tomentose",
+   "definition": "The upper surface is covered with a soft, woolly mat of long, tangled hairs.",
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
+  },
+  {
+   "code": "FCV00569",
+   "name": "Hirsute",
+   "definition": "The upper surface is covered with fairly long, coarse hairs.",
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
+  }
+ ]
+}
