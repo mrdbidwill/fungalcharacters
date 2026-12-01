@@ -178,15 +178,18 @@ class EditingRulesTests(TestCase):
         self.assertContains(self.client.post(reverse("characters:source_create"), {"title": title.upper()}), "Already exists")
 
     def test_admin_hides_item(self):
+        # A character not from the original XDE / nolo_mode list (those stay visible, Will 2026-12-01).
+        from .models import from_original_list
+        item = next(c for c in Character.objects.select_related("source").order_by("pk") if not from_original_list(c))
         self.login(self.admin)
-        self.client.post(reverse("characters:toggle_hidden", args=["character", self.cap_width.pk]))
+        self.client.post(reverse("characters:toggle_hidden", args=["character", item.pk]))
         self.client.logout()
-        self.assertEqual(self.client.get("/id/FCC00019").status_code, 404)
-        self.assertNotContains(self.client.get(reverse("characters:list")), "FCC00019")
+        self.assertEqual(self.client.get(f"/id/{item.code}").status_code, 404)
+        self.assertNotContains(self.client.get(reverse("characters:list") + "?set=all&q=" + item.code), f">{item.code}<")
         self.login(self.alice)
-        self.assertEqual(self.client.get("/id/FCC00019").status_code, 404)
+        self.assertEqual(self.client.get(f"/id/{item.code}").status_code, 404)
         self.login(self.admin)
-        self.assertEqual(self.client.get("/id/FCC00019").status_code, 200)
+        self.assertEqual(self.client.get(f"/id/{item.code}").status_code, 200)
 
     def test_pages_load(self):
         self.login(self.alice)
@@ -1863,3 +1866,17 @@ class DefinitionSourceTests(TestCase):
         option.description = "Rewritten by a contributor."
         option.save()
         self.assertFalse(DefinitionSource.objects.filter(item_id=option.pk).exists())
+
+
+class OriginalListStaysVisibleTests(TestCase):
+    """Names from the original XDE / nolo_mode list stay visible (Will, 2026-12-01)."""
+
+    def test_admin_cannot_hide_an_original_character(self):
+        from .models import ItemMeta, from_original_list
+        self.client.force_login(make_admin())
+        original = next(c for c in Character.objects.select_related("source") if from_original_list(c))
+        self.client.post(f"/hide/character/{original.pk}/")
+        self.assertFalse(ItemMeta.objects.filter(item_type="MrCharacter", item_id=original.pk, is_hidden=True).exists())
+        other = next(c for c in Character.objects.select_related("source") if not from_original_list(c))
+        self.client.post(f"/hide/character/{other.pk}/")
+        self.assertTrue(ItemMeta.objects.filter(item_type="MrCharacter", item_id=other.pk, is_hidden=True).exists())

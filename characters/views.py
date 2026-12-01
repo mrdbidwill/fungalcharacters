@@ -660,6 +660,11 @@ def toggle_hidden(request, kind, pk):
         raise Http404
     obj = get_object_or_404(model, pk=pk)
     meta, _created = ItemMeta.objects.get_or_create(item_type=item_type_of(obj), item_id=obj.pk)
+    from .models import from_original_list
+    if model is Character and not meta.is_hidden and from_original_list(obj):
+        messages.error(request, _("Not hidden: this character is from the original XDE / nolo_mode list, and those "
+                                  "stay visible."))
+        return redirect(item_url(obj))
     meta.is_hidden = not meta.is_hidden
     meta.save()
     messages.success(request, (_("Hidden: %(name)s.") if meta.is_hidden else _("Shown again: %(name)s.")) % {"name": obj})

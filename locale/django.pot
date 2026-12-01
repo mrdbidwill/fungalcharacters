@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 21:13+0000\n"
+"POT-Creation-Date: 2026-12-01 21:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -104,7 +104,7 @@ msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
 #: characters/forms.py:175 characters/templates/characters/detail.html:35
-#: characters/templates/characters/one_page.html:35 characters/views.py:735
+#: characters/templates/characters/one_page.html:35 characters/views.py:740
 msgid "Applies to"
 msgstr ""
 
@@ -2004,7 +2004,7 @@ msgstr ""
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:741
+#: characters/templates/characters/detail.html:38 characters/views.py:746
 msgid "Core order"
 msgstr ""
 
@@ -2674,8 +2674,8 @@ msgstr ""
 msgid "not added:"
 msgstr ""
 
-#: characters/templates/characters/inat_post.html:16 characters/views.py:734
-#: characters/views.py:740
+#: characters/templates/characters/inat_post.html:16 characters/views.py:739
+#: characters/views.py:745
 msgid "added"
 msgstr ""
 
@@ -3768,85 +3768,91 @@ msgid "Add a value option to “%(name)s”"
 msgstr ""
 
 #: characters/views.py:665
+msgid ""
+"Not hidden: this character is from the original XDE / nolo_mode list, and "
+"those stay visible."
+msgstr ""
+
+#: characters/views.py:670
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:665
+#: characters/views.py:670
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:734 characters/views.py:740
+#: characters/views.py:739 characters/views.py:745
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:734 characters/views.py:740
+#: characters/views.py:739 characters/views.py:745
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:914
+#: characters/views.py:919
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:914
+#: characters/views.py:919
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:934
+#: characters/views.py:939
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:985
+#: characters/views.py:990
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:995
+#: characters/views.py:1000
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1038
+#: characters/views.py:1043
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1086
+#: characters/views.py:1091
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1087
+#: characters/views.py:1092
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1088
+#: characters/views.py:1093
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1089
+#: characters/views.py:1094
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1090
+#: characters/views.py:1095
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1091
+#: characters/views.py:1096
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1092
+#: characters/views.py:1097
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1115
+#: characters/views.py:1120
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1117
+#: characters/views.py:1122
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

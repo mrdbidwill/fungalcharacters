@@ -112,7 +112,9 @@ class Command(BaseCommand):
                 c.save()
                 moved += 1
         hidden = 0
-        targets = [("MrCharacter", pk) for pk in Character.objects.filter(part__name="Admin").values_list("pk", flat=True)]
+        from characters.models import from_original_list
+        targets = [("MrCharacter", c.pk) for c in Character.objects.filter(part__name="Admin").select_related("source")
+                   if not from_original_list(c)]   # names from the XDE / nolo_mode list stay visible (Will)
         if admin_only:
             targets.append(("DisplayOption", admin_only.pk))
         for item_type, item_id in targets:

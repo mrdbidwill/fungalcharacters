@@ -582,3 +582,17 @@ def _definition_changed(sender, instance, **kwargs):
     if old != instance.description:
         kind = CHARACTER_TYPE if sender is Character else VALUE_TYPE
         DefinitionSource.objects.filter(item_type=kind, item_id=instance.pk).delete()
+
+
+# The original XDE / nolo_mode character list (Will, 2026-12-01): every character whose name came from it stays visible,
+# with or without a definition. A character is from it if it carries XDE line numbers, or if its source is XDE's
+# "Observation List" or nolo_mode's "Simple & Advanced Characters" list.
+XDE_SOURCE_PREFIXES = ("Observation List: Characters With Taxonomic Value",
+                       "Simple & Advanced Characters With Taxonomic Value")
+
+
+def from_original_list(character):
+    if (character.properties or {}).get("xde_lines"):
+        return True
+    title = character.source.title if character.source_id and character.source else ""
+    return title.startswith(XDE_SOURCE_PREFIXES)
