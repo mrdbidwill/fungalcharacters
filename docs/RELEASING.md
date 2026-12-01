@@ -35,12 +35,12 @@ SDD 1.1 (XML), README.md and CHANGELOG.md (with what changed since the previous 
    10.5281/zenodo.24591613 (`DATA_CONCEPT_DOI`).
 7. Update "latest" mentions (README.md).
 
-## Schema and photo flag (proposed 2026-11-30, off until Will approves)
+## Schema and photo flag (approved and published, Will 2026-12-01)
 - `manage.py make_schema --release <version>` rebuilds the schema proposal in `data/proposals/schema/`; the test
   `SchemaTests` fails if those files no longer match what the script makes.
-- When Will approves: load the flag on the server (`manage.py load_photo_access`; doubtful ones decided in the Django
-  admin, "Photo access"), set `RELEASE_PHOTO_FLAG_AND_SCHEMA=1` in the server's `.env`, and `make_release` then writes
+- The flag is loaded on the server and `RELEASE_PHOTO_FLAG_AND_SCHEMA=1` is set (2026-12-01), so `make_release` writes
   `<stem>_schema.json` and `<stem>_photo_tool.json` with the release and adds the flag to the JSON and flat CSV.
+  Admins correct the flag in the Django admin ("Photo access"); releases use the table.
 
 ## Why the release file in migration 0001 stays 1.0.0
 Migration `characters/0001_initial` loads `data/releases/1.0.0/` into an empty database (a reset or a fresh server).

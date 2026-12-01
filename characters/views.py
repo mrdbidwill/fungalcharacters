@@ -1126,6 +1126,8 @@ def one_page(request):
 
     def translations(labels):
         return [(other[l["language"]], l["text"]) for l in labels if l["type"] == "name" and l["language"] in other]
+    from .photo_access import CHOICES
+    labels = dict(CHOICES)   # translated for the page
     rows, letters = [], []
     for c in characters:
         first = (c["name"] or "#")[:1].upper()
@@ -1136,7 +1138,10 @@ def one_page(request):
         rows.append({**c, "value_type_id": snap["value_type_ids"].get(c["code"]), "letter": letter if new_letter else "",
                      "translations": translations(c["labels"]),
                      "value_options": [{**o, "translations": translations(o["labels"])} for o in c["value_options"]],
-                     "access": snap["access"].get(c["code"]) if show_access else None})
+                     "access": snap["access"].get(c["code"]) if show_access else None,
+                     "access_label": labels.get((snap["access"].get(c["code"]) or {}).get("access")),
+                     # The unit, unless the value type's name already gives it (e.g. "Number (mm)").
+                     "show_unit": bool(c["unit"]) and f"({c['unit']})" not in (c["value_type_label"] or "")})
     filtered = bool(q or part_name or fungus == "all" or fungus_name)
     return render(request, "characters/one_page.html", {
         "characters": rows, "letters": letters, "flag_is_proposal": not settings.RELEASE_PHOTO_FLAG_AND_SCHEMA,

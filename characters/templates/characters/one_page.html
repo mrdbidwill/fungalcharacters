@@ -23,20 +23,20 @@
 <nav class="letters" aria-label="{% translate "Jump to a letter" %}"><ul>{% for l in letters %}<li><a href="#letter-{% if l == "#" %}0{% else %}{{ l }}{% endif %}">{% if l == "#" %}0–9{% else %}{{ l }}{% endif %}</a></li>{% endfor %}</ul></nav>
 {% endif %}
 {% for c in characters %}
-{% if c.letter and letters|length > 1 %}<h2 class="letter" id="letter-{% if c.letter == "#" %}0{% else %}{{ c.letter }}{% endif %}">{% if c.letter == "#" %}0–9{% else %}{{ c.letter }}{% endif %}</h2>{% endif %}
+{% if c.letter %}<h2 class="letter" id="letter-{% if c.letter == "#" %}0{% else %}{{ c.letter }}{% endif %}">{% if c.letter == "#" %}0–9{% else %}{{ c.letter }}{% endif %}</h2>{% endif %}
 <article class="entry" id="{{ c.code }}">
   <h3><a href="{% url 'characters:by_code' c.code %}"><span lang="en">{{ c.name }}</span></a>{% if c.scientific_name and c.scientific_name != c.name %} <span class="sci">({{ c.scientific_name }})</span>{% endif %} <code>{{ c.code }}</code></h3>
   <dl class="fields compact">
     {% for language, name in c.translations %}<dt>{% blocktranslate trimmed %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ name }}</dd>{% endfor %}
     <dt>{% translate "Definition" %}</dt><dd lang="en">{{ c.definition|default:"—" }}</dd>
-    <dt>{% translate "Value type" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.unit and c.unit not in c.value_type_label %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
+    <dt>{% translate "Value type" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.show_unit %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
     <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
     <dt>{% translate "Observation method" %}</dt><dd>{{ c.observation_method|default:"—" }}</dd>
     <dt>{% translate "Applies to" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
     {% if c.source %}<dt>{% translate "Source" %}</dt><dd>{{ c.source }}</dd>{% endif %}
     {% if c.comments %}<dt>{% translate "Comments" %}</dt><dd lang="en">{{ c.comments }}</dd>{% endif %}
-    {% if c.access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ c.access.label }}{% if flag_is_proposal %} <span class="muted">({% translate "proposal, not yet published" %})</span>{% endif %}<br><span class="muted small" lang="en">{{ c.access.reason }}</span></dd>{% endif %}
-    <dt>{% translate "Added by" %}</dt><dd>{% if c.created_by == "release" %}{% translate "release" %}{% else %}{{ c.created_by }}{% endif %} · {% blocktranslate trimmed with created=c.created updated=c.updated %}created {{ created }}, updated {{ updated }}{% endblocktranslate %}</dd>
+    {% if c.access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ c.access_label }}{% if flag_is_proposal %} <span class="muted">({% translate "proposal, not yet published" %})</span>{% endif %}<br><span class="muted small" lang="en">{{ c.access.reason }}</span></dd>{% endif %}
+    <dt>{% translate "Added by" %}</dt><dd>{% if c.created_by %}{{ c.created_by }}{% else %}{% translate "release" %}{% endif %} · {% blocktranslate trimmed with created=c.created updated=c.updated %}created {{ created }}, updated {{ updated }}{% endblocktranslate %}</dd>
   </dl>
   {% if c.value_options %}
   <table class="options">

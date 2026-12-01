@@ -277,21 +277,32 @@ def inat_post(request, pk):
     if request.method == "POST" and account:
         observation = inat.observation_id(request.POST.get("observation"))
         ticked = [i for i in items if request.POST.get(f"confirm-{i['code']}")]
-        last = job.data.get("inat_posts", [{}])[-1].get("at")
-        wait = last and (timezone.now() - timezone.datetime.fromisoformat(last)).total_seconds() < inat.MIN_SECONDS_BETWEEN_POSTS
+        claimed = False
+        if observation is not None and ticked:
+            # Check the one-minute limit and claim the slot together, so a double click or a second tab cannot
+            # post twice (the row stays locked until the claim is saved).
+            with transaction.atomic():
+                locked = PhotoJob.objects.select_for_update().get(pk=job.pk)
+                last = locked.data.get("inat_posts", [{}])[-1].get("at")
+                wait = last and (timezone.now() - timezone.datetime.fromisoformat(last)).total_seconds() \
+                    < inat.MIN_SECONDS_BETWEEN_POSTS
+                if not wait:
+                    locked.data.setdefault("inat_posts", []).append(
+                        {"observation": observation, "at": timezone.now().isoformat(), "posted": []})
+                    locked.save(update_fields=["data"])
+                    claimed = True
+            job = locked
         if observation is None:
             messages.error(request, _("Give the number or address of one of your iNaturalist observations."))
         elif not ticked:
             messages.error(request, _("Tick each value you have checked and want to add. Nothing was posted."))
-        elif wait:
+        elif not claimed:
             messages.error(request, _("Please wait a minute before posting again."))
         else:
             try:
                 inat.check_own_observation(account["jwt"], account["user_id"], observation)
                 results = inat.post_values(account["jwt"], observation, ticked)
-                job.data.setdefault("inat_posts", []).append({
-                    "observation": observation, "at": timezone.now().isoformat(),
-                    "posted": [i["code"] for i, error in results if not error]})
+                job.data["inat_posts"][-1]["posted"] = [i["code"] for i, error in results if not error]
                 job.save(update_fields=["data"])
             except (inat.InatError, KeyError, IndexError, TypeError) as error:
                 messages.error(request, str(error) if isinstance(error, inat.InatError) else _("iNaturalist could not be reached."))

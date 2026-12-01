@@ -42,11 +42,19 @@ admin.site.unregister(Group)
 
 # Site admins (Will, 2026-12-01): Will and the admins he adds can edit and correct everything. An admin is an account
 # with "Site admin" (superuser and staff); the site asks each new admin to set up two-factor sign-in first.
+# Only the site owner (settings.SITE_OWNER_USERNAME, Will) adds or removes admins; no other admin can change the
+# owner's account or anyone's admin rights. Every change is written to the admin's change log.
+from django.conf import settings  # noqa: E402
 from django.contrib.auth import get_user_model  # noqa: E402
 from django.contrib.auth.admin import UserAdmin  # noqa: E402
 
 User = get_user_model()
 admin.site.unregister(User)
+RIGHTS = ("is_superuser", "is_staff", "groups", "user_permissions")
+
+
+def is_owner(user):
+    return user.is_authenticated and user.is_superuser and user.username == settings.SITE_OWNER_USERNAME
 
 
 @admin.register(User)
@@ -59,21 +67,52 @@ class SiteUserAdmin(UserAdmin):
     def site_admin(self, obj):
         return obj.is_superuser
 
+    def get_actions(self, request):
+        actions = super().get_actions(request)
+        if not is_owner(request.user):
+            for name in ("make_site_admin", "remove_site_admin"):
+                actions.pop(name, None)
+        return actions
+
+    def get_readonly_fields(self, request, obj=None):
+        fields = list(super().get_readonly_fields(request, obj))
+        return fields if is_owner(request.user) else fields + list(RIGHTS)
+
+    def has_change_permission(self, request, obj=None):
+        if obj is not None and obj.username == settings.SITE_OWNER_USERNAME and request.user.pk != obj.pk:
+            return False   # nobody else changes the owner's account
+        return super().has_change_permission(request, obj)
+
+    def has_delete_permission(self, request, obj=None):
+        if obj is not None and obj.username == settings.SITE_OWNER_USERNAME:
+            return False
+        return super().has_delete_permission(request, obj)
+
     @admin.action(description="Make the selected users site admins (they set up two-factor sign-in first)")
     def make_site_admin(self, request, queryset):
-        n = queryset.filter(is_active=True).update(is_superuser=True, is_staff=True)
-        self.message_user(request, f"{n} made site admin. Each is asked to set up two-factor sign-in at the next "
-                                   f"page they open.")
+        if not is_owner(request.user):
+            return
+        changed = 0
+        for user in queryset.filter(is_active=True, is_superuser=False):
+            user.is_superuser = user.is_staff = True
+            user.save(update_fields=["is_superuser", "is_staff"])
+            self.log_change(request, user, "Made site admin.")
+            changed += 1
+        self.message_user(request, f"{changed} made site admin. Each is asked to set up two-factor sign-in at the "
+                                   f"next page they open.")
 
     @admin.action(description="Remove site admin from the selected users")
     def remove_site_admin(self, request, queryset):
-        keep = queryset.exclude(pk=request.user.pk)
-        if User.objects.filter(is_superuser=True, is_active=True).exclude(pk__in=keep).count() == 0:
-            self.message_user(request, "Not done: at least one site admin must remain.", level="error")
+        if not is_owner(request.user):
             return
-        n = keep.update(is_superuser=False, is_staff=False)
-        skipped = " You cannot remove yourself." if queryset.filter(pk=request.user.pk).exists() else ""
-        self.message_user(request, f"{n} no longer site admin.{skipped}")
+        changed = 0
+        for user in queryset.filter(is_superuser=True).exclude(username=settings.SITE_OWNER_USERNAME):
+            user.is_superuser = user.is_staff = False
+            user.save(update_fields=["is_superuser", "is_staff"])
+            self.log_change(request, user, "Site admin removed.")
+            changed += 1
+        kept = " The site owner stays admin." if queryset.filter(username=settings.SITE_OWNER_USERNAME).exists() else ""
+        self.message_user(request, f"{changed} no longer site admin.{kept}")
 
 
 @admin.register(models.ReviewRequest)

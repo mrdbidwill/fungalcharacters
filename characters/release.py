@@ -193,6 +193,14 @@ def jsonable(v):
     return v
 
 
+def safe_cell(value):
+    """A cell that a spreadsheet will not run as a formula (text starting with =, +, -, @, a tab or a return gets a '
+    first; 2026-12-01, after the code review). Numbers are left alone."""
+    if isinstance(value, str) and value[:1] in ("=", "+", "-", "@", "\t", "\r"):
+        return "'" + value
+    return value
+
+
 def write_csv(path, rows):
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
         if not rows:
@@ -200,7 +208,8 @@ def write_csv(path, rows):
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         for r in rows:
-            w.writerow({k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else jsonable(v)) for k, v in r.items()})
+            w.writerow({k: safe_cell(json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else jsonable(v))
+                        for k, v in r.items()})
 
 
 def write_json(data, v, version, released, path):

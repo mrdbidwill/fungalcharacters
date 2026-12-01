@@ -13,7 +13,9 @@ as Will set them out):
   background;
 - no bulk or automatic posting: one post per description per minute, and only to the person's own observation;
 - never alter or generate images: nothing here reads, changes or sends photos.
-The person signs in to iNaturalist (OAuth); their token is kept only in their session, never in the database.
+The person signs in to iNaturalist (OAuth); their token is kept only in their sign-in session (stored server-side in
+the sessions table, so also in its nightly backups, and gone when they sign out or the session ends), never with their
+account or their descriptions. Before Stage B is switched on, the privacy page must say so.
 Which iNaturalist observation field each character goes to is settings.INAT_FIELDS (chosen by Will). A value is sent
 only in the form the field takes (FIELD_RULES); a value that does not match exactly is not sent, and stays in the
 notes (Will, 2026-12-01).

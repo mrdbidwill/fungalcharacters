@@ -322,6 +322,8 @@ class ItemMeta(models.Model):
         settings.AUTH_USER_MODEL, on_delete=models.PROTECT, null=True, blank=True, related_name="+"
     )
     is_hidden = models.BooleanField(default=False, help_text="Hidden by the admin as inappropriate.")
+    # Moves forward on every save, so All on one page notices hiding and unhiding (characters/onepage.py).
+    changed_at = models.DateTimeField(auto_now=True, null=True)
 
     class Meta:
         constraints = [models.UniqueConstraint(fields=["item_type", "item_id"], name="unique_item_meta")]
@@ -509,9 +511,9 @@ def _fit_reason(sender, history_instance, **kwargs):
 
 class PhotoAccess(models.Model):
     """What it takes to observe a character: visible in photos, or needs a microscope, a field chemical test,
-    laboratory analysis, smell or taste, a measurement, or other (Will, 2026-11-30; split 2026-12-01). Website table, so the release tables are untouched. Drafted by rule
-    (characters/photo_access.py); doubtful drafts wait for the admin. Proposed for the next release: published only
-    once Will has checked it."""
+    laboratory analysis, smell or taste, a measurement, or other (Will, 2026-11-30; split 2026-12-01). Website table,
+    so the release tables are untouched. Drafted by rule (characters/photo_access.py), reviewed, and published
+    (Will, 2026-12-01); admins edit it in the Django admin."""
 
     character = models.OneToOneField(Character, on_delete=models.CASCADE, related_name="+", db_constraint=False)
     access = models.CharField(_("what it takes to observe"), max_length=20, choices=photo_access.CHOICES)

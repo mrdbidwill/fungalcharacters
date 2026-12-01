@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 15:29+0000\n"
+"POT-Creation-Date: 2026-12-01 15:49+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: characters/examples.py:75 characters/models.py:415
+#: characters/examples.py:75 characters/models.py:417
 #: characters/photo_access.py:24
 msgid "Other"
 msgstr ""
@@ -241,32 +241,32 @@ msgid ""
 "their source states them."
 msgstr ""
 
-#: characters/inat.py:157
+#: characters/inat.py:159
 #, python-format
 msgid "iNaturalist answered %(code)s."
 msgstr ""
 
-#: characters/inat.py:159 characters/uploads.py:297
+#: characters/inat.py:161 characters/uploads.py:308
 msgid "iNaturalist could not be reached."
 msgstr ""
 
-#: characters/inat.py:173
+#: characters/inat.py:175
 msgid "The sign-in could not be confirmed. Please try again."
 msgstr ""
 
-#: characters/inat.py:180
+#: characters/inat.py:182
 msgid "iNaturalist did not sign you in."
 msgstr ""
 
-#: characters/inat.py:194
+#: characters/inat.py:196
 msgid "No such observation on iNaturalist."
 msgstr ""
 
-#: characters/inat.py:196
+#: characters/inat.py:198
 msgid "You can add characters only to your own observations."
 msgstr ""
 
-#: characters/models.py:76 characters/models.py:183 characters/models.py:402
+#: characters/models.py:76 characters/models.py:183 characters/models.py:404
 msgid "name"
 msgstr ""
 
@@ -330,51 +330,51 @@ msgstr ""
 msgid "value option"
 msgstr ""
 
-#: characters/models.py:413
+#: characters/models.py:415
 msgid "Where and how it grows"
 msgstr ""
 
-#: characters/models.py:413
+#: characters/models.py:415
 msgid "Cap"
 msgstr ""
 
-#: characters/models.py:413
+#: characters/models.py:415
 msgid "Under the cap"
 msgstr ""
 
-#: characters/models.py:414
+#: characters/models.py:416
 msgid "Stem"
 msgstr ""
 
-#: characters/models.py:414
+#: characters/models.py:416
 msgid "Veils and ring"
 msgstr ""
 
-#: characters/models.py:414
+#: characters/models.py:416
 msgid "Latex (milk)"
 msgstr ""
 
-#: characters/models.py:415
+#: characters/models.py:417
 msgid "Smell and taste"
 msgstr ""
 
-#: characters/models.py:415
+#: characters/models.py:417
 msgid "Spores"
 msgstr ""
 
-#: characters/models.py:517
+#: characters/models.py:519
 msgid "what it takes to observe"
 msgstr ""
 
-#: characters/models.py:518
+#: characters/models.py:520
 msgid "reason"
 msgstr ""
 
-#: characters/models.py:519
+#: characters/models.py:521
 msgid "doubtful (needs a person's decision)"
 msgstr ""
 
-#: characters/models.py:520
+#: characters/models.py:522
 msgid "checked by a person"
 msgstr ""
 
@@ -3504,15 +3504,15 @@ msgstr ""
 msgid "Signing in to iNaturalist did not work. Please try again."
 msgstr ""
 
-#: characters/uploads.py:283
+#: characters/uploads.py:296
 msgid "Give the number or address of one of your iNaturalist observations."
 msgstr ""
 
-#: characters/uploads.py:285
+#: characters/uploads.py:298
 msgid "Tick each value you have checked and want to add. Nothing was posted."
 msgstr ""
 
-#: characters/uploads.py:287
+#: characters/uploads.py:300
 msgid "Please wait a minute before posting again."
 msgstr ""
 

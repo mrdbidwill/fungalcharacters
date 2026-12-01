@@ -7,8 +7,8 @@ Built by script from a release's JSON file, never by hand, so every release can 
 - <stem>_photo_tool.json: a tool (function) definition with the same property schemas, but only the characters marked
   "visible in photos", so an AI fills in only what a photo can show.
 
-Proposed for the next release; data/proposals/ holds the files built from the current release (`manage.py
-make_schema`). Not published until Will approves."""
+data/proposals/ holds the files built from the current release (`manage.py make_schema`). Approved with the photo flag
+(Will, 2026-12-01): releases made while settings.RELEASE_PHOTO_FLAG_AND_SCHEMA is on include both files."""
 import json
 from pathlib import Path
 
@@ -34,7 +34,7 @@ def _number(unit, minimum=True):
 
 def value_schema(c):
     """The JSON Schema for one character's value."""
-    kind, unit = c["value_type"], c["unit"]
+    kind, unit = c["value_type"] or "", c["unit"]   # a character may have no value type (or a hidden one)
     options = [{"const": o["code"], "title": o["name"], **({"description": o["definition"]} if o["definition"] else {})}
                for o in c["value_options"]]
     if options:

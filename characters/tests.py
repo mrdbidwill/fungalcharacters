@@ -1535,7 +1535,8 @@ class OnePageTests(TestCase):
         self.assertEqual({r["character_code"] for r in rows}, set(Character.objects.values_list("code", flat=True)))
         self.assertEqual({r["value_option_code"] for r in rows} - {""}, set(ValueOption.objects.values_list("code", flat=True)))
         self.assertTrue(raw.startswith(b"\xef\xbb\xbf"))           # UTF-8 with a BOM, so Excel and Numbers read it
-        self.assertEqual(rows[0]["created_by"], "release")
+        self.assertEqual(rows[0]["created_by"], "")                # items from a release have no creator account
+        self.assertIsNone(doc["characters"][0]["created_by"])
 
     def test_filters_and_links(self):
         cap = Character.objects.get(code="FCC00019").part
@@ -1627,6 +1628,27 @@ class OnePageAdditionsTests(TestCase):
         self.assertIn('href="#letter-C"', r)
         self.assertIn('<h2 class="letter" id="letter-C">C</h2>', r)
         self.assertEqual(r.count('class="letter"'), r.count('href="#letter-'))   # every link has its target
+        # One letter only: no jump links, but the letter heading stays, so headings never skip a level.
+        one = self.client.get("/characters/all/?q=FCC00019").content.decode()
+        self.assertNotIn("Jump to a letter", one)
+        self.assertIn('<h2 class="letter"', one)
+
+    def test_csv_cells_never_run_as_formulas(self):
+        c = Character.objects.get(code="FCC00019")
+        c.description = '=HYPERLINK("http://example.org","x")'
+        c.save()
+        raw = self.client.get("/characters/all.csv").content.decode("utf-8-sig")
+        self.assertIn("\"'=HYPERLINK(", raw)
+
+    def test_unit_shown_once(self):
+        from .models import DisplayOption
+        width = Character.objects.get(code="FCC00019")
+        set_label = __import__("characters.forms", fromlist=["set_label"]).set_label
+        set_label("DisplayOption", width.display_option_id, "name", "Number (mm)", "test")
+        page = self.client.get("/characters/all/?q=FCC00019").content.decode()
+        self.assertIn("Number (mm)</a></dd>", page)                 # the unit is not repeated after it
+        elevation = self.client.get("/characters/all/?q=FCC00219").content.decode()
+        self.assertIn("unit m<", elevation)
 
     def test_names_in_published_languages_only(self):
         c = Character.objects.get(code="FCC00019")
@@ -1661,25 +1683,35 @@ class OnePageAdditionsTests(TestCase):
 
 
 class SiteAdminsTests(TestCase):
-    """Will and the admins he adds can edit everything (Will, 2026-12-01)."""
+    """Will and the admins he adds can edit everything; only Will adds or removes admins (Will, 2026-12-01)."""
 
     def test_make_and_remove_site_admin(self):
-        will = make_admin()
+        from allauth.mfa.totp.internal.auth import TOTP, generate_totp_secret
+        from django.contrib.admin.models import LogEntry
+        from .permissions import can_edit
+        will = make_admin()                                   # username "will" = settings.SITE_OWNER_USERNAME
         helper = contributor("helper")
         self.client.force_login(will)
         r = self.client.post("/admin/auth/user/", {"action": "make_site_admin", "_selected_action": [helper.pk]})
         self.assertEqual(r.status_code, 302)
         helper.refresh_from_db()
         self.assertTrue(helper.is_superuser and helper.is_staff)
-        # A new admin is sent to set up two-factor sign-in before anything else.
+        self.assertTrue(LogEntry.objects.filter(object_id=str(helper.pk), change_message="Made site admin.").exists())
+        # A new admin is sent to set up two-factor sign-in before anything else, then can edit release items.
         self.client.force_login(helper)
         self.assertIn("/accounts/2fa/", self.client.get("/characters/").url)
-        # The new admin can edit an item from the release once two-factor is on.
-        from allauth.mfa.totp.internal.auth import TOTP, generate_totp_secret
         TOTP.activate(helper, generate_totp_secret())
-        from .permissions import can_edit
         self.assertTrue(can_edit(helper, Character.objects.get(code="FCC00019")))
-        # Removing: never yourself, never the last admin.
+        # Another admin cannot remove Will, change his account, or hand out admin rights.
+        third = contributor("third")
+        self.client.post("/admin/auth/user/", {"action": "remove_site_admin", "_selected_action": [will.pk]})
+        self.client.post("/admin/auth/user/", {"action": "make_site_admin", "_selected_action": [third.pk]})
+        will.refresh_from_db(); third.refresh_from_db()
+        self.assertTrue(will.is_superuser)
+        self.assertFalse(third.is_superuser)
+        r = self.client.post(f"/admin/auth/user/{will.pk}/change/", {"username": "will", "is_active": "on"})
+        self.assertEqual(r.status_code, 403)                     # Will's account: read-only to other admins
+        # Will removes the helper; he cannot remove himself.
         self.client.force_login(will)
         self.client.post("/admin/auth/user/", {"action": "remove_site_admin", "_selected_action": [helper.pk, will.pk]})
         helper.refresh_from_db(); will.refresh_from_db()

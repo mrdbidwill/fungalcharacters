@@ -1,7 +1,7 @@
 """What it takes to observe each character: can a photo show it, or does it need a microscope, a field chemical test,
 laboratory analysis, smell or taste, a measurement, or something else (Will, 2026-11-30; chemical test split into field
-chemical test and laboratory analysis, Will, 2026-12-01)? Proposed for the next release; not public until Will has
-checked it.
+chemical test and laboratory analysis, Will, 2026-12-01)? Reviewed twice by fresh-context reviewers and published
+(Will, 2026-12-01; settings.RELEASE_PHOTO_FLAG_AND_SCHEMA). Admins keep it up to date in the Django admin.
 
 The draft is made by rule from the release data (observation method, value type, unit), with the exceptions named
 below by permanent code, each with a one-line reason. "Doubtful" marks the cases a person should decide.

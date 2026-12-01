@@ -202,10 +202,12 @@ LOGGING = {
 ANTHROPIC_KEY_FILE = os.environ.get("ANTHROPIC_KEY_FILE", "/run/secrets/anthropic_key")
 UPLOADS_DIR = os.environ.get("UPLOADS_DIR", str(BASE_DIR / "uploads"))
 DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
-# Proposals for the next release (Will, 2026-11-30), off until Will approves them:
+# Proposals (Will, 2026-11-30). The photo flag was approved on 2026-12-01 (RELEASE_PHOTO_FLAG_AND_SCHEMA on live):
 # show the schema proposal on the Downloads and API pages (and the photo flag, marked as a proposal, on All on one
 # page); RELEASE_PHOTO_FLAG_AND_SCHEMA: the flag is approved and public: releases carry it and the schema files, and
 # All on one page and the live CSV/JSON show it.
+# The site owner (Will): the only one who adds or removes site admins, and whose account other admins cannot change.
+SITE_OWNER_USERNAME = os.environ.get("SITE_OWNER_USERNAME", "will")
 SHOW_PROPOSALS = os.environ.get("SHOW_PROPOSALS", "0") == "1"
 RELEASE_PHOTO_FLAG_AND_SCHEMA = os.environ.get("RELEASE_PHOTO_FLAG_AND_SCHEMA", "0") == "1"
 # Describe -> iNaturalist / Mushroom Observer (Will, 2026-11-30): built, switched off.

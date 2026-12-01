@@ -43,16 +43,22 @@ other sites is changed.
 - To replace the key (expires 2027-03-31): copy the new file over it, then `docker compose -f docker-compose.prod.yml restart worker`.
 - Off switch: set `DESCRIBE_ENABLED` to "0" in docker-compose.prod.yml and deploy. Monthly limit: `DESCRIBE_MONTH_LIMIT_USD` (default 95).
 
-## Proposals switched off (2026-11-30)
-Deploying runs migration 0010, which makes the empty website table `PhotoAccess`; nothing else changes on the live
-site. These stay off in the server's `.env` until Will approves: `SHOW_PROPOSALS`, `RELEASE_PHOTO_FLAG_AND_SCHEMA`,
-`INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
+## Proposals and switches (2026-11-30; flag published 2026-12-01)
+`RELEASE_PHOTO_FLAG_AND_SCHEMA` is on (the photo flag is public, Will 2026-12-01). These stay off in the server's
+`.env` until Will says otherwise: `SHOW_PROPOSALS`, `INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. Before Stage B: the
+privacy page says that the iNaturalist token sits in the sign-in session. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
 `INAT_CLIENT_SECRET_FILE` (like the Anthropic key, never in git or `.env`), and `INAT_FIELDS`
 (`FCC00082:917,…`). iNaturalist's redirect address: `https://fungalcharacters.org/describe/inat/callback/`.
 
-Waiting for the next deploy (2026-12-01): migration 0011 (chemical test split; touches only `PhotoAccess`, empty on the
-live site); then run `manage.py rewrite_definitions --set corrections` once (FCC00270/271 spelling, FCC00655/661
-placeholders removed; safe to run again).
+Deploy of 2026-12-01 (Will: publish the photo flag; push and deploy after review):
+1. deploy.sh (migrations 0010–0012 run at start).
+2. Once: `manage.py rewrite_definitions --set corrections` (Atomate/Micaceous definitions with sources, FCC00655/661
+   placeholders removed; safe to run again) and `manage.py load_photo_access` (loads the reviewed flag into the
+   empty table; keeps rows already there).
+3. Then server `.env`: `RELEASE_PHOTO_FLAG_AND_SCHEMA=1` and `SITE_OWNER_USERNAME` (Will's username); restart `web`.
+   Loading the flag first means it is never public half-empty.
+4. Check: /characters/all/ shows 748 characters with "What it takes to observe"; /characters/all.csv and .json load;
+   FCC00270 shows its new definition.
 
 Stage B secret: Claude puts the iNaturalist client secret in `/home/fc/app/secrets/inat_client_secret` (mode 644,
 like the Anthropic key; deploy.sh never touches `secrets/`), piped from the Mac's Keychain item `fungalcharacters-inat`

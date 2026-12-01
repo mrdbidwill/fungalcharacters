@@ -21,22 +21,31 @@ from . import release
 NOTICE = ("Live data from https://fungalcharacters.org/: changes with every edit; not a release. To cite, use a "
           "release (https://fungalcharacters.org/downloads/). No advice about consumption.")
 CACHE_SECONDS = 7 * 24 * 3600
-FORMAT = 4   # raise when the snapshot's shape changes, so a deploy never serves an old one
+FORMAT = 5   # raise when the snapshot's shape changes, so a deploy never serves an old one
 CSV_FIELDS = ["character_code", "character", "scientific_name", "definition", "part", "observation_method",
               "value_type", "unit", "applies_to_fungus_types", "source", "comments", "created_by", "created",
               "updated", "observed_by", "observed_by_reason", "value_option_code", "value_option", "value_option_definition", "value_option_comments",
               "value_option_created_by", "value_option_created", "value_option_updated"]
 
 
+HISTORY_TABLES = ["characters_history_mr_characters", "characters_history_lookup_items", "characters_history_labels",
+                  "characters_history_display_options", "characters_history_source_data",
+                  "characters_history_character_fungus_types", "characters_history_core_character_sequences"]
+
+
 def fingerprint():
-    """Changes whenever anything shown changes: counts and latest edit time of each release table, which items are
-    hidden, and the names of the accounts credited."""
+    """Changes whenever anything shown changes, and never returns to an earlier value: the newest edit-history entry
+    of each kind of item (every save and delete adds one), counts and latest edit times of the release tables, when
+    hiding last changed, the photo flag, and the names of the accounts credited."""
     parts = []
     with connection.cursor() as cur:
+        for table in HISTORY_TABLES:
+            cur.execute(f"SELECT coalesce(max(history_id), 0) FROM {table}")
+            parts.append(repr(cur.fetchone()))
         for table in release.TABLES:
             cur.execute(f"SELECT count(*), max(updated_at) FROM {table}")
             parts.append(repr(cur.fetchone()))
-        cur.execute("SELECT count(*), coalesce(max(id), 0), "
+        cur.execute("SELECT count(*), coalesce(max(id), 0), max(changed_at), "
                     "coalesce(string_agg(item_type || ':' || item_id, ',' ORDER BY item_type, item_id) "
                     "FILTER (WHERE is_hidden), '') FROM characters_itemmeta")
         parts.append(repr(cur.fetchone()))
@@ -56,7 +65,7 @@ def photo_access():
     """{code: {"access", "label", "reason"}} from the website table (the photo flag); {} if not loaded."""
     from .models import PhotoAccess
     from .photo_access import LABELS_EN
-    return {code: {"access": access, "label": LABELS_EN[access], "reason": reason}
+    return {code: {"access": access, "label": LABELS_EN[access], "reason": reason}   # label: English, for the files
             for code, access, reason in PhotoAccess.objects.values_list("character__code", "access", "reason")}
 
 
@@ -79,7 +88,8 @@ def build(published=False):
 
     def credit(kind, code):
         row = rows[code]
-        return {"created_by": by.get((kind, row["id"]), "release"), "created": _day(row["created_at"]),
+        # None for items from a release (credited to the release); "release" could also be someone's username.
+        return {"created_by": by.get((kind, row["id"])), "created": _day(row["created_at"]),
                 "updated": _day(row["updated_at"])}
 
     out = io.StringIO()
@@ -99,10 +109,11 @@ def build(published=False):
         if published:
             base.update({"observed_by": c.get("observed_by"), "observed_by_reason": c.get("observed_by_reason")})
         for o in c["value_options"] or [None]:
-            writer.writerow({**base, **({
+            row = {**base, **({
                 "value_option_code": o["code"], "value_option": o["name"], "value_option_definition": o["definition"],
                 "value_option_comments": rows[o["code"]]["comments"], "value_option_created_by": o["created_by"],
-                "value_option_created": o["created"], "value_option_updated": o["updated"]} if o else {})})
+                "value_option_created": o["created"], "value_option_updated": o["updated"]} if o else {})}
+            writer.writerow({k: release.safe_cell(v) for k, v in row.items()})
     value_type_ids = {c["code"]: c["display_option_id"] for c in data["mr_characters"]}
     return {"built": built, "doc": doc, "csv": "\ufeff" + out.getvalue(),   # BOM: Excel and Numbers read UTF-8
             "value_type_ids": value_type_ids, "access": access}
@@ -111,11 +122,13 @@ def build(published=False):
 def snapshot():
     from django.conf import settings
     published = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA
-    key = f"onepage:{FORMAT}:{int(published)}:{fingerprint()}"
+    before = fingerprint()
+    key = f"onepage:{FORMAT}:{int(published)}:{before}"
     snap = cache.get(key)
     if snap is None:
         snap = build(published)
-        cache.set(key, snap, CACHE_SECONDS)
+        if fingerprint() == before:   # nothing changed while it was built; otherwise serve it but do not keep it
+            cache.set(key, snap, CACHE_SECONDS)
     return snap
 
 
