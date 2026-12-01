@@ -1713,3 +1713,57 @@ class SiteAdminsTests(TestCase):
         helper.refresh_from_db(); will.refresh_from_db()
         self.assertFalse(helper.is_superuser)
         self.assertTrue(will.is_superuser)
+
+
+class ReviewFixesTests(TestCase):
+    """Fixes from the visitor's-eye review (Will, 2026-12-01)."""
+
+    def test_languages_not_started(self):
+        self.assertContains(self.client.get("/languages/"), "Not started")
+
+    def test_unused_value_types_marked(self):
+        from .models import DisplayOption
+        if not any(d.characters.count() == 0 for d in DisplayOption.objects.all()):
+            self.skipTest("every value type is used in this database")
+        self.assertContains(self.client.get("/value-types/"), "not used yet")
+
+    def test_scientific_name_shown_once(self):
+        c = Character.objects.get(code="FCC00019")
+        set_label = __import__("characters.forms", fromlist=["set_label"]).set_label
+        set_label(CHARACTER_TYPE, c.pk, "scientific_name", c.name, "test")
+        self.assertContains(self.client.get("/id/FCC00019"), "the same as the name")
+
+    def test_phone_menu_button(self):
+        r = self.client.get("/")
+        self.assertContains(r, 'class="menu-toggle" aria-expanded="false" aria-controls="site-menu"')
+        self.assertContains(r, "menu.js")
+
+    def test_maintenance_is_credited(self):
+        from django.core.management import call_command
+        will = make_admin()
+        call_command("rewrite_definitions", "--set", "corrections", stdout=io.StringIO())
+        entry = Character.objects.get(code="FCC00270").history.first()
+        self.assertEqual(entry.history_user, will)
+        Character.history.filter(pk=entry.pk).update(history_user=None)   # an older, uncredited entry
+        call_command("credit_history", stdout=io.StringIO())
+        self.assertEqual(Character.objects.get(code="FCC00270").history.first().history_user, will)
+        self.assertFalse(Character.history.filter(history_user__isnull=True).exclude(
+            history_change_reason="As released").exists())
+
+
+class ApplyReviewTests(TestCase):
+    """Will's decisions of 2026-12-01: record-keeping fields hidden, sources corrected."""
+
+    def test_hides_admin_fields_and_is_safe_to_rerun(self):
+        from django.core.management import call_command
+        from .views import visible
+        from django.contrib.auth.models import AnonymousUser
+        make_admin()
+        call_command("apply_review_2026_12_01", stdout=io.StringIO())
+        public = visible(Character, AnonymousUser())
+        self.assertFalse(public.filter(part__name="Admin").exists())
+        self.assertNotEqual(Character.objects.get(code="FCC00216").display_option.name, "Do Not Display")
+        self.assertNotContains(self.client.get("/characters/all/"), "Specimen Storage Location")
+        out = io.StringIO()
+        call_command("apply_review_2026_12_01", stdout=out)
+        self.assertIn("Hidden: 0. Sources corrected: 0.", out.getvalue())

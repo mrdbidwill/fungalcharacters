@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 16:05+0000\n"
+"POT-Creation-Date: 2026-12-01 20:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -494,7 +494,7 @@ msgstr ""
 
 #: characters/templates/characters/_account_menu.html:3
 #: characters/templates/characters/account.html:3
-#: characters/templates/characters/base.html:60
+#: characters/templates/characters/base.html:63
 msgid "Your account"
 msgstr ""
 
@@ -522,7 +522,7 @@ msgid "Signed-in devices"
 msgstr ""
 
 #: characters/templates/characters/_account_menu.html:10
-#: characters/templates/characters/base.html:63
+#: characters/templates/characters/base.html:66
 msgid "Sign out"
 msgstr ""
 
@@ -790,13 +790,13 @@ msgid "All %(total)s characters"
 msgstr ""
 
 #: characters/templates/characters/_views.html:5
-#: characters/templates/characters/base.html:45
+#: characters/templates/characters/base.html:48
 msgid "All on one page"
 msgstr ""
 
 #: characters/templates/characters/accessibility.html:3
 #: characters/templates/characters/accessibility.html:6
-#: characters/templates/characters/base.html:82
+#: characters/templates/characters/base.html:87
 msgid "Accessibility"
 msgstr ""
 
@@ -1075,7 +1075,7 @@ msgid "Your data"
 msgstr ""
 
 #: characters/templates/characters/account.html:20
-#: characters/templates/characters/base.html:82
+#: characters/templates/characters/base.html:87
 #: characters/templates/characters/describe.html:42
 #: characters/templates/characters/describe.html:79
 #: characters/templates/characters/privacy.html:3
@@ -1183,7 +1183,7 @@ msgid "Cancel"
 msgstr ""
 
 #: characters/templates/characters/api_docs.html:3
-#: characters/templates/characters/base.html:82
+#: characters/templates/characters/base.html:87
 msgid "API"
 msgstr ""
 
@@ -1286,40 +1286,44 @@ msgid ""
 "as: Fungal Characters, https://fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:8
-#: characters/templates/characters/base.html:14
+#: characters/templates/characters/base.html:9
+#: characters/templates/characters/base.html:15
 #: characters/templates/characters/home.html:7
 msgid ""
 "A free, publicly maintained list of the characters used to describe and "
 "identify fungi."
 msgstr ""
 
-#: characters/templates/characters/base.html:18
+#: characters/templates/characters/base.html:19
 msgid "Fungal Characters logo: a mushroom outline"
 msgstr ""
 
-#: characters/templates/characters/base.html:30
+#: characters/templates/characters/base.html:31
 msgid "Skip links"
 msgstr ""
 
-#: characters/templates/characters/base.html:31
+#: characters/templates/characters/base.html:32
 msgid "Skip to content"
 msgstr ""
 
-#: characters/templates/characters/base.html:32
+#: characters/templates/characters/base.html:33
 msgid "Accessibility help"
 msgstr ""
 
-#: characters/templates/characters/base.html:41
+#: characters/templates/characters/base.html:42
+msgid "Menu"
+msgstr ""
+
+#: characters/templates/characters/base.html:44
 msgctxt "navigation"
 msgid "Main"
 msgstr ""
 
-#: characters/templates/characters/base.html:43
+#: characters/templates/characters/base.html:46
 msgid "Home"
 msgstr ""
 
-#: characters/templates/characters/base.html:44
+#: characters/templates/characters/base.html:47
 #: characters/templates/characters/basic.html:3
 #: characters/templates/characters/basic.html:5
 #: characters/templates/characters/basic.html:7
@@ -1332,19 +1336,19 @@ msgstr ""
 msgid "Characters"
 msgstr ""
 
-#: characters/templates/characters/base.html:46
+#: characters/templates/characters/base.html:49
 #: characters/templates/characters/value_type_list.html:3
 #: characters/templates/characters/value_type_list.html:5
 msgid "Value types"
 msgstr ""
 
-#: characters/templates/characters/base.html:47
+#: characters/templates/characters/base.html:50
 #: characters/templates/characters/source_list.html:3
 #: characters/templates/characters/source_list.html:5
 msgid "Sources"
 msgstr ""
 
-#: characters/templates/characters/base.html:48
+#: characters/templates/characters/base.html:51
 #: characters/templates/characters/downloads.html:3
 #: characters/templates/characters/downloads.html:5
 #: characters/templates/characters/downloads.html:9
@@ -1353,94 +1357,94 @@ msgstr ""
 msgid "Downloads"
 msgstr ""
 
-#: characters/templates/characters/base.html:49
+#: characters/templates/characters/base.html:52
 #: characters/templates/characters/recent_changes.html:3
 #: characters/templates/characters/recent_changes.html:5
 msgid "Recent changes"
 msgstr ""
 
-#: characters/templates/characters/base.html:50
+#: characters/templates/characters/base.html:53
 #: characters/templates/characters/thanks.html:3
 msgid "Thanks"
 msgstr ""
 
-#: characters/templates/characters/base.html:54
+#: characters/templates/characters/base.html:57
 msgid "language and translation"
 msgstr ""
 
-#: characters/templates/characters/base.html:55
+#: characters/templates/characters/base.html:58
 msgid "Names:"
 msgstr ""
 
-#: characters/templates/characters/base.html:56
-#: characters/templates/characters/base.html:57
+#: characters/templates/characters/base.html:59
+#: characters/templates/characters/base.html:60
 msgctxt "names"
 msgid "Common"
 msgstr ""
 
-#: characters/templates/characters/base.html:56
-#: characters/templates/characters/base.html:57
+#: characters/templates/characters/base.html:59
+#: characters/templates/characters/base.html:60
 msgctxt "names"
 msgid "Scientific"
 msgstr ""
 
-#: characters/templates/characters/base.html:61
+#: characters/templates/characters/base.html:64
 msgid "Suggestions"
 msgstr ""
 
-#: characters/templates/characters/base.html:62
+#: characters/templates/characters/base.html:65
 msgid "Corrections"
 msgstr ""
 
-#: characters/templates/characters/base.html:62
+#: characters/templates/characters/base.html:65
 msgid "Admin"
 msgstr ""
 
-#: characters/templates/characters/base.html:65
+#: characters/templates/characters/base.html:68
 #: characters/templates/characters/describe.html:17
 #: characters/templates/characters/describe.html:54
 #: characters/templates/characters/home.html:31
 msgid "Sign in"
 msgstr ""
 
-#: characters/templates/characters/base.html:66
+#: characters/templates/characters/base.html:69
 #: characters/templates/characters/home.html:31
 msgid "Sign up"
 msgstr ""
 
-#: characters/templates/characters/base.html:79
+#: characters/templates/characters/base.html:84
 #, python-format
 msgid "Character data: Fungal Characters release %(version)s (%(date)s)."
 msgstr ""
 
-#: characters/templates/characters/base.html:79
+#: characters/templates/characters/base.html:84
 msgid "Character data."
 msgstr ""
 
-#: characters/templates/characters/base.html:80
+#: characters/templates/characters/base.html:85
 msgid ""
 "Dedicated to the public domain under <a href=\"https://creativecommons.org/"
 "publicdomain/zero/1.0/\">CC0 1.0</a>: free to use in any way. Code: MIT."
 msgstr ""
 
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:86
 #, python-format
 msgid ""
 "Please cite as: Fungal Characters, release %(version)s, https://"
 "fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:81
+#: characters/templates/characters/base.html:86
 msgid "Please cite as: Fungal Characters, https://fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:82
+#: characters/templates/characters/base.html:87
 #: characters/templates/characters/feedback.html:3
 #: characters/templates/characters/feedback.html:7
 msgid "Feedback"
 msgstr ""
 
-#: characters/templates/characters/base.html:82
+#: characters/templates/characters/base.html:87
 msgid "Help translate this site"
 msgstr ""
 
@@ -1961,6 +1965,10 @@ msgstr ""
 msgid "Name in %(language)s"
 msgstr ""
 
+#: characters/templates/characters/detail.html:28
+msgid "the same as the name"
+msgstr ""
+
 #: characters/templates/characters/detail.html:30
 #, python-format
 msgid "Definition in %(language)s"
@@ -2008,6 +2016,7 @@ msgstr ""
 #: characters/templates/characters/detail.html:54
 #: characters/templates/characters/list.html:29
 #: characters/templates/characters/one_page.html:39
+#: characters/templates/characters/recent_changes.html:14
 #: characters/templates/characters/source_list.html:11
 #: characters/templates/characters/value_type_list.html:10
 msgid "release"
@@ -2777,6 +2786,10 @@ msgstr ""
 msgid "In progress"
 msgstr ""
 
+#: characters/templates/characters/languages.html:39
+msgid "Not started"
+msgstr ""
+
 #: characters/templates/characters/languages.html:41
 msgid "Use"
 msgstr ""
@@ -2840,6 +2853,10 @@ msgstr ""
 #: characters/templates/characters/list.html:18
 #: characters/templates/characters/translate.html:23
 msgid "Value options"
+msgstr ""
+
+#: characters/templates/characters/list.html:24
+msgid "(same)"
 msgstr ""
 
 #: characters/templates/characters/list.html:32
@@ -3502,6 +3519,10 @@ msgstr ""
 #: characters/templates/characters/value_type_list.html:7
 #: characters/views.py:564
 msgid "Add a value type"
+msgstr ""
+
+#: characters/templates/characters/value_type_list.html:10
+msgid "not used yet"
 msgstr ""
 
 #: characters/uploads.py:65

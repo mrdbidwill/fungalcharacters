@@ -90,6 +90,16 @@ a:hover { text-decoration-thickness: 3px; }
 .site-nav a[aria-current="page"] { border-bottom-color: currentColor; font-weight: 700; }
 .site-header .tools { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: center; margin-inline-start: auto; font-size: .95rem; }
 .site-header :focus-visible { outline-color: #FFD58A; }
+/* Phone menu (2026-12-01): a "Menu" button folds the navigation and tools on narrow screens, when JavaScript runs. */
+.menu-panel { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; flex: 1 1 auto; }
+.menu-toggle { display: none; margin-inline-start: auto; min-height: 2.75rem; padding: .3rem 1rem; background: transparent;
+  color: inherit; border: 2px solid currentColor; border-radius: 6px; font: inherit; font-weight: 700; cursor: pointer; }
+@media (max-width: 40rem) {
+  .js .menu-toggle { display: inline-block; }
+  .js .menu-panel { display: none; flex-basis: 100%; flex-direction: column; align-items: flex-start; }
+  .js .menu-panel.open { display: flex; }
+  .js .site-header .tools { margin-inline-start: 0; }
+}
 
 /* ---------- content ---------- */
 .muted { color: var(--muted); }

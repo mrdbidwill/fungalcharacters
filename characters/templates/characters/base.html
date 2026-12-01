@@ -2,6 +2,7 @@
 {% get_current_language as LANGUAGE_CODE %}{% get_current_language_bidi as LANGUAGE_BIDI %}{% get_language_info for LANGUAGE_CODE as current_lang %}
 <html lang="{{ LANGUAGE_CODE|default:"en" }}" dir="{% if LANGUAGE_BIDI %}rtl{% else %}ltr{% endif %}">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}Fungal Characters{% endblock %}</title>
@@ -38,6 +39,8 @@
       <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 34 A24 26 0 0 1 56 34 Z"/><path fill="currentColor" d="M27 37 H37 L39 52 A7 4 0 0 1 25 52 Z"/></svg>
       Fungal Characters
     </a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">{% translate "Menu" %}</button>
+    <div class="menu-panel" id="site-menu">
     <nav class="site-nav" aria-label="{% translate "Main" context "navigation" %}">
       <ul>
         <li><a href="{% url 'characters:home' %}"{% if here == 'home' %} aria-current="page"{% endif %}>{% translate "Home" %}</a></li>
@@ -66,8 +69,10 @@
         <a href="{% url 'account_signup' %}">{% translate "Sign up" %}</a>
       {% endif %}
     </div>
+    </div>
   </div>
 </header>
+<script src="{% static 'characters/menu.js' %}" defer></script>
 {% endwith %}
 <main id="main" class="wrap">
 {% if messages %}<div role="status"><ul class="messages">{% for m in messages %}<li class="note">{{ m }}</li>{% endfor %}</ul></div>{% endif %}

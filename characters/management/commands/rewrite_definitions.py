@@ -1,6 +1,8 @@
 """Replace definitions with the freshly written ones in characters/data (2026-11-29), keeping the edit history.
 An entry may carry its own reason as a third item; an empty text removes the definition. Safe to run again. Each
 code's name is checked first, so a wrong list cannot overwrite the wrong entry."""
+from django.conf import settings
+from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
@@ -17,10 +19,16 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument("--set", dest="which", choices=sorted(SETS), default="site")
+        parser.add_argument("--as", dest="username", default=settings.SITE_OWNER_USERNAME,
+                            help="The admin credited in the edit history (default: the site owner).")
 
     @transaction.atomic
-    def handle(self, *args, which="site", **options):
+    def handle(self, *args, which="site", username=None, **options):
         data = SETS[which]
+        user = get_user_model().objects.filter(username=username or settings.SITE_OWNER_USERNAME,
+                                               is_superuser=True).first()
+        if user is None:
+            raise CommandError("Give an admin to credit with --as.")
         reason = getattr(data, "REASON", SITE_REASON)
         OPTIONS, CHARACTERS = data.OPTIONS, data.CHARACTERS
         changed = 0
@@ -34,8 +42,8 @@ class Command(BaseCommand):
                 if obj.description == text:
                     continue
                 ensure_history_baseline(obj)
-                obj.description, obj._change_reason = text, why
+                obj.description, obj._change_reason, obj._history_user = text, why, user
                 obj.save()
-                set_label(item_type, obj.pk, "definition", text, why)
+                set_label(item_type, obj.pk, "definition", text, why, user=user)
                 changed += 1
         self.stdout.write(f"{changed} definitions replaced.")

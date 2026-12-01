@@ -21,7 +21,7 @@
     <tr>
       <td><code>{{ c.code }}</code></td>
       <td><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></td>
-      <td class="muted">{% if scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
+      <td class="muted">{% if c.scientific == c.name or not c.scientific %}<span class="small">{% if c.scientific %}{% translate "(same)" %}{% endif %}</span>{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
       <td>{{ c.part|default:"" }}</td>
       <td>{{ c.observation_method|default:"" }}</td>
       <td>{{ c.display_option|default:"" }}</td>

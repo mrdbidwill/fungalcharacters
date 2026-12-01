@@ -40,6 +40,9 @@ JavaScript no button appears and each section still opens; at 390 px no page scr
 **0 violations**, light and dark; no sideways scrolling at 390 px.
 2026-12-01 (release 1.4.0): Downloads and API with the "For AI tools" sections, Home, All on one page: **0 violations**,
 light and dark.
+2026-12-01 (review fixes): Home, characters list, a character page, Value types, Languages, Recent changes, Sources:
+**0 violations**, light and dark. Phone menu checked at 390 px: header 124 px closed, "Menu" opens all links with
+aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

@@ -66,3 +66,6 @@ like the Anthropic key; deploy.sh never touches `secrets/`), piped from the Mac'
 (filled once by Will through a hidden-entry dialog) and never displayed. Only once that file exists, add
 `- ./secrets/inat_client_secret:/run/secrets/inat_client_secret:ro` to the `web` service's volumes in
 docker-compose.prod.yml (otherwise Docker makes a directory there), then switch Stage B on.
+
+Deploy of 2026-12-01 (review fixes): after deploy.sh, once: `manage.py credit_history` and
+`manage.py apply_review_2026_12_01` (both safe to run again).
