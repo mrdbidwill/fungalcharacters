@@ -1,0 +1,15 @@
+{
+ "decided_by": "Will, 2026-12-01",
+ "hide": {
+  "FCV00487": "Taste: Gourmet (a quality judgement, not a taste)",
+  "FCV00456": "Aroma: Dark cacao chocolate-like (no source)",
+  "FCV00458": "Aroma: Frozen orange juice-like (no source)",
+  "FCV00465": "Aroma: Cedar-like (no source)",
+  "FCV00483": "Aroma: Sewer gas (no source)",
+  "FCV00302": "Stem Shape: Rounded (meaning unclear)"
+ },
+ "define": {
+  "FCV00497": {"name": "Mushroom", "definition": "Tastes the way many mushrooms do: a general, ordinary mushroom taste with nothing distinctive.",
+               "source": "Will Johnston (site owner), 2026-12-01: \"a generic tastes like a lot of mushrooms option\""}
+ }
+}
