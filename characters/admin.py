@@ -36,8 +36,44 @@ class PhotoJobAdmin(admin.ModelAdmin):
         return False
 
 
-# Groups (bundles of permissions for several users) are not used: Will is the only admin (docs/DECISIONS.md).
+# Groups (bundles of permissions for several users) are not used: an admin can do everything (docs/DECISIONS.md).
 admin.site.unregister(Group)
+
+
+# Site admins (Will, 2026-12-01): Will and the admins he adds can edit and correct everything. An admin is an account
+# with "Site admin" (superuser and staff); the site asks each new admin to set up two-factor sign-in first.
+from django.contrib.auth import get_user_model  # noqa: E402
+from django.contrib.auth.admin import UserAdmin  # noqa: E402
+
+User = get_user_model()
+admin.site.unregister(User)
+
+
+@admin.register(User)
+class SiteUserAdmin(UserAdmin):
+    list_display = ("username", "email", "site_admin", "is_active", "date_joined", "last_login")
+    list_filter = ("is_superuser", "is_active")
+    actions = ["make_site_admin", "remove_site_admin"]
+
+    @admin.display(boolean=True, description="Site admin", ordering="is_superuser")
+    def site_admin(self, obj):
+        return obj.is_superuser
+
+    @admin.action(description="Make the selected users site admins (they set up two-factor sign-in first)")
+    def make_site_admin(self, request, queryset):
+        n = queryset.filter(is_active=True).update(is_superuser=True, is_staff=True)
+        self.message_user(request, f"{n} made site admin. Each is asked to set up two-factor sign-in at the next "
+                                   f"page they open.")
+
+    @admin.action(description="Remove site admin from the selected users")
+    def remove_site_admin(self, request, queryset):
+        keep = queryset.exclude(pk=request.user.pk)
+        if User.objects.filter(is_superuser=True, is_active=True).exclude(pk__in=keep).count() == 0:
+            self.message_user(request, "Not done: at least one site admin must remain.", level="error")
+            return
+        n = keep.update(is_superuser=False, is_staff=False)
+        skipped = " You cannot remove yourself." if queryset.filter(pk=request.user.pk).exists() else ""
+        self.message_user(request, f"{n} no longer site admin.{skipped}")
 
 
 @admin.register(models.ReviewRequest)

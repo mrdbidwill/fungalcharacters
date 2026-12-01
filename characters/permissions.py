@@ -1,7 +1,7 @@
 """Who may edit or delete what (docs/DECISIONS.md, "Users and editing" and "Admin").
 
 - Logged-in users edit only their own work. Items from a data release are
-  edited only by the admin (Will), who can edit anything.
+  edited only by site admins (Will and the admins he adds, 2026-12-01), who can edit anything.
 - A creator cannot delete an item once others have added to it.
 - Value types and sources still in use cannot be deleted by anyone until the
   items using them are changed.

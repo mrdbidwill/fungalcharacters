@@ -1658,3 +1658,30 @@ class OnePageAdditionsTests(TestCase):
             gill = next(c for c in doc["characters"] if c["code"] == "FCC00082")
             self.assertEqual(gill["observed_by"], "photo")
             self.assertIn(b"observed_by_reason", self.client.get("/characters/all.csv").content)
+
+
+class SiteAdminsTests(TestCase):
+    """Will and the admins he adds can edit everything (Will, 2026-12-01)."""
+
+    def test_make_and_remove_site_admin(self):
+        will = make_admin()
+        helper = contributor("helper")
+        self.client.force_login(will)
+        r = self.client.post("/admin/auth/user/", {"action": "make_site_admin", "_selected_action": [helper.pk]})
+        self.assertEqual(r.status_code, 302)
+        helper.refresh_from_db()
+        self.assertTrue(helper.is_superuser and helper.is_staff)
+        # A new admin is sent to set up two-factor sign-in before anything else.
+        self.client.force_login(helper)
+        self.assertIn("/accounts/2fa/", self.client.get("/characters/").url)
+        # The new admin can edit an item from the release once two-factor is on.
+        from allauth.mfa.totp.internal.auth import TOTP, generate_totp_secret
+        TOTP.activate(helper, generate_totp_secret())
+        from .permissions import can_edit
+        self.assertTrue(can_edit(helper, Character.objects.get(code="FCC00019")))
+        # Removing: never yourself, never the last admin.
+        self.client.force_login(will)
+        self.client.post("/admin/auth/user/", {"action": "remove_site_admin", "_selected_action": [helper.pk, will.pk]})
+        helper.refresh_from_db(); will.refresh_from_db()
+        self.assertFalse(helper.is_superuser)
+        self.assertTrue(will.is_superuser)
