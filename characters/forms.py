@@ -5,6 +5,7 @@ from django import forms
 from django.utils.safestring import mark_safe
 from django.utils.translation import gettext_lazy as _
 from django.db import transaction
+from django.db.models import Q
 
 from .models import (
     DISPLAY_OPTION_TYPE, CHARACTER_TYPE, VALUE_TYPE, Character, CharacterFungusType, CodeCounter, DisplayOption,
@@ -277,7 +278,30 @@ class DisplayOptionForm(TrackedForm):
 
 
 class SourceForm(TrackedForm):
+    """Anyone signed in may add a published source; only recognized experts and admins may add "Unpublished work"
+    (Will, 2026-12-01). An unpublished work with no author is credited to the person adding it."""
     dup_field = "title"
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        from .models import UNPUBLISHED_WORK, is_expert
+        self.may_add_unpublished = is_expert(self.user)
+        field = self.fields["source_type"]
+        if not self.may_add_unpublished:
+            keep = self.instance.source_type_id if self.instance.pk else None
+            field.queryset = field.queryset.exclude(Q(name=UNPUBLISHED_WORK) & ~Q(pk=keep))
+
+    def clean(self):
+        cleaned = super().clean()
+        from .models import UNPUBLISHED_WORK
+        kind = cleaned.get("source_type")
+        if kind and kind.name == UNPUBLISHED_WORK:
+            changed = not self.instance.pk or self.instance.source_type_id != kind.pk
+            if changed and not self.may_add_unpublished:
+                self.add_error("source_type", _("Only recognized experts can add unpublished work as a source."))
+            if not cleaned.get("author") and self.user is not None:
+                cleaned["author"] = self.user.username
+        return cleaned
 
     class Meta:
         model = Source

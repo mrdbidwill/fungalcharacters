@@ -59,9 +59,33 @@ def is_owner(user):
 
 @admin.register(User)
 class SiteUserAdmin(UserAdmin):
-    list_display = ("username", "email", "site_admin", "is_active", "date_joined", "last_login")
-    list_filter = ("is_superuser", "is_active")
-    actions = ["make_site_admin", "remove_site_admin"]
+    list_display = ("username", "email", "site_admin", "expert", "is_active", "date_joined", "last_login")
+    list_filter = ("is_superuser", "is_active", "recognized_expert")
+    actions = ["make_site_admin", "remove_site_admin", "mark_expert", "remove_expert"]
+
+    @admin.display(boolean=True, description="Recognized expert")
+    def expert(self, obj):
+        return models.RecognizedExpert.objects.filter(user=obj).exists()
+
+    # Any admin marks or unmarks recognized experts (Will, 2026-12-01); each change is in the admin log.
+    @admin.action(description="Mark the selected users as recognized experts (they may add unpublished work as a source)")
+    def mark_expert(self, request, queryset):
+        changed = 0
+        for user in queryset.filter(is_active=True):
+            _, created = models.RecognizedExpert.objects.get_or_create(user=user, defaults={"marked_by": request.user})
+            if created:
+                self.log_change(request, user, "Marked as recognized expert.")
+                changed += 1
+        self.message_user(request, f"{changed} marked as recognized expert.")
+
+    @admin.action(description="Remove recognized expert from the selected users")
+    def remove_expert(self, request, queryset):
+        changed = 0
+        for user in queryset:
+            if models.RecognizedExpert.objects.filter(user=user).delete()[0]:
+                self.log_change(request, user, "Recognized expert removed.")
+                changed += 1
+        self.message_user(request, f"{changed} no longer recognized expert.")
 
     @admin.display(boolean=True, description="Site admin", ordering="is_superuser")
     def site_admin(self, obj):

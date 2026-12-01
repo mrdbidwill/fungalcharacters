@@ -527,3 +527,28 @@ class PhotoAccess(models.Model):
 
     def __str__(self):
         return f"{self.character_id}: {self.access}"
+
+
+UNPUBLISHED_WORK = "Unpublished work"   # the source type only recognized experts and admins may use
+
+
+class RecognizedExpert(models.Model):
+    """A contributor an admin has marked as a recognized expert (Will, 2026-12-01): they may add their own unpublished
+    work (field notes, a manuscript in preparation, collection records) as a source. Website table."""
+
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="recognized_expert")
+    since = models.DateTimeField(auto_now_add=True)
+    marked_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True,
+                                  related_name="+")
+
+    class Meta:
+        verbose_name = _("recognized expert")
+
+    def __str__(self):
+        return self.user.username
+
+
+def is_expert(user):
+    """Admins, and accounts an admin has marked as recognized experts."""
+    return bool(user and user.is_authenticated and user.is_active
+                and (user.is_superuser or RecognizedExpert.objects.filter(user=user).exists()))

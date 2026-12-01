@@ -589,10 +589,15 @@ def source_list(request):
 
 
 def source_detail(request, pk):
+    from .models import UNPUBLISHED_WORK, RecognizedExpert
     obj = get_object_or_404(visible(Source, request.user).select_related("source_type"), pk=pk)
+    creator = creators(Source, [obj.pk]).get(obj.pk)
+    unpublished = bool(obj.source_type and obj.source_type.name == UNPUBLISHED_WORK)
     return render(request, "characters/source_detail.html", {
         "obj": obj, "characters": visible(Character, request.user).filter(source=obj).order_by("name"),
-        "created_by_name": creators(Source, [obj.pk]).get(obj.pk), "hidden": is_hidden(obj),
+        "created_by_name": creator, "hidden": is_hidden(obj), "unpublished": unpublished,
+        "by_expert": unpublished and creator is not None
+                     and RecognizedExpert.objects.filter(user__username=creator).exists(),
     })
 
 

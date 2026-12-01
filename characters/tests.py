@@ -1767,3 +1767,40 @@ class ApplyReviewTests(TestCase):
         out = io.StringIO()
         call_command("apply_review_2026_12_01", stdout=out)
         self.assertIn("Hidden: 0. Sources corrected: 0.", out.getvalue())
+
+
+class RecognizedExpertTests(TestCase):
+    """Recognized experts may add their own unpublished work as a source; any admin marks them (Will, 2026-12-01)."""
+
+    def setUp(self):
+        from .models import SourceType
+        from django.utils import timezone
+        if not SourceType.objects.filter(name="Unpublished work").exists():
+            SourceType.objects.create(name="Unpublished work", created_at=timezone.now(), updated_at=timezone.now())
+        self.kind = SourceType.objects.get(name="Unpublished work")
+
+    def add(self, user):
+        self.client.force_login(user)
+        return self.client.post("/sources/new/", {"title": f"Field notes of {user.username}", "author": "",
+                                                  "source_type": self.kind.pk, "reason": "test"})
+
+    def test_only_experts_add_unpublished_work(self):
+        from .models import RecognizedExpert, Source
+        from .forms import SourceForm
+        member = contributor("member")
+        self.assertNotIn(self.kind, SourceForm(user=member).fields["source_type"].queryset)
+        self.add(member)
+        self.assertFalse(Source.objects.filter(title="Field notes of member").exists())
+        # Any admin (not only the owner) marks an expert, in the admin, logged.
+        helper = make_admin("helper")
+        self.client.force_login(helper)
+        self.client.post("/admin/auth/user/", {"action": "mark_expert", "_selected_action": [member.pk]})
+        self.assertTrue(RecognizedExpert.objects.filter(user=member, marked_by=helper).exists())
+        self.add(member)
+        source = Source.objects.get(title="Field notes of member")
+        self.assertEqual(source.author, "member")                  # credited to the expert when left blank
+        r = self.client.get(f"/sources/{source.pk}/")
+        self.assertContains(r, "Unpublished work by member, recognized expert.")
+        self.client.force_login(helper)
+        self.client.post("/admin/auth/user/", {"action": "remove_expert", "_selected_action": [member.pk]})
+        self.assertFalse(RecognizedExpert.objects.filter(user=member).exists())

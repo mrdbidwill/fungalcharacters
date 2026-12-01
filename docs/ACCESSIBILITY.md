@@ -43,6 +43,8 @@ light and dark.
 2026-12-01 (review fixes): Home, characters list, a character page, Value types, Languages, Recent changes, Sources:
 **0 violations**, light and dark. Phone menu checked at 390 px: header 124 px closed, "Menu" opens all links with
 aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
+2026-12-01 (recognized experts): Sources, a source page with the "Unpublished work" note, Add a source (signed in):
+**0 violations**, light and dark.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then
