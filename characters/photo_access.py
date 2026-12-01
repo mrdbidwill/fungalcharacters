@@ -38,9 +38,9 @@ BY_METHOD = {
     "Field Chemical Test": (FIELD_CHEMICAL,
                             "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."),
     "Aroma and Taste": (SMELL_TASTE, "Observed by smell or taste, which photos cannot record."),
-    "DNA": (OTHER, "Needs DNA sequencing."),
-    "Mating Compatibility": (OTHER, "Needs mating tests on cultures in a laboratory."),
-    "Culture": (OTHER, "Needs a culture grown in a laboratory."),
+    "DNA": (LABORATORY, "Needs DNA sequencing."),
+    "Mating Compatibility": (LABORATORY, "Needs mating tests on cultures in a laboratory."),
+    "Culture": (LABORATORY, "Needs a culture grown in a laboratory."),
 }
 UNITS = {
     "mm": "A measurement in mm; a photo with a ruler gives at best an estimate.",
@@ -151,7 +151,7 @@ EXCEPTIONS = {
     # Chemical analysis records that are not themselves results
     "FCC00408": (OTHER, "Records how a laboratory test was made.", False),
     "FCC00409": (OTHER, "Records what was tested.", False),
-    "FCC00410": (OTHER, "Needs DNA sequencing.", False),
+    "FCC00410": (LABORATORY, "Needs DNA sequencing.", False),
     # Numbers that are not simple measurements
     # After the independent review (2026-11-30)
     "FCC00233": (OTHER, "Fragile, normal or tough: found by handling.", False),
@@ -190,8 +190,8 @@ EXCEPTIONS = {
     "FCC00238": (OTHER, "Needs an ultraviolet lamp; a photo taken under UV would show it.", True),
     "FCC00061": (OTHER, HANDLING, False),
     "FCC00258": (OTHER, "Known from several collections, never from one find.", False),
-    "FCC00421": (OTHER, "Needs DNA sequencing.", False),
-    "FCC00425": (OTHER, "Needs DNA sequencing.", False),
+    "FCC00421": (LABORATORY, "Needs DNA sequencing.", False),
+    "FCC00425": (LABORATORY, "Needs DNA sequencing.", False),
     "FCC00313": (OTHER, "Records how the spores were measured.", False),
     "FCC00314": (OTHER, "Records how many spores were measured.", False),
     "FCC00040": (PHOTO, SURFACE, True),

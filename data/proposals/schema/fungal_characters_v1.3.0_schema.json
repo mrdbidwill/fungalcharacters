@@ -6126,8 +6126,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -6170,8 +6170,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -9309,8 +9309,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -9667,8 +9667,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -9837,8 +9837,8 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs mating tests on cultures in a laboratory."
    }
   },
@@ -9852,8 +9852,8 @@
    "x-part": "Mycelium",
    "x-value-type": "media",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs mating tests on cultures in a laboratory."
    }
   },
@@ -9867,8 +9867,8 @@
    "x-part": "Mycelium",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -9882,8 +9882,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs mating tests on cultures in a laboratory."
    }
   },
@@ -9897,8 +9897,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "count",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs mating tests on cultures in a laboratory."
    }
   },
@@ -9910,8 +9910,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs mating tests on cultures in a laboratory."
    }
   },
@@ -9923,8 +9923,8 @@
    "x-part": "Mycelium",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -9950,8 +9950,8 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -9968,8 +9968,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -9986,8 +9986,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10004,8 +10004,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10022,8 +10022,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10040,8 +10040,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10058,8 +10058,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10076,8 +10076,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10094,8 +10094,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10112,8 +10112,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10129,8 +10129,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10173,8 +10173,8 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10190,8 +10190,8 @@
    "x-value-type": "text_box_number_mm",
    "x-unit": "mm",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10204,8 +10204,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10218,8 +10218,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10257,8 +10257,8 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10288,8 +10288,8 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10302,8 +10302,8 @@
    "x-part": "Mycelium",
    "x-value-type": "color",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10316,8 +10316,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10330,8 +10330,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10344,8 +10344,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10389,8 +10389,8 @@
    "x-part": "Mycelium",
    "x-value-type": "checkbox",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10403,8 +10403,8 @@
    "x-part": "Mycelium",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10421,8 +10421,8 @@
    "x-part": "Mycelium",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs a culture grown in a laboratory."
    }
   },
@@ -10436,8 +10436,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10450,8 +10450,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10526,8 +10526,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10540,8 +10540,8 @@
    "x-part": "Mycelium",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10555,8 +10555,8 @@
    "x-part": "Habitat and Ecology",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10568,8 +10568,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
@@ -10581,8 +10581,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "dna_sequence",
    "x-observed-by": {
-    "key": "other",
-    "label": "Other",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs DNA sequencing."
    }
   },
