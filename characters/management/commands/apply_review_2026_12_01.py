@@ -77,6 +77,13 @@ SOURCES = [
     ("Shanleys's Quest Patterns in Plants Card Game", {"title": "Shanleya's Quest: Patterns in Plants Card Game"}),
     ("Methods in Microbiology Volume 4",
          {"author": "C. Booth (editor), Commonwealth Mycological Institute, Kew, Surrey, England"}),
+    # Will, 2026-12-01: a U.S. Department of Agriculture, Forest Service book, copyright 1968 Western Publishing Co.;
+    # the author field held another book's credits (a Golden Field Guide by C. Frank Brockman).
+    ("Important Trees of Eastern Forests - U. Sl Department of Agriculture - Forest Service",
+     {"title": "Important Trees of Eastern Forests",
+      "author": "U.S. Department of Agriculture, Forest Service (text compiled by R. W. Neelands)",
+      "comments": "Copyright 1968 Western Publishing Company, Inc. Text compiled by R. W. Neelands, Writer-Editor, "
+                  "U.S.D.A. Forest Service, Southern Region, Atlanta."}),
 ]
 WIKIPEDIA_AUTHOR = "Wikipedia contributors"   # every "(Wikipedia)" source with no author
 
