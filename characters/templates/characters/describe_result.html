@@ -45,6 +45,23 @@
   <h2>{% translate "Your finished description" %}</h2>
   <label for="copy-area">{% translate "Text to copy. It shows what was last saved." %}</label>
   <textarea id="copy-area" rows="12" class="wide" readonly>{{ copy_text }}</textarea>
+  {% if notes_enabled or posting_enabled %}
+  <h2>{% translate "Add it to iNaturalist or Mushroom Observer" %}</h2>
+  {% if not fully_checked %}
+  <p>{% translate "First check every value, tick “I have reviewed every value carefully” and save. The notes appear here after that." %}</p>
+  {% else %}
+  {% if notes_enabled %}
+  <p>{% translate "Copy these into the notes of your own observation. Only the values as you have checked them are included." %}</p>
+  <label for="inat-notes">{% translate "Notes for iNaturalist" %}</label>
+  <textarea id="inat-notes" rows="10" class="wide" readonly>{{ inat_notes }}</textarea>
+  <label for="mo-notes">{% translate "Notes for Mushroom Observer (character names link to their definitions)" %}</label>
+  <textarea id="mo-notes" rows="10" class="wide" readonly>{{ mo_notes }}</textarea>
+  {% endif %}
+  {% if posting_enabled %}
+  <p><a href="{% url 'characters:inat_post' job.pk %}">{% translate "Add the checked values to one of your iNaturalist observations" %}</a></p>
+  {% endif %}
+  {% endif %}
+  {% endif %}
 {% endif %}
   <h2>{% translate "Delete" %}</h2>
   <p>{% blocktranslate trimmed %}Photos are deleted after {{ keep_days }} days. Deleting now removes the photos and the description from the site; database backups keep the description up to 30 days, and it does not recall what was already sent to Anthropic.{% endblocktranslate %}</p>

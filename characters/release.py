@@ -146,7 +146,7 @@ def write_mysql(data, version, prev_file, out_file):
 
 # ---------- the other formats (ported from export.py) ----------
 
-def build_views(data):
+def build_views(data, access=None):
     by = lambda t: {r["id"]: r for r in data[t]}
     parts, meths, disps, fts, srcs = by("parts"), by("observation_methods"), by("display_options"), by("fungus_types"), by("source_data")
     vals, tags = {}, {}
@@ -170,6 +170,9 @@ def build_views(data):
             "starter_set": "Yes" if p.get("common") else "", "xde_lines": ", ".join(map(str, p.get("xde_lines", []))),
             "source": SRC56 if c["source_data_id"] == 56 else (srcs.get(c["source_data_id"]) or {}).get("title"),
             "comments": c["comments"], "id": c["id"]})
+        if access is not None:
+            a = access.get(c["code"], {})
+            flat[-1]["observed_by"], flat[-1]["observed_by_reason"] = a.get("access"), a.get("reason")
     code_of = {c["id"]: c for c in data["mr_characters"]}
     flat_vals = [{"value_option_code": v["code"], "character_code": code_of[v["mr_character_id"]]["code"],
                   "character": code_of[v["mr_character_id"]]["name"], "value_option": v["name"], "definition": v["description"]}
@@ -178,7 +181,8 @@ def build_views(data):
     for l in data["labels"]:
         labels.setdefault((l["labelable_type"], l["labelable_id"]), []).append(
             {"language": l["language"], "type": l["label_type"], "text": l["text"]})
-    return {"vals": vals, "tags": tags, "flat": flat, "flat_vals": flat_vals, "labels": labels, "vt_labels": vt_labels}
+    return {"vals": vals, "tags": tags, "flat": flat, "flat_vals": flat_vals, "labels": labels, "vt_labels": vt_labels,
+            "access": access}
 
 
 def jsonable(v):
@@ -220,6 +224,10 @@ def write_json(data, v, version, released, path):
             "labels": v["labels"].get(("MrCharacter", c["id"]), []),
             "value_options": [{"code": o["code"], "name": o["name"], "definition": o["description"],
                                "labels": v["labels"].get(("LookupItem", o["id"]), [])} for o in v["vals"].get(c["id"], [])]})
+        if v.get("access") is not None:
+            a = v["access"].get(c["code"], {})
+            doc["characters"][-1]["observed_by"] = a.get("access")
+            doc["characters"][-1]["observed_by_reason"] = a.get("reason")
     path.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     return doc
 
@@ -371,7 +379,12 @@ def compare(prev_json, doc):
             "vals_added": sorted(set(nv) - set(ov)), "vals_removed": sorted(set(ov) - set(nv)), "translated_names": langs}
 
 
-def write_readme(version, released, doc, n_vals, path):
+SCHEMA_ROWS = """| fungal_characters_v{version}_schema.json | AI tools and developers: JSON Schema of one description (codes, value options, units, what each character needs to be observed) |
+| fungal_characters_v{version}_photo_tool.json | AI vision tools: a tool definition with only the characters visible in photos |
+"""
+
+
+def write_readme(version, released, doc, n_vals, path, schema=False):
     path.write_text(f"""# Fungal Characters — release {version} ({released})
 
 A reference list of characters (observable features) used to describe and identify fungi: {len(doc['characters'])} characters and {n_vals} value options.
@@ -388,7 +401,7 @@ Made from the live, publicly maintained data at https://fungalcharacters.org/.
 | fungal_characters_v{version}_postgresql.sql | Websites and databases (PostgreSQL 16/17) |
 | fungal_characters_v{version}_skos.ttl | Vocabulary tools (W3C SKOS, Turtle) |
 | fungal_characters_v{version}_sdd.xml | Identification-key tools (TDWG SDD 1.1) |
-
+{SCHEMA_ROWS.format(version=version) if schema else ""}
 ## Identifiers
 Each character has a permanent code (FCC#####) and each value option a permanent code (FCV#####). Codes are never reused
 or changed. Each code's permanent web address is {BASE}<code>, e.g. {BASE}FCC00019 (Cap Width).
@@ -448,6 +461,13 @@ def value_type_notes(prev_dir, data):
     return notes
 
 
+def photo_access_for_release():
+    """{code: {"access", "reason"}} from the website table PhotoAccess."""
+    from .models import PhotoAccess
+    return {p.character.code: {"access": p.access, "reason": p.reason}
+            for p in PhotoAccess.objects.select_related("character")}
+
+
 # ---------- the whole release ----------
 
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
@@ -474,7 +494,9 @@ def build_release(version, released, notes="", out_root=None, previous=None):
                                  "released_at": datetime.date.fromisoformat(released), "notes": notes or None,
                                  "created_at": now, "updated_at": now})
     stem = f"fungal_characters_v{version}"
-    v = build_views(data)
+    # The photo flag and the schema files (Will, 2026-11-30) join releases once Will has approved them.
+    access = photo_access_for_release() if settings.RELEASE_PHOTO_FLAG_AND_SCHEMA else None
+    v = build_views(data, access)
     write_postgresql(data, version, prev_dir / f"fungal_characters_v{previous}_postgresql.sql", out / f"{stem}_postgresql.sql")
     write_mysql(data, version, prev_dir / f"fungal_characters_v{previous}.sql", out / f"{stem}.sql")
     write_csv(out / "csv" / "characters_flat.csv", v["flat"])
@@ -482,11 +504,14 @@ def build_release(version, released, notes="", out_root=None, previous=None):
     for t in TABLES:
         write_csv(out / "csv" / f"{t}.csv", data[t])
     doc = write_json(data, v, version, released, out / f"{stem}.json")
+    if access is not None:
+        from . import schema
+        schema.write(doc, access, out)
     write_skos(data, v, version, out / f"{stem}_skos.ttl")
     write_sdd(data, v, version, released, out / f"{stem}_sdd.xml")
     write_xlsx(data, v, version, released, out / f"{stem}.xlsx")
     diff = compare(prev_dir / f"fungal_characters_v{previous}.json", doc)
-    write_readme(version, released, doc, len(v["flat_vals"]), out / "README.md")
+    write_readme(version, released, doc, len(v["flat_vals"]), out / "README.md", schema=access is not None)
     write_changelog(version, released, notes, diff, prev_dir / "CHANGELOG.md", out / "CHANGELOG.md",
                     renamed_downloads=(prev_dir / "csv" / "values_flat.csv").exists(),
                     vt_notes=value_type_notes(prev_dir, data))

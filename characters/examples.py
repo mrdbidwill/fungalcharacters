@@ -39,7 +39,7 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
     decisions = normalized(review)
     values = _rows(draft["values"], characters, order)
     gaps = _rows(draft["gaps"], characters, order)
-    lines, counts = [], {"change": 0, "remove": 0, "added": 0}
+    lines, plain, counts = [], [], {"change": 0, "remove": 0, "added": 0}
 
     def offered(row, decision):
         """The character's options, plus any chosen earlier that has since been renamed or hidden."""
@@ -55,6 +55,7 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
             v["mine"] = chosen(d)
         if not d or d["action"] == "change":
             lines.append((v["character"], f"{v['mine']} (collector)" if d else v["text"]))
+            plain.append((v["character"], v["mine"] if d else v["text"]))
     for g in gaps:
         g["options"] = offered(g, decisions["added"].get(g["code"]))
         g["decision"] = d = decisions["added"].get(g["code"])
@@ -62,7 +63,9 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
             counts["added"] += 1
             g["mine"] = chosen(d)
             lines.append((g["character"], f"{g['mine']} (collector)"))
+            plain.append((g["character"], g["mine"]))
     lines.sort(key=lambda line: (order.get(line[0].pk, 10_000), line[0].name or ""))
+    plain.sort(key=lambda line: (order.get(line[0].pk, 10_000), line[0].name or ""))
     text = "\n".join(f"{c.name}: {value}" for c, value in lines)
     text += f"\n\nAI proposal from photos; {status}. Lines marked (collector) were changed or added by them. " \
         "Characters: https://fungalcharacters.org/"
@@ -76,6 +79,7 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
         "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
         "n_removed": counts["remove"], "n_added": counts["added"], "description_text": text,
+        "plain_lines": plain,   # (character, value) as the collector now has it, for the iNaturalist and MO notes
     }
 
 

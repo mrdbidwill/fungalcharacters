@@ -221,6 +221,8 @@ DOWNLOAD_KINDS = [
     ("csv/characters_flat.csv", gettext_lazy("CSV: characters"), gettext_lazy("One row per character.")),
     ("csv/value_options_flat.csv", gettext_lazy("CSV: value options"), gettext_lazy("One row per value option.")),
     ("csv/values_flat.csv", gettext_lazy("CSV: value options"), gettext_lazy("One row per value option (called “values” in this release).")),
+    ("_schema.json", gettext_lazy("JSON Schema for AI tools"), gettext_lazy("Every character with its permanent code, value options, unit, and what it takes to observe it.")),
+    ("_photo_tool.json", gettext_lazy("Tool definition for AI vision"), gettext_lazy("Only the characters a photo can show, ready to give to an AI model as a tool.")),
     (".json", "JSON", gettext_lazy("For programmers.")),
     ("_postgresql.sql", gettext_lazy("SQL for PostgreSQL 16/17"), gettext_lazy("Creates the tables and loads all data.")),
     (".sql", gettext_lazy("SQL for MySQL 8"), gettext_lazy("Creates the tables and loads all data.")),
@@ -277,9 +279,30 @@ def downloads(request):
                              for f in main],
         })
     return render(request, "characters/downloads.html", {"release": release, "main": main, "other": other,
+                                                         "proposal": proposal_files(),
                                                          "structured_data": structured,
                                                          "doi": settings.RELEASE_DOIS.get(release.version) if release else None,
                                                          "concept_doi": settings.DATA_CONCEPT_DOI})
+
+
+PROPOSAL_DIR = settings.BASE_DIR / "data" / "proposals" / "schema"
+
+
+def proposal_files():
+    """The schema proposed for the next release (Will, 2026-11-30); shown only where SHOW_PROPOSALS is on."""
+    if not settings.SHOW_PROPOSALS or not PROPOSAL_DIR.is_dir():
+        return []
+    out = []
+    for p in sorted(PROPOSAL_DIR.glob("*.json")):
+        title, note = next((t, n) for suffix, t, n in DOWNLOAD_KINDS if p.name.endswith(suffix))
+        out.append({"name": p.name, "title": title, "note": note, "size": p.stat().st_size})
+    return out
+
+
+def proposal_file(request, name):
+    if name not in {f["name"] for f in proposal_files()}:
+        raise Http404
+    return FileResponse((PROPOSAL_DIR / name).open("rb"), as_attachment=True, filename=name)
 
 
 def download_file(request, version, name):
@@ -991,7 +1014,8 @@ def review_request(request, kind, pk):
 
 def api_docs(request):
     from .api import API_LIMIT_PER_MINUTE, PAGE_SIZE
-    return render(request, "characters/api_docs.html", {"limit": API_LIMIT_PER_MINUTE, "page_size": PAGE_SIZE})
+    return render(request, "characters/api_docs.html", {"limit": API_LIMIT_PER_MINUTE, "page_size": PAGE_SIZE,
+                                                        "proposal": proposal_files()})
 
 
 ROBOTS_TXT = """# fungalcharacters.org — everything people read is open to crawlers.

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 17:07+0000\n"
+"POT-Creation-Date: 2026-12-01 01:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,27 +18,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: characters/examples.py:72 characters/models.py:413
+#: characters/examples.py:75 characters/models.py:415
+#: characters/photo_access.py:22
 msgid "Other"
 msgstr ""
 
-#: characters/examples.py:108
+#: characters/examples.py:112
 msgid "Unpublished. Only you can see it."
 msgstr ""
 
-#: characters/examples.py:115
+#: characters/examples.py:119
 msgid "Saved. The page is public, so the change shows at once."
 msgstr ""
 
-#: characters/examples.py:117
+#: characters/examples.py:121
 msgid "Saved, not published: first tick that you checked every value."
 msgstr ""
 
-#: characters/examples.py:120
+#: characters/examples.py:124
 msgid "Published."
 msgstr ""
 
-#: characters/examples.py:122
+#: characters/examples.py:126
 #: characters/templates/characters/describe_result.html:43
 #: characters/templates/characters/example.html:48 characters/views.py:125
 msgid "Saved."
@@ -103,7 +104,7 @@ msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
 #: characters/forms.py:174 characters/templates/characters/detail.html:35
-#: characters/views.py:684
+#: characters/views.py:707
 msgid "Applies to"
 msgstr ""
 
@@ -232,100 +233,141 @@ msgid ""
 "their source states them."
 msgstr ""
 
-#: characters/models.py:74 characters/models.py:181 characters/models.py:400
+#: characters/inat.py:106
+#, python-format
+msgid "iNaturalist answered %(code)s."
+msgstr ""
+
+#: characters/inat.py:108 characters/uploads.py:297
+msgid "iNaturalist could not be reached."
+msgstr ""
+
+#: characters/inat.py:122
+msgid "The sign-in could not be confirmed. Please try again."
+msgstr ""
+
+#: characters/inat.py:129
+msgid "iNaturalist did not sign you in."
+msgstr ""
+
+#: characters/inat.py:143
+msgid "No such observation on iNaturalist."
+msgstr ""
+
+#: characters/inat.py:145
+msgid "You can add characters only to your own observations."
+msgstr ""
+
+#: characters/models.py:76 characters/models.py:183 characters/models.py:402
 msgid "name"
 msgstr ""
 
-#: characters/models.py:75
+#: characters/models.py:77
 msgid "description"
 msgstr ""
 
-#: characters/models.py:76 characters/models.py:166 characters/models.py:183
+#: characters/models.py:78 characters/models.py:168 characters/models.py:185
 msgid "comments"
 msgstr ""
 
-#: characters/models.py:142 characters/models.py:192 characters/views.py:35
+#: characters/models.py:144 characters/models.py:194 characters/views.py:35
 msgid "value type"
 msgstr ""
 
-#: characters/models.py:158
+#: characters/models.py:160
 msgid "title"
 msgstr ""
 
-#: characters/models.py:159
+#: characters/models.py:161
 msgid "author"
 msgstr ""
 
-#: characters/models.py:160
+#: characters/models.py:162
 msgid "reference / URL"
 msgstr ""
 
-#: characters/models.py:161
+#: characters/models.py:163
 msgid "item code"
 msgstr ""
 
-#: characters/models.py:164
+#: characters/models.py:166
 msgid "type"
 msgstr ""
 
-#: characters/models.py:173 characters/models.py:196 characters/views.py:35
+#: characters/models.py:175 characters/models.py:198 characters/views.py:35
 msgid "source"
 msgstr ""
 
-#: characters/models.py:180
+#: characters/models.py:182
 msgid "code"
 msgstr ""
 
-#: characters/models.py:182
+#: characters/models.py:184
 msgid "definition"
 msgstr ""
 
-#: characters/models.py:185
+#: characters/models.py:187
 msgid "part"
 msgstr ""
 
-#: characters/models.py:188
+#: characters/models.py:190
 msgid "observation method"
 msgstr ""
 
-#: characters/models.py:209 characters/views.py:34
+#: characters/models.py:211 characters/views.py:34
 msgid "character"
 msgstr ""
 
-#: characters/models.py:243 characters/views.py:34
+#: characters/models.py:245 characters/views.py:34
 msgid "value option"
 msgstr ""
 
-#: characters/models.py:411
+#: characters/models.py:413
 msgid "Where and how it grows"
 msgstr ""
 
-#: characters/models.py:411
+#: characters/models.py:413
 msgid "Cap"
 msgstr ""
 
-#: characters/models.py:411
+#: characters/models.py:413
 msgid "Under the cap"
 msgstr ""
 
-#: characters/models.py:412
+#: characters/models.py:414
 msgid "Stem"
 msgstr ""
 
-#: characters/models.py:412
+#: characters/models.py:414
 msgid "Veils and ring"
 msgstr ""
 
-#: characters/models.py:412
+#: characters/models.py:414
 msgid "Latex (milk)"
 msgstr ""
 
-#: characters/models.py:413
+#: characters/models.py:415
 msgid "Smell and taste"
 msgstr ""
 
-#: characters/models.py:413
+#: characters/models.py:415
 msgid "Spores"
+msgstr ""
+
+#: characters/models.py:517
+msgid "what it takes to observe"
+msgstr ""
+
+#: characters/models.py:518
+msgid "reason"
+msgstr ""
+
+#: characters/models.py:519
+msgid "doubtful (needs a person's decision)"
+msgstr ""
+
+#: characters/models.py:520
+msgid "checked by a person"
 msgstr ""
 
 #: characters/permissions.py:43
@@ -362,6 +404,26 @@ msgstr[1] ""
 
 #: characters/permissions.py:61
 msgid "This kind of item is managed by the admin."
+msgstr ""
+
+#: characters/photo_access.py:17
+msgid "Visible in photos"
+msgstr ""
+
+#: characters/photo_access.py:18
+msgid "Needs microscope"
+msgstr ""
+
+#: characters/photo_access.py:19
+msgid "Needs chemical test"
+msgstr ""
+
+#: characters/photo_access.py:20
+msgid "Needs smell or taste"
+msgstr ""
+
+#: characters/photo_access.py:21
+msgid "Needs measurement"
 msgstr ""
 
 #: characters/suggestions.py:40
@@ -638,7 +700,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/_hard.html:2
-#: characters/templates/characters/describe_result.html:53
+#: characters/templates/characters/describe_result.html:70
 msgid "Tell us what would help"
 msgstr ""
 
@@ -647,6 +709,26 @@ msgstr ""
 #: characters/templates/characters/example.html:23
 #, python-format
 msgid "Photo %(n)s"
+msgstr ""
+
+#: characters/templates/characters/_schema_proposal.html:3
+msgid "Proposed for the next release: a schema for AI tools"
+msgstr ""
+
+#: characters/templates/characters/_schema_proposal.html:4
+msgid ""
+"A proposal, not yet part of any release. It may change before it is "
+"published."
+msgstr ""
+
+#: characters/templates/characters/_schema_proposal.html:5
+msgid ""
+"Built by script from the current release: every character with its permanent "
+"code (FCC#####), its allowed value options with their codes (FCV#####), "
+"units where they apply, and what it takes to observe it (visible in photos, "
+"needs microscope, chemical test, smell or taste, measurement, or other). The "
+"tool definition holds only the characters a photo can show, so an AI fills "
+"in only those."
 msgstr ""
 
 #: characters/templates/characters/_suggestion_body.html:4
@@ -1037,7 +1119,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:30
-#: characters/templates/characters/list.html:12 characters/views.py:497
+#: characters/templates/characters/list.html:12 characters/views.py:520
 msgid "Add a character"
 msgstr ""
 
@@ -1154,11 +1236,11 @@ msgstr ""
 msgid "Example"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:25
+#: characters/templates/characters/api_docs.html:27
 msgid "Fair use"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:26
+#: characters/templates/characters/api_docs.html:28
 #, python-format
 msgid ""
 "Up to %(limit)s requests a minute from one address; beyond that the answer "
@@ -1388,7 +1470,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: characters/templates/characters/confirm_delete.html:15
-#: characters/templates/characters/describe_result.html:49
+#: characters/templates/characters/describe_result.html:66
 #: characters/templates/characters/detail.html:17
 #: characters/templates/characters/detail.html:56
 #: characters/templates/characters/source_detail.html:10
@@ -1457,7 +1539,7 @@ msgid "Reading photos…"
 msgstr ""
 
 #: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61 characters/uploads.py:169
+#: characters/templates/characters/describe.html:61 characters/uploads.py:170
 msgid "Choose at least one photo."
 msgstr ""
 
@@ -1596,6 +1678,7 @@ msgstr ""
 #: characters/templates/characters/describe_result.html:3
 #: characters/templates/characters/describe_result.html:7
 #: characters/templates/characters/field_form.html:59
+#: characters/templates/characters/inat_post.html:6
 msgid "Your description"
 msgstr ""
 
@@ -1717,7 +1800,35 @@ msgstr ""
 msgid "Text to copy. It shows what was last saved."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:50
+#: characters/templates/characters/describe_result.html:49
+msgid "Add it to iNaturalist or Mushroom Observer"
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:51
+msgid ""
+"First check every value, tick “I have reviewed every value carefully” and "
+"save. The notes appear here after that."
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:54
+msgid ""
+"Copy these into the notes of your own observation. Only the values as you "
+"have checked them are included."
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:55
+msgid "Notes for iNaturalist"
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:57
+msgid "Notes for Mushroom Observer (character names link to their definitions)"
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:61
+msgid "Add the checked values to one of your iNaturalist observations"
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:67
 #, python-format
 msgid ""
 "Photos are deleted after %(keep_days)s days. Deleting now removes the photos "
@@ -1725,7 +1836,7 @@ msgid ""
 "to 30 days, and it does not recall what was already sent to Anthropic."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:51
+#: characters/templates/characters/describe_result.html:68
 msgid "Delete these photos and this description"
 msgstr ""
 
@@ -1812,7 +1923,7 @@ msgstr ""
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:690
+#: characters/templates/characters/detail.html:38 characters/views.py:713
 msgid "Core order"
 msgstr ""
 
@@ -1933,7 +2044,7 @@ msgstr ""
 msgid "Size"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:34
+#: characters/templates/characters/downloads.html:35
 msgid "One CSV file per database table"
 msgstr ""
 
@@ -2379,6 +2490,96 @@ msgstr ""
 
 #: characters/templates/characters/home.html:42
 msgid "Open tools and public data to improve the accuracy of fungal data."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:3
+msgid "Add to iNaturalist"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:7
+msgid "Add the checked values to one iNaturalist observation"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:9
+msgid ""
+"Sign in to iNaturalist. Your sign-in is kept only until you sign out of this "
+"site."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:10
+msgid "Give the number or address of one of your own observations."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:11
+msgid ""
+"Tick each value you have checked against your mushroom. Only ticked values "
+"are sent."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:12
+msgid ""
+"Press “Post to iNaturalist”. Nothing is sent until you do, and photos are "
+"never sent."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:15
+msgid "Result"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:16
+msgid "not added:"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:16 characters/views.py:706
+#: characters/views.py:712
+msgid "added"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:19
+msgid "Sign in to iNaturalist"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:21
+msgid ""
+"None of your checked values has an iNaturalist observation field yet. Use "
+"the notes on your description page instead."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:23
+#, python-format
+msgid "Signed in to iNaturalist as %(login)s."
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:25
+msgid "Your iNaturalist observation (number or address)"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:27
+msgid "Values to add"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:28
+#, python-format
+msgid "I have checked: %(name)s: %(value)s"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:30
+#, python-format
+msgid ""
+"%(n)s other value has no iNaturalist observation field; use the notes for it."
+msgid_plural ""
+"%(n)s other values have no iNaturalist observation field; use the notes for "
+"them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: characters/templates/characters/inat_post.html:31
+#, python-format
+msgid "Please also add this line to the observation's notes: “%(footer)s”"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:32
+msgid "Post to iNaturalist"
 msgstr ""
 
 #: characters/templates/characters/languages.html:3
@@ -2856,7 +3057,7 @@ msgstr ""
 msgid "Published sources anyone can cite or add to."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:588
+#: characters/templates/characters/source_list.html:7 characters/views.py:611
 msgid "Add a source"
 msgstr ""
 
@@ -3065,48 +3266,64 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:550
+#: characters/views.py:573
 msgid "Add a value type"
 msgstr ""
 
-#: characters/uploads.py:64
+#: characters/uploads.py:65
 msgid "Photo descriptions are not switched on."
 msgstr ""
 
-#: characters/uploads.py:67
+#: characters/uploads.py:68
 msgid ""
 "You have had your complimentary descriptions. Thank you for testing; please "
 "tell us what you think."
 msgstr ""
 
-#: characters/uploads.py:69
+#: characters/uploads.py:70
 msgid ""
 "This month’s complimentary descriptions are used up. They return each month; "
 "please try again later."
 msgstr ""
 
-#: characters/uploads.py:105
+#: characters/uploads.py:106
 msgid "Please tick the box first."
 msgstr ""
 
-#: characters/uploads.py:145
+#: characters/uploads.py:146
 msgid "Too many photos in the last hour. Please try again later."
 msgstr ""
 
-#: characters/uploads.py:150
+#: characters/uploads.py:151
 msgid "That photo could not be accepted."
 msgstr ""
 
-#: characters/uploads.py:154
+#: characters/uploads.py:155
 msgid "That file is not a photo we can read."
 msgstr ""
 
-#: characters/uploads.py:205
+#: characters/uploads.py:206
 msgid "Deleted: the photos and the description are gone."
 msgstr ""
 
-#: characters/uploads.py:213
+#: characters/uploads.py:214
 msgid "Saved. You can change it again at any time."
+msgstr ""
+
+#: characters/uploads.py:261
+msgid "Signing in to iNaturalist did not work. Please try again."
+msgstr ""
+
+#: characters/uploads.py:283
+msgid "Give the number or address of one of your iNaturalist observations."
+msgstr ""
+
+#: characters/uploads.py:285
+msgid "Tick each value you have checked and want to add. Nothing was posted."
+msgstr ""
+
+#: characters/uploads.py:287
+msgid "Please wait a minute before posting again."
 msgstr ""
 
 #: characters/views.py:134
@@ -3156,170 +3373,185 @@ msgid "One row per value option (called “values” in this release)."
 msgstr ""
 
 #: characters/views.py:224
-msgid "For programmers."
+msgid "JSON Schema for AI tools"
+msgstr ""
+
+#: characters/views.py:224
+msgid ""
+"Every character with its permanent code, value options, unit, and what it "
+"takes to observe it."
 msgstr ""
 
 #: characters/views.py:225
-msgid "SQL for PostgreSQL 16/17"
+msgid "Tool definition for AI vision"
 msgstr ""
 
-#: characters/views.py:225 characters/views.py:226
-msgid "Creates the tables and loads all data."
+#: characters/views.py:225
+msgid ""
+"Only the characters a photo can show, ready to give to an AI model as a tool."
 msgstr ""
 
 #: characters/views.py:226
+msgid "For programmers."
+msgstr ""
+
+#: characters/views.py:227
+msgid "SQL for PostgreSQL 16/17"
+msgstr ""
+
+#: characters/views.py:227 characters/views.py:228
+msgid "Creates the tables and loads all data."
+msgstr ""
+
+#: characters/views.py:228
 msgid "SQL for MySQL 8"
 msgstr ""
 
-#: characters/views.py:227
+#: characters/views.py:229
 msgid "SKOS vocabulary (Turtle)"
 msgstr ""
 
-#: characters/views.py:227
+#: characters/views.py:229
 msgid "For vocabulary tools (W3C SKOS)."
 msgstr ""
 
-#: characters/views.py:228
+#: characters/views.py:230
 msgid "SDD 1.1 (TDWG XML)"
 msgstr ""
 
-#: characters/views.py:228
+#: characters/views.py:230
 msgid "For identification-key tools."
 msgstr ""
 
-#: characters/views.py:229
+#: characters/views.py:231
 msgid "Release notes"
 msgstr ""
 
-#: characters/views.py:229
+#: characters/views.py:231
 msgid "What is in the release, and how to cite it."
 msgstr ""
 
-#: characters/views.py:230
+#: characters/views.py:232
 msgid "Changelog"
 msgstr ""
 
-#: characters/views.py:230
+#: characters/views.py:232
 msgid "What changed in each release."
 msgstr ""
 
-#: characters/views.py:409
+#: characters/views.py:432
 msgid "Please write a few words first."
 msgstr ""
 
-#: characters/views.py:413
+#: characters/views.py:436
 msgid "Thank you. Your feedback will help."
 msgstr ""
 
-#: characters/views.py:417
+#: characters/views.py:440
 msgid ""
 "Not sent: too many messages from you in the last hour. Your text is still "
 "below; try again later or email contact@fungalcharacters.org."
 msgstr ""
 
-#: characters/views.py:466
+#: characters/views.py:489
 msgid "A character used to describe fungi."
 msgstr ""
 
-#: characters/views.py:467
+#: characters/views.py:490
 #, python-format
 msgid "Part: %(part)s."
 msgstr ""
 
-#: characters/views.py:468
+#: characters/views.py:491
 #, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:524
+#: characters/views.py:547
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:614
+#: characters/views.py:637
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:614
+#: characters/views.py:637
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:683 characters/views.py:689
-msgid "added"
-msgstr ""
-
-#: characters/views.py:683 characters/views.py:689
+#: characters/views.py:706 characters/views.py:712
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:683 characters/views.py:689
+#: characters/views.py:706 characters/views.py:712
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:863
+#: characters/views.py:886
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:863
+#: characters/views.py:886
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:883
+#: characters/views.py:906
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:934
+#: characters/views.py:957
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:944
+#: characters/views.py:967
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:987
+#: characters/views.py:1010
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1033
+#: characters/views.py:1057
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1034
+#: characters/views.py:1058
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1035
+#: characters/views.py:1059
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1036
+#: characters/views.py:1060
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1037
+#: characters/views.py:1061
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1038
+#: characters/views.py:1062
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1039
+#: characters/views.py:1063
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1062
+#: characters/views.py:1086
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1064
+#: characters/views.py:1088
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

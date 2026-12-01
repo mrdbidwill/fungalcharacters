@@ -30,6 +30,7 @@
 </table>
 </div>
 {% endif %}
+{% if proposal %}<div class="prose">{% include "characters/_schema_proposal.html" with files=proposal %}</div>{% endif %}
 {% if other %}
 <h2>{% translate "One CSV file per database table" %}</h2>
 <ul>{% for f in other %}<li><a href="{% url 'characters:download_file' release.version f.name %}" download>{{ f.name }}</a> <span class="muted small">({{ f.size|filesizeformat }})</span></li>{% endfor %}</ul>

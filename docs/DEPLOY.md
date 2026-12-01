@@ -42,3 +42,10 @@ other sites is changed.
 - The key is on the server only, at `/home/fc/app/secrets/anthropic_key`; deploy.sh does not copy or touch `secrets/`. It must exist **before** `up` (otherwise Docker makes a directory there). Folder `secrets` mode 700 (other users on the shared server cannot enter it); file mode 644 (the container's user can read the mounted file).
 - To replace the key (expires 2027-03-31): copy the new file over it, then `docker compose -f docker-compose.prod.yml restart worker`.
 - Off switch: set `DESCRIBE_ENABLED` to "0" in docker-compose.prod.yml and deploy. Monthly limit: `DESCRIBE_MONTH_LIMIT_USD` (default 95).
+
+## Proposals switched off (2026-11-30)
+Deploying runs migration 0010, which makes the empty website table `PhotoAccess`; nothing else changes on the live
+site. These stay off in the server's `.env` until Will approves: `SHOW_PROPOSALS`, `RELEASE_PHOTO_FLAG_AND_SCHEMA`,
+`INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
+`INAT_CLIENT_SECRET_FILE` (like the Anthropic key, never in git or `.env`), and `INAT_FIELDS`
+(`FCC00082:917,…`). iNaturalist's redirect address: `https://fungalcharacters.org/describe/inat/callback/`.

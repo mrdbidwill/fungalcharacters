@@ -1,0 +1,35 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Add to iNaturalist" %} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<p><a href="{% url 'characters:describe_result' job.pk %}">← {% translate "Your description" %}</a></p>
+<h1>{% translate "Add the checked values to one iNaturalist observation" %}</h1>
+<ol>
+  <li>{% translate "Sign in to iNaturalist. Your sign-in is kept only until you sign out of this site." %}</li>
+  <li>{% translate "Give the number or address of one of your own observations." %}</li>
+  <li>{% translate "Tick each value you have checked against your mushroom. Only ticked values are sent." %}</li>
+  <li>{% translate "Press “Post to iNaturalist”. Nothing is sent until you do, and photos are never sent." %}</li>
+</ol>
+{% if results %}
+<h2>{% translate "Result" %}</h2>
+<ul>{% for item, error in results %}<li>{{ item.name }}: {{ item.value }} — {% if error %}{% translate "not added:" %} {{ error }}{% else %}{% translate "added" %}{% endif %}</li>{% endfor %}</ul>
+{% endif %}
+{% if not account %}
+<p><a class="button" href="{% url 'characters:inat_connect' job.pk %}">{% translate "Sign in to iNaturalist" %}</a></p>
+{% elif not items %}
+<p>{% translate "None of your checked values has an iNaturalist observation field yet. Use the notes on your description page instead." %}</p>
+{% else %}
+<p>{% blocktranslate trimmed with login=account.login %}Signed in to iNaturalist as {{ login }}.{% endblocktranslate %}</p>
+<form method="post">{% csrf_token %}
+  <div><label for="observation">{% translate "Your iNaturalist observation (number or address)" %}</label>
+  <input id="observation" name="observation" required inputmode="url" autocomplete="off"></div>
+  <fieldset><legend>{% translate "Values to add" %}</legend>
+  {% for i in items %}<div><label><input type="checkbox" name="confirm-{{ i.code }}"> {% blocktranslate trimmed with name=i.name value=i.value %}I have checked: {{ name }}: {{ value }}{% endblocktranslate %}</label></div>{% endfor %}
+  </fieldset>
+  {% if unmapped %}<p class="helptext">{% blocktranslate trimmed count n=unmapped %}{{ n }} other value has no iNaturalist observation field; use the notes for it.{% plural %}{{ n }} other values have no iNaturalist observation field; use the notes for them.{% endblocktranslate %}</p>{% endif %}
+  <p class="helptext">{% blocktranslate trimmed %}Please also add this line to the observation's notes: “{{ footer }}”{% endblocktranslate %}</p>
+  <div class="actions"><button type="submit">{% translate "Post to iNaturalist" %}</button></div>
+</form>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,6132 @@
+{
+ "name": "record_fungus_characters_from_photos",
+ "description": "Record the characters of one fungus that its photos show. Fill in a character only if the photos clearly show it; leave it out otherwise. Never guess from what a species usually looks like. Use the value option codes given. Fungal Characters, release 1.3.0 (2026-11-29), https://fungalcharacters.org/. License CC0 1.0. Keys are permanent character codes (FCC#####); value options are permanent codes (FCV#####), each with its name as title. Units are in x-unit. x-observed-by says what it takes to observe a character. PROPOSAL for the next release, not yet published.",
+ "input_schema": {
+  "type": "object",
+  "properties": {
+   "FCC00012": {
+    "title": "Abundance",
+    "oneOf": [
+     {
+      "const": "FCV00027",
+      "title": "None"
+     },
+     {
+      "const": "FCV00028",
+      "title": "Low"
+     },
+     {
+      "const": "FCV00029",
+      "title": "Moderate"
+     },
+     {
+      "const": "FCV00030",
+      "title": "High"
+     }
+    ],
+    "x-code": "FCC00012",
+    "x-id": "https://fungalcharacters.org/id/FCC00012",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "How many fruitbodies are present; a wide photo of the site shows part of it."
+    }
+   },
+   "FCC00013": {
+    "title": "Mushroom Age",
+    "oneOf": [
+     {
+      "const": "FCV00031",
+      "title": "Button",
+      "description": "very young"
+     },
+     {
+      "const": "FCV00032",
+      "title": "Young"
+     },
+     {
+      "const": "FCV00033",
+      "title": "Mature"
+     },
+     {
+      "const": "FCV00034",
+      "title": "Past Prime"
+     }
+    ],
+    "x-code": "FCC00013",
+    "x-id": "https://fungalcharacters.org/id/FCC00013",
+    "x-scientific-name": "Basidiocarp Age",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00015": {
+    "title": "Growth Pattern",
+    "description": "General growth pattern (Gregarious, Solitary, Caespitose, Connate, Imbricate, Troops, Rings, etc)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00037",
+       "title": "Gregarious",
+       "description": "growing in a group"
+      },
+      {
+       "const": "FCV00038",
+       "title": "Solitary"
+      },
+      {
+       "const": "FCV00039",
+       "title": "Caespitose",
+       "description": "clustered, not joined"
+      },
+      {
+       "const": "FCV00040",
+       "title": "Connate",
+       "description": "fused at base"
+      },
+      {
+       "const": "FCV00041",
+       "title": "Imbricate",
+       "description": "overlapping"
+      },
+      {
+       "const": "FCV00042",
+       "title": "Troops"
+      },
+      {
+       "const": "FCV00043",
+       "title": "Rings"
+      },
+      {
+       "const": "FCV00044",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00045",
+       "title": "Single, solitary"
+      },
+      {
+       "const": "FCV00046",
+       "title": "Scattered (1-2 feet apart)"
+      },
+      {
+       "const": "FCV00047",
+       "title": "In troops or rings"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00015",
+    "x-id": "https://fungalcharacters.org/id/FCC00015",
+    "x-scientific-name": "Growth Habit",
+    "x-part": "Whole Fungus",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00016": {
+    "title": "Cap Shape",
+    "description": "The general shape-form(s) of the pileus (Convex, Hemispherical, Spherical, Ovoid, Conical, Cylindric, Flat, Depressed, Funnel-Shaped, Campanulate, Cuspidate, Umbonate, Papillate, Umbilicate, Uplifted, Parabolic, Pulvinate, Plane, Infundibuliform, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00048",
+       "title": "Convex",
+       "description": "evenly rounded"
+      },
+      {
+       "const": "FCV00049",
+       "title": "Hemispherical",
+       "description": "From XDE"
+      },
+      {
+       "const": "FCV00050",
+       "title": "Spherical"
+      },
+      {
+       "const": "FCV00051",
+       "title": "Ovoid",
+       "description": "egg"
+      },
+      {
+       "const": "FCV00052",
+       "title": "Conical"
+      },
+      {
+       "const": "FCV00053",
+       "title": "Cylindric",
+       "description": "bullet"
+      },
+      {
+       "const": "FCV00054",
+       "title": "Flat"
+      },
+      {
+       "const": "FCV00055",
+       "title": "Depressed",
+       "description": "The central part of the cap is broadly sunken below the surface around it."
+      },
+      {
+       "const": "FCV00056",
+       "title": "Funnel-Shaped"
+      },
+      {
+       "const": "FCV00057",
+       "title": "Campanulate",
+       "description": "bell-shaped."
+      },
+      {
+       "const": "FCV00058",
+       "title": "Cuspidate",
+       "description": "Rising to a sharp, pointed peak at the center."
+      },
+      {
+       "const": "FCV00059",
+       "title": "Umbonate",
+       "description": "w/bump"
+      },
+      {
+       "const": "FCV00060",
+       "title": "Papillate",
+       "description": "w/nipple"
+      },
+      {
+       "const": "FCV00061",
+       "title": "Umbilicate",
+       "description": "Having a small pit at the center, shaped like a navel."
+      },
+      {
+       "const": "FCV00062",
+       "title": "Uplifted",
+       "description": "From XDE"
+      },
+      {
+       "const": "FCV00063",
+       "title": "Parabolic",
+       "description": "half-egg"
+      },
+      {
+       "const": "FCV00064",
+       "title": "Pulvinate",
+       "description": "cushion"
+      },
+      {
+       "const": "FCV00065",
+       "title": "Plane",
+       "description": "flat"
+      },
+      {
+       "const": "FCV00066",
+       "title": "Infundibuliform",
+       "description": "funnel-shaped"
+      },
+      {
+       "const": "FCV00067",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00068",
+       "title": "Conic",
+       "description": "cone"
+      },
+      {
+       "const": "FCV00069",
+       "title": "Conchate",
+       "description": "sea-shell"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00016",
+    "x-id": "https://fungalcharacters.org/id/FCC00016",
+    "x-scientific-name": "Pileus Shape",
+    "x-part": "Cap",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00017": {
+    "title": "Cap Shape Top View",
+    "oneOf": [
+     {
+      "const": "FCV00070",
+      "title": "Petaloid",
+      "description": "petal"
+     },
+     {
+      "const": "FCV00071",
+      "title": "Spathulate",
+      "description": "spatula"
+     },
+     {
+      "const": "FCV00072",
+      "title": "Dimidiate",
+      "description": "1/2 circle"
+     },
+     {
+      "const": "FCV00073",
+      "title": "Flabelliform",
+      "description": "fan-shaped"
+     }
+    ],
+    "x-code": "FCC00017",
+    "x-id": "https://fungalcharacters.org/id/FCC00017",
+    "x-scientific-name": "Pileus Shape Top View",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00023": {
+    "title": "Cap Color",
+    "description": "The spectrum of colors of the pilei with thorough consideration",
+    "type": "string",
+    "x-code": "FCC00023",
+    "x-id": "https://fungalcharacters.org/id/FCC00023",
+    "x-scientific-name": "Pileus Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00024": {
+    "title": "Cap Color at Disc",
+    "type": "string",
+    "x-code": "FCC00024",
+    "x-id": "https://fungalcharacters.org/id/FCC00024",
+    "x-scientific-name": "Pileus Color at Disc",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00025": {
+    "title": "Cap Color at Margin",
+    "type": "string",
+    "x-code": "FCC00025",
+    "x-id": "https://fungalcharacters.org/id/FCC00025",
+    "x-scientific-name": "Pileus Margin Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00026": {
+    "title": "Cap Background Color",
+    "type": "string",
+    "x-code": "FCC00026",
+    "x-id": "https://fungalcharacters.org/id/FCC00026",
+    "x-scientific-name": "Pileus Background Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00027": {
+    "title": "Cap Fibril Color",
+    "type": "string",
+    "x-code": "FCC00027",
+    "x-id": "https://fungalcharacters.org/id/FCC00027",
+    "x-scientific-name": "Pileus Fibril Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00028": {
+    "title": "Cap Bruise Color",
+    "type": "string",
+    "x-code": "FCC00028",
+    "x-id": "https://fungalcharacters.org/id/FCC00028",
+    "x-scientific-name": "Pileus Bruise Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00029": {
+    "title": "Cap Color When Wet",
+    "description": "Comparison of color spectrum of pileus and stipe when in very moist (rainy) conditions and in non-rainy conditions",
+    "type": "string",
+    "x-code": "FCC00029",
+    "x-id": "https://fungalcharacters.org/id/FCC00029",
+    "x-scientific-name": "Pileus Color When Wet",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00030": {
+    "title": "Cap Color When Dry",
+    "description": "Comparison of color spectrum of pileus and stipe when in very moist (rainy) conditions and in non-rainy conditions",
+    "type": "string",
+    "x-code": "FCC00030",
+    "x-id": "https://fungalcharacters.org/id/FCC00030",
+    "x-scientific-name": "Pileus Color When Dry",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00031": {
+    "title": "Cap Surface Wetness",
+    "description": "Wetness of pilei surfaces (Dry, Moist, Glutinous, Gelatinous, Viscid, Subviscid, etc.)",
+    "oneOf": [
+     {
+      "const": "FCV00074",
+      "title": "Dry"
+     },
+     {
+      "const": "FCV00075",
+      "title": "Moist"
+     },
+     {
+      "const": "FCV00076",
+      "title": "Glutinous",
+      "description": "slimy"
+     },
+     {
+      "const": "FCV00077",
+      "title": "Gelatinous"
+     },
+     {
+      "const": "FCV00078",
+      "title": "Viscid"
+     },
+     {
+      "const": "FCV00079",
+      "title": "Subviscid"
+     },
+     {
+      "const": "FCV00080",
+      "title": "Other"
+     },
+     {
+      "const": "FCV00081",
+      "title": "Lubricous (greasy)"
+     }
+    ],
+    "x-code": "FCC00031",
+    "x-id": "https://fungalcharacters.org/id/FCC00031",
+    "x-scientific-name": "Pileus Surface Wetness",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Shine shows in photos, but tackiness or slime is usually checked by touch."
+    }
+   },
+   "FCC00032": {
+    "title": "Cap Hygrophanous",
+    "description": "Hygrophanous or non-hygrophanous pileus",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00032",
+    "x-id": "https://fungalcharacters.org/id/FCC00032",
+    "x-scientific-name": "Pileus Hygrophanous",
+    "x-part": "Cap",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00033": {
+    "title": "Cap Striate",
+    "description": "Striate or not-striate pileus",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00033",
+    "x-id": "https://fungalcharacters.org/id/FCC00033",
+    "x-scientific-name": "Pileus Striate",
+    "x-part": "Cap",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00034": {
+    "title": "Cap Center Indentation",
+    "description": "The presence of an indented, nearly perforated, or perforated pileus center",
+    "oneOf": [
+     {
+      "const": "FCV00082",
+      "title": "None"
+     },
+     {
+      "const": "FCV00083",
+      "title": "Indented"
+     },
+     {
+      "const": "FCV00084",
+      "title": "Nearly perforated"
+     },
+     {
+      "const": "FCV00085",
+      "title": "Perforated"
+     }
+    ],
+    "x-code": "FCC00034",
+    "x-id": "https://fungalcharacters.org/id/FCC00034",
+    "x-scientific-name": "Pileus Center Perforation",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00035": {
+    "title": "Cap Central Disc Present",
+    "description": "The presence or absence of a darker/lighter colored central disc in the pileus center",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00035",
+    "x-id": "https://fungalcharacters.org/id/FCC00035",
+    "x-scientific-name": "Pileus Central Disc Present",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00036": {
+    "title": "Cap Central Disc Tone",
+    "description": "The presence or absence of a darker/lighter colored central disc in the pileus center",
+    "oneOf": [
+     {
+      "const": "FCV00086",
+      "title": "Darker"
+     },
+     {
+      "const": "FCV00087",
+      "title": "Lighter"
+     }
+    ],
+    "x-code": "FCC00036",
+    "x-id": "https://fungalcharacters.org/id/FCC00036",
+    "x-scientific-name": "Pileus Central Disc Tone",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00038": {
+    "title": "Cap Surface Shiny",
+    "description": "Shininess or non-shininess of the pilei surfaces",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00038",
+    "x-id": "https://fungalcharacters.org/id/FCC00038",
+    "x-scientific-name": "Pileus Surface Shiny",
+    "x-part": "Cap",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00039": {
+    "title": "Cap Surface Glabrous",
+    "description": "Pileus surface texture is glabrous (smooth) or non-glabrous (i.e. Downy-Wooly, Matted-Fibrillose, Furfuraceous, Granulose, Pruinose, Squamose, Squamulose, Scaly, Hairy, Shaggy, Bristled/Bristly, Strigose, Warted, Appressed, Appressed-Fibrillose, Tomentose, Virgate, Scrobiculate, Alveolate, Lacunose, Lacinate, Areolate, Atomate, Micaceous, Superficial, Innate, Venose, etc.).",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00039",
+    "x-id": "https://fungalcharacters.org/id/FCC00039",
+    "x-scientific-name": "Pileus Surface Glabrous",
+    "x-part": "Cap",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00040": {
+    "title": "Cap Surface Texture",
+    "description": "Pileus surface texture is glabrous (smooth) or non-glabrous (i.e. Downy-Wooly, Matted-Fibrillose, Furfuraceous, Granulose, Pruinose, Squamose, Squamulose, Scaly, Hairy, Shaggy, Bristled/Bristly, Strigose, Warted, Appressed, Appressed-Fibrillose, Tomentose, Virgate, Scrobiculate, Alveolate, Lacunose, Lacinate, Areolate, Atomate, Micaceous, Superficial, Innate, Venose, etc.).",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00088",
+       "title": "Downy-Wooly"
+      },
+      {
+       "const": "FCV00089",
+       "title": "Matted-Fibrillose"
+      },
+      {
+       "const": "FCV00090",
+       "title": "Furfuraceous",
+       "description": "Scurfy: sprinkled with small flakes like bran."
+      },
+      {
+       "const": "FCV00091",
+       "title": "Granulose",
+       "description": "Roughened by a covering of tiny grains."
+      },
+      {
+       "const": "FCV00092",
+       "title": "Pruinose",
+       "description": "Having a very fine, frost-like bloom, usually whitish."
+      },
+      {
+       "const": "FCV00093",
+       "title": "Squamose",
+       "description": "A surface covered with scales."
+      },
+      {
+       "const": "FCV00094",
+       "title": "Squamulose"
+      },
+      {
+       "const": "FCV00095",
+       "title": "Scaly"
+      },
+      {
+       "const": "FCV00096",
+       "title": "Hairy"
+      },
+      {
+       "const": "FCV00097",
+       "title": "Shaggy"
+      },
+      {
+       "const": "FCV00098",
+       "title": "Bristled/Bristly"
+      },
+      {
+       "const": "FCV00099",
+       "title": "Strigose"
+      },
+      {
+       "const": "FCV00100",
+       "title": "Warted"
+      },
+      {
+       "const": "FCV00101",
+       "title": "Appressed"
+      },
+      {
+       "const": "FCV00102",
+       "title": "Appressed-Fibrillose"
+      },
+      {
+       "const": "FCV00103",
+       "title": "Tomentose"
+      },
+      {
+       "const": "FCV00104",
+       "title": "Virgate",
+       "description": "A streaked surface."
+      },
+      {
+       "const": "FCV00105",
+       "title": "Scrobiculate",
+       "description": "A pitted or furrowed surface."
+      },
+      {
+       "const": "FCV00106",
+       "title": "Alveolate"
+      },
+      {
+       "const": "FCV00107",
+       "title": "Lacunose"
+      },
+      {
+       "const": "FCV00108",
+       "title": "Lacinate"
+      },
+      {
+       "const": "FCV00109",
+       "title": "Areolate",
+       "description": "Divided by cracks into a pattern of small blocks."
+      },
+      {
+       "const": "FCV00110",
+       "title": "Atomate"
+      },
+      {
+       "const": "FCV00111",
+       "title": "Micaceous"
+      },
+      {
+       "const": "FCV00112",
+       "title": "Superficial"
+      },
+      {
+       "const": "FCV00113",
+       "title": "Innate"
+      },
+      {
+       "const": "FCV00114",
+       "title": "Venose"
+      },
+      {
+       "const": "FCV00115",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00116",
+       "title": "Smooth",
+       "description": "Even and plain, with no relief or noticeable texture."
+      },
+      {
+       "const": "FCV00117",
+       "title": "Uneven",
+       "description": "Irregular in level, with bumps or hollows."
+      },
+      {
+       "const": "FCV00118",
+       "title": "Rugose",
+       "description": "Distinctly wrinkled."
+      },
+      {
+       "const": "FCV00119",
+       "title": "Rugulose",
+       "description": "Finely or faintly wrinkled."
+      },
+      {
+       "const": "FCV00120",
+       "title": "Rivulose",
+       "description": "Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge."
+      },
+      {
+       "const": "FCV00121",
+       "title": "Warty",
+       "description": "Bearing small raised warts or patches; in some fungi these are left by the universal veil."
+      },
+      {
+       "const": "FCV00122",
+       "title": "Hygrophanous",
+       "description": "Changing color with water content: darker and water-soaked when moist, paler and opaque on drying."
+      },
+      {
+       "const": "FCV00123",
+       "title": "Sericeous",
+       "description": "Silky, often with a soft sheen from fine flattened fibers."
+      },
+      {
+       "const": "FCV00124",
+       "title": "Fibrillose",
+       "description": "Covered with, or made up of, visible fine fibers."
+      },
+      {
+       "const": "FCV00125",
+       "title": "Squarrose",
+       "description": "Rough with scales whose tips stand out or curve back."
+      },
+      {
+       "const": "FCV00126",
+       "title": "Pulverulent",
+       "description": "Looking dusted with fine powder."
+      },
+      {
+       "const": "FCV00127",
+       "title": "Zonate",
+       "description": "Marked with concentric bands that differ in color or texture."
+      },
+      {
+       "const": "FCV00128",
+       "title": "Rimose",
+       "description": "Split by cracks, often running outward toward the edge."
+      },
+      {
+       "const": "FCV00129",
+       "title": "Laccate",
+       "description": "Looking varnished or polished."
+      },
+      {
+       "const": "FCV00130",
+       "title": "Viscid",
+       "description": "Tacky or sticky to the touch, especially when moist."
+      },
+      {
+       "const": "FCV00131",
+       "title": "Glutinous",
+       "description": "Coated with a thick layer of slime."
+      },
+      {
+       "const": "FCV00132",
+       "title": "Glabrous - Hairy",
+       "description": "Lacking hairs, whether or not otherwise textured."
+      },
+      {
+       "const": "FCV00133",
+       "title": "Velvety - Hairy",
+       "description": "Like velvet: a dense pile of very short soft hairs."
+      },
+      {
+       "const": "FCV00134",
+       "title": "Pubescent - Hairy",
+       "description": "Downy, with short, fine, soft hairs."
+      },
+      {
+       "const": "FCV00135",
+       "title": "Canescent - Hairy",
+       "description": "Hoary: a fine pale down gives a whitish or grayish cast."
+      },
+      {
+       "const": "FCV00136",
+       "title": "Floccose - Hairy",
+       "description": "Bearing loose, cottony or woolly tufts."
+      },
+      {
+       "const": "FCV00137",
+       "title": "Tomentose - Hairy",
+       "description": "Covered with a dense, matted, woolly layer of hairs."
+      },
+      {
+       "const": "FCV00138",
+       "title": "Hispid - Hairy",
+       "description": "Rough with stiff, bristly hairs."
+      },
+      {
+       "const": "FCV00139",
+       "title": "Hirsute - Hairy",
+       "description": "Shaggy with long, rather stiff hairs."
+      },
+      {
+       "const": "FCV00140",
+       "title": "Villose - Hairy",
+       "description": "Bearing long, soft hairs that are not matted."
+      },
+      {
+       "const": "FCV00141",
+       "title": "Strigose - Hairy",
+       "description": "Bearing long, coarse, sharp bristles, often lying in one direction."
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00040",
+    "x-id": "https://fungalcharacters.org/id/FCC00040",
+    "x-scientific-name": "Pileus Surface Texture",
+    "x-part": "Cap",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+    }
+   },
+   "FCC00041": {
+    "title": "Cap Margin Shape",
+    "oneOf": [
+     {
+      "const": "FCV00142",
+      "title": "Straight",
+      "description": "Seen in section, the edge continues the line of the cap without turning up or down."
+     },
+     {
+      "const": "FCV00143",
+      "title": "Decurved",
+      "description": "The edge bends gently downward."
+     },
+     {
+      "const": "FCV00144",
+      "title": "Incurved",
+      "description": "The edge bends down and in toward the stem."
+     },
+     {
+      "const": "FCV00145",
+      "title": "Involute",
+      "description": "The edge is rolled under, toward the gills; also called inrolled."
+     },
+     {
+      "const": "FCV00147",
+      "title": "Uplifted",
+      "description": "The edge is raised above its earlier level; also called elevated."
+     },
+     {
+      "const": "FCV00148",
+      "title": "Revolute",
+      "description": "The edge is rolled back and upward, away from the gills."
+     },
+     {
+      "const": "FCV00149",
+      "title": "Exceeding",
+      "description": "The edge reaches out beyond the ends of the gills."
+     }
+    ],
+    "x-code": "FCC00041",
+    "x-id": "https://fungalcharacters.org/id/FCC00041",
+    "x-scientific-name": "Pileus Margin Shape",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00042": {
+    "title": "Cap Margin Form",
+    "description": "Pileus margin form (Straight, Undulating [Wavy], Appendiculate, Incurved [Encurved], Decurved, Involute [Inrolled], Ciliate [Fringed], Arched, Uplifted, Revolute [Rolled Back], Split, Exceeding Gills, Serrate, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00150",
+       "title": "Straight"
+      },
+      {
+       "const": "FCV00151",
+       "title": "Undulating",
+       "description": "Also called: Wavy"
+      },
+      {
+       "const": "FCV00152",
+       "title": "Appendiculate",
+       "description": "Shreds of veil stay attached and hang from the cap edge."
+      },
+      {
+       "const": "FCV00153",
+       "title": "Incurved",
+       "description": "Also called: Encurved"
+      },
+      {
+       "const": "FCV00154",
+       "title": "Decurved"
+      },
+      {
+       "const": "FCV00155",
+       "title": "Involute",
+       "description": "Also called: Inrolled"
+      },
+      {
+       "const": "FCV00156",
+       "title": "Ciliate",
+       "description": "Also called: Fringed"
+      },
+      {
+       "const": "FCV00157",
+       "title": "Arched"
+      },
+      {
+       "const": "FCV00158",
+       "title": "Uplifted"
+      },
+      {
+       "const": "FCV00159",
+       "title": "Revolute",
+       "description": "Also called: Rolled Back"
+      },
+      {
+       "const": "FCV00160",
+       "title": "Split",
+       "description": "The edge has deep cracks or clefts."
+      },
+      {
+       "const": "FCV00161",
+       "title": "Exceeding Gills"
+      },
+      {
+       "const": "FCV00162",
+       "title": "Serrate"
+      },
+      {
+       "const": "FCV00163",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00164",
+       "title": "Entire",
+       "description": "The edge runs evenly, without waves, scallops, teeth, splits or grooves."
+      },
+      {
+       "const": "FCV00165",
+       "title": "Striate",
+       "description": "Marked near the edge with fine radial lines, often following the gills; some show only when moist."
+      },
+      {
+       "const": "FCV00166",
+       "title": "Sulcate",
+       "description": "Grooved near the edge, more deeply than striate but not folded like plicate."
+      },
+      {
+       "const": "FCV00167",
+       "title": "Plicate",
+       "description": "Folded into radial pleats, like a fan."
+      },
+      {
+       "const": "FCV00168",
+       "title": "Eroded",
+       "description": "Irregularly worn or nibbled, as from age or insects."
+      },
+      {
+       "const": "FCV00169",
+       "title": "Lacerate",
+       "description": "Torn into many small ragged splits."
+      },
+      {
+       "const": "FCV00170",
+       "title": "Undulating - Hairy",
+       "description": "Wavy, rising and falling around the edge."
+      },
+      {
+       "const": "FCV00171",
+       "title": "Crenate - Hairy",
+       "description": "Scalloped, with small rounded teeth."
+      },
+      {
+       "const": "FCV00172",
+       "title": "Serrate - Hairy",
+       "description": "Toothed like a saw, with sharp points."
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00042",
+    "x-id": "https://fungalcharacters.org/id/FCC00042",
+    "x-scientific-name": "Pileus Margin Form",
+    "x-part": "Cap",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00043": {
+    "title": "Cap Margin In-Turning Cleft Fold",
+    "description": "Pileus margin exhibiting a smooth but sudden cleft-like fold that is in-turning. This feature can range from a tight fold to a more broadly opened fold. (See: Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00043",
+    "x-id": "https://fungalcharacters.org/id/FCC00043",
+    "x-scientific-name": "Pileus Margin In-Turning Cleft Fold",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00044": {
+    "title": "Cap Margin Cleft Fold Width",
+    "description": "Pileus margin exhibiting a smooth but sudden cleft-like fold that is in-turning. This feature can range from a tight fold to a more broadly opened fold. (See: Mushroom Observer List)",
+    "oneOf": [
+     {
+      "const": "FCV00173",
+      "title": "Tight"
+     },
+     {
+      "const": "FCV00174",
+      "title": "Broadly opened"
+     }
+    ],
+    "x-code": "FCC00044",
+    "x-id": "https://fungalcharacters.org/id/FCC00044",
+    "x-scientific-name": "Pileus Margin Cleft Fold Width",
+    "x-part": "Cap",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00045": {
+    "title": "Cap Margin Veil Flocks",
+    "description": "Veil flocks adhering to the margin of pileus",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00045",
+    "x-id": "https://fungalcharacters.org/id/FCC00045",
+    "x-scientific-name": "Pileus Margin Veil Flocks",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00049": {
+    "title": "Cap Striation Frequency",
+    "description": "The pilei striations length, width, depth, frequency, and countenance",
+    "type": "number",
+    "minimum": 0,
+    "x-code": "FCC00049",
+    "x-id": "https://fungalcharacters.org/id/FCC00049",
+    "x-scientific-name": "Pileus Striation Frequency",
+    "x-part": "Cap",
+    "x-value-type": "text_box_number",
+    "x-unit": "count",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Striations can be counted in a clear photo."
+    }
+   },
+   "FCC00050": {
+    "title": "Cap Striation Countenance",
+    "description": "The pilei striations length, width, depth, frequency, and countenance",
+    "type": "string",
+    "x-code": "FCC00050",
+    "x-id": "https://fungalcharacters.org/id/FCC00050",
+    "x-scientific-name": "Pileus Striation Countenance",
+    "x-part": "Cap",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00052": {
+    "title": "Cap Radial Furrows",
+    "description": "The presence of radial furrows",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00052",
+    "x-id": "https://fungalcharacters.org/id/FCC00052",
+    "x-scientific-name": "Pileus Radial Furrows",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00054": {
+    "title": "Cap Surface Spore Deposit Color",
+    "description": "The color of any spore deposits resting on the pileus/pilei surface(s)",
+    "type": "string",
+    "x-code": "FCC00054",
+    "x-id": "https://fungalcharacters.org/id/FCC00054",
+    "x-scientific-name": "Pileus Surface Spore Deposit Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00055": {
+    "title": "Cap Knife Streak Response",
+    "description": "Any noteworthy response to a knife streaked across the pileus",
+    "type": "string",
+    "x-code": "FCC00055",
+    "x-id": "https://fungalcharacters.org/id/FCC00055",
+    "x-scientific-name": "Pileus Knife Streak Response",
+    "x-part": "Cap",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "The response to a cut or streak shows if photographed afterwards; the cut is made by hand."
+    }
+   },
+   "FCC00056": {
+    "title": "Cap Zonate",
+    "description": "A zonate pattern on the pilei",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00056",
+    "x-id": "https://fungalcharacters.org/id/FCC00056",
+    "x-scientific-name": "Pileus Zonate",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00057": {
+    "title": "Cap Up-Rolled Revealing Curled Gills",
+    "description": "The presence of an up-rolled pileus which reveals the gills curled up",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00057",
+    "x-id": "https://fungalcharacters.org/id/FCC00057",
+    "x-scientific-name": "Pileus Up-Rolled Revealing Curled Lamellae",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00058": {
+    "title": "Cap Flesh Color Moist",
+    "type": "string",
+    "x-code": "FCC00058",
+    "x-id": "https://fungalcharacters.org/id/FCC00058",
+    "x-scientific-name": "Pileus Context Color Moist",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00059": {
+    "title": "Cap Flesh Color Dry",
+    "type": "string",
+    "x-code": "FCC00059",
+    "x-id": "https://fungalcharacters.org/id/FCC00059",
+    "x-scientific-name": "Pileus Context Color Dry",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00060": {
+    "title": "Cap Flesh Color Under Cuticle",
+    "type": "string",
+    "x-code": "FCC00060",
+    "x-id": "https://fungalcharacters.org/id/FCC00060",
+    "x-scientific-name": "Pileus Context Color Under Cuticle",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible if the cuticle is peeled or the cap carefully cut, then photographed."
+    }
+   },
+   "FCC00062": {
+    "title": "Cap Burn-Like Darkening",
+    "description": "Pilei or stipes exhibiting a darkening, burn-like character. (See: Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00062",
+    "x-id": "https://fungalcharacters.org/id/FCC00062",
+    "x-scientific-name": "Pileus Burn-Like Darkening",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible burn-like darkening of the surface."
+    }
+   },
+   "FCC00063": {
+    "title": "Cap Guttation Drops",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00063",
+    "x-id": "https://fungalcharacters.org/id/FCC00063",
+    "x-scientific-name": "Pileus Guttation Drops",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00064": {
+    "title": "Cap Guttation Drop Color",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00064",
+    "x-id": "https://fungalcharacters.org/id/FCC00064",
+    "x-scientific-name": "Pileus Guttation Drop Color",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00065": {
+    "title": "Cap Guttation Drop Abundance",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00065",
+    "x-id": "https://fungalcharacters.org/id/FCC00065",
+    "x-scientific-name": "Pileus Guttation Drop Abundance",
+    "x-part": "Cap",
+    "x-value-type": "abundance",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00066": {
+    "title": "Lactiferous Fluid",
+    "description": "The presence or absence of lactiferous fluid",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00066",
+    "x-id": "https://fungalcharacters.org/id/FCC00066",
+    "x-part": "Latex",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    }
+   },
+   "FCC00067": {
+    "title": "Cap Latex Color",
+    "type": "string",
+    "x-code": "FCC00067",
+    "x-id": "https://fungalcharacters.org/id/FCC00067",
+    "x-scientific-name": "Pileus Latex Color",
+    "x-part": "Latex",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    }
+   },
+   "FCC00068": {
+    "title": "Cap Latex Color After Exposure",
+    "type": "string",
+    "x-code": "FCC00068",
+    "x-id": "https://fungalcharacters.org/id/FCC00068",
+    "x-scientific-name": "Pileus Latex Color After Exposure",
+    "x-part": "Latex",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00070": {
+    "title": "Cap Latex Abundance",
+    "type": "string",
+    "x-code": "FCC00070",
+    "x-id": "https://fungalcharacters.org/id/FCC00070",
+    "x-scientific-name": "Pileus Latex Abundance",
+    "x-part": "Latex",
+    "x-value-type": "abundance",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    }
+   },
+   "FCC00071": {
+    "title": "Stem Latex Color After Exposure",
+    "type": "string",
+    "x-code": "FCC00071",
+    "x-id": "https://fungalcharacters.org/id/FCC00071",
+    "x-scientific-name": "Stipe Latex Color After Exposure",
+    "x-part": "Latex",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00073": {
+    "title": "Stem Latex Abundance",
+    "type": "string",
+    "x-code": "FCC00073",
+    "x-id": "https://fungalcharacters.org/id/FCC00073",
+    "x-scientific-name": "Stipe Latex Abundance",
+    "x-part": "Latex",
+    "x-value-type": "abundance",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    }
+   },
+   "FCC00074": {
+    "title": "Gill Color",
+    "description": "Colors of the gills (including changes from sterile, to young, to mature lamellae)",
+    "type": "string",
+    "x-code": "FCC00074",
+    "x-id": "https://fungalcharacters.org/id/FCC00074",
+    "x-scientific-name": "Lamellae Color",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00075": {
+    "title": "Gill Color Sterile",
+    "description": "Colors of the gills (including changes from sterile, to young, to mature lamellae)",
+    "type": "string",
+    "x-code": "FCC00075",
+    "x-id": "https://fungalcharacters.org/id/FCC00075",
+    "x-scientific-name": "Lamellae Color Sterile",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00076": {
+    "title": "Gill Color Young",
+    "description": "Colors of the gills (including changes from sterile, to young, to mature lamellae)",
+    "type": "string",
+    "x-code": "FCC00076",
+    "x-id": "https://fungalcharacters.org/id/FCC00076",
+    "x-scientific-name": "Lamellae Color Young",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00077": {
+    "title": "Gill Color Mature",
+    "description": "Colors of the gills (including changes from sterile, to young, to mature lamellae)",
+    "type": "string",
+    "x-code": "FCC00077",
+    "x-id": "https://fungalcharacters.org/id/FCC00077",
+    "x-scientific-name": "Lamellae Color Mature",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00078": {
+    "title": "Gill Spacing",
+    "description": "Gill distance/spacing (Close, Crowded, Distant, Sub-Distant, etc.)",
+    "oneOf": [
+     {
+      "const": "FCV00183",
+      "title": "Close"
+     },
+     {
+      "const": "FCV00184",
+      "title": "Crowded"
+     },
+     {
+      "const": "FCV00185",
+      "title": "Distant"
+     },
+     {
+      "const": "FCV00186",
+      "title": "Sub-Distant"
+     },
+     {
+      "const": "FCV00187",
+      "title": "Other"
+     }
+    ],
+    "x-code": "FCC00078",
+    "x-id": "https://fungalcharacters.org/id/FCC00078",
+    "x-scientific-name": "Lamellae Spacing",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00079": {
+    "title": "Gill Thickness",
+    "description": "Gill thickness (Average, Thick, Tapering, etc.)",
+    "oneOf": [
+     {
+      "const": "FCV00188",
+      "title": "Average"
+     },
+     {
+      "const": "FCV00189",
+      "title": "Thick"
+     },
+     {
+      "const": "FCV00190",
+      "title": "Tapering"
+     },
+     {
+      "const": "FCV00191",
+      "title": "Other"
+     }
+    ],
+    "x-code": "FCC00079",
+    "x-id": "https://fungalcharacters.org/id/FCC00079",
+    "x-scientific-name": "Lamellae Thickness",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00080": {
+    "title": "Gill Breadth",
+    "description": "Breadth of gill blades (Narrow, Broad, Ventricose, etc.)",
+    "oneOf": [
+     {
+      "const": "FCV00192",
+      "title": "Narrow"
+     },
+     {
+      "const": "FCV00193",
+      "title": "Broad"
+     },
+     {
+      "const": "FCV00194",
+      "title": "Ventricose"
+     },
+     {
+      "const": "FCV00195",
+      "title": "Other"
+     }
+    ],
+    "x-code": "FCC00080",
+    "x-id": "https://fungalcharacters.org/id/FCC00080",
+    "x-scientific-name": "Lamellae Breadth",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00082": {
+    "title": "Gill Attachment",
+    "description": "Gill attachment or non-attachment to the stipe (Adnate, Adnexed, Sinuate, Decurrent, Collared, etc.)",
+    "oneOf": [
+     {
+      "const": "FCV00196",
+      "title": "Adnate"
+     },
+     {
+      "const": "FCV00197",
+      "title": "Adnexed",
+      "description": "almost free"
+     },
+     {
+      "const": "FCV00198",
+      "title": "Sinuate"
+     },
+     {
+      "const": "FCV00199",
+      "title": "Decurrent"
+     },
+     {
+      "const": "FCV00200",
+      "title": "Collared",
+      "description": "The gills join a small ring of tissue around the stem and do not reach the stem itself."
+     },
+     {
+      "const": "FCV00201",
+      "title": "Free"
+     },
+     {
+      "const": "FCV00202",
+      "title": "Other"
+     },
+     {
+      "const": "FCV00203",
+      "title": "Free - remote"
+     },
+     {
+      "const": "FCV00204",
+      "title": "Free - close"
+     },
+     {
+      "const": "FCV00205",
+      "title": "Adnate - horizontal"
+     },
+     {
+      "const": "FCV00206",
+      "title": "Adnate - ascending"
+     },
+     {
+      "const": "FCV00207",
+      "title": "Emarginate (notched)"
+     },
+     {
+      "const": "FCV00208",
+      "title": "Decurrent - long"
+     },
+     {
+      "const": "FCV00209",
+      "title": "Decurrent - short"
+     },
+     {
+      "const": "FCV00210",
+      "title": "Seceding (breaking away)"
+     },
+     {
+      "const": "FCV00211",
+      "title": "Uncinate (w/decurrent tooth)"
+     }
+    ],
+    "x-code": "FCC00082",
+    "x-id": "https://fungalcharacters.org/id/FCC00082",
+    "x-scientific-name": "Lamellae Attachment",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00083": {
+    "title": "Spore Print Color",
+    "description": "Spore print color(s) and heaviness of deposit",
+    "type": "string",
+    "x-code": "FCC00083",
+    "x-id": "https://fungalcharacters.org/id/FCC00083",
+    "x-scientific-name": "Spore Deposit Color",
+    "x-part": "Spores",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00084": {
+    "title": "Spore Print Deposit Heaviness",
+    "description": "Spore print color(s) and heaviness of deposit",
+    "oneOf": [
+     {
+      "const": "FCV00212",
+      "title": "Light"
+     },
+     {
+      "const": "FCV00213",
+      "title": "Moderate"
+     },
+     {
+      "const": "FCV00214",
+      "title": "Heavy"
+     }
+    ],
+    "x-code": "FCC00084",
+    "x-id": "https://fungalcharacters.org/id/FCC00084",
+    "x-scientific-name": "Spore Deposit Heaviness",
+    "x-part": "Spores",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00087": {
+    "title": "Gills Anastomosing",
+    "description": "The presence or absence of anastomosing (intervenose) gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00087",
+    "x-id": "https://fungalcharacters.org/id/FCC00087",
+    "x-scientific-name": "Lamellae Anastomosing (Intervenose)",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00088": {
+    "title": "False Gills",
+    "description": "The presence of \"false gills\"",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00088",
+    "x-id": "https://fungalcharacters.org/id/FCC00088",
+    "x-scientific-name": "False Lamellae",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00089": {
+    "title": "Short Gills",
+    "description": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00089",
+    "x-id": "https://fungalcharacters.org/id/FCC00089",
+    "x-scientific-name": "Lamellulae",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00090": {
+    "title": "Short Gill Abundance",
+    "description": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+    "type": "string",
+    "x-code": "FCC00090",
+    "x-id": "https://fungalcharacters.org/id/FCC00090",
+    "x-scientific-name": "Lamellulae Abundance",
+    "x-part": "Gills",
+    "x-value-type": "abundance",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00091": {
+    "title": "Short Gill Arrangement",
+    "description": "The presence and abundance of Lamellulae: The short gills originating from the outer peripheral edge of the cap but not fully extending to the stem. The arrangement of the short-gills (random, in tiers, etc.) can be important.",
+    "oneOf": [
+     {
+      "const": "FCV00215",
+      "title": "Random"
+     },
+     {
+      "const": "FCV00216",
+      "title": "In tiers"
+     },
+     {
+      "const": "FCV00217",
+      "title": "Other"
+     },
+     {
+      "const": "FCV00570",
+      "title": "Only near the cap margin"
+     }
+    ],
+    "x-code": "FCC00091",
+    "x-id": "https://fungalcharacters.org/id/FCC00091",
+    "x-scientific-name": "Lamellulae Arrangement",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00092": {
+    "title": "Gill Position Seen Through Cap",
+    "description": "Position of the gills (as seen from above thru the pileus surface)",
+    "type": "string",
+    "x-code": "FCC00092",
+    "x-id": "https://fungalcharacters.org/id/FCC00092",
+    "x-scientific-name": "Lamellae Position Seen Through Pileus",
+    "x-part": "Gills",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00093": {
+    "title": "Gills Forking",
+    "description": "Forking/Branching: Whether or not the gills fork (branch off from one another)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00093",
+    "x-id": "https://fungalcharacters.org/id/FCC00093",
+    "x-scientific-name": "Lamellae Forking",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00094": {
+    "title": "Gills Mottled",
+    "description": "The presence of mottled gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00094",
+    "x-id": "https://fungalcharacters.org/id/FCC00094",
+    "x-scientific-name": "Lamellae Mottled",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00095": {
+    "title": "Gill Edge Color Differs (Cheilocystidia)",
+    "description": "Gill edges (gill margins) exhibit a nuanced color from the rest of the gill tissue, due to cheilocystidia cells",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00095",
+    "x-id": "https://fungalcharacters.org/id/FCC00095",
+    "x-scientific-name": "Lamellae Edge Color Differs (Cheilocystidia)",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
+    }
+   },
+   "FCC00096": {
+    "title": "Gill Edge Color",
+    "description": "Gill edges (gill margins) exhibit a nuanced color from the rest of the gill tissue, due to cheilocystidia cells",
+    "type": "string",
+    "x-code": "FCC00096",
+    "x-id": "https://fungalcharacters.org/id/FCC00096",
+    "x-scientific-name": "Lamellae Edge Color",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00097": {
+    "title": "Gill Edge Texture",
+    "description": "Gill edges (gill margins) exhibit a nuanced texture-appearance (Serrated, Eroded, Sinuate, Wrinkled, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00218",
+       "title": "Serrated"
+      },
+      {
+       "const": "FCV00219",
+       "title": "Eroded",
+       "description": "\"gnawed\""
+      },
+      {
+       "const": "FCV00220",
+       "title": "Sinuate"
+      },
+      {
+       "const": "FCV00221",
+       "title": "Wrinkled"
+      },
+      {
+       "const": "FCV00222",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00223",
+       "title": "Even - entire"
+      },
+      {
+       "const": "FCV00224",
+       "title": "Serrate"
+      },
+      {
+       "const": "FCV00225",
+       "title": "Serrulate"
+      },
+      {
+       "const": "FCV00226",
+       "title": "Fimbriate (fringed)"
+      },
+      {
+       "const": "FCV00227",
+       "title": "Marginate (diff. color)"
+      },
+      {
+       "const": "FCV00228",
+       "title": "Crenate (scalloped)"
+      },
+      {
+       "const": "FCV00229",
+       "title": "Acute"
+      },
+      {
+       "const": "FCV00230",
+       "title": "Obtuse (blunt)"
+      },
+      {
+       "const": "FCV00231",
+       "title": "Crisped (crinkled)"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00097",
+    "x-id": "https://fungalcharacters.org/id/FCC00097",
+    "x-scientific-name": "Lamellae Edge Texture",
+    "x-part": "Gills",
+    "x-value-type": "checkbox",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+    }
+   },
+   "FCC00098": {
+    "title": "Gills Wavy",
+    "description": "The presence of wavy gills. (See: Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00098",
+    "x-id": "https://fungalcharacters.org/id/FCC00098",
+    "x-scientific-name": "Lamellae Wavy",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00099": {
+    "title": "Gill Knife Cut Response",
+    "description": "Any noteworthy response to a knife cut across the gills",
+    "type": "string",
+    "x-code": "FCC00099",
+    "x-id": "https://fungalcharacters.org/id/FCC00099",
+    "x-scientific-name": "Lamellae Knife Cut Response",
+    "x-part": "Gills",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "The response to a cut or streak shows if photographed afterwards; the cut is made by hand."
+    }
+   },
+   "FCC00100": {
+    "title": "Gill Veil Fragments",
+    "description": "Veil fragments adhering to the gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00100",
+    "x-id": "https://fungalcharacters.org/id/FCC00100",
+    "x-scientific-name": "Lamellae Veil Fragments",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00101": {
+    "title": "Gill Edge Pigmented (Not Cystidia)",
+    "description": "Partially or completely pigmented lamellar edges (nuanced from rest of lamellae) NOT as a result of cystidia appearance",
+    "oneOf": [
+     {
+      "const": "FCV00232",
+      "title": "None"
+     },
+     {
+      "const": "FCV00233",
+      "title": "Partially"
+     },
+     {
+      "const": "FCV00234",
+      "title": "Completely"
+     }
+    ],
+    "x-code": "FCC00101",
+    "x-id": "https://fungalcharacters.org/id/FCC00101",
+    "x-scientific-name": "Lamellae Edge Pigmented (Not Cystidia)",
+    "x-part": "Gills",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
+    }
+   },
+   "FCC00102": {
+    "title": "Gills Waxy",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00102",
+    "x-id": "https://fungalcharacters.org/id/FCC00102",
+    "x-scientific-name": "Lamellae Waxy",
+    "x-part": "Gills",
+    "x-value-type": "boolean_yes_no",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Waxy look shows in photos; the feel needs touch."
+    }
+   },
+   "FCC00103": {
+    "title": "Gills Arid Dry",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00103",
+    "x-id": "https://fungalcharacters.org/id/FCC00103",
+    "x-scientific-name": "Lamellae Arid Dry",
+    "x-part": "Gills",
+    "x-value-type": "boolean_yes_no",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Dry look shows in photos; the feel needs touch."
+    }
+   },
+   "FCC00104": {
+    "title": "Gills Deliquescent",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00104",
+    "x-id": "https://fungalcharacters.org/id/FCC00104",
+    "x-scientific-name": "Lamellae Deliquescent",
+    "x-part": "Gills",
+    "x-value-type": "boolean_yes_no",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00105": {
+    "title": "Gill Guttation Drops",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00105",
+    "x-id": "https://fungalcharacters.org/id/FCC00105",
+    "x-scientific-name": "Lamellae Guttation Drops",
+    "x-part": "Gills",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00106": {
+    "title": "Gill Guttation Drop Color",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00106",
+    "x-id": "https://fungalcharacters.org/id/FCC00106",
+    "x-scientific-name": "Lamellae Guttation Drop Color",
+    "x-part": "Gills",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00107": {
+    "title": "Gill Guttation Drop Abundance",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00107",
+    "x-id": "https://fungalcharacters.org/id/FCC00107",
+    "x-scientific-name": "Lamellae Guttation Drop Abundance",
+    "x-part": "Gills",
+    "x-value-type": "abundance",
+    "x-only-for": [
+     "Gills"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00108": {
+    "title": "Veil or Cortina",
+    "description": "The presence or absence (and development) of a veil or cortina",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00108",
+    "x-id": "https://fungalcharacters.org/id/FCC00108",
+    "x-scientific-name": "Velum or Cortina",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00110": {
+    "title": "Annulus or Annular Zone",
+    "description": "Presence or absence (and development) of an annulus or annular zone",
+    "oneOf": [
+     {
+      "const": "FCV00235",
+      "title": "Annulus"
+     },
+     {
+      "const": "FCV00236",
+      "title": "Annular zone"
+     },
+     {
+      "const": "FCV00237",
+      "title": "Absent"
+     }
+    ],
+    "x-code": "FCC00110",
+    "x-id": "https://fungalcharacters.org/id/FCC00110",
+    "x-part": "Veil",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00112": {
+    "title": "Annulus Scar",
+    "description": "The presence of an annulus scar left behind from a once-present annulus",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00112",
+    "x-id": "https://fungalcharacters.org/id/FCC00112",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00114": {
+    "title": "Annulus Ridges",
+    "description": "The presence of annulus ridges",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00114",
+    "x-id": "https://fungalcharacters.org/id/FCC00114",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00117": {
+    "title": "Annulus Position",
+    "description": "Height of annulus (or annular zone) on the stipe",
+    "oneOf": [
+     {
+      "const": "FCV00240",
+      "title": "Superior",
+      "description": "Near the top of the stem (Wikipedia, “Annulus (mycology)”). Another glossary, drawing on Courtecuisse & Duhem (1994), instead uses “superior” of a ring to mean a descending ring."
+     },
+     {
+      "const": "FCV00241",
+      "title": "Apical",
+      "description": "Above the middle of the stem (Wikipedia, “Annulus (mycology)”). In general use, “apical” means at or close to the top (glossary drawing on Courtecuisse & Duhem 1994 and Moser 1978)."
+     },
+     {
+      "const": "FCV00242",
+      "title": "Median",
+      "description": "About halfway up the stem."
+     },
+     {
+      "const": "FCV00243",
+      "title": "Inferior",
+      "description": "On the lower part of the stem."
+     },
+     {
+      "const": "FCV00244",
+      "title": "Basal",
+      "description": "At or very near the foot of the stem."
+     },
+     {
+      "const": "FCV00245",
+      "title": "None",
+      "description": "Does not have annulus ring"
+     }
+    ],
+    "x-code": "FCC00117",
+    "x-id": "https://fungalcharacters.org/id/FCC00117",
+    "x-part": "Veil",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00118": {
+    "title": "Partial Veil Color",
+    "type": "string",
+    "x-code": "FCC00118",
+    "x-id": "https://fungalcharacters.org/id/FCC00118",
+    "x-scientific-name": "Velum Partiale Color",
+    "x-part": "Veil",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00119": {
+    "title": "Partial Veil Texture",
+    "oneOf": [
+     {
+      "const": "FCV00246",
+      "title": "Membranous (skin-like)"
+     },
+     {
+      "const": "FCV00247",
+      "title": "Cortinate (cobwebby)"
+     },
+     {
+      "const": "FCV00248",
+      "title": "Fibrillose (thready)"
+     },
+     {
+      "const": "FCV00249",
+      "title": "Gelatinous (slimy)"
+     }
+    ],
+    "x-code": "FCC00119",
+    "x-id": "https://fungalcharacters.org/id/FCC00119",
+    "x-scientific-name": "Velum Partiale Texture",
+    "x-part": "Veil",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00121": {
+    "title": "Partial Veil Appearance",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00252",
+       "title": "Two Rings (from 2 veils)"
+      },
+      {
+       "const": "FCV00253",
+       "title": "Doubly-flared Ring"
+      },
+      {
+       "const": "FCV00254",
+       "title": "Cogwheel Stellate"
+      },
+      {
+       "const": "FCV00255",
+       "title": "Floccose (downy tufts)"
+      },
+      {
+       "const": "FCV00256",
+       "title": "Cortinate PV & Fibrillose Annular Zone"
+      },
+      {
+       "const": "FCV00257",
+       "title": "Single Ring thick on edge"
+      },
+      {
+       "const": "FCV00258",
+       "title": "Pendant (hanging)"
+      },
+      {
+       "const": "FCV00259",
+       "title": "Subperonate"
+      },
+      {
+       "const": "FCV00260",
+       "title": "Peronate (w/\"boot\")"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00121",
+    "x-id": "https://fungalcharacters.org/id/FCC00121",
+    "x-scientific-name": "Velum Partiale Appearance",
+    "x-part": "Veil",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00122": {
+    "title": "Veil Type",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00261",
+       "title": "Flaring",
+       "description": "The ring spreads upward and outward from the stem, like a funnel."
+      },
+      {
+       "const": "FCV00262",
+       "title": "Pendant",
+       "description": "The ring hangs down like a skirt."
+      },
+      {
+       "const": "FCV00263",
+       "title": "Double Rings",
+       "description": "Two separate rings, or one ring with two distinct layers."
+      },
+      {
+       "const": "FCV00264",
+       "title": "Ring Zone",
+       "description": "No membrane remains, only a band of fibers or a mark where the veil was attached."
+      },
+      {
+       "const": "FCV00265",
+       "title": "Cortinate",
+       "description": "Having a cortina, a veil of fine cobweb-like threads."
+      },
+      {
+       "const": "FCV00266",
+       "title": "Stellate",
+       "description": "The underside of the ring breaks into patches in a star or cogwheel pattern."
+      },
+      {
+       "const": "FCV00267",
+       "title": "Floccose",
+       "description": "The veil is soft and cottony."
+      },
+      {
+       "const": "FCV00268",
+       "title": "Peronate",
+       "description": "The veil sheathes the lower stem like a boot or stocking."
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00122",
+    "x-id": "https://fungalcharacters.org/id/FCC00122",
+    "x-scientific-name": "Velum Type",
+    "x-part": "Veil",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00126": {
+    "title": "Universal Veil",
+    "description": "The presence of a universal veil or its remnants such as warts",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00126",
+    "x-id": "https://fungalcharacters.org/id/FCC00126",
+    "x-scientific-name": "Velum Universale",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00127": {
+    "title": "Universal Veil Remnants (Warts)",
+    "description": "The presence of a universal veil or its remnants such as warts",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00127",
+    "x-id": "https://fungalcharacters.org/id/FCC00127",
+    "x-scientific-name": "Velum Universale Remnants (Warts)",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00128": {
+    "title": "Universal Veil Description",
+    "type": "string",
+    "x-code": "FCC00128",
+    "x-id": "https://fungalcharacters.org/id/FCC00128",
+    "x-scientific-name": "Velum Universale Description",
+    "x-part": "Veil",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00129": {
+    "title": "Universal Veil Appearance",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00272",
+       "title": "Two Rings (from 2 veils)"
+      },
+      {
+       "const": "FCV00273",
+       "title": "Doubly-flared Ring"
+      },
+      {
+       "const": "FCV00274",
+       "title": "Cogwheel Stellate"
+      },
+      {
+       "const": "FCV00275",
+       "title": "Floccose (downy tufts)"
+      },
+      {
+       "const": "FCV00276",
+       "title": "Cortinate PV & Fibrillose Annular Zone"
+      },
+      {
+       "const": "FCV00277",
+       "title": "Single Ring thick on edge"
+      },
+      {
+       "const": "FCV00278",
+       "title": "Pendant (hanging)"
+      },
+      {
+       "const": "FCV00279",
+       "title": "Subperonate"
+      },
+      {
+       "const": "FCV00280",
+       "title": "Peronate (w/\"boot\")"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00129",
+    "x-id": "https://fungalcharacters.org/id/FCC00129",
+    "x-scientific-name": "Velum Universale Appearance",
+    "x-part": "Veil",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00131": {
+    "title": "Universal Veil Texture",
+    "oneOf": [
+     {
+      "const": "FCV00283",
+      "title": "Membranous (skin-like)"
+     },
+     {
+      "const": "FCV00284",
+      "title": "Cortinate (cobwebby)"
+     },
+     {
+      "const": "FCV00285",
+      "title": "Fibrillose (thready)"
+     },
+     {
+      "const": "FCV00286",
+      "title": "Gelatinous (slimy)"
+     }
+    ],
+    "x-code": "FCC00131",
+    "x-id": "https://fungalcharacters.org/id/FCC00131",
+    "x-scientific-name": "Velum Universale Texture",
+    "x-part": "Veil",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00132": {
+    "title": "Volva",
+    "description": "Presence or absence of volva and related transitional attributes | Presence of volva and its evanescence and persistence",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00132",
+    "x-id": "https://fungalcharacters.org/id/FCC00132",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00133": {
+    "title": "Volva Transitional Attributes",
+    "description": "Presence or absence of volva and related transitional attributes",
+    "type": "string",
+    "x-code": "FCC00133",
+    "x-id": "https://fungalcharacters.org/id/FCC00133",
+    "x-part": "Veil",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Presence shows in photos; transitional attributes need several ages."
+    }
+   },
+   "FCC00136": {
+    "title": "Pseudovolva",
+    "description": "Presence of pseudovolva",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00136",
+    "x-id": "https://fungalcharacters.org/id/FCC00136",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00137": {
+    "title": "Volva Sack Elongated and Tubular",
+    "description": "The presence of a volval “sack” that is notably elongated and tubular. (See: Mushroom Observer Image)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00137",
+    "x-id": "https://fungalcharacters.org/id/FCC00137",
+    "x-part": "Veil",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00138": {
+    "title": "Stem Location",
+    "oneOf": [
+     {
+      "const": "FCV00289",
+      "title": "Central"
+     },
+     {
+      "const": "FCV00290",
+      "title": "Eccentric - off-center"
+     },
+     {
+      "const": "FCV00291",
+      "title": "Lateral - attached at margin"
+     },
+     {
+      "const": "FCV00292",
+      "title": "Sessile - missing"
+     }
+    ],
+    "x-code": "FCC00138",
+    "x-id": "https://fungalcharacters.org/id/FCC00138",
+    "x-scientific-name": "Stipe Attachment Position",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00146": {
+    "title": "Stem Shape",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00293",
+       "title": "Terete (round)"
+      },
+      {
+       "const": "FCV00294",
+       "title": "Compressed (flattened)"
+      },
+      {
+       "const": "FCV00295",
+       "title": "Equal"
+      },
+      {
+       "const": "FCV00296",
+       "title": "Clavate (club)"
+      },
+      {
+       "const": "FCV00297",
+       "title": "Radicating (w/\"root\")"
+      },
+      {
+       "const": "FCV00298",
+       "title": "Flexuous"
+      },
+      {
+       "const": "FCV00299",
+       "title": "Ventricose Fusiform"
+      },
+      {
+       "const": "FCV00300",
+       "title": "Tapering"
+      },
+      {
+       "const": "FCV00301",
+       "title": "Abruptly bulbous"
+      },
+      {
+       "const": "FCV00302",
+       "title": "Rounded"
+      },
+      {
+       "const": "FCV00303",
+       "title": "Oblique (angle)"
+      },
+      {
+       "const": "FCV00304",
+       "title": "Marginate"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00146",
+    "x-id": "https://fungalcharacters.org/id/FCC00146",
+    "x-scientific-name": "Stipe Shape",
+    "x-part": "Stem",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00147": {
+    "title": "Stem Color",
+    "description": "Colors on the stipe | The spectrum of color of the stipes",
+    "type": "string",
+    "x-code": "FCC00147",
+    "x-id": "https://fungalcharacters.org/id/FCC00147",
+    "x-scientific-name": "Stipe Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00148": {
+    "title": "Stem Apex Color",
+    "type": "string",
+    "x-code": "FCC00148",
+    "x-id": "https://fungalcharacters.org/id/FCC00148",
+    "x-scientific-name": "Stipe Apex Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00149": {
+    "title": "Stem Interior Color",
+    "type": "string",
+    "x-code": "FCC00149",
+    "x-id": "https://fungalcharacters.org/id/FCC00149",
+    "x-scientific-name": "Stipe Interior Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00150": {
+    "title": "Stem Exterior Color",
+    "type": "string",
+    "x-code": "FCC00150",
+    "x-id": "https://fungalcharacters.org/id/FCC00150",
+    "x-scientific-name": "Stipe Exterior Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00151": {
+    "title": "Stem Bruise Color",
+    "type": "string",
+    "x-code": "FCC00151",
+    "x-id": "https://fungalcharacters.org/id/FCC00151",
+    "x-scientific-name": "Stipe Bruise Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00152": {
+    "title": "Stem Color Change",
+    "type": "string",
+    "x-code": "FCC00152",
+    "x-id": "https://fungalcharacters.org/id/FCC00152",
+    "x-scientific-name": "Stipe Color Change",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00153": {
+    "title": "Stem Color When Wet",
+    "description": "Comparison of color spectrum of pileus and stipe when in very moist (rainy) conditions and in non-rainy conditions",
+    "type": "string",
+    "x-code": "FCC00153",
+    "x-id": "https://fungalcharacters.org/id/FCC00153",
+    "x-scientific-name": "Stipe Color When Wet",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00154": {
+    "title": "Stem Color When Dry",
+    "description": "Comparison of color spectrum of pileus and stipe when in very moist (rainy) conditions and in non-rainy conditions",
+    "type": "string",
+    "x-code": "FCC00154",
+    "x-id": "https://fungalcharacters.org/id/FCC00154",
+    "x-scientific-name": "Stipe Color When Dry",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+    }
+   },
+   "FCC00155": {
+    "title": "Stem Surface Texture",
+    "description": "Surface texture description of the stipe (Smooth, Banded, Peronate, Fibrose, Lacunose, Longitudinally Striate, Ribbed [Costate], Scabrous, Pruinose [Powdery], Speckled, Punctate, Glandular-Dotted, Reticulate, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00305",
+       "title": "Smooth",
+       "description": "Even and plain, with no relief or noticeable texture."
+      },
+      {
+       "const": "FCV00306",
+       "title": "Banded"
+      },
+      {
+       "const": "FCV00307",
+       "title": "Peronate"
+      },
+      {
+       "const": "FCV00308",
+       "title": "Fibrose"
+      },
+      {
+       "const": "FCV00309",
+       "title": "Lacunose",
+       "description": "w/dp.grooves"
+      },
+      {
+       "const": "FCV00310",
+       "title": "Longitudinally Striate"
+      },
+      {
+       "const": "FCV00311",
+       "title": "Ribbed",
+       "description": "Also called: Costate; Costate"
+      },
+      {
+       "const": "FCV00312",
+       "title": "Scabrous",
+       "description": "scabby"
+      },
+      {
+       "const": "FCV00313",
+       "title": "Pruinose",
+       "description": "Also called: Powdery; Powdery"
+      },
+      {
+       "const": "FCV00314",
+       "title": "Speckled"
+      },
+      {
+       "const": "FCV00315",
+       "title": "Punctate",
+       "description": "w/small dots"
+      },
+      {
+       "const": "FCV00316",
+       "title": "Glandular-Dotted",
+       "description": "w/dark sticky dots"
+      },
+      {
+       "const": "FCV00317",
+       "title": "Reticulate",
+       "description": "fishnet"
+      },
+      {
+       "const": "FCV00318",
+       "title": "Other"
+      },
+      {
+       "const": "FCV00319",
+       "title": "Uneven",
+       "description": "Irregular in level, with bumps or hollows."
+      },
+      {
+       "const": "FCV00320",
+       "title": "Rugose",
+       "description": "Distinctly wrinkled."
+      },
+      {
+       "const": "FCV00321",
+       "title": "Rugulose",
+       "description": "Finely or faintly wrinkled."
+      },
+      {
+       "const": "FCV00322",
+       "title": "Rivulose",
+       "description": "Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge."
+      },
+      {
+       "const": "FCV00323",
+       "title": "Scrobiculate",
+       "description": "Marked with shallow pits or small depressions."
+      },
+      {
+       "const": "FCV00324",
+       "title": "Warty",
+       "description": "Bearing small raised warts or patches; in some fungi these are left by the universal veil."
+      },
+      {
+       "const": "FCV00325",
+       "title": "Virgate",
+       "description": "Streaked, typically with fine lines of a different color."
+      },
+      {
+       "const": "FCV00326",
+       "title": "Hygrophanous",
+       "description": "Changing color with water content: darker and water-soaked when moist, paler and opaque on drying."
+      },
+      {
+       "const": "FCV00327",
+       "title": "Sericeous",
+       "description": "Silky, often with a soft sheen from fine flattened fibers."
+      },
+      {
+       "const": "FCV00328",
+       "title": "Fibrillose",
+       "description": "Covered with, or made up of, visible fine fibers."
+      },
+      {
+       "const": "FCV00329",
+       "title": "Squamose",
+       "description": "Bearing scales."
+      },
+      {
+       "const": "FCV00330",
+       "title": "Squarrose",
+       "description": "Rough with scales whose tips stand out or curve back."
+      },
+      {
+       "const": "FCV00331",
+       "title": "Pulverulent",
+       "description": "Looking dusted with fine powder."
+      },
+      {
+       "const": "FCV00332",
+       "title": "Granulose",
+       "description": "Covered with small grains."
+      },
+      {
+       "const": "FCV00333",
+       "title": "Furfuraceous",
+       "description": "Covered with small flakes like bran."
+      },
+      {
+       "const": "FCV00334",
+       "title": "Zonate",
+       "description": "Marked with concentric bands that differ in color or texture."
+      },
+      {
+       "const": "FCV00335",
+       "title": "Areolate",
+       "description": "Broken by cracks into small patches, like dried mud."
+      },
+      {
+       "const": "FCV00336",
+       "title": "Rimose",
+       "description": "Split by cracks, often running outward toward the edge."
+      },
+      {
+       "const": "FCV00337",
+       "title": "Laccate",
+       "description": "Looking varnished or polished."
+      },
+      {
+       "const": "FCV00338",
+       "title": "Viscid",
+       "description": "Tacky or sticky to the touch, especially when moist."
+      },
+      {
+       "const": "FCV00339",
+       "title": "Glutinous",
+       "description": "Coated with a thick layer of slime."
+      },
+      {
+       "const": "FCV00340",
+       "title": "Glabrous - Hairy",
+       "description": "Lacking hairs, whether or not otherwise textured."
+      },
+      {
+       "const": "FCV00341",
+       "title": "Velvety - Hairy",
+       "description": "Like velvet: a dense pile of very short soft hairs."
+      },
+      {
+       "const": "FCV00342",
+       "title": "Pubescent - Hairy",
+       "description": "Downy, with short, fine, soft hairs."
+      },
+      {
+       "const": "FCV00343",
+       "title": "Canescent - Hairy",
+       "description": "Hoary: a fine pale down gives a whitish or grayish cast."
+      },
+      {
+       "const": "FCV00344",
+       "title": "Floccose - Hairy",
+       "description": "Bearing loose, cottony or woolly tufts."
+      },
+      {
+       "const": "FCV00345",
+       "title": "Tomentose - Hairy",
+       "description": "Covered with a dense, matted, woolly layer of hairs."
+      },
+      {
+       "const": "FCV00346",
+       "title": "Hispid - Hairy",
+       "description": "Rough with stiff, bristly hairs."
+      },
+      {
+       "const": "FCV00347",
+       "title": "Hirsute - Hairy",
+       "description": "Shaggy with long, rather stiff hairs."
+      },
+      {
+       "const": "FCV00348",
+       "title": "Villose - Hairy",
+       "description": "Bearing long, soft hairs that are not matted."
+      },
+      {
+       "const": "FCV00349",
+       "title": "Strigose - Hairy",
+       "description": "Bearing long, coarse, sharp bristles, often lying in one direction."
+      },
+      {
+       "const": "FCV00350",
+       "title": "Fibrous"
+      },
+      {
+       "const": "FCV00351",
+       "title": "Ribbed/Costate"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00155",
+    "x-id": "https://fungalcharacters.org/id/FCC00155",
+    "x-scientific-name": "Stipe Surface Texture",
+    "x-part": "Stem",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+    }
+   },
+   "FCC00157": {
+    "title": "Stem Apex Striations",
+    "description": "Stem apex has striations",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00157",
+    "x-id": "https://fungalcharacters.org/id/FCC00157",
+    "x-scientific-name": "Stipe Apex Striations",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00158": {
+    "title": "Stem Apex Elevated Striations",
+    "description": "Stipe apex exhibits noteworthy, elevated striations",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00158",
+    "x-id": "https://fungalcharacters.org/id/FCC00158",
+    "x-scientific-name": "Stipe Apex Elevated Striations",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00159": {
+    "title": "Stem Interior",
+    "description": "Stipe is centrally solid, stuffed (w/hyphae), hollow, fistulose, broadly fistulose, partially stuffed/partially hollow, or chambered",
+    "oneOf": [
+     {
+      "const": "FCV00363",
+      "title": "Centrally solid"
+     },
+     {
+      "const": "FCV00364",
+      "title": "Stuffed (with hyphae)"
+     },
+     {
+      "const": "FCV00365",
+      "title": "Hollow"
+     },
+     {
+      "const": "FCV00366",
+      "title": "Fistulose"
+     },
+     {
+      "const": "FCV00367",
+      "title": "Broadly fistulose"
+     },
+     {
+      "const": "FCV00368",
+      "title": "Partially stuffed/partially hollow"
+     },
+     {
+      "const": "FCV00369",
+      "title": "Chambered"
+     },
+     {
+      "const": "FCV00370",
+      "title": "Stuffed (w/hyphae)"
+     }
+    ],
+    "x-code": "FCC00159",
+    "x-id": "https://fungalcharacters.org/id/FCC00159",
+    "x-scientific-name": "Stipe Interior",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00160": {
+    "title": "Stem Vertical Fold",
+    "description": "The presence of a vertical stipe fold. (See: MO Glossary: Vertical Fold and Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00160",
+    "x-id": "https://fungalcharacters.org/id/FCC00160",
+    "x-scientific-name": "Stipe Vertical Fold",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00161": {
+    "title": "Stem Base Rhizomorphs or Mycelial Threads",
+    "description": "Presence of rhizomorphs or mycelial threads at the stipe base",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00161",
+    "x-id": "https://fungalcharacters.org/id/FCC00161",
+    "x-scientific-name": "Stipe Base Rhizomorphs or Mycelial Threads",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00162": {
+    "title": "Pseudorhiza",
+    "description": "Presence of pseudorhiza",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00162",
+    "x-id": "https://fungalcharacters.org/id/FCC00162",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00163": {
+    "title": "Stem Base Shape",
+    "description": "Stem base (shape, color, size, attachment, presence/absence of basal disc)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00371",
+       "title": "Napiform (turnip)"
+      },
+      {
+       "const": "FCV00372",
+       "title": "Saccate"
+      },
+      {
+       "const": "FCV00373",
+       "title": "Sheathing"
+      },
+      {
+       "const": "FCV00374",
+       "title": "Collar"
+      },
+      {
+       "const": "FCV00375",
+       "title": "Granular"
+      },
+      {
+       "const": "FCV00376",
+       "title": "Concentric rings or scales"
+      },
+      {
+       "const": "FCV00377",
+       "title": "Friable, disappearing"
+      },
+      {
+       "const": "FCV00378",
+       "title": "Fusiform"
+      },
+      {
+       "const": "FCV00379",
+       "title": "Marginate-depressed"
+      },
+      {
+       "const": "FCV00380",
+       "title": "Cleft"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00163",
+    "x-id": "https://fungalcharacters.org/id/FCC00163",
+    "x-scientific-name": "Stipe Base Shape",
+    "x-part": "Stem",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00164": {
+    "title": "Stem Base Color",
+    "description": "Stem base (shape, color, size, attachment, presence/absence of basal disc)",
+    "type": "string",
+    "x-code": "FCC00164",
+    "x-id": "https://fungalcharacters.org/id/FCC00164",
+    "x-scientific-name": "Stipe Base Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00165": {
+    "title": "Stem Base Attachment",
+    "description": "Stem base (shape, color, size, attachment, presence/absence of basal disc)",
+    "type": "string",
+    "x-code": "FCC00165",
+    "x-id": "https://fungalcharacters.org/id/FCC00165",
+    "x-scientific-name": "Stipe Base Attachment",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00166": {
+    "title": "Basal Disc",
+    "description": "Stem base (shape, color, size, attachment, presence/absence of basal disc)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00166",
+    "x-id": "https://fungalcharacters.org/id/FCC00166",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00167": {
+    "title": "Stem Radicating",
+    "description": "Radicating or non-radicating stipe",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00167",
+    "x-id": "https://fungalcharacters.org/id/FCC00167",
+    "x-scientific-name": "Stipe Radicating",
+    "x-part": "Stem",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00168": {
+    "title": "Basal Mycelium",
+    "description": "The presence or absence and form of basal mycelium attached to the stipe",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00168",
+    "x-id": "https://fungalcharacters.org/id/FCC00168",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00169": {
+    "title": "Basal Mycelium Form",
+    "description": "The presence or absence and form of basal mycelium attached to the stipe",
+    "type": "string",
+    "x-code": "FCC00169",
+    "x-id": "https://fungalcharacters.org/id/FCC00169",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00170": {
+    "title": "Basal Mycelium Color",
+    "description": "The presence or absence and form of basal mycelium attached to the stipe",
+    "type": "string",
+    "x-code": "FCC00170",
+    "x-id": "https://fungalcharacters.org/id/FCC00170",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00173": {
+    "title": "Basal Mycelium Density",
+    "description": "The presence or absence and form of basal mycelium attached to the stipe",
+    "type": "string",
+    "x-code": "FCC00173",
+    "x-id": "https://fungalcharacters.org/id/FCC00173",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00174": {
+    "title": "Basal Mycelium Substrate Attachment",
+    "description": "The presence or absence and form of basal mycelium attached to the stipe",
+    "type": "string",
+    "x-code": "FCC00174",
+    "x-id": "https://fungalcharacters.org/id/FCC00174",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00176": {
+    "title": "Substrate Attached to Base at Harvest",
+    "description": "Substrata items still attached to the base of the basidiocarp(s) upon harvesting",
+    "type": "string",
+    "x-code": "FCC00176",
+    "x-id": "https://fungalcharacters.org/id/FCC00176",
+    "x-scientific-name": "Substrata Attached to Basidiocarp Base at Harvest",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00177": {
+    "title": "Stem Pattern and Appearance Consistency",
+    "description": "Consistency in pattern and appearance of the stipe",
+    "type": "string",
+    "x-code": "FCC00177",
+    "x-id": "https://fungalcharacters.org/id/FCC00177",
+    "x-scientific-name": "Stipe Pattern and Appearance Consistency",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00178": {
+    "title": "Stem Form",
+    "description": "Stipes are distinctively flexuose, straight, or exhibit multiple forms",
+    "oneOf": [
+     {
+      "const": "FCV00384",
+      "title": "Flexuose"
+     },
+     {
+      "const": "FCV00385",
+      "title": "Straight"
+     },
+     {
+      "const": "FCV00386",
+      "title": "Multiple forms"
+     },
+     {
+      "const": "FCV00387",
+      "title": "Extremely flexuose"
+     },
+     {
+      "const": "FCV00388",
+      "title": "Somewhat flexuose"
+     },
+     {
+      "const": "FCV00389",
+      "title": "Consistently straight"
+     },
+     {
+      "const": "FCV00390",
+      "title": "Other"
+     }
+    ],
+    "x-code": "FCC00178",
+    "x-id": "https://fungalcharacters.org/id/FCC00178",
+    "x-scientific-name": "Stipe Form",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00179": {
+    "title": "Stem Base Contrast with Rest of Stem",
+    "description": "Any stipe base nuances in contrast with the remaining stipe",
+    "type": "string",
+    "x-code": "FCC00179",
+    "x-id": "https://fungalcharacters.org/id/FCC00179",
+    "x-scientific-name": "Stipe Base Contrast with Rest of Stipe",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00180": {
+    "title": "Stem Striations",
+    "description": "Any stipe striations present including length, width, depth, and frequency",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00180",
+    "x-id": "https://fungalcharacters.org/id/FCC00180",
+    "x-scientific-name": "Stipe Striations",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00184": {
+    "title": "Stem Striation Frequency",
+    "description": "Any stipe striations present including length, width, depth, and frequency",
+    "type": "number",
+    "minimum": 0,
+    "x-code": "FCC00184",
+    "x-id": "https://fungalcharacters.org/id/FCC00184",
+    "x-scientific-name": "Stipe Striation Frequency",
+    "x-part": "Stem",
+    "x-value-type": "text_box_number",
+    "x-unit": "count",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Striations can be counted in a clear photo."
+    }
+   },
+   "FCC00185": {
+    "title": "Stem Longitudinal Lines",
+    "description": "Stipe possesses strict or relaxed longitudinal lines",
+    "oneOf": [
+     {
+      "const": "FCV00391",
+      "title": "Strict"
+     },
+     {
+      "const": "FCV00392",
+      "title": "Relaxed"
+     },
+     {
+      "const": "FCV00393",
+      "title": "Absent"
+     }
+    ],
+    "x-code": "FCC00185",
+    "x-id": "https://fungalcharacters.org/id/FCC00185",
+    "x-scientific-name": "Stipe Longitudinal Lines",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00186": {
+    "title": "Stem Zig-Zag Line Patterns (Seismic Coda Scales)",
+    "description": "Stipe possesses zig-zagging line patterns (also referred to as Seismic Coda Scales). (See: MO Glossary: Seismic Coda Scale Patterns)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00186",
+    "x-id": "https://fungalcharacters.org/id/FCC00186",
+    "x-scientific-name": "Stipe Zig-Zag Line Patterns (Seismic Coda Scales)",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00187": {
+    "title": "Marginate Bulb",
+    "description": "The presence of a marginate bulb",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00187",
+    "x-id": "https://fungalcharacters.org/id/FCC00187",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00188": {
+    "title": "Ozonium",
+    "description": "The presence of an ozonium",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00188",
+    "x-id": "https://fungalcharacters.org/id/FCC00188",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00189": {
+    "title": "Stem Surface Tissue Peeling",
+    "description": "Stipe surface tissue peeling up or down. (See: Mushroom Observer List)",
+    "oneOf": [
+     {
+      "const": "FCV00394",
+      "title": "Peeling up"
+     },
+     {
+      "const": "FCV00395",
+      "title": "Peeling down"
+     },
+     {
+      "const": "FCV00396",
+      "title": "None"
+     }
+    ],
+    "x-code": "FCC00189",
+    "x-id": "https://fungalcharacters.org/id/FCC00189",
+    "x-scientific-name": "Stipe Surface Tissue Peeling",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "How the surface tissue looks (peeling up or down)."
+    }
+   },
+   "FCC00190": {
+    "title": "Stem Veil Flocks",
+    "description": "Veil flocks adhering to the stipe",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00190",
+    "x-id": "https://fungalcharacters.org/id/FCC00190",
+    "x-scientific-name": "Stipe Veil Flocks",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00192": {
+    "title": "Stem Surface Spore Deposit Color",
+    "description": "The color of any spore deposits resting on the stipe surface",
+    "type": "string",
+    "x-code": "FCC00192",
+    "x-id": "https://fungalcharacters.org/id/FCC00192",
+    "x-scientific-name": "Stipe Surface Spore Deposit Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00193": {
+    "title": "Stem Scrobicules (Pothole-Like Depressions)",
+    "description": "Pothole-like depressions (scrobicules), as seen on the stipes of some Lactarius collections",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00193",
+    "x-id": "https://fungalcharacters.org/id/FCC00193",
+    "x-scientific-name": "Stipe Scrobicules",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00194": {
+    "title": "Stem Cottony Hyphal Surface",
+    "description": "The stipe surface exhibits a cottony (cotton-like) hyphal appearance",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00194",
+    "x-id": "https://fungalcharacters.org/id/FCC00194",
+    "x-scientific-name": "Stipe Cottony Hyphal Surface",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00195": {
+    "title": "Mycelium Growing Up Stem from Base",
+    "description": "Mycelium appears growing on the stipe base and up the stem. (See: Mushroom Observer Image)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00195",
+    "x-id": "https://fungalcharacters.org/id/FCC00195",
+    "x-scientific-name": "Mycelium Ascending Stipe from Base",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00196": {
+    "title": "Stem Taper",
+    "description": "Stipe is tapered upward or downward",
+    "oneOf": [
+     {
+      "const": "FCV00397",
+      "title": "Tapered upward"
+     },
+     {
+      "const": "FCV00398",
+      "title": "Tapered downward"
+     },
+     {
+      "const": "FCV00399",
+      "title": "Equal"
+     }
+    ],
+    "x-code": "FCC00196",
+    "x-id": "https://fungalcharacters.org/id/FCC00196",
+    "x-scientific-name": "Stipe Taper",
+    "x-part": "Stem",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00197": {
+    "title": "Stem Internal Necrosis",
+    "description": "The presence of internal stipe necrosis. (See: MO Glossary: Stipe Necrosis)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00197",
+    "x-id": "https://fungalcharacters.org/id/FCC00197",
+    "x-scientific-name": "Stipe Internal Necrosis",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00198": {
+    "title": "Stem Knife Cut Response",
+    "description": "Any noteworthy response to a knife cut to the stipe",
+    "type": "string",
+    "x-code": "FCC00198",
+    "x-id": "https://fungalcharacters.org/id/FCC00198",
+    "x-scientific-name": "Stipe Knife Cut Response",
+    "x-part": "Stem",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "The response to a cut or streak shows if photographed afterwards; the cut is made by hand."
+    }
+   },
+   "FCC00199": {
+    "title": "Stem Burn-Like Darkening",
+    "description": "Pilei or stipes exhibiting a darkening, burn-like character. (See: Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00199",
+    "x-id": "https://fungalcharacters.org/id/FCC00199",
+    "x-scientific-name": "Stipe Burn-Like Darkening",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible burn-like darkening of the surface."
+    }
+   },
+   "FCC00200": {
+    "title": "Stem Guttation Drops",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00200",
+    "x-id": "https://fungalcharacters.org/id/FCC00200",
+    "x-scientific-name": "Stipe Guttation Drops",
+    "x-part": "Stem",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00201": {
+    "title": "Stem Guttation Drop Color",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00201",
+    "x-id": "https://fungalcharacters.org/id/FCC00201",
+    "x-scientific-name": "Stipe Guttation Drop Color",
+    "x-part": "Stem",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00202": {
+    "title": "Stem Guttation Drop Abundance",
+    "description": "The presence of guttation (drops, droplets) on the pileus, stipe, and/or gills",
+    "type": "string",
+    "x-code": "FCC00202",
+    "x-id": "https://fungalcharacters.org/id/FCC00202",
+    "x-scientific-name": "Stipe Guttation Drop Abundance",
+    "x-part": "Stem",
+    "x-value-type": "abundance",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00206": {
+    "title": "Habitat",
+    "description": "Habitat & Ecology, including substrate or substrata (On Soil, Decaying Wood, Humus, Duff, Bryophytes, Dung, Grass, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00400",
+       "title": "Terrestrial (on soil - bare)"
+      },
+      {
+       "const": "FCV00401",
+       "title": "Terrestrial (on soil - burned)"
+      },
+      {
+       "const": "FCV00402",
+       "title": "Terrestrial (on soil - disturbed)"
+      },
+      {
+       "const": "FCV00403",
+       "title": "Lignicolous (on wood) - what kind of tree?"
+      },
+      {
+       "const": "FCV00404",
+       "title": "Humicolous (on humus, duff) - conifer, other?"
+      },
+      {
+       "const": "FCV00405",
+       "title": "Coprophilous (on dung) what kind?"
+      },
+      {
+       "const": "FCV00406",
+       "title": "In grassy area - lawn, pasture, etc?"
+      },
+      {
+       "const": "FCV00407",
+       "title": "In forest - conifer, hardwood, mixed?"
+      },
+      {
+       "const": "FCV00408",
+       "title": "Fungicolous",
+       "description": "mushroom mycelia grow in other mushrooms"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00206",
+    "x-id": "https://fungalcharacters.org/id/FCC00206",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible if the photos show the surroundings."
+    }
+   },
+   "FCC00207": {
+    "title": "Ecology",
+    "description": "Habitat & Ecology, including substrate or substrata (On Soil, Decaying Wood, Humus, Duff, Bryophytes, Dung, Grass, etc.)",
+    "type": "string",
+    "x-code": "FCC00207",
+    "x-id": "https://fungalcharacters.org/id/FCC00207",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Its definition covers habitat and substrate, which photos of the surroundings show; the name suggests more."
+    }
+   },
+   "FCC00208": {
+    "title": "Substrate",
+    "description": "Habitat & Ecology, including substrate or substrata (On Soil, Decaying Wood, Humus, Duff, Bryophytes, Dung, Grass, etc.)",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00409",
+       "title": "On Soil"
+      },
+      {
+       "const": "FCV00410",
+       "title": "Decaying Wood"
+      },
+      {
+       "const": "FCV00411",
+       "title": "Humus"
+      },
+      {
+       "const": "FCV00412",
+       "title": "Duff"
+      },
+      {
+       "const": "FCV00413",
+       "title": "Bryophytes"
+      },
+      {
+       "const": "FCV00414",
+       "title": "Dung"
+      },
+      {
+       "const": "FCV00415",
+       "title": "Grass"
+      },
+      {
+       "const": "FCV00416",
+       "title": "Tree Cones"
+      },
+      {
+       "const": "FCV00417",
+       "title": "Tree Needles"
+      },
+      {
+       "const": "FCV00418",
+       "title": "Leaves"
+      },
+      {
+       "const": "FCV00419",
+       "title": "Other"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00208",
+    "x-id": "https://fungalcharacters.org/id/FCC00208",
+    "x-scientific-name": "Substratum",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "checkbox",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00209": {
+    "title": "Trees Present",
+    "description": "What tree species are present in the immediate and nearby locality",
+    "type": "string",
+    "x-code": "FCC00209",
+    "x-id": "https://fungalcharacters.org/id/FCC00209",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible if the photos show the trees; identifying them may need more."
+    }
+   },
+   "FCC00210": {
+    "title": "Plant Association",
+    "type": "string",
+    "x-code": "FCC00210",
+    "x-id": "https://fungalcharacters.org/id/FCC00210",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A nearby plant can be seen, but an association needs more than one find."
+    }
+   },
+   "FCC00226": {
+    "title": "Sclerotia",
+    "description": "Presence or absence of sclerotia and/or pseudosclerotia",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00226",
+    "x-id": "https://fungalcharacters.org/id/FCC00226",
+    "x-part": "Sclerotia",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00227": {
+    "title": "Pseudosclerotia",
+    "description": "Presence or absence of sclerotia and/or pseudosclerotia",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00227",
+    "x-id": "https://fungalcharacters.org/id/FCC00227",
+    "x-part": "Sclerotia",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00228": {
+    "title": "Primordia Form",
+    "description": "The form and colors of the primordia if present",
+    "type": "string",
+    "x-code": "FCC00228",
+    "x-id": "https://fungalcharacters.org/id/FCC00228",
+    "x-part": "Primordia",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00229": {
+    "title": "Primordia Color",
+    "description": "The form and colors of the primordia if present",
+    "type": "string",
+    "x-code": "FCC00229",
+    "x-id": "https://fungalcharacters.org/id/FCC00229",
+    "x-part": "Primordia",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00230": {
+    "title": "Deliquescence",
+    "description": "The presence or absence of deliquescence",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00230",
+    "x-id": "https://fungalcharacters.org/id/FCC00230",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00232": {
+    "title": "Stature Type",
+    "description": "Stature Type(s) (See MO Glossary)",
+    "type": "string",
+    "x-code": "FCC00232",
+    "x-id": "https://fungalcharacters.org/id/FCC00232",
+    "x-part": "Whole Fungus",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00234": {
+    "title": "Handling Color Change",
+    "description": "No – or subtle – or drastic color change upon handling specimens and the color(s)",
+    "oneOf": [
+     {
+      "const": "FCV00443",
+      "title": "None"
+     },
+     {
+      "const": "FCV00444",
+      "title": "Subtle"
+     },
+     {
+      "const": "FCV00445",
+      "title": "Drastic"
+     }
+    ],
+    "x-code": "FCC00234",
+    "x-id": "https://fungalcharacters.org/id/FCC00234",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00235": {
+    "title": "Handling Color Change Color",
+    "description": "No – or subtle – or drastic color change upon handling specimens and the color(s)",
+    "type": "string",
+    "x-code": "FCC00235",
+    "x-id": "https://fungalcharacters.org/id/FCC00235",
+    "x-part": "Whole Fungus",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
+    }
+   },
+   "FCC00241": {
+    "title": "Aquatic",
+    "description": "Fungi associated with surviving in a completely aquatic environment",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00241",
+    "x-id": "https://fungalcharacters.org/id/FCC00241",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible if the photos show the fungus in water."
+    }
+   },
+   "FCC00252": {
+    "title": "Albinistic or Leucistic Fruitbodies",
+    "description": "The presence of albinistic or leucistic fruit bodies",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00252",
+    "x-id": "https://fungalcharacters.org/id/FCC00252",
+    "x-scientific-name": "Albinistic or Leucistic Basidiocarps",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00253": {
+    "title": "Secotioid Formation",
+    "description": "The presence of secotioid formation",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00253",
+    "x-id": "https://fungalcharacters.org/id/FCC00253",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00254": {
+    "title": "Mycelium Strongly Above Substrate",
+    "description": "Mycelium strongly present above substrate surface (as seen with Gymnopus dryophilus)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00254",
+    "x-id": "https://fungalcharacters.org/id/FCC00254",
+    "x-scientific-name": "Mycelium Strongly Above Substratum",
+    "x-part": "Mycelium",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00255": {
+    "title": "Aborts",
+    "description": "Aborts and pins present",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00255",
+    "x-id": "https://fungalcharacters.org/id/FCC00255",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Aborted fruitbodies can be seen if present, but may be mistaken for young ones."
+    }
+   },
+   "FCC00256": {
+    "title": "Pins",
+    "description": "Aborts and pins present",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00256",
+    "x-id": "https://fungalcharacters.org/id/FCC00256",
+    "x-part": "Primordia",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00257": {
+    "title": "Agaricicolous (Growing on Other Fungi)",
+    "description": "Agaricicolous fungi (Fungi growing on other species of fungi)",
+    "type": "string",
+    "enum": [
+     "yes",
+     "no"
+    ],
+    "x-code": "FCC00257",
+    "x-id": "https://fungalcharacters.org/id/FCC00257",
+    "x-scientific-name": "Agaricicolous",
+    "x-part": "Habitat and Ecology",
+    "x-value-type": "boolean_yes_no",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00259": {
+    "title": "Fungal Dysmorphias",
+    "description": "The presence of Fungal Dysmorphias. (See: Mushroom Observer List)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00259",
+    "x-id": "https://fungalcharacters.org/id/FCC00259",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00261": {
+    "title": "Fleshiness When Fresh",
+    "description": "How fleshy the freshly harvested mushrooms are",
+    "oneOf": [
+     {
+      "const": "FCV00449",
+      "title": "Thin"
+     },
+     {
+      "const": "FCV00450",
+      "title": "Moderately fleshy"
+     },
+     {
+      "const": "FCV00451",
+      "title": "Very fleshy"
+     }
+    ],
+    "x-code": "FCC00261",
+    "x-id": "https://fungalcharacters.org/id/FCC00261",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Flesh thickness shows in a photo of a cut fruitbody."
+    }
+   },
+   "FCC00262": {
+    "title": "Water Spots",
+    "description": "The presence of “water-spots.” (See: MO Glossary: Water Spot)",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00262",
+    "x-id": "https://fungalcharacters.org/id/FCC00262",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00263": {
+    "title": "Rhizomorph Color",
+    "type": "string",
+    "x-code": "FCC00263",
+    "x-id": "https://fungalcharacters.org/id/FCC00263",
+    "x-part": "Rhizomorph",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00264": {
+    "title": "Rhizomorph Texture",
+    "type": "string",
+    "x-code": "FCC00264",
+    "x-id": "https://fungalcharacters.org/id/FCC00264",
+    "x-part": "Rhizomorph",
+    "x-value-type": "text_box_string",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
+    }
+   },
+   "FCC00265": {
+    "title": "Mycelium Color (Field)",
+    "type": "string",
+    "x-code": "FCC00265",
+    "x-id": "https://fungalcharacters.org/id/FCC00265",
+    "x-part": "Mycelium",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00266": {
+    "title": "Mycelium Texture (Field)",
+    "type": "string",
+    "x-code": "FCC00266",
+    "x-id": "https://fungalcharacters.org/id/FCC00266",
+    "x-part": "Mycelium",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
+    }
+   },
+   "FCC00267": {
+    "title": "Subtle Colors Present",
+    "description": "The presence of very subtle, distinguishable colors such as sky blue or emerald green",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00267",
+    "x-id": "https://fungalcharacters.org/id/FCC00267",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Seen with a hand lens; a sharp close-up photo may show it."
+    }
+   },
+   "FCC00268": {
+    "title": "Subtle Colors",
+    "description": "The presence of very subtle, distinguishable colors such as sky blue or emerald green",
+    "type": "string",
+    "x-code": "FCC00268",
+    "x-id": "https://fungalcharacters.org/id/FCC00268",
+    "x-part": "Whole Fungus",
+    "x-value-type": "color",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Seen with a hand lens; a sharp close-up photo may show it."
+    }
+   },
+   "FCC00269": {
+    "title": "Setae Visible (Low Magnification)",
+    "description": "The presence or absence of setae",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00269",
+    "x-id": "https://fungalcharacters.org/id/FCC00269",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Seen with a hand lens; a sharp close-up photo may show it."
+    }
+   },
+   "FCC00270": {
+    "title": "Atomate Structures",
+    "description": "Automate and micaceous structures",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00270",
+    "x-id": "https://fungalcharacters.org/id/FCC00270",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Seen with a hand lens; a sharp close-up photo may show it."
+    }
+   },
+   "FCC00271": {
+    "title": "Micaceous Structures",
+    "description": "Automate and micaceous structures",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00271",
+    "x-id": "https://fungalcharacters.org/id/FCC00271",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Seen with a hand lens; a sharp close-up photo may show it."
+    }
+   },
+   "FCC00651": {
+    "title": "Peristome",
+    "description": "The tissue immediately surrounding the void",
+    "type": "string",
+    "x-code": "FCC00651",
+    "x-id": "https://fungalcharacters.org/id/FCC00651",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00652": {
+    "title": "Peridium",
+    "type": "string",
+    "x-code": "FCC00652",
+    "x-id": "https://fungalcharacters.org/id/FCC00652",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00653": {
+    "title": "Endoperidium",
+    "description": "In a fruit body with a wall of more than one layer, such as an earthstar, the innermost layer: the sac that directly encloses the spore mass (gleba).",
+    "type": "string",
+    "x-code": "FCC00653",
+    "x-id": "https://fungalcharacters.org/id/FCC00653",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00654": {
+    "title": "Peristome Color",
+    "type": "string",
+    "x-code": "FCC00654",
+    "x-id": "https://fungalcharacters.org/id/FCC00654",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00655": {
+    "title": "Peridial Segments",
+    "description": "the star?",
+    "type": "string",
+    "x-code": "FCC00655",
+    "x-id": "https://fungalcharacters.org/id/FCC00655",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00656": {
+    "title": "Peridial Segment Color",
+    "type": "string",
+    "x-code": "FCC00656",
+    "x-id": "https://fungalcharacters.org/id/FCC00656",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00657": {
+    "title": "Exoperidium",
+    "type": "string",
+    "x-code": "FCC00657",
+    "x-id": "https://fungalcharacters.org/id/FCC00657",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00658": {
+    "title": "Exoperidium Color",
+    "type": "string",
+    "x-code": "FCC00658",
+    "x-id": "https://fungalcharacters.org/id/FCC00658",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00659": {
+    "title": "Apophysis",
+    "type": "string",
+    "x-code": "FCC00659",
+    "x-id": "https://fungalcharacters.org/id/FCC00659",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00660": {
+    "title": "Apophysis Color",
+    "type": "string",
+    "x-code": "FCC00660",
+    "x-id": "https://fungalcharacters.org/id/FCC00660",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00661": {
+    "title": "Ostiole",
+    "description": "The opening?",
+    "type": "string",
+    "x-code": "FCC00661",
+    "x-id": "https://fungalcharacters.org/id/FCC00661",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00662": {
+    "title": "Peridium Pedicellatum",
+    "type": "string",
+    "x-code": "FCC00662",
+    "x-id": "https://fungalcharacters.org/id/FCC00662",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00663": {
+    "title": "Peridium Pedicellatum Color",
+    "type": "string",
+    "x-code": "FCC00663",
+    "x-id": "https://fungalcharacters.org/id/FCC00663",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00664": {
+    "title": "Gleba",
+    "type": "string",
+    "x-code": "FCC00664",
+    "x-id": "https://fungalcharacters.org/id/FCC00664",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00665": {
+    "title": "Gleba Color",
+    "type": "string",
+    "x-code": "FCC00665",
+    "x-id": "https://fungalcharacters.org/id/FCC00665",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00666": {
+    "title": "Subgleba",
+    "type": "string",
+    "x-code": "FCC00666",
+    "x-id": "https://fungalcharacters.org/id/FCC00666",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00667": {
+    "title": "Subgleba Color",
+    "type": "string",
+    "x-code": "FCC00667",
+    "x-id": "https://fungalcharacters.org/id/FCC00667",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00668": {
+    "title": "Stinkhorn Gleba",
+    "type": "string",
+    "x-code": "FCC00668",
+    "x-id": "https://fungalcharacters.org/id/FCC00668",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00669": {
+    "title": "Stinkhorn Gleba Color",
+    "type": "string",
+    "x-code": "FCC00669",
+    "x-id": "https://fungalcharacters.org/id/FCC00669",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00670": {
+    "title": "Blumenavia Gleba",
+    "type": "string",
+    "x-code": "FCC00670",
+    "x-id": "https://fungalcharacters.org/id/FCC00670",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00671": {
+    "title": "Blumenavia Gleba Color",
+    "type": "string",
+    "x-code": "FCC00671",
+    "x-id": "https://fungalcharacters.org/id/FCC00671",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00672": {
+    "title": "Gleba Radicating",
+    "type": "string",
+    "x-code": "FCC00672",
+    "x-id": "https://fungalcharacters.org/id/FCC00672",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00673": {
+    "title": "Rays",
+    "type": "string",
+    "x-code": "FCC00673",
+    "x-id": "https://fungalcharacters.org/id/FCC00673",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00674": {
+    "title": "Ray Color",
+    "type": "string",
+    "x-code": "FCC00674",
+    "x-id": "https://fungalcharacters.org/id/FCC00674",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00675": {
+    "title": "Indusium",
+    "description": "a white, net-like veil that unfolds like a  petticoat hanging from the receptacle, beneath the gleba, of the expanded fruiting body of Phallus indusiatus. Illustrated Dictionary of Mycology Ulloa and Hanlin",
+    "type": "string",
+    "x-code": "FCC00675",
+    "x-id": "https://fungalcharacters.org/id/FCC00675",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00676": {
+    "title": "Sand Case",
+    "type": "string",
+    "x-code": "FCC00676",
+    "x-id": "https://fungalcharacters.org/id/FCC00676",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00677": {
+    "title": "Tramal Plates",
+    "type": "string",
+    "x-code": "FCC00677",
+    "x-id": "https://fungalcharacters.org/id/FCC00677",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00678": {
+    "title": "Receptaculum",
+    "type": "string",
+    "x-code": "FCC00678",
+    "x-id": "https://fungalcharacters.org/id/FCC00678",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00679": {
+    "title": "Peridioles",
+    "type": "string",
+    "x-code": "FCC00679",
+    "x-id": "https://fungalcharacters.org/id/FCC00679",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00680": {
+    "title": "Stinkhorn Eggs",
+    "type": "string",
+    "x-code": "FCC00680",
+    "x-id": "https://fungalcharacters.org/id/FCC00680",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00681": {
+    "title": "Peridiolum",
+    "type": "string",
+    "x-code": "FCC00681",
+    "x-id": "https://fungalcharacters.org/id/FCC00681",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00682": {
+    "title": "Funiculus",
+    "type": "string",
+    "x-code": "FCC00682",
+    "x-id": "https://fungalcharacters.org/id/FCC00682",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A small cord inside a peridiole; needs a hand lens or dissection."
+    }
+   },
+   "FCC00683": {
+    "title": "Gussets",
+    "type": "string",
+    "x-code": "FCC00683",
+    "x-id": "https://fungalcharacters.org/id/FCC00683",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00684": {
+    "title": "Mesoperidium",
+    "type": "string",
+    "x-code": "FCC00684",
+    "x-id": "https://fungalcharacters.org/id/FCC00684",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00685": {
+    "title": "Epiphragm",
+    "type": "string",
+    "x-code": "FCC00685",
+    "x-id": "https://fungalcharacters.org/id/FCC00685",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00686": {
+    "title": "Stipe-Columella",
+    "type": "string",
+    "x-code": "FCC00686",
+    "x-id": "https://fungalcharacters.org/id/FCC00686",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00687": {
+    "title": "Pseudocolumella",
+    "type": "string",
+    "x-code": "FCC00687",
+    "x-id": "https://fungalcharacters.org/id/FCC00687",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00688": {
+    "title": "Columella",
+    "type": "string",
+    "x-code": "FCC00688",
+    "x-id": "https://fungalcharacters.org/id/FCC00688",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00689": {
+    "title": "Percurrent Columella",
+    "type": "string",
+    "x-code": "FCC00689",
+    "x-id": "https://fungalcharacters.org/id/FCC00689",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00690": {
+    "title": "Gasteroid Volva",
+    "type": "string",
+    "x-code": "FCC00690",
+    "x-id": "https://fungalcharacters.org/id/FCC00690",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00691": {
+    "title": "Gasteroid Setae",
+    "type": "string",
+    "x-code": "FCC00691",
+    "x-id": "https://fungalcharacters.org/id/FCC00691",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Hairs on the surface; a close-up may show them, small ones need a lens."
+    }
+   },
+   "FCC00692": {
+    "title": "Mycelial Chords",
+    "type": "string",
+    "x-code": "FCC00692",
+    "x-id": "https://fungalcharacters.org/id/FCC00692",
+    "x-part": "Mycelium",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00693": {
+    "title": "Spore Mass",
+    "type": "string",
+    "x-code": "FCC00693",
+    "x-id": "https://fungalcharacters.org/id/FCC00693",
+    "x-part": "Spores",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00694": {
+    "title": "Pseudoperidioles",
+    "type": "string",
+    "x-code": "FCC00694",
+    "x-id": "https://fungalcharacters.org/id/FCC00694",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00695": {
+    "title": "Stinkhorn Stem",
+    "type": "string",
+    "x-code": "FCC00695",
+    "x-id": "https://fungalcharacters.org/id/FCC00695",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00696": {
+    "title": "Stinkhorn Cap",
+    "type": "string",
+    "x-code": "FCC00696",
+    "x-id": "https://fungalcharacters.org/id/FCC00696",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00697": {
+    "title": "Stinkhorn Columns",
+    "type": "string",
+    "x-code": "FCC00697",
+    "x-id": "https://fungalcharacters.org/id/FCC00697",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00698": {
+    "title": "Stinkhorn Arms",
+    "type": "string",
+    "x-code": "FCC00698",
+    "x-id": "https://fungalcharacters.org/id/FCC00698",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00699": {
+    "title": "Glebifers",
+    "type": "string",
+    "x-code": "FCC00699",
+    "x-id": "https://fungalcharacters.org/id/FCC00699",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00700": {
+    "title": "Peridial Sutures",
+    "type": "string",
+    "x-code": "FCC00700",
+    "x-id": "https://fungalcharacters.org/id/FCC00700",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00701": {
+    "title": "Middle Piece",
+    "type": "string",
+    "x-code": "FCC00701",
+    "x-id": "https://fungalcharacters.org/id/FCC00701",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00702": {
+    "title": "Pedicel",
+    "type": "string",
+    "x-code": "FCC00702",
+    "x-id": "https://fungalcharacters.org/id/FCC00702",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00703": {
+    "title": "Purse",
+    "type": "string",
+    "x-code": "FCC00703",
+    "x-id": "https://fungalcharacters.org/id/FCC00703",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00704": {
+    "title": "Sheath",
+    "type": "string",
+    "x-code": "FCC00704",
+    "x-id": "https://fungalcharacters.org/id/FCC00704",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00705": {
+    "title": "Hapteron",
+    "type": "string",
+    "x-code": "FCC00705",
+    "x-id": "https://fungalcharacters.org/id/FCC00705",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00706": {
+    "title": "Calyptra",
+    "type": "string",
+    "x-code": "FCC00706",
+    "x-id": "https://fungalcharacters.org/id/FCC00706",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00707": {
+    "title": "Claws",
+    "type": "string",
+    "x-code": "FCC00707",
+    "x-id": "https://fungalcharacters.org/id/FCC00707",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00708": {
+    "title": "Tentacles",
+    "type": "string",
+    "x-code": "FCC00708",
+    "x-id": "https://fungalcharacters.org/id/FCC00708",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00709": {
+    "title": "Arches",
+    "type": "string",
+    "x-code": "FCC00709",
+    "x-id": "https://fungalcharacters.org/id/FCC00709",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00710": {
+    "title": "Cages",
+    "type": "string",
+    "x-code": "FCC00710",
+    "x-id": "https://fungalcharacters.org/id/FCC00710",
+    "x-part": "Gasteroid Structures",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Gasteroids"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00711": {
+    "title": "Fruitbody Shape",
+    "type": "string",
+    "x-code": "FCC00711",
+    "x-id": "https://fungalcharacters.org/id/FCC00711",
+    "x-part": "Whole Fungus",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00712": {
+    "title": "Fruitbody Style",
+    "type": "string",
+    "x-code": "FCC00712",
+    "x-id": "https://fungalcharacters.org/id/FCC00712",
+    "x-part": "Whole Fungus",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00713": {
+    "title": "Rosettes on Top of Fallen Logs",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00713",
+    "x-id": "https://fungalcharacters.org/id/FCC00713",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00714": {
+    "title": "Form of Attachment",
+    "type": "string",
+    "x-code": "FCC00714",
+    "x-id": "https://fungalcharacters.org/id/FCC00714",
+    "x-part": "Whole Fungus",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00715": {
+    "title": "Stalk Present",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00715",
+    "x-id": "https://fungalcharacters.org/id/FCC00715",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00716": {
+    "title": "Zonation Color Bands",
+    "type": "string",
+    "x-code": "FCC00716",
+    "x-id": "https://fungalcharacters.org/id/FCC00716",
+    "x-part": "Cap",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00717": {
+    "title": "Raised Ridges Between Zones",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00717",
+    "x-id": "https://fungalcharacters.org/id/FCC00717",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00718": {
+    "title": "Surface Angular Cracks",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00718",
+    "x-id": "https://fungalcharacters.org/id/FCC00718",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00719": {
+    "title": "Surface Radial Lines",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00719",
+    "x-id": "https://fungalcharacters.org/id/FCC00719",
+    "x-part": "Cap",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00721": {
+    "title": "Tube Color",
+    "type": "string",
+    "x-code": "FCC00721",
+    "x-id": "https://fungalcharacters.org/id/FCC00721",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00722": {
+    "title": "Pore Surface Color",
+    "type": "string",
+    "x-code": "FCC00722",
+    "x-id": "https://fungalcharacters.org/id/FCC00722",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00723": {
+    "title": "Tubes Laterally Fused",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00723",
+    "x-id": "https://fungalcharacters.org/id/FCC00723",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Visible in a photo of the cut tube layer."
+    }
+   },
+   "FCC00727": {
+    "title": "Fertile Surface Color",
+    "type": "string",
+    "x-code": "FCC00727",
+    "x-id": "https://fungalcharacters.org/id/FCC00727",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00728": {
+    "title": "Pore Shape",
+    "type": "string",
+    "x-code": "FCC00728",
+    "x-id": "https://fungalcharacters.org/id/FCC00728",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "text_box_string",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00730": {
+    "title": "Flesh Color",
+    "type": "string",
+    "x-code": "FCC00730",
+    "x-id": "https://fungalcharacters.org/id/FCC00730",
+    "x-part": "Whole Fungus",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00732": {
+    "title": "Flesh Layer Uniform or Duplex",
+    "oneOf": [
+     {
+      "const": "FCV00555",
+      "title": "Uniform"
+     },
+     {
+      "const": "FCV00556",
+      "title": "Duplex"
+     }
+    ],
+    "x-code": "FCC00732",
+    "x-id": "https://fungalcharacters.org/id/FCC00732",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00733": {
+    "title": "Thin Black Line in Flesh",
+    "type": "string",
+    "enum": [
+     "present",
+     "absent"
+    ],
+    "x-code": "FCC00733",
+    "x-id": "https://fungalcharacters.org/id/FCC00733",
+    "x-part": "Whole Fungus",
+    "x-value-type": "boolean_present_absent",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00735": {
+    "title": "Tube Layer Color",
+    "type": "string",
+    "x-code": "FCC00735",
+    "x-id": "https://fungalcharacters.org/id/FCC00735",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "color",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A color, visible in good photos (light and camera can shift it)."
+    }
+   },
+   "FCC00736": {
+    "title": "Tube Layer Single or Stratified",
+    "oneOf": [
+     {
+      "const": "FCV00557",
+      "title": "Single"
+     },
+     {
+      "const": "FCV00558",
+      "title": "Stratified"
+     }
+    ],
+    "x-code": "FCC00736",
+    "x-id": "https://fungalcharacters.org/id/FCC00736",
+    "x-part": "Pores and Tubes",
+    "x-value-type": "radio",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00738": {
+    "title": "Upper Surface Features",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00559",
+       "title": "Smooth"
+      },
+      {
+       "const": "FCV00560",
+       "title": "Wrinkled"
+      },
+      {
+       "const": "FCV00561",
+       "title": "Concentrically Zoned"
+      },
+      {
+       "const": "FCV00562",
+       "title": "Sulcate"
+      },
+      {
+       "const": "FCV00563",
+       "title": "Soft"
+      },
+      {
+       "const": "FCV00564",
+       "title": "Hard"
+      },
+      {
+       "const": "FCV00565",
+       "title": "Encrusted"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00738",
+    "x-id": "https://fungalcharacters.org/id/FCC00738",
+    "x-part": "Cap",
+    "x-value-type": "checkbox",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "Most options are visible; Soft and Hard need touch."
+    }
+   },
+   "FCC00739": {
+    "title": "Upper Surface Texture",
+    "type": "array",
+    "items": {
+     "oneOf": [
+      {
+       "const": "FCV00566",
+       "title": "Tufted"
+      },
+      {
+       "const": "FCV00567",
+       "title": "Glabrous"
+      },
+      {
+       "const": "FCV00568",
+       "title": "Tomentose"
+      },
+      {
+       "const": "FCV00569",
+       "title": "Hirsute"
+      }
+     ]
+    },
+    "uniqueItems": true,
+    "minItems": 1,
+    "x-code": "FCC00739",
+    "x-id": "https://fungalcharacters.org/id/FCC00739",
+    "x-part": "Cap",
+    "x-value-type": "checkbox",
+    "x-only-for": [
+     "Polypores",
+     "Bracket Fungi"
+    ],
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   },
+   "FCC00748": {
+    "title": "Spore-Bearing Surface",
+    "description": "The form of the surface that carries the spores, usually seen under the cap: gills, pores, teeth, folds or ridges, or smooth. In some fungi the spores develop inside instead.",
+    "oneOf": [
+     {
+      "const": "FCV00591",
+      "title": "Gills",
+      "description": "Thin blades (lamellae)."
+     },
+     {
+      "const": "FCV00592",
+      "title": "Pores",
+      "description": "Openings of tubes."
+     },
+     {
+      "const": "FCV00593",
+      "title": "Teeth",
+      "description": "Hanging spines or teeth."
+     },
+     {
+      "const": "FCV00594",
+      "title": "Folds or ridges",
+      "description": "Blunt folds or veins rather than separate blades."
+     },
+     {
+      "const": "FCV00595",
+      "title": "Smooth",
+      "description": "No gills, pores, teeth or folds."
+     },
+     {
+      "const": "FCV00596",
+      "title": "Spores develop inside",
+      "description": "Spores form inside the fruit body rather than on an outer surface, as in puffballs."
+     },
+     {
+      "const": "FCV00597",
+      "title": "Other"
+     }
+    ],
+    "x-code": "FCC00748",
+    "x-id": "https://fungalcharacters.org/id/FCC00748",
+    "x-scientific-name": "Hymenophore Type",
+    "x-part": "Whole Fungus",
+    "x-value-type": "radio",
+    "x-observed-by": {
+     "key": "photo",
+     "label": "Visible in photos",
+     "reason": "A visible feature of the fungus or its surroundings."
+    }
+   }
+  },
+  "additionalProperties": false
+ }
+}

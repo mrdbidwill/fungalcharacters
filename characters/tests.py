@@ -1232,3 +1232,232 @@ class SuggestionSafetyTests(TestCase):
         c.save()
         self.assertEqual(len(c.history.first().history_change_reason), 100)
 
+
+
+class SchemaTests(TestCase):
+    """The machine-readable schema (Will, 2026-11-30) is built from a release and matches it exactly."""
+
+    def setUp(self):
+        from .photo_access import read_draft
+        from .schema import release_doc
+        self.doc = release_doc("1.3.0")
+        self.access = read_draft()
+
+    def test_counts_and_identifiers_match_the_release(self):
+        from .schema import build_schema
+        schema = build_schema(self.doc, self.access)
+        codes = [c["code"] for c in self.doc["characters"]]
+        self.assertEqual(len(codes), 748)
+        self.assertEqual(list(schema["properties"]), codes)
+        options = [o["code"] for c in self.doc["characters"] for o in c["value_options"]]
+        self.assertEqual(len(options), 596)
+
+        def consts(node):
+            if isinstance(node, dict):
+                return ([node["const"]] if "const" in node else []) + [x for v in node.values() for x in consts(v)]
+            if isinstance(node, list):
+                return [x for v in node for x in consts(v)]
+            return []
+        self.assertEqual(consts(schema), options)
+        for c in self.doc["characters"]:
+            p = schema["properties"][c["code"]]
+            self.assertEqual((p["x-code"], p["title"], p.get("x-unit")), (c["code"], c["name"], c["unit"]))
+            self.assertEqual(p["x-id"], f"https://fungalcharacters.org/id/{c['code']}")
+            self.assertIn(p["x-observed-by"]["key"], ["photo", "microscope", "chemical_test", "smell_taste",
+                                                      "measurement", "other"])
+
+    def test_only_standard_keywords(self):
+        """Plain JSON Schema 2020-12 keywords; our own annotations start with x-."""
+        from .schema import build_schema
+        allowed = {"$schema", "$id", "title", "description", "type", "properties", "additionalProperties", "items",
+                   "oneOf", "anyOf", "const", "enum", "minimum", "required", "uniqueItems", "minItems", "format"}
+
+        def check(node):
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if k.startswith("x-"):
+                        continue
+                    self.assertIn(k, allowed)
+                    if k == "properties":
+                        for sub in v.values():
+                            check(sub)
+                    elif k in ("items", "oneOf", "anyOf"):
+                        for sub in (v if isinstance(v, list) else [v]):
+                            check(sub)
+        check(build_schema(self.doc, self.access))
+
+    def test_photo_tool_holds_only_what_photos_show(self):
+        from .schema import build_photo_tool
+        tool = build_photo_tool(self.doc, self.access)
+        photo = [c for c, a in self.access.items() if a["access"] == "photo"]
+        self.assertEqual(sorted(tool["input_schema"]["properties"]), sorted(photo))
+        self.assertNotIn("FCC00019", tool["input_schema"]["properties"])   # Cap Width needs measurement
+        self.assertIn("FCC00082", tool["input_schema"]["properties"])      # Gill Attachment
+
+    def test_committed_proposal_files_are_current(self):
+        """data/proposals/schema/ is what the script makes; it is never edited by hand."""
+        import json
+        from .schema import PROPOSALS_DIR, build_photo_tool, build_schema
+        folder = PROPOSALS_DIR / "schema"
+        for name, build in (("schema", build_schema), ("photo_tool", build_photo_tool)):
+            on_disk = json.loads((folder / f"fungal_characters_v1.3.0_{name}.json").read_text(encoding="utf-8"))
+            self.assertEqual(on_disk, json.loads(json.dumps(build(self.doc, self.access, proposal=True))))
+
+    def test_value_shapes(self):
+        from .schema import build_schema
+        p = build_schema(self.doc, self.access)["properties"]
+        self.assertEqual(p["FCC00019"]["type"], "number")                       # mm
+        self.assertEqual(p["FCC00040"]["type"], "array")                        # checkbox: several options
+        self.assertIn("oneOf", p["FCC00082"])                                   # radio: one option
+        self.assertEqual(p["FCC00033"]["enum"], ["yes", "no"])
+        self.assertEqual(p["FCC00307"]["x-unit"], "µm")
+
+    @override_settings(SHOW_PROPOSALS=False)
+    def test_pages_hide_the_proposal_unless_switched_on(self):
+        for url in ("/downloads/", "/api/"):
+            self.assertNotContains(self.client.get(url), "Proposed for the next release")
+        self.assertEqual(self.client.get("/downloads/proposal/fungal_characters_v1.3.0_schema.json").status_code, 404)
+
+    @override_settings(SHOW_PROPOSALS=True)
+    def test_pages_show_the_proposal_when_switched_on(self):
+        for url in ("/downloads/", "/api/"):
+            r = self.client.get(url)
+            self.assertContains(r, "Proposed for the next release")
+            self.assertContains(r, "fungal_characters_v1.3.0_photo_tool.json")
+            self.assertContains(r, "No advice about consumption.")
+        r = self.client.get("/downloads/proposal/fungal_characters_v1.3.0_schema.json")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(self.client.get("/downloads/proposal/..%2Fphoto_access_draft.csv").status_code, 404)
+
+
+class PhotoAccessTests(TestCase):
+    """The 'visible in photos' flag (Will, 2026-11-30)."""
+
+    def test_every_character_has_a_value_and_a_reason(self):
+        from .photo_access import EXCEPTIONS, KEYS, draft_all, read_draft
+        from .schema import release_doc
+        doc = release_doc("1.3.0")
+        rows = draft_all(doc)
+        self.assertEqual(len(rows), 748)
+        for r in rows:
+            self.assertIn(r["access"], KEYS)
+            self.assertTrue(r["reason"] and "\n" not in r["reason"] and len(r["reason"]) <= 200)
+        self.assertLessEqual(set(EXCEPTIONS), {c["code"] for c in doc["characters"]})
+        # The committed draft is what the rules make.
+        self.assertEqual(read_draft(), {r["code"]: {k: r[k] for k in ("access", "reason", "doubtful")} for r in rows})
+
+    def test_load_into_the_website_table(self):
+        from django.core.management import call_command
+        from .models import PhotoAccess
+        call_command("load_photo_access", stdout=io.StringIO())
+        self.assertEqual(PhotoAccess.objects.count(), Character.objects.count())   # test database: release 1.0.0
+        self.assertEqual(PhotoAccess.objects.get(character__code="FCC00019").access, "measurement")
+        PhotoAccess.objects.filter(character__code="FCC00082").update(access="other")
+        call_command("load_photo_access", stdout=io.StringIO())                    # the admin's decision is kept
+        self.assertEqual(PhotoAccess.objects.get(character__code="FCC00082").access, "other")
+
+    def test_release_carries_the_flag_only_when_switched_on(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from django.core.management import call_command
+        from .release import build_release
+        call_command("load_photo_access", stdout=io.StringIO())
+        with tempfile.TemporaryDirectory() as tmp:
+            with override_settings(RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
+                build_release("9.9.0", "2026-11-30", out_root=tmp, previous="1.3.0")
+            self.assertFalse((Path(tmp) / "9.9.0" / "fungal_characters_v9.9.0_schema.json").exists())
+            with override_settings(RELEASE_PHOTO_FLAG_AND_SCHEMA=True):
+                build_release("9.9.1", "2026-11-30", out_root=tmp, previous="1.3.0")
+            out = Path(tmp) / "9.9.1"
+            schema = json.loads((out / "fungal_characters_v9.9.1_schema.json").read_text(encoding="utf-8"))
+            doc = json.loads((out / "fungal_characters_v9.9.1.json").read_text(encoding="utf-8"))
+            self.assertEqual(list(schema["properties"]), [c["code"] for c in doc["characters"]])
+            self.assertEqual(doc["characters"][18]["observed_by"], "measurement")   # FCC00019
+            self.assertIn("observed_by", (out / "csv" / "characters_flat.csv").read_text(encoding="utf-8-sig").split("\n")[0])
+
+
+class InatTests(TestCase):
+    """Describe -> iNaturalist / Mushroom Observer (Will, 2026-11-30): built and switched off."""
+
+    DRAFT = {"shows_fungus": True, "photos": [], "suggestions": [], "gaps": [],
+             "values": [{"code": "FCC00082", "values": ["Adnate"], "photos": [1], "cue": "", "confidence": "clear"},
+                        {"code": "FCC00023", "values": ["brown"], "photos": [1], "cue": "", "confidence": "clear"}]}
+
+    def setUp(self):
+        from .models import PhotoJob
+        self.user = contributor("collector")
+        self.client.force_login(self.user)
+        self.job = PhotoJob.objects.create(user=self.user, status="done", n_photos=1,
+                                           data={"draft": self.DRAFT, "meta": {}}, review={})
+        self.url = f"/describe/{self.job.pk}/"
+
+    def test_off_by_default(self):
+        r = self.client.get(self.url)
+        self.assertNotContains(r, "Notes for iNaturalist")
+        self.assertEqual(self.client.get(f"/describe/{self.job.pk}/inat/").status_code, 404)
+        self.assertEqual(self.client.get("/describe/inat/callback/").status_code, 404)
+
+    @override_settings(INAT_NOTES_ENABLED=True)
+    def test_notes_only_after_a_full_check(self):
+        from .inat import FOOTER
+        self.assertNotContains(self.client.get(self.url), "Notes for iNaturalist")
+        self.job.review = {"complete": True, "changes": {"FCC00023": {"action": "change", "values": [], "text": "tan", "at": ""}}}
+        self.job.save()
+        r = self.client.get(self.url)
+        self.assertContains(r, "Notes for iNaturalist")
+        self.assertContains(r, "Notes for Mushroom Observer")
+        self.assertEqual(FOOTER, "Characters suggested from photos by software, checked by the observer.")
+        notes = r.context["inat_notes"]
+        self.assertTrue(notes.endswith(FOOTER))
+        self.assertIn("Cap Color: tan", notes)               # the collector's value, not the AI's
+        self.assertNotIn("brown", notes)
+        self.assertIn('"Gill Attachment":https://fungalcharacters.org/id/FCC00082: Adnate', r.context["mo_notes"])
+        self.assertTrue(r.context["mo_notes"].endswith(FOOTER))
+
+    @override_settings(INAT_POSTING_ENABLED=True, INAT_FIELDS={"FCC00082": 917})
+    def test_posting_rules(self):
+        from unittest import mock
+        from . import inat
+        post_url = f"/describe/{self.job.pk}/inat/"
+        self.assertEqual(self.client.get(post_url).status_code, 404)          # not fully checked yet
+        self.job.review = {"complete": True}
+        self.job.save()
+        self.assertContains(self.client.get(post_url), "Sign in to iNaturalist")
+        session = self.client.session
+        session[inat.SESSION_KEY] = {"jwt": "j", "user_id": 7, "login": "me"}
+        session.save()
+        sent = []
+        with mock.patch.object(inat, "_request", side_effect=lambda url, data=None, **k: sent.append((url, data)) or
+                               {"results": [{"user": {"id": 7}}]}):
+            # Nothing ticked: nothing sent.
+            self.client.post(post_url, {"observation": "123"})
+            self.assertEqual(sent, [])
+            # Ticked, own observation: exactly one observation, only the ticked value.
+            r = self.client.post(post_url, {"observation": "https://www.inaturalist.org/observations/123",
+                                            "confirm-FCC00082": "on"})
+            self.assertContains(r, "added")
+            posts = [d for u, d in sent if u.endswith("/observation_field_values")]
+            self.assertEqual(posts, [{"observation_field_value": {"observation_id": 123, "observation_field_id": 917,
+                                                                  "value": "Adnate"}}])
+            # A second post within a minute is refused.
+            sent.clear()
+            self.client.post(post_url, {"observation": "124", "confirm-FCC00082": "on"})
+            self.assertEqual(sent, [])
+        # Someone else's observation is refused.
+        self.job.refresh_from_db()
+        self.assertEqual(self.job.data["inat_posts"][0]["posted"], ["FCC00082"])
+        self.job.data.pop("inat_posts")
+        self.job.save()
+        with mock.patch.object(inat, "_request", side_effect=lambda url, data=None, **k: sent.append((url, data)) or
+                               {"results": [{"user": {"id": 99}}]}):
+            r = self.client.post(post_url, {"observation": "125", "confirm-FCC00082": "on"})
+        self.assertContains(r, "only to your own observations")
+        self.assertFalse(any(u.endswith("/observation_field_values") for u, d in sent))
+
+    def test_observation_numbers(self):
+        from .inat import observation_id
+        self.assertEqual(observation_id(" 42 "), 42)
+        self.assertEqual(observation_id("https://www.inaturalist.org/observations/42"), 42)
+        self.assertIsNone(observation_id("https://evil.example/observations/42"))
+        self.assertIsNone(observation_id("42,43"))

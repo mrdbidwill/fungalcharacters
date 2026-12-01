@@ -22,6 +22,8 @@
 <h2>{% translate "Example" %}</h2>
 <p><a href="{% url 'characters:api_character' 'FCC00019' %}"><code>https://fungalcharacters.org/api/v1/characters/FCC00019</code></a></p>
 
+{% if proposal %}{% include "characters/_schema_proposal.html" with files=proposal %}{% endif %}
+
 <h2>{% translate "Fair use" %}</h2>
 <p>{% blocktranslate trimmed %}Up to {{ limit }} requests a minute from one address; beyond that the answer is 429 (wait a minute). Any website may read the API from a browser. Codes (FCC#####, FCV#####) are permanent: use them to link your data. Please cite as: Fungal Characters, https://fungalcharacters.org/{% endblocktranslate %}</p>
 </div>

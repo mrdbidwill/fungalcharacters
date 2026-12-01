@@ -27,6 +27,8 @@ from django.utils.translation import gettext_lazy as _
 from simple_history.models import HistoricalRecords
 from simple_history.signals import pre_create_historical_record
 
+from . import photo_access
+
 # labels.labelable_type values used by the release.
 CHARACTER_TYPE = "MrCharacter"
 VALUE_TYPE = "LookupItem"
@@ -503,3 +505,23 @@ def _fit_reason(sender, history_instance, **kwargs):
     reason = history_instance.history_change_reason
     if reason and len(reason) > 100:
         history_instance.history_change_reason = reason[:99] + "…"
+
+
+class PhotoAccess(models.Model):
+    """What it takes to observe a character: visible in photos, or needs a microscope, a chemical test, smell or taste,
+    a measurement, or other (Will, 2026-11-30). Website table, so the release tables are untouched. Drafted by rule
+    (characters/photo_access.py); doubtful drafts wait for the admin. Proposed for the next release: published only
+    once Will has checked it."""
+
+    character = models.OneToOneField(Character, on_delete=models.CASCADE, related_name="+", db_constraint=False)
+    access = models.CharField(_("what it takes to observe"), max_length=20, choices=photo_access.CHOICES)
+    reason = models.CharField(_("reason"), max_length=200)
+    doubtful = models.BooleanField(_("doubtful (needs a person's decision)"), default=False)
+    checked = models.BooleanField(_("checked by a person"), default=False)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name_plural = "photo access"
+
+    def __str__(self):
+        return f"{self.character_id}: {self.access}"

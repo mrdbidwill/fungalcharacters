@@ -26,6 +26,7 @@ services:
       EMAIL_HOST: mail
       EMAIL_PORT: "1025"
       DESCRIBE_ENABLED: "1"
+      SHOW_PROPOSALS: "1"
     volumes:
       - .:/app
     ports:

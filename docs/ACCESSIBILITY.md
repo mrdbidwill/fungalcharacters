@@ -28,6 +28,8 @@ AAA and best-practice, in light and dark mode.
 Last run 2026-11-25: 24 pages × 2 colour schemes = 48 page views, **0 violations**
 (public pages, character, history, value type, source, downloads, thanks, sign-in, sign-up, password reset; and,
 signed in: account, add character / value option / value type / source, email, password, two-factor, sessions).
+2026-11-30: Downloads and API (with the schema proposal), a description result with the iNaturalist / Mushroom
+Observer notes, and the "Add to iNaturalist" page: 4 pages × 2 colour schemes, **0 violations**.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

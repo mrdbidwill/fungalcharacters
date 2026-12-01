@@ -19,6 +19,7 @@ from django.utils import timezone
 from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 
+from . import inat
 from .models import Character, CharacterSetItem, PhotoExample, PhotoJob
 from .review import read_post
 
@@ -222,4 +223,78 @@ def result(request, pk):
                   else "NOT yet reviewed by the collector")
         context.update(result_context(request.user, job.data["draft"], job.review, status=status))
         context["copy_text"] = context["description_text"]
+        context.update(inat.notes_context(job.review, context))
     return render(request, "characters/describe_result.html", context)
+
+
+# ---------- iNaturalist posting (Stage B, switched off: characters/inat.py) ----------
+
+def _postable_job(request, pk):
+    """A finished, fully reviewed description of the signed-in person's own, with posting switched on."""
+    if not settings.INAT_POSTING_ENABLED:
+        raise Http404
+    job = _own(request, pk)
+    if job.status != PhotoJob.DONE or not job.review.get("complete"):
+        raise Http404
+    return job
+
+
+def _callback_uri(request):
+    return request.build_absolute_uri(reverse("characters:inat_callback"))
+
+
+@login_required
+def inat_connect(request, pk):
+    _postable_job(request, pk)
+    request.session["inat_job"] = pk
+    return redirect(inat.authorize_url(request, _callback_uri(request)))
+
+
+@login_required
+def inat_callback(request):
+    if not settings.INAT_POSTING_ENABLED:
+        raise Http404
+    pk = request.session.get("inat_job")
+    try:
+        inat.finish_sign_in(request, request.GET.get("code", ""), request.GET.get("state", ""), _callback_uri(request))
+    except (inat.InatError, KeyError, IndexError, TypeError, OSError):
+        messages.error(request, _("Signing in to iNaturalist did not work. Please try again."))
+    if pk:
+        return redirect("characters:inat_post", pk=pk)
+    return redirect("characters:describe")
+
+
+@login_required
+def inat_post(request, pk):
+    """One observation at a time; the person ticks each value and presses the button."""
+    from .examples import result_context
+
+    job = _postable_job(request, pk)
+    lines = result_context(request.user, job.data["draft"], job.review)["plain_lines"]
+    items = inat.postable(lines)
+    account = inat.signed_in(request)
+    results = None
+    if request.method == "POST" and account:
+        observation = inat.observation_id(request.POST.get("observation"))
+        ticked = [i for i in items if request.POST.get(f"confirm-{i['code']}")]
+        last = job.data.get("inat_posts", [{}])[-1].get("at")
+        wait = last and (timezone.now() - timezone.datetime.fromisoformat(last)).total_seconds() < inat.MIN_SECONDS_BETWEEN_POSTS
+        if observation is None:
+            messages.error(request, _("Give the number or address of one of your iNaturalist observations."))
+        elif not ticked:
+            messages.error(request, _("Tick each value you have checked and want to add. Nothing was posted."))
+        elif wait:
+            messages.error(request, _("Please wait a minute before posting again."))
+        else:
+            try:
+                inat.check_own_observation(account["jwt"], account["user_id"], observation)
+                results = inat.post_values(account["jwt"], observation, ticked)
+                job.data.setdefault("inat_posts", []).append({
+                    "observation": observation, "at": timezone.now().isoformat(),
+                    "posted": [i["code"] for i, error in results if not error]})
+                job.save(update_fields=["data"])
+            except (inat.InatError, KeyError, IndexError, TypeError) as error:
+                messages.error(request, str(error) if isinstance(error, inat.InatError) else _("iNaturalist could not be reached."))
+    return render(request, "characters/inat_post.html", {
+        "job": job, "items": items, "account": account, "results": results,
+        "unmapped": len(lines) - len(items), "footer": inat.FOOTER})

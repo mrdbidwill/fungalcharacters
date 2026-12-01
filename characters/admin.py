@@ -65,3 +65,23 @@ class ReviewRequestAdmin(admin.ModelAdmin):
 
     def has_add_permission(self, request):
         return False
+
+
+@admin.register(models.PhotoAccess)
+class PhotoAccessAdmin(admin.ModelAdmin):
+    """The photo flag (Will, 2026-11-30): filter "doubtful" to decide those; tick "checked" when verified."""
+    list_display = ("code", "name", "access", "reason", "doubtful", "checked")
+    list_filter = ("doubtful", "checked", "access")
+    list_editable = ("access", "doubtful", "checked")
+    search_fields = ("character__code", "character__name", "reason")
+    raw_id_fields = ("character",)
+    list_select_related = ("character",)
+    ordering = ("character__code",)
+
+    @admin.display(ordering="character__code")
+    def code(self, obj):
+        return obj.character.code
+
+    @admin.display(ordering="character__name")
+    def name(self, obj):
+        return obj.character.name
