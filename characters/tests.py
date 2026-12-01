@@ -1804,3 +1804,33 @@ class RecognizedExpertTests(TestCase):
         self.client.force_login(helper)
         self.client.post("/admin/auth/user/", {"action": "remove_expert", "_selected_action": [member.pk]})
         self.assertFalse(RecognizedExpert.objects.filter(user=member).exists())
+
+
+class ImportDefinitionsTests(TestCase):
+    def test_refuses_until_approved_and_never_overwrites(self):
+        import json, tempfile
+        from pathlib import Path
+        from unittest import mock
+        from django.core.management import call_command
+        from django.core.management.base import CommandError
+        will = make_admin()
+        option = ValueOption.objects.filter(description__isnull=True).first()
+        written = ValueOption.objects.exclude(description__isnull=True).exclude(description="").first()
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "data" / "definitions"
+            folder.mkdir(parents=True)
+            doc = {"batch": 9, "approved": None, "hide": [], "items": [
+                {"code": option.code, "name": option.name, "definition": "A test definition.", "source": "Test"},
+                {"code": written.code, "name": written.name, "definition": "Should not replace.", "source": "Test"}]}
+            (folder / "batch9_import.json").write_text(json.dumps(doc))
+            with self.settings(BASE_DIR=Path(tmp)):
+                with self.assertRaises(CommandError):
+                    call_command("import_definitions", "9", stdout=io.StringIO())
+                doc["approved"] = "Will, test"
+                (folder / "batch9_import.json").write_text(json.dumps(doc))
+                call_command("import_definitions", "9", stdout=io.StringIO())
+                call_command("import_definitions", "9", stdout=io.StringIO())
+        option.refresh_from_db(); written.refresh_from_db()
+        self.assertEqual(option.description, "A test definition.")
+        self.assertNotEqual(written.description, "Should not replace.")
+        self.assertEqual(option.history.first().history_user, will)
