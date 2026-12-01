@@ -54,7 +54,8 @@ Waiting for the next deploy (2026-12-01): migration 0011 (chemical test split; t
 live site); then run `manage.py rewrite_definitions --set corrections` once (FCC00270/271 spelling, FCC00655/661
 placeholders removed; safe to run again).
 
-Stage B secret: Will puts the iNaturalist client secret in `/home/fc/app/secrets/inat_client_secret` himself (mode
-644, like the Anthropic key; deploy.sh never touches `secrets/`). Only once that file exists, add
+Stage B secret: Claude puts the iNaturalist client secret in `/home/fc/app/secrets/inat_client_secret` (mode 644,
+like the Anthropic key; deploy.sh never touches `secrets/`), piped from the Mac's Keychain item `fungalcharacters-inat`
+(filled once by Will through a hidden-entry dialog) and never displayed. Only once that file exists, add
 `- ./secrets/inat_client_secret:/run/secrets/inat_client_secret:ro` to the `web` service's volumes in
 docker-compose.prod.yml (otherwise Docker makes a directory there), then switch Stage B on.
