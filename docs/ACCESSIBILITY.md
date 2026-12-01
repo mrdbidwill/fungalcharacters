@@ -30,6 +30,8 @@ Last run 2026-11-25: 24 pages × 2 colour schemes = 48 page views, **0 violation
 signed in: account, add character / value option / value type / source, email, password, two-factor, sessions).
 2026-11-30: Downloads and API (with the schema proposal), a description result with the iNaturalist / Mushroom
 Observer notes, and the "Add to iNaturalist" page: 4 pages × 2 colour schemes, **0 violations**.
+2026-12-01: the same 4 pages after the chemical-test split and the iNaturalist field conversions ("sent as … cm",
+notes-only list): **0 violations**.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

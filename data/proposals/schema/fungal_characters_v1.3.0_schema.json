@@ -6543,9 +6543,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00273": {
@@ -6558,9 +6558,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00274": {
@@ -6573,9 +6573,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00275": {
@@ -6588,9 +6588,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00276": {
@@ -6603,9 +6603,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00277": {
@@ -6618,9 +6618,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00278": {
@@ -6633,9 +6633,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00279": {
@@ -6648,9 +6648,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00280": {
@@ -6663,9 +6663,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "color_reaction",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00281": {
@@ -6695,9 +6695,9 @@
    "x-part": "Whole Fungus",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
-    "reason": "Needs a drop of reagent on the tissue; the color reaction is then observed."
+    "key": "field_chemical_test",
+    "label": "Needs field chemical test",
+    "reason": "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."
    }
   },
   "FCC00282": {
@@ -9686,8 +9686,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9705,8 +9705,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9723,8 +9723,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9741,8 +9741,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9759,8 +9759,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9777,8 +9777,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9795,8 +9795,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -9814,8 +9814,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10599,8 +10599,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10615,8 +10615,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10633,8 +10633,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10649,8 +10649,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10666,8 +10666,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10681,8 +10681,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10699,8 +10699,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10715,8 +10715,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10733,8 +10733,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10749,8 +10749,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10766,8 +10766,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10781,8 +10781,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10798,8 +10798,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10813,8 +10813,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10830,8 +10830,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10845,8 +10845,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10862,8 +10862,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10877,8 +10877,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10894,8 +10894,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10909,8 +10909,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10926,8 +10926,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10941,8 +10941,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10958,8 +10958,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10973,8 +10973,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -10990,8 +10990,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11005,8 +11005,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11022,8 +11022,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11037,8 +11037,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11054,8 +11054,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11069,8 +11069,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11086,8 +11086,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11101,8 +11101,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11118,8 +11118,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11133,8 +11133,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11150,8 +11150,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11165,8 +11165,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11182,8 +11182,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11197,8 +11197,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11214,8 +11214,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11229,8 +11229,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11246,8 +11246,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11261,8 +11261,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11278,8 +11278,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11293,8 +11293,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11311,8 +11311,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11327,8 +11327,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11344,8 +11344,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11359,8 +11359,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11376,8 +11376,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11391,8 +11391,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11408,8 +11408,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11423,8 +11423,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11441,8 +11441,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11457,8 +11457,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11474,8 +11474,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11489,8 +11489,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11506,8 +11506,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11521,8 +11521,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11538,8 +11538,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11553,8 +11553,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11570,8 +11570,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11585,8 +11585,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11602,8 +11602,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11617,8 +11617,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11634,8 +11634,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11649,8 +11649,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11666,8 +11666,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11681,8 +11681,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11698,8 +11698,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11713,8 +11713,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11730,8 +11730,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11745,8 +11745,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11762,8 +11762,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11777,8 +11777,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11794,8 +11794,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11809,8 +11809,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11826,8 +11826,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11841,8 +11841,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11858,8 +11858,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11873,8 +11873,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11890,8 +11890,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11905,8 +11905,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11922,8 +11922,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11937,8 +11937,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11954,8 +11954,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11969,8 +11969,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -11986,8 +11986,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12001,8 +12001,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12018,8 +12018,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12033,8 +12033,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12050,8 +12050,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12065,8 +12065,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12082,8 +12082,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12097,8 +12097,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12114,8 +12114,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12129,8 +12129,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12146,8 +12146,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12161,8 +12161,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12178,8 +12178,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12193,8 +12193,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12210,8 +12210,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12225,8 +12225,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12242,8 +12242,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12257,8 +12257,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12274,8 +12274,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12289,8 +12289,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12306,8 +12306,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12321,8 +12321,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12338,8 +12338,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12353,8 +12353,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12370,8 +12370,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12385,8 +12385,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12403,8 +12403,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12419,8 +12419,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12436,8 +12436,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12451,8 +12451,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12468,8 +12468,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12483,8 +12483,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12500,8 +12500,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12515,8 +12515,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12532,8 +12532,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12547,8 +12547,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12564,8 +12564,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12579,8 +12579,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12596,8 +12596,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12611,8 +12611,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12628,8 +12628,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12643,8 +12643,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12660,8 +12660,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12675,8 +12675,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12692,8 +12692,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12707,8 +12707,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12724,8 +12724,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12739,8 +12739,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12756,8 +12756,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12771,8 +12771,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12788,8 +12788,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12803,8 +12803,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12820,8 +12820,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12835,8 +12835,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12852,8 +12852,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12867,8 +12867,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12884,8 +12884,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12899,8 +12899,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12916,8 +12916,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12931,8 +12931,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12948,8 +12948,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12963,8 +12963,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12980,8 +12980,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -12995,8 +12995,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13012,8 +13012,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13027,8 +13027,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13045,8 +13045,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13061,8 +13061,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13078,8 +13078,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13093,8 +13093,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13110,8 +13110,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13125,8 +13125,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13142,8 +13142,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13157,8 +13157,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13175,8 +13175,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13191,8 +13191,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13209,8 +13209,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13225,8 +13225,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13242,8 +13242,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13257,8 +13257,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13274,8 +13274,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13289,8 +13289,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13307,8 +13307,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13323,8 +13323,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13340,8 +13340,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13355,8 +13355,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13372,8 +13372,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13387,8 +13387,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13404,8 +13404,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13419,8 +13419,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13436,8 +13436,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13451,8 +13451,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13468,8 +13468,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13483,8 +13483,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13500,8 +13500,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13515,8 +13515,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13532,8 +13532,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13547,8 +13547,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13564,8 +13564,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13579,8 +13579,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13596,8 +13596,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13611,8 +13611,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13628,8 +13628,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13643,8 +13643,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13660,8 +13660,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13675,8 +13675,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13692,8 +13692,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -13707,8 +13707,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -15362,8 +15362,8 @@
    "x-part": "Whole Fungus",
    "x-value-type": "boolean_present_absent",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -15377,8 +15377,8 @@
    "x-value-type": "text_box_number",
    "x-unit": "mg/g dry weight",
    "x-observed-by": {
-    "key": "chemical_test",
-    "label": "Needs chemical test",
+    "key": "laboratory_analysis",
+    "label": "Needs laboratory analysis",
     "reason": "Needs laboratory chemical analysis."
    }
   },
@@ -15483,7 +15483,8 @@
  "x-observed-by-values": {
   "photo": "Visible in photos",
   "microscope": "Needs microscope",
-  "chemical_test": "Needs chemical test",
+  "field_chemical_test": "Needs field chemical test",
+  "laboratory_analysis": "Needs laboratory analysis",
   "smell_taste": "Needs smell or taste",
   "measurement": "Needs measurement",
   "other": "Other"

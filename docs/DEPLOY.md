@@ -49,3 +49,12 @@ site. These stay off in the server's `.env` until Will approves: `SHOW_PROPOSALS
 `INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
 `INAT_CLIENT_SECRET_FILE` (like the Anthropic key, never in git or `.env`), and `INAT_FIELDS`
 (`FCC00082:917,…`). iNaturalist's redirect address: `https://fungalcharacters.org/describe/inat/callback/`.
+
+Waiting for the next deploy (2026-12-01): migration 0011 (chemical test split; touches only `PhotoAccess`, empty on the
+live site); then run `manage.py rewrite_definitions --set corrections` once (FCC00270/271 spelling, FCC00655/661
+placeholders removed; safe to run again).
+
+Stage B secret: Will puts the iNaturalist client secret in `/home/fc/app/secrets/inat_client_secret` himself (mode
+644, like the Anthropic key; deploy.sh never touches `secrets/`). Only once that file exists, add
+`- ./secrets/inat_client_secret:/run/secrets/inat_client_secret:ro` to the `web` service's volumes in
+docker-compose.prod.yml (otherwise Docker makes a directory there), then switch Stage B on.

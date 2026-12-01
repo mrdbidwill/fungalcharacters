@@ -14,12 +14,16 @@ as Will set them out):
 - no bulk or automatic posting: one post per description per minute, and only to the person's own observation;
 - never alter or generate images: nothing here reads, changes or sends photos.
 The person signs in to iNaturalist (OAuth); their token is kept only in their session, never in the database.
-Which iNaturalist observation field each character goes to is settings.INAT_FIELDS (chosen by Will).
+Which iNaturalist observation field each character goes to is settings.INAT_FIELDS (chosen by Will). A value is sent
+only in the form the field takes (FIELD_RULES); a value that does not match exactly is not sent, and stays in the
+notes (Will, 2026-12-01).
 
 The iNaturalist addresses below follow its API (v1) as documented by iNaturalist and its client libraries; confirm
 them against https://www.inaturalist.org/pages/api+reference before switching Stage B on."""
 import json
+import re
 import secrets
+from decimal import Decimal, InvalidOperation
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -74,10 +78,57 @@ class InatError(Exception):
     pass
 
 
+# What some iNaturalist observation fields take, as found on iNaturalist on 2026-11-30 (observation_fields.json):
+# 917 "Gill attachment": text, one of the allowed values; 1207 "Cap Diameter": numeric, in cm.
+# A field not listed here takes the value as written.
+FIELD_RULES = {
+    917: ("one_of", ["free", "adnexed", "adnate", "notched", "decurrent", "no gills"]),
+    1207: ("cm_from_mm", None),
+}
+NUMBER = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*(?:mm)?\s*$")
+
+
+def field_value(character, field, value):
+    """The value in the form the iNaturalist field takes, or None if it does not match exactly (it then goes in the
+    notes, never to the nearest choice)."""
+    kind, allowed = FIELD_RULES.get(field, ("as_written", None))
+    value = (value or "").strip()
+    if kind == "one_of":
+        # Only the same word (letter case aside); "Emarginate (notched)" or "Free, Adnate" are not sent.
+        return {a.lower(): a for a in allowed}.get(value.lower())
+    if kind == "cm_from_mm":
+        # Only a single number in mm, from a character measured in mm; ranges and words are not sent.
+        match = NUMBER.match(value)
+        if not match or (character.properties or {}).get("unit") != "mm":
+            return None
+        try:
+            cm = Decimal(match.group(1)) / 10
+        except InvalidOperation:
+            return None
+        return format(cm.normalize(), "f")
+    return value or None
+
+
 def postable(lines):
-    """The checked values that have an iNaturalist observation field: [{code, name, value, field}]."""
-    return [{"code": c.code, "name": c.name, "value": value, "field": settings.INAT_FIELDS[c.code]}
-            for c, value in lines if c.code in settings.INAT_FIELDS and value]
+    """The checked values that have an iNaturalist observation field. Returns (items, notes_only):
+    items [{code, name, shown, value, sent, field}] can be posted (value is what is sent, sent is it with its unit,
+    shown is what the collector checked); notes_only [(name, value)] have a field but no exact match, so they go in
+    the notes."""
+    items, notes_only = [], []
+    for c, shown in lines:
+        if c.code not in settings.INAT_FIELDS or not shown:
+            continue
+        field = settings.INAT_FIELDS[c.code]
+        value = field_value(c, field, shown)
+        if value is None:
+            notes_only.append((c.name, shown))
+        else:
+            in_cm = FIELD_RULES.get(field, ("",))[0] == "cm_from_mm"
+            if in_cm and not shown.strip().endswith("mm"):
+                shown = f"{shown.strip()} mm"
+            items.append({"code": c.code, "name": c.name, "shown": shown, "value": value,
+                          "sent": f"{value} cm" if in_cm else value, "field": field})
+    return items, notes_only
 
 
 def observation_id(text):

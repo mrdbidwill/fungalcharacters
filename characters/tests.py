@@ -1263,8 +1263,8 @@ class SchemaTests(TestCase):
             p = schema["properties"][c["code"]]
             self.assertEqual((p["x-code"], p["title"], p.get("x-unit")), (c["code"], c["name"], c["unit"]))
             self.assertEqual(p["x-id"], f"https://fungalcharacters.org/id/{c['code']}")
-            self.assertIn(p["x-observed-by"]["key"], ["photo", "microscope", "chemical_test", "smell_taste",
-                                                      "measurement", "other"])
+            self.assertIn(p["x-observed-by"]["key"], ["photo", "microscope", "field_chemical_test",
+                                                      "laboratory_analysis", "smell_taste", "measurement", "other"])
 
     def test_only_standard_keywords(self):
         """Plain JSON Schema 2020-12 keywords; our own annotations start with x-."""
@@ -1439,7 +1439,7 @@ class InatTests(TestCase):
             self.assertContains(r, "added")
             posts = [d for u, d in sent if u.endswith("/observation_field_values")]
             self.assertEqual(posts, [{"observation_field_value": {"observation_id": 123, "observation_field_id": 917,
-                                                                  "value": "Adnate"}}])
+                                                                  "value": "adnate"}}])   # iNaturalist's spelling
             # A second post within a minute is refused.
             sent.clear()
             self.client.post(post_url, {"observation": "124", "confirm-FCC00082": "on"})
@@ -1454,6 +1454,44 @@ class InatTests(TestCase):
             r = self.client.post(post_url, {"observation": "125", "confirm-FCC00082": "on"})
         self.assertContains(r, "only to your own observations")
         self.assertFalse(any(u.endswith("/observation_field_values") for u, d in sent))
+
+    def test_field_values(self):
+        """Field 1207 (Cap Diameter, cm) gets mm converted to cm; field 917 (Gill attachment) gets only an exact match,
+        anything else goes to the notes, never the nearest choice (Will, 2026-12-01)."""
+        from types import SimpleNamespace
+        from .inat import field_value
+        mm = SimpleNamespace(properties={"unit": "mm"})
+        self.assertEqual(field_value(mm, 1207, "45"), "4.5")
+        self.assertEqual(field_value(mm, 1207, "45 mm"), "4.5")
+        self.assertEqual(field_value(mm, 1207, "120"), "12")
+        self.assertEqual(field_value(mm, 1207, "7.5"), "0.75")
+        self.assertEqual(field_value(mm, 1207, "0"), "0")
+        for not_one_number in ("40-60", "about 50", "4.5 cm", "", "-3"):
+            self.assertIsNone(field_value(mm, 1207, not_one_number), not_one_number)
+        self.assertIsNone(field_value(SimpleNamespace(properties={"unit": "µm"}), 1207, "45"))   # only from mm
+        gills = SimpleNamespace(properties={})
+        self.assertEqual(field_value(gills, 917, "Adnate"), "adnate")
+        self.assertEqual(field_value(gills, 917, " Free "), "free")
+        for no_exact_match in ("Emarginate (notched)", "Sinuate", "Free - remote", "Adnate, Decurrent", "Decurrent - long"):
+            self.assertIsNone(field_value(gills, 917, no_exact_match), no_exact_match)
+        self.assertEqual(field_value(gills, 5781, "white"), "white")   # a field with no rule takes the value as written
+
+    @override_settings(INAT_POSTING_ENABLED=True, INAT_FIELDS={"FCC00082": 917, "FCC00019": 1207})
+    def test_page_shows_conversions_and_notes(self):
+        from . import inat
+        self.job.data["draft"] = {**self.DRAFT, "values": [
+            {"code": "FCC00082", "values": ["Sinuate"], "photos": [1], "cue": "", "confidence": "clear"},
+            {"code": "FCC00019", "values": ["45"], "photos": [1], "cue": "", "confidence": "clear"}]}
+        self.job.review = {"complete": True}
+        self.job.save()
+        session = self.client.session
+        session[inat.SESSION_KEY] = {"jwt": "j", "user_id": 7, "login": "me"}
+        session.save()
+        r = self.client.get(f"/describe/{self.job.pk}/inat/")
+        self.assertContains(r, 'name="confirm-FCC00019"')
+        self.assertContains(r, "Cap Width: 45 mm (sent as 4.5 cm)")
+        self.assertNotContains(r, 'name="confirm-FCC00082"')            # no exact match: not offered for posting
+        self.assertContains(r, "Gill Attachment: Sinuate")                # but listed for the notes
 
     def test_observation_numbers(self):
         from .inat import observation_id

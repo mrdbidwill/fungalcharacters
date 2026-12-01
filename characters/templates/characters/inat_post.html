@@ -25,11 +25,13 @@
   <div><label for="observation">{% translate "Your iNaturalist observation (number or address)" %}</label>
   <input id="observation" name="observation" required inputmode="url" autocomplete="off"></div>
   <fieldset><legend>{% translate "Values to add" %}</legend>
-  {% for i in items %}<div><label><input type="checkbox" name="confirm-{{ i.code }}"> {% blocktranslate trimmed with name=i.name value=i.value %}I have checked: {{ name }}: {{ value }}{% endblocktranslate %}</label></div>{% endfor %}
+  {% for i in items %}<div><label><input type="checkbox" name="confirm-{{ i.code }}"> {% blocktranslate trimmed with name=i.name value=i.shown %}I have checked: {{ name }}: {{ value }}{% endblocktranslate %}{% if i.sent != i.shown %} {% blocktranslate trimmed with sent=i.sent %}(sent as {{ sent }}){% endblocktranslate %}{% endif %}</label></div>{% endfor %}
   </fieldset>
   {% if unmapped %}<p class="helptext">{% blocktranslate trimmed count n=unmapped %}{{ n }} other value has no iNaturalist observation field; use the notes for it.{% plural %}{{ n }} other values have no iNaturalist observation field; use the notes for them.{% endblocktranslate %}</p>{% endif %}
   <p class="helptext">{% blocktranslate trimmed %}Please also add this line to the observation's notes: “{{ footer }}”{% endblocktranslate %}</p>
   <div class="actions"><button type="submit">{% translate "Post to iNaturalist" %}</button></div>
 </form>
 {% endif %}
+{% if account and notes_only %}<p>{% translate "These values do not match an iNaturalist choice exactly, so they are not sent; put them in the notes:" %}</p>
+<ul>{% for name, value in notes_only %}<li>{{ name }}: {{ value }}</li>{% endfor %}</ul>{% endif %}
 {% endblock %}

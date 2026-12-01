@@ -508,8 +508,8 @@ def _fit_reason(sender, history_instance, **kwargs):
 
 
 class PhotoAccess(models.Model):
-    """What it takes to observe a character: visible in photos, or needs a microscope, a chemical test, smell or taste,
-    a measurement, or other (Will, 2026-11-30). Website table, so the release tables are untouched. Drafted by rule
+    """What it takes to observe a character: visible in photos, or needs a microscope, a field chemical test,
+    laboratory analysis, smell or taste, a measurement, or other (Will, 2026-11-30; split 2026-12-01). Website table, so the release tables are untouched. Drafted by rule
     (characters/photo_access.py); doubtful drafts wait for the admin. Proposed for the next release: published only
     once Will has checked it."""
 

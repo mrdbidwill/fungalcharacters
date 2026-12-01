@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:10+0000\n"
+"POT-Creation-Date: 2026-12-01 14:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "1 : 2;\n"
 
 #: characters/examples.py:75 characters/models.py:415
-#: characters/photo_access.py:22
+#: characters/photo_access.py:24
 msgid "Other"
 msgstr ""
 
@@ -234,28 +234,28 @@ msgid ""
 "their source states them."
 msgstr ""
 
-#: characters/inat.py:106
+#: characters/inat.py:155
 #, python-format
 msgid "iNaturalist answered %(code)s."
 msgstr ""
 
-#: characters/inat.py:108 characters/uploads.py:297
+#: characters/inat.py:157 characters/uploads.py:297
 msgid "iNaturalist could not be reached."
 msgstr ""
 
-#: characters/inat.py:122
+#: characters/inat.py:171
 msgid "The sign-in could not be confirmed. Please try again."
 msgstr ""
 
-#: characters/inat.py:129
+#: characters/inat.py:178
 msgid "iNaturalist did not sign you in."
 msgstr ""
 
-#: characters/inat.py:143
+#: characters/inat.py:192
 msgid "No such observation on iNaturalist."
 msgstr ""
 
-#: characters/inat.py:145
+#: characters/inat.py:194
 msgid "You can add characters only to your own observations."
 msgstr ""
 
@@ -407,23 +407,27 @@ msgstr[1] ""
 msgid "This kind of item is managed by the admin."
 msgstr ""
 
-#: characters/photo_access.py:17
+#: characters/photo_access.py:18
 msgid "Visible in photos"
 msgstr ""
 
-#: characters/photo_access.py:18
+#: characters/photo_access.py:19
 msgid "Needs microscope"
 msgstr ""
 
-#: characters/photo_access.py:19
-msgid "Needs chemical test"
-msgstr ""
-
 #: characters/photo_access.py:20
-msgid "Needs smell or taste"
+msgid "Needs field chemical test"
 msgstr ""
 
 #: characters/photo_access.py:21
+msgid "Needs laboratory analysis"
+msgstr ""
+
+#: characters/photo_access.py:22
+msgid "Needs smell or taste"
+msgstr ""
+
+#: characters/photo_access.py:23
 msgid "Needs measurement"
 msgstr ""
 
@@ -727,9 +731,9 @@ msgid ""
 "Built by script from the current release: every character with its permanent "
 "code (FCC#####), its allowed value options with their codes (FCV#####), "
 "units where they apply, and what it takes to observe it (visible in photos, "
-"needs microscope, chemical test, smell or taste, measurement, or other). The "
-"tool definition holds only the characters a photo can show, so an AI fills "
-"in only those."
+"needs microscope, field chemical test, laboratory analysis, smell or taste, "
+"measurement, or other). The tool definition holds only the characters a "
+"photo can show, so an AI fills in only those."
 msgstr ""
 
 #: characters/templates/characters/_suggestion_body.html:4
@@ -2565,6 +2569,11 @@ msgstr ""
 msgid "I have checked: %(name)s: %(value)s"
 msgstr ""
 
+#: characters/templates/characters/inat_post.html:28
+#, python-format
+msgid "(sent as %(sent)s)"
+msgstr ""
+
 #: characters/templates/characters/inat_post.html:30
 #, python-format
 msgid ""
@@ -2583,6 +2592,12 @@ msgstr ""
 
 #: characters/templates/characters/inat_post.html:32
 msgid "Post to iNaturalist"
+msgstr ""
+
+#: characters/templates/characters/inat_post.html:35
+msgid ""
+"These values do not match an iNaturalist choice exactly, so they are not "
+"sent; put them in the notes:"
 msgstr ""
 
 #: characters/templates/characters/languages.html:3

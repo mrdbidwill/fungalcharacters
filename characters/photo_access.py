@@ -1,5 +1,6 @@
-"""What it takes to observe each character: can a photo show it, or does it need a microscope, a chemical test, smell or
-taste, a measurement, or something else (Will, 2026-11-30)? Proposed for the next release; not public until Will has
+"""What it takes to observe each character: can a photo show it, or does it need a microscope, a field chemical test,
+laboratory analysis, smell or taste, a measurement, or something else (Will, 2026-11-30; chemical test split into field
+chemical test and laboratory analysis, Will, 2026-12-01)? Proposed for the next release; not public until Will has
 checked it.
 
 The draft is made by rule from the release data (observation method, value type, unit), with the exceptions named
@@ -11,18 +12,20 @@ import csv
 from django.conf import settings
 from django.utils.translation import gettext_lazy as _
 
-PHOTO, MICROSCOPE, CHEMICAL, SMELL_TASTE, MEASUREMENT, OTHER = (
-    "photo", "microscope", "chemical_test", "smell_taste", "measurement", "other")
+PHOTO, MICROSCOPE, FIELD_CHEMICAL, LABORATORY, SMELL_TASTE, MEASUREMENT, OTHER = (
+    "photo", "microscope", "field_chemical_test", "laboratory_analysis", "smell_taste", "measurement", "other")
 CHOICES = [
     (PHOTO, _("Visible in photos")),
     (MICROSCOPE, _("Needs microscope")),
-    (CHEMICAL, _("Needs chemical test")),
+    (FIELD_CHEMICAL, _("Needs field chemical test")),
+    (LABORATORY, _("Needs laboratory analysis")),
     (SMELL_TASTE, _("Needs smell or taste")),
     (MEASUREMENT, _("Needs measurement")),
     (OTHER, _("Other")),
 ]
 KEYS = [key for key, _label in CHOICES]
-LABELS_EN = {PHOTO: "Visible in photos", MICROSCOPE: "Needs microscope", CHEMICAL: "Needs chemical test",
+LABELS_EN = {PHOTO: "Visible in photos", MICROSCOPE: "Needs microscope", FIELD_CHEMICAL: "Needs field chemical test",
+             LABORATORY: "Needs laboratory analysis",
              SMELL_TASTE: "Needs smell or taste", MEASUREMENT: "Needs measurement", OTHER: "Other"}
 DRAFT_FILE = settings.BASE_DIR / "data" / "proposals" / "photo_access_draft.csv"
 FIELDS = ["code", "name", "access", "reason", "doubtful"]
@@ -31,8 +34,9 @@ BY_METHOD = {
     "Admin": (OTHER, "Record keeping about the collection, not a feature of the fungus."),
     "Micro": (MICROSCOPE, "Seen only under a microscope."),
     "Micro Chemical Test": (MICROSCOPE, "A reagent mount examined under a microscope."),
-    "Chemosystematics and Laboratory Chemical Tests": (CHEMICAL, "Needs laboratory chemical analysis."),
-    "Field Chemical Test": (CHEMICAL, "Needs a drop of reagent on the tissue; the color reaction is then observed."),
+    "Chemosystematics and Laboratory Chemical Tests": (LABORATORY, "Needs laboratory chemical analysis."),
+    "Field Chemical Test": (FIELD_CHEMICAL,
+                            "Needs a drop of reagent (such as KOH) on the tissue; the color reaction is then observed."),
     "Aroma and Taste": (SMELL_TASTE, "Observed by smell or taste, which photos cannot record."),
     "DNA": (OTHER, "Needs DNA sequencing."),
     "Mating Compatibility": (OTHER, "Needs mating tests on cultures in a laboratory."),

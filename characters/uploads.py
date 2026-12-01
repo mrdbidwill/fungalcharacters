@@ -271,7 +271,7 @@ def inat_post(request, pk):
 
     job = _postable_job(request, pk)
     lines = result_context(request.user, job.data["draft"], job.review)["plain_lines"]
-    items = inat.postable(lines)
+    items, notes_only = inat.postable(lines)
     account = inat.signed_in(request)
     results = None
     if request.method == "POST" and account:
@@ -297,4 +297,4 @@ def inat_post(request, pk):
                 messages.error(request, str(error) if isinstance(error, inat.InatError) else _("iNaturalist could not be reached."))
     return render(request, "characters/inat_post.html", {
         "job": job, "items": items, "account": account, "results": results,
-        "unmapped": len(lines) - len(items), "footer": inat.FOOTER})
+        "notes_only": notes_only, "unmapped": len(lines) - len(items) - len(notes_only), "footer": inat.FOOTER})
