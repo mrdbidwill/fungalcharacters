@@ -47,7 +47,6 @@ urlpatterns = [
     path("documents/", hosted.index, name="documents"),
     path("documents/<slug:slug>/", hosted.page, name="hosted"),
     path("documents/<slug:slug>/images_web/<str:name>", hosted.image, name="hosted_image"),
-    path("downloads/proposal/<str:name>", views.proposal_file, name="proposal_file"),
     path("downloads/<str:version>/<path:name>", views.download_file, name="download_file"),
     path("characters/new/", views.character_create, name="create"),
     path("id/<code:code>", views.by_code, name="by_code"),

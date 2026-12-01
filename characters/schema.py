@@ -7,8 +7,9 @@ Built by script from a release's JSON file, never by hand, so every release can 
 - <stem>_photo_tool.json: a tool (function) definition with the same property schemas, but only the characters marked
   "visible in photos", so an AI fills in only what a photo can show.
 
-data/proposals/ holds the files built from the current release (`manage.py make_schema`). Approved with the photo flag
-(Will, 2026-12-01): releases made while settings.RELEASE_PHOTO_FLAG_AND_SCHEMA is on include both files."""
+Approved with the photo flag (Will, 2026-12-01); first published in release 1.4.0. `make_release` writes both files
+while settings.RELEASE_PHOTO_FLAG_AND_SCHEMA is on; `manage.py make_schema --release <version> --out <folder>` rebuilds
+them from a release's JSON file (a test checks that they match)."""
 import json
 from pathlib import Path
 
@@ -17,7 +18,6 @@ from django.conf import settings
 from .photo_access import LABELS_EN, PHOTO, draft_all, read_draft
 
 SITE = "https://fungalcharacters.org"
-PROPOSALS_DIR = settings.BASE_DIR / "data" / "proposals"
 BOOLEANS = {"boolean_present_absent": ["present", "absent"], "boolean_yes_no": ["yes", "no"]}
 NO_NEGATIVE = {"mm", "µm", "g", "count", "per mm", "days", "%", "mg/g dry weight"}
 SEVERAL = {"checkbox"}             # value types that take any number of value options
@@ -126,9 +126,13 @@ def write(doc, access, out_dir, proposal=False):
     return paths
 
 
-def proposal_access(doc):
-    """Photo access for the proposal: the website table (where the admin's decisions are kept) if it has been loaded,
+def release_access(doc):
+    """What it takes to observe each character, for building the schema from a release: the release's own
+    observed_by fields (from 1.4.0), so the files can be rebuilt exactly; for an older release, the website table,
     else the draft file, else the rules."""
+    if any(c.get("observed_by") for c in doc["characters"]):
+        return {c["code"]: {"access": c["observed_by"], "reason": c["observed_by_reason"]}
+                for c in doc["characters"] if c.get("observed_by")}
     from .models import PhotoAccess
     saved = {p.character.code: {"access": p.access, "reason": p.reason, "doubtful": p.doubtful}
              for p in PhotoAccess.objects.select_related("character")}

@@ -45,7 +45,8 @@ other sites is changed.
 
 ## Proposals and switches (2026-11-30; flag published 2026-12-01)
 `RELEASE_PHOTO_FLAG_AND_SCHEMA` is on (the photo flag is public, Will 2026-12-01). These stay off in the server's
-`.env` until Will says otherwise: `SHOW_PROPOSALS`, `INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. Before Stage B: the
+`.env` until Will says otherwise: `INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. (`SHOW_PROPOSALS` was removed with
+release 1.4.0.) Before Stage B: the
 privacy page says that the iNaturalist token sits in the sign-in session. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
 `INAT_CLIENT_SECRET_FILE` (like the Anthropic key, never in git or `.env`), and `INAT_FIELDS`
 (`FCC00082:917,…`). iNaturalist's redirect address: `https://fungalcharacters.org/describe/inat/callback/`.

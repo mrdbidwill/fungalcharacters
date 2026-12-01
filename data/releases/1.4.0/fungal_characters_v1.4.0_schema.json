@@ -1,8 +1,8 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://fungalcharacters.org/downloads/1.3.0/fungal_characters_v1.3.0_schema.json",
- "title": "A description of one fungus, using Fungal Characters release 1.3.0",
- "description": "Fungal Characters, release 1.3.0 (2026-11-29), https://fungalcharacters.org/. License CC0 1.0. Keys are permanent character codes (FCC#####); value options are permanent codes (FCV#####), each with its name as title. Units are in x-unit. x-observed-by says what it takes to observe a character. PROPOSAL for the next release, not yet published.",
+ "$id": "https://fungalcharacters.org/downloads/1.4.0/fungal_characters_v1.4.0_schema.json",
+ "title": "A description of one fungus, using Fungal Characters release 1.4.0",
+ "description": "Fungal Characters, release 1.4.0 (2026-12-01), https://fungalcharacters.org/. License CC0 1.0. Keys are permanent character codes (FCC#####); value options are permanent codes (FCV#####), each with its name as title. Units are in x-unit. x-observed-by says what it takes to observe a character.",
  "type": "object",
  "properties": {
   "FCC00001": {
@@ -26,117 +26,117 @@
       {
        "const": "FCV00001",
        "title": "Epigeous",
-       "description": "above-ground "
+       "description": "Growing above the ground."
       },
       {
        "const": "FCV00002",
        "title": "Hypogeous",
-       "description": "underground"
+       "description": "Growing below the ground."
       },
       {
        "const": "FCV00003",
        "title": "Mushroom",
-       "description": "fruiting body of a fungus"
+       "description": "The spore-producing fruit body of certain fungi."
       },
       {
        "const": "FCV00004",
        "title": "Basidiocarp",
-       "description": "fruiting body"
+       "description": "The fruit body of a basidiomycete."
       },
       {
        "const": "FCV00005",
        "title": "Thallus",
-       "description": "soma"
+       "description": "The vegetative body of a fungus, also called the soma."
       },
       {
        "const": "FCV00006",
        "title": "Sporocarp",
-       "description": "fruiting body"
+       "description": "A spore-bearing fruit body."
       },
       {
        "const": "FCV00007",
        "title": "Cap",
-       "description": "cap"
+       "description": "The top part of a mushroom, also called the pileus."
       },
       {
        "const": "FCV00008",
        "title": "Stem",
-       "description": "Stalk"
+       "description": "Also called the stalk or stipe."
       },
       {
        "const": "FCV00009",
        "title": "Gills",
-       "description": "Gills"
+       "description": "The thin blades under a cap, also called lamellae."
       },
       {
        "const": "FCV00010",
        "title": "Volva",
-       "description": "cup"
+       "description": "A cup-like remnant of the universal veil around the base of the stem."
       },
       {
        "const": "FCV00011",
        "title": "Annulus",
-       "description": "ring"
+       "description": "Another word for the ring on a stem."
       },
       {
        "const": "FCV00012",
        "title": "Cone",
-       "description": "conical"
+       "description": "Another word for conical."
       },
       {
        "const": "FCV00013",
        "title": "Conic",
-       "description": "conical"
+       "description": "Another word for conical."
       },
       {
        "const": "FCV00014",
        "title": "Disc",
-       "description": "center"
+       "description": "The central part of the cap."
       },
       {
        "const": "FCV00015",
        "title": "Margin",
-       "description": "edge"
+       "description": "The edge of the cap."
       },
       {
        "const": "FCV00016",
        "title": "Ring",
-       "description": "annulus"
+       "description": "Another word for annulus."
       },
       {
        "const": "FCV00017",
        "title": "Convex",
-       "description": "evenly rounded"
+       "description": "Rounded outward in a smooth, even curve."
       },
       {
        "const": "FCV00018",
        "title": "Ovoid",
-       "description": "egg"
+       "description": "Shaped like an egg."
       },
       {
        "const": "FCV00019",
        "title": "Campanulate",
-       "description": "bell-shaped"
+       "description": "Shaped like a bell."
       },
       {
        "const": "FCV00020",
        "title": "Parabolic",
-       "description": "half-egg"
+       "description": "Shaped like half of an egg."
       },
       {
        "const": "FCV00021",
        "title": "Pulvinate",
-       "description": "cushion"
+       "description": "Shaped like a cushion."
       },
       {
        "const": "FCV00022",
        "title": "Cylindric",
-       "description": "bullet"
+       "description": "Of a cap: bullet-shaped, with nearly parallel sides and a rounded top."
       },
       {
        "const": "FCV00023",
        "title": "Plane",
-       "description": "flat"
+       "description": "Level, with no rise or hollow."
       }
      ]
     },
@@ -247,7 +247,7 @@
     {
      "const": "FCV00025",
      "title": "Specimen Collector",
-     "description": "This is you, if you collected this specimen"
+     "description": "Choose this if you collected the specimen yourself."
     },
     {
      "const": "FCV00026",
@@ -330,7 +330,7 @@
     {
      "const": "FCV00031",
      "title": "Button",
-     "description": "very young"
+     "description": "The earliest stage, while still very young."
     },
     {
      "const": "FCV00032",
@@ -551,12 +551,12 @@
      {
       "const": "FCV00068",
       "title": "Conic",
-      "description": "cone"
+      "description": "Shaped like a cone."
      },
      {
       "const": "FCV00069",
       "title": "Conchate",
-      "description": "sea-shell"
+      "description": "Shaped like a sea shell."
      }
     ]
    },
@@ -579,22 +579,22 @@
     {
      "const": "FCV00070",
      "title": "Petaloid",
-     "description": "petal"
+     "description": "Shaped like a petal."
     },
     {
      "const": "FCV00071",
      "title": "Spathulate",
-     "description": "spatula"
+     "description": "Shaped like a spatula: broad and rounded at the end, narrowing toward the attachment."
     },
     {
      "const": "FCV00072",
      "title": "Dimidiate",
-     "description": "1/2 circle"
+     "description": "Semicircular in outline."
     },
     {
      "const": "FCV00073",
      "title": "Flabelliform",
-     "description": "fan-shaped"
+     "description": "Shaped like an open fan."
     }
    ],
    "x-code": "FCC00017",
@@ -1128,11 +1128,13 @@
      },
      {
       "const": "FCV00110",
-      "title": "Atomate"
+      "title": "Atomate",
+      "description": "Dotted with tiny shining points, as if finely powdered."
      },
      {
       "const": "FCV00111",
-      "title": "Micaceous"
+      "title": "Micaceous",
+      "description": "Bearing small glistening particles, like flakes of mica."
      },
      {
       "const": "FCV00112",
@@ -3079,7 +3081,7 @@
   },
   "FCC00117": {
    "title": "Annulus Position",
-   "description": "Height of annulus (or annular zone) on the stipe",
+   "description": "Where the ring, or ring zone, sits along the height of the stem.",
    "oneOf": [
     {
      "const": "FCV00240",
@@ -3109,7 +3111,7 @@
     {
      "const": "FCV00245",
      "title": "None",
-     "description": "Does not have annulus ring"
+     "description": "The stem has no ring."
     }
    ],
    "x-code": "FCC00117",
@@ -3173,12 +3175,12 @@
     {
      "const": "FCV00250",
      "title": "Disappearing - Evanescent",
-     "description": "can only be detected in button stage"
+     "description": "Seen only at the button stage, then gone."
     },
     {
      "const": "FCV00251",
      "title": "Persistent",
-     "description": "leaving remnants on cap"
+     "description": "Remains, leaving pieces attached to the cap."
     }
    ],
    "x-code": "FCC00120",
@@ -3736,7 +3738,7 @@
   },
   "FCC00143": {
    "title": "Stem Width at Base",
-   "description": "Stem base (shape, color, size, attachment, presence/absence of basal disc)",
+   "description": "Width of the stem measured at its base.",
    "type": "number",
    "minimum": 0,
    "x-code": "FCC00143",
@@ -4238,12 +4240,12 @@
     {
      "const": "FCV00356",
      "title": "Fibrous (Fleshy-Fibrous)",
-     "description": "usually rather thick, and when broken in two, leaves a ragged edge."
+     "description": "Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break."
     },
     {
      "const": "FCV00357",
      "title": "Cartilaginous",
-     "description": "Common stem, usually thin and breaks with a firm split when bent in two, similar to cartilage."
+     "description": "Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage."
     },
     {
      "const": "FCV00358",
@@ -5297,7 +5299,7 @@
      {
       "const": "FCV00408",
       "title": "Fungicolous",
-      "description": "mushroom mycelia grow in other mushrooms"
+      "description": "Living on or in other fungi."
      }
     ]
    },
@@ -6499,7 +6501,7 @@
   },
   "FCC00270": {
    "title": "Atomate Structures",
-   "description": "Automate and micaceous structures",
+   "description": "Whether the surface is dotted with tiny shining points, so that it looks finely powdered.",
    "type": "string",
    "enum": [
     "present",
@@ -6517,7 +6519,7 @@
   },
   "FCC00271": {
    "title": "Micaceous Structures",
-   "description": "Automate and micaceous structures",
+   "description": "Whether the surface bears small glistening particles that look like flakes of mica.",
    "type": "string",
    "enum": [
     "present",
@@ -13780,7 +13782,6 @@
   },
   "FCC00655": {
    "title": "Peridial Segments",
-   "description": "the star?",
    "type": "string",
    "x-code": "FCC00655",
    "x-id": "https://fungalcharacters.org/id/FCC00655",
@@ -13877,7 +13878,6 @@
   },
   "FCC00661": {
    "title": "Ostiole",
-   "description": "The opening?",
    "type": "string",
    "x-code": "FCC00661",
    "x-id": "https://fungalcharacters.org/id/FCC00661",
@@ -15479,7 +15479,7 @@
   }
  },
  "additionalProperties": false,
- "x-release": "1.3.0",
+ "x-release": "1.4.0",
  "x-observed-by-values": {
   "photo": "Visible in photos",
   "microscope": "Needs microscope",

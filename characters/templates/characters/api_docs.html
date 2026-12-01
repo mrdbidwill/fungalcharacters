@@ -22,7 +22,16 @@
 <h2>{% translate "Example" %}</h2>
 <p><a href="{% url 'characters:api_character' 'FCC00019' %}"><code>https://fungalcharacters.org/api/v1/characters/FCC00019</code></a></p>
 
-{% if proposal %}{% include "characters/_schema_proposal.html" with files=proposal %}{% endif %}
+{% if ai_files %}
+<h2>{% translate "For AI tools: schema and tool definition" %}</h2>
+<p>{% url 'characters:download_file' release.version ai_files.schema as schema_url %}{% url 'characters:download_file' release.version ai_files.tool as tool_url %}{% blocktranslate trimmed with version=release.version schema=ai_files.schema tool=ai_files.tool %}Release {{ version }} includes two files for software that describes fungi from photos: <a href="{{ tool_url }}" download>{{ tool }}</a>, a tool (function) definition in the form AI models accept, holding only the characters a photo can show; and <a href="{{ schema_url }}" download>{{ schema }}</a>, a JSON Schema of a full description with every character.{% endblocktranslate %}</p>
+<ol>
+  <li>{% translate "Give the tool definition to an AI model together with photos of one fungus." %}</li>
+  <li>{% translate "The model fills in only what the photos clearly show, as permanent codes: characters as FCC#####, value options as FCV#####." %}</li>
+  <li>{% translate "A person checks every value against the fungus before it is used or shared." %}</li>
+  <li>{% translate "Each property also says what it takes to observe that character (x-observed-by), so you can see which characters need a microscope, a chemical test, smell or a measurement instead." %}</li>
+</ol>
+{% endif %}
 
 <h2>{% translate "Fair use" %}</h2>
 <p>{% blocktranslate trimmed %}Up to {{ limit }} requests a minute from one address; beyond that the answer is 429 (wait a minute). Any website may read the API from a browser. Codes (FCC#####, FCV#####) are permanent: use them to link your data. Please cite as: Fungal Characters, https://fungalcharacters.org/{% endblocktranslate %}</p>

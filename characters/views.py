@@ -279,30 +279,21 @@ def downloads(request):
                              for f in main],
         })
     return render(request, "characters/downloads.html", {"release": release, "main": main, "other": other,
-                                                         "proposal": proposal_files(),
+                                                         "ai_files": ai_files(release, main),
                                                          "structured_data": structured,
                                                          "doi": settings.RELEASE_DOIS.get(release.version) if release else None,
                                                          "concept_doi": settings.DATA_CONCEPT_DOI})
 
 
-PROPOSAL_DIR = settings.BASE_DIR / "data" / "proposals" / "schema"
-
-
-def proposal_files():
-    """The schema proposed for the next release (Will, 2026-11-30); shown only where SHOW_PROPOSALS is on."""
-    if not settings.SHOW_PROPOSALS or not PROPOSAL_DIR.is_dir():
-        return []
-    out = []
-    for p in sorted(PROPOSAL_DIR.glob("*.json")):
-        title, note = next((t, n) for suffix, t, n in DOWNLOAD_KINDS if p.name.endswith(suffix))
-        out.append({"name": p.name, "title": title, "note": note, "size": p.stat().st_size})
-    return out
-
-
-def proposal_file(request, name):
-    if name not in {f["name"] for f in proposal_files()}:
-        raise Http404
-    return FileResponse((PROPOSAL_DIR / name).open("rb"), as_attachment=True, filename=name)
+def ai_files(release, main=None):
+    """The latest release's schema and tool definition for AI tools (from release 1.4.0, Will 2026-12-01), if it has
+    them: {"schema": name, "tool": name}."""
+    if not release:
+        return {}
+    names = [f["name"] for f in main] if main is not None else list(release_files(release.version))
+    found = {"schema": next((n for n in names if n.endswith("_schema.json")), None),
+             "tool": next((n for n in names if n.endswith("_photo_tool.json")), None)}
+    return found if found["schema"] and found["tool"] else {}
 
 
 def download_file(request, version, name):
@@ -1014,8 +1005,9 @@ def review_request(request, kind, pk):
 
 def api_docs(request):
     from .api import API_LIMIT_PER_MINUTE, PAGE_SIZE
+    release = Release.objects.order_by("-released_at", "-id").first()
     return render(request, "characters/api_docs.html", {"limit": API_LIMIT_PER_MINUTE, "page_size": PAGE_SIZE,
-                                                        "proposal": proposal_files()})
+                                                        "release": release, "ai_files": ai_files(release)})
 
 
 ROBOTS_TXT = """# fungalcharacters.org — everything people read is open to crawlers.
@@ -1119,8 +1111,8 @@ def one_page(request):
     elif fungus_name:
         characters = [c for c in characters if fungus_name in c["applies_to_fungus_types"]]
     characters = sorted(characters, key=lambda c: ((c["name"] or "").lower(), c["code"]))
-    # The photo flag: shown once published, or marked as a proposal where proposals are shown (local development).
-    show_access = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA or settings.SHOW_PROPOSALS
+    # The photo flag (published 2026-12-01).
+    show_access = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA
     # Names in the languages published on the site (other than English), as their translators wrote them.
     other = {code: name for code, name in settings.LANGUAGES if code in settings.PUBLISHED_LANGUAGES and code != "en"}
 
@@ -1144,7 +1136,7 @@ def one_page(request):
                      "show_unit": bool(c["unit"]) and f"({c['unit']})" not in (c["value_type_label"] or "")})
     filtered = bool(q or part_name or fungus == "all" or fungus_name)
     return render(request, "characters/one_page.html", {
-        "characters": rows, "letters": letters, "flag_is_proposal": not settings.RELEASE_PHOTO_FLAG_AND_SCHEMA,
+        "characters": rows, "letters": letters,
         "built": snap["built"], "total": len(snap["doc"]["characters"]),
         "n_options": sum(len(c["value_options"]) for c in characters), "filtered": filtered, "q": q,
         "part_name": part_name, "fungus_name": fungus_name, "fungus_all": fungus == "all",

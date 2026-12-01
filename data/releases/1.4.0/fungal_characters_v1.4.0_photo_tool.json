@@ -1,6 +1,6 @@
 {
  "name": "record_fungus_characters_from_photos",
- "description": "Record the characters of one fungus that its photos show. Fill in a character only if the photos clearly show it; leave it out otherwise. Never guess from what a species usually looks like. Use the value option codes given. Fungal Characters, release 1.3.0 (2026-11-29), https://fungalcharacters.org/. License CC0 1.0. Keys are permanent character codes (FCC#####); value options are permanent codes (FCV#####), each with its name as title. Units are in x-unit. x-observed-by says what it takes to observe a character. PROPOSAL for the next release, not yet published.",
+ "description": "Record the characters of one fungus that its photos show. Fill in a character only if the photos clearly show it; leave it out otherwise. Never guess from what a species usually looks like. Use the value option codes given. Fungal Characters, release 1.4.0 (2026-12-01), https://fungalcharacters.org/. License CC0 1.0. Keys are permanent character codes (FCC#####); value options are permanent codes (FCV#####), each with its name as title. Units are in x-unit. x-observed-by says what it takes to observe a character.",
  "input_schema": {
   "type": "object",
   "properties": {
@@ -40,7 +40,7 @@
      {
       "const": "FCV00031",
       "title": "Button",
-      "description": "very young"
+      "description": "The earliest stage, while still very young."
      },
      {
       "const": "FCV00032",
@@ -239,12 +239,12 @@
       {
        "const": "FCV00068",
        "title": "Conic",
-       "description": "cone"
+       "description": "Shaped like a cone."
       },
       {
        "const": "FCV00069",
        "title": "Conchate",
-       "description": "sea-shell"
+       "description": "Shaped like a sea shell."
       }
      ]
     },
@@ -267,22 +267,22 @@
      {
       "const": "FCV00070",
       "title": "Petaloid",
-      "description": "petal"
+      "description": "Shaped like a petal."
      },
      {
       "const": "FCV00071",
       "title": "Spathulate",
-      "description": "spatula"
+      "description": "Shaped like a spatula: broad and rounded at the end, narrowing toward the attachment."
      },
      {
       "const": "FCV00072",
       "title": "Dimidiate",
-      "description": "1/2 circle"
+      "description": "Semicircular in outline."
      },
      {
       "const": "FCV00073",
       "title": "Flabelliform",
-      "description": "fan-shaped"
+      "description": "Shaped like an open fan."
      }
     ],
     "x-code": "FCC00017",
@@ -665,11 +665,13 @@
       },
       {
        "const": "FCV00110",
-       "title": "Atomate"
+       "title": "Atomate",
+       "description": "Dotted with tiny shining points, as if finely powdered."
       },
       {
        "const": "FCV00111",
-       "title": "Micaceous"
+       "title": "Micaceous",
+       "description": "Bearing small glistening particles, like flakes of mica."
       },
       {
        "const": "FCV00112",
@@ -2197,7 +2199,7 @@
    },
    "FCC00117": {
     "title": "Annulus Position",
-    "description": "Height of annulus (or annular zone) on the stipe",
+    "description": "Where the ring, or ring zone, sits along the height of the stem.",
     "oneOf": [
      {
       "const": "FCV00240",
@@ -2227,7 +2229,7 @@
      {
       "const": "FCV00245",
       "title": "None",
-      "description": "Does not have annulus ring"
+      "description": "The stem has no ring."
      }
     ],
     "x-code": "FCC00117",
@@ -3898,7 +3900,7 @@
       {
        "const": "FCV00408",
        "title": "Fungicolous",
-       "description": "mushroom mycelia grow in other mushrooms"
+       "description": "Living on or in other fungi."
       }
      ]
     },
@@ -4414,7 +4416,7 @@
    },
    "FCC00270": {
     "title": "Atomate Structures",
-    "description": "Automate and micaceous structures",
+    "description": "Whether the surface is dotted with tiny shining points, so that it looks finely powdered.",
     "type": "string",
     "enum": [
      "present",
@@ -4432,7 +4434,7 @@
    },
    "FCC00271": {
     "title": "Micaceous Structures",
-    "description": "Automate and micaceous structures",
+    "description": "Whether the surface bears small glistening particles that look like flakes of mica.",
     "type": "string",
     "enum": [
      "present",
@@ -4516,7 +4518,6 @@
    },
    "FCC00655": {
     "title": "Peridial Segments",
-    "description": "the star?",
     "type": "string",
     "x-code": "FCC00655",
     "x-id": "https://fungalcharacters.org/id/FCC00655",
@@ -4613,7 +4614,6 @@
    },
    "FCC00661": {
     "title": "Ostiole",
-    "description": "The opening?",
     "type": "string",
     "x-code": "FCC00661",
     "x-id": "https://fungalcharacters.org/id/FCC00661",

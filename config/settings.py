@@ -208,7 +208,6 @@ DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
 # All on one page and the live CSV/JSON show it.
 # The site owner (Will): the only one who adds or removes site admins, and whose account other admins cannot change.
 SITE_OWNER_USERNAME = os.environ.get("SITE_OWNER_USERNAME", "will")
-SHOW_PROPOSALS = os.environ.get("SHOW_PROPOSALS", "0") == "1"
 RELEASE_PHOTO_FLAG_AND_SCHEMA = os.environ.get("RELEASE_PHOTO_FLAG_AND_SCHEMA", "0") == "1"
 # Describe -> iNaturalist / Mushroom Observer (Will, 2026-11-30): built, switched off.
 # Stage A: copy-and-paste notes after the collector has checked every value. Stage B: post to iNaturalist

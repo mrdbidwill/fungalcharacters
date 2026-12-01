@@ -1,7 +1,0 @@
-{% load i18n %}
-<section aria-labelledby="schema-proposal">
-<h2 id="schema-proposal">{% translate "Proposed for the next release: a schema for AI tools" %}</h2>
-<p class="note">{% translate "A proposal, not yet part of any release. It may change before it is published." %}</p>
-<p>{% translate "Built by script from the current release: every character with its permanent code (FCC#####), its allowed value options with their codes (FCV#####), units where they apply, and what it takes to observe it (visible in photos, needs microscope, field chemical test, laboratory analysis, smell or taste, measurement, or other). The tool definition holds only the characters a photo can show, so an AI fills in only those." %}</p>
-<ul>{% for f in files %}<li><a href="{% url 'characters:proposal_file' f.name %}" download>{{ f.name }}</a> <span class="muted small">({{ f.size|filesizeformat }})</span> — <strong>{{ f.title }}.</strong> {{ f.note }}</li>{% endfor %}</ul>
-</section>

@@ -35,7 +35,7 @@
     <dt>{% translate "Applies to" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
     {% if c.source %}<dt>{% translate "Source" %}</dt><dd>{{ c.source }}</dd>{% endif %}
     {% if c.comments %}<dt>{% translate "Comments" %}</dt><dd lang="en">{{ c.comments }}</dd>{% endif %}
-    {% if c.access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ c.access_label }}{% if flag_is_proposal %} <span class="muted">({% translate "proposal, not yet published" %})</span>{% endif %}<br><span class="muted small" lang="en">{{ c.access.reason }}</span></dd>{% endif %}
+    {% if c.access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ c.access_label }}<br><span class="muted small" lang="en">{{ c.access.reason }}</span></dd>{% endif %}
     <dt>{% translate "Added by" %}</dt><dd>{% if c.created_by %}{{ c.created_by }}{% else %}{% translate "release" %}{% endif %} · {% blocktranslate trimmed with created=c.created updated=c.updated %}created {{ created }}, updated {{ updated }}{% endblocktranslate %}</dd>
   </dl>
   {% if c.value_options %}

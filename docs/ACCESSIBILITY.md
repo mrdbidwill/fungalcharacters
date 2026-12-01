@@ -38,6 +38,8 @@ Checked in Chrome: "Expand all" opens and closes every section and Find reaches 
 JavaScript no button appears and each section still opens; at 390 px no page scrolls sideways.
 2026-12-01 (later): All on one page with A–Z links, letter headings and the photo-flag line, unfiltered and searched:
 **0 violations**, light and dark; no sideways scrolling at 390 px.
+2026-12-01 (release 1.4.0): Downloads and API with the "For AI tools" sections, Home, All on one page: **0 violations**,
+light and dark.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

@@ -36,8 +36,9 @@ SDD 1.1 (XML), README.md and CHANGELOG.md (with what changed since the previous 
 7. Update "latest" mentions (README.md).
 
 ## Schema and photo flag (approved and published, Will 2026-12-01)
-- `manage.py make_schema --release <version>` rebuilds the schema proposal in `data/proposals/schema/`; the test
-  `SchemaTests` fails if those files no longer match what the script makes.
+- From 1.4.0 each release includes `<stem>_schema.json` and `<stem>_photo_tool.json`, listed on Downloads and explained
+  there and on the API page. `manage.py make_schema --release <version> --out <folder>` rebuilds them from the
+  release's JSON file; `SchemaTests` fails if the release's files differ from what the script makes.
 - The flag is loaded on the server and `RELEASE_PHOTO_FLAG_AND_SCHEMA=1` is set (2026-12-01), so `make_release` writes
   `<stem>_schema.json` and `<stem>_photo_tool.json` with the release and adds the flag to the JSON and flat CSV.
   Admins correct the flag in the Django admin ("Photo access"); releases use the table.

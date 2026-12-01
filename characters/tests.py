@@ -1238,10 +1238,9 @@ class SchemaTests(TestCase):
     """The machine-readable schema (Will, 2026-11-30) is built from a release and matches it exactly."""
 
     def setUp(self):
-        from .photo_access import read_draft
-        from .schema import release_doc
-        self.doc = release_doc("1.3.0")
-        self.access = read_draft()
+        from .schema import release_access, release_doc
+        self.doc = release_doc("1.4.0")
+        self.access = release_access(self.doc)
 
     def test_counts_and_identifiers_match_the_release(self):
         from .schema import build_schema
@@ -1294,14 +1293,20 @@ class SchemaTests(TestCase):
         self.assertNotIn("FCC00019", tool["input_schema"]["properties"])   # Cap Width needs measurement
         self.assertIn("FCC00082", tool["input_schema"]["properties"])      # Gill Attachment
 
-    def test_committed_proposal_files_are_current(self):
-        """data/proposals/schema/ is what the script makes; it is never edited by hand."""
+    def test_release_files_are_what_the_script_makes(self):
+        """The schema files in release 1.4.0 are rebuilt exactly from its JSON file; never edited by hand."""
         import json
-        from .schema import PROPOSALS_DIR, build_photo_tool, build_schema
-        folder = PROPOSALS_DIR / "schema"
+        from django.conf import settings
+        from .schema import build_photo_tool, build_schema
+        folder = settings.BASE_DIR / "data" / "releases" / "1.4.0"
         for name, build in (("schema", build_schema), ("photo_tool", build_photo_tool)):
-            on_disk = json.loads((folder / f"fungal_characters_v1.3.0_{name}.json").read_text(encoding="utf-8"))
-            self.assertEqual(on_disk, json.loads(json.dumps(build(self.doc, self.access, proposal=True))))
+            on_disk = json.loads((folder / f"fungal_characters_v1.4.0_{name}.json").read_text(encoding="utf-8"))
+            self.assertEqual(on_disk, json.loads(json.dumps(build(self.doc, self.access))))
+        self.assertEqual(len(self.access), 748)
+
+    def test_a_character_without_a_value_type(self):
+        from .schema import value_schema
+        self.assertEqual(value_schema({"value_type": None, "unit": None, "value_options": []}), {"type": "string"})
 
     def test_value_shapes(self):
         from .schema import build_schema
@@ -1312,22 +1317,19 @@ class SchemaTests(TestCase):
         self.assertEqual(p["FCC00033"]["enum"], ["yes", "no"])
         self.assertEqual(p["FCC00307"]["x-unit"], "µm")
 
-    @override_settings(SHOW_PROPOSALS=False)
-    def test_pages_hide_the_proposal_unless_switched_on(self):
-        for url in ("/downloads/", "/api/"):
-            self.assertNotContains(self.client.get(url), "Proposed for the next release")
-        self.assertEqual(self.client.get("/downloads/proposal/fungal_characters_v1.3.0_schema.json").status_code, 404)
-
-    @override_settings(SHOW_PROPOSALS=True)
-    def test_pages_show_the_proposal_when_switched_on(self):
+    def test_downloads_and_api_explain_the_ai_files(self):
+        import datetime
+        from .models import Release
+        for url in ("/downloads/", "/api/"):                       # a release without the files: nothing to say
+            self.assertNotContains(self.client.get(url), "For AI tools")
+        Release.objects.create(version="1.4.0", released_at=datetime.date(2026, 12, 1))
         for url in ("/downloads/", "/api/"):
             r = self.client.get(url)
-            self.assertContains(r, "Proposed for the next release")
-            self.assertContains(r, "fungal_characters_v1.3.0_photo_tool.json")
+            self.assertContains(r, "For AI tools")
+            self.assertContains(r, "fungal_characters_v1.4.0_photo_tool.json")
             self.assertContains(r, "No advice about consumption.")
-        r = self.client.get("/downloads/proposal/fungal_characters_v1.3.0_schema.json")
-        self.assertEqual(r.status_code, 200)
-        self.assertEqual(self.client.get("/downloads/proposal/..%2Fphoto_access_draft.csv").status_code, 404)
+        self.assertEqual(self.client.get("/downloads/1.4.0/fungal_characters_v1.4.0_schema.json").status_code, 200)
+        self.assertContains(self.client.get("/"), "AI tools")
 
 
 class PhotoAccessTests(TestCase):
@@ -1663,19 +1665,13 @@ class OnePageAdditionsTests(TestCase):
         import json
         from django.core.management import call_command
         call_command("load_photo_access", stdout=io.StringIO())
-        with override_settings(SHOW_PROPOSALS=False, RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
+        with override_settings(RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
             self.assertNotContains(self.client.get("/characters/all/"), "What it takes to observe")
             self.assertNotIn(b"observed_by", self.client.get("/characters/all.csv").content)
             self.assertNotIn(b"observed_by", self.client.get("/characters/all.json").content)
-        with override_settings(SHOW_PROPOSALS=True, RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
+        with override_settings(RELEASE_PHOTO_FLAG_AND_SCHEMA=True):
             r = self.client.get("/characters/all/")
             self.assertContains(r, "What it takes to observe")
-            self.assertContains(r, "proposal, not yet published")
-            self.assertNotIn(b"observed_by", self.client.get("/characters/all.json").content)
-        with override_settings(SHOW_PROPOSALS=False, RELEASE_PHOTO_FLAG_AND_SCHEMA=True):
-            r = self.client.get("/characters/all/")
-            self.assertContains(r, "What it takes to observe")
-            self.assertNotContains(r, "proposal, not yet published")
             doc = json.loads(self.client.get("/characters/all.json").content)
             gill = next(c for c in doc["characters"] if c["code"] == "FCC00082")
             self.assertEqual(gill["observed_by"], "photo")
