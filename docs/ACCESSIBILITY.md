@@ -36,6 +36,8 @@ notes-only list): **0 violations**.
 result, Downloads and Home after the one-page list and "Expand all": 8 pages × 2 colour schemes, **0 violations**.
 Checked in Chrome: "Expand all" opens and closes every section and Find reaches text in the last one; without
 JavaScript no button appears and each section still opens; at 390 px no page scrolls sideways.
+2026-12-01 (later): All on one page with A–Z links, letter headings and the photo-flag line, unfiltered and searched:
+**0 violations**, light and dark; no sideways scrolling at 390 px.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

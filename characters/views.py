@@ -1119,10 +1119,28 @@ def one_page(request):
     elif fungus_name:
         characters = [c for c in characters if fungus_name in c["applies_to_fungus_types"]]
     characters = sorted(characters, key=lambda c: ((c["name"] or "").lower(), c["code"]))
-    characters = [{**c, "value_type_id": snap["value_type_ids"].get(c["code"])} for c in characters]
+    # The photo flag: shown once published, or marked as a proposal where proposals are shown (local development).
+    show_access = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA or settings.SHOW_PROPOSALS
+    # Names in the languages published on the site (other than English), as their translators wrote them.
+    other = {code: name for code, name in settings.LANGUAGES if code in settings.PUBLISHED_LANGUAGES and code != "en"}
+
+    def translations(labels):
+        return [(other[l["language"]], l["text"]) for l in labels if l["type"] == "name" and l["language"] in other]
+    rows, letters = [], []
+    for c in characters:
+        first = (c["name"] or "#")[:1].upper()
+        letter = first if first.isalpha() else "#"
+        new_letter = not letters or letters[-1] != letter
+        if new_letter:
+            letters.append(letter)
+        rows.append({**c, "value_type_id": snap["value_type_ids"].get(c["code"]), "letter": letter if new_letter else "",
+                     "translations": translations(c["labels"]),
+                     "value_options": [{**o, "translations": translations(o["labels"])} for o in c["value_options"]],
+                     "access": snap["access"].get(c["code"]) if show_access else None})
     filtered = bool(q or part_name or fungus == "all" or fungus_name)
     return render(request, "characters/one_page.html", {
-        "characters": characters, "built": snap["built"], "total": len(snap["doc"]["characters"]),
+        "characters": rows, "letters": letters, "flag_is_proposal": not settings.RELEASE_PHOTO_FLAG_AND_SCHEMA,
+        "built": snap["built"], "total": len(snap["doc"]["characters"]),
         "n_options": sum(len(c["value_options"]) for c in characters), "filtered": filtered, "q": q,
         "part_name": part_name, "fungus_name": fungus_name, "fungus_all": fungus == "all",
     })

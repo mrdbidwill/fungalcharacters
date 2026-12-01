@@ -203,7 +203,9 @@ ANTHROPIC_KEY_FILE = os.environ.get("ANTHROPIC_KEY_FILE", "/run/secrets/anthropi
 UPLOADS_DIR = os.environ.get("UPLOADS_DIR", str(BASE_DIR / "uploads"))
 DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
 # Proposals for the next release (Will, 2026-11-30), off until Will approves them:
-# show the schema proposal on the Downloads and API pages; put the photo flag and the schema files into releases.
+# show the schema proposal on the Downloads and API pages (and the photo flag, marked as a proposal, on All on one
+# page); RELEASE_PHOTO_FLAG_AND_SCHEMA: the flag is approved and public: releases carry it and the schema files, and
+# All on one page and the live CSV/JSON show it.
 SHOW_PROPOSALS = os.environ.get("SHOW_PROPOSALS", "0") == "1"
 RELEASE_PHOTO_FLAG_AND_SCHEMA = os.environ.get("RELEASE_PHOTO_FLAG_AND_SCHEMA", "0") == "1"
 # Describe -> iNaturalist / Mushroom Observer (Will, 2026-11-30): built, switched off.

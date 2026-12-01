@@ -21,10 +21,10 @@ from . import release
 NOTICE = ("Live data from https://fungalcharacters.org/: changes with every edit; not a release. To cite, use a "
           "release (https://fungalcharacters.org/downloads/). No advice about consumption.")
 CACHE_SECONDS = 7 * 24 * 3600
-FORMAT = 3   # raise when the snapshot's shape changes, so a deploy never serves an old one
+FORMAT = 4   # raise when the snapshot's shape changes, so a deploy never serves an old one
 CSV_FIELDS = ["character_code", "character", "scientific_name", "definition", "part", "observation_method",
               "value_type", "unit", "applies_to_fungus_types", "source", "comments", "created_by", "created",
-              "updated", "value_option_code", "value_option", "value_option_definition", "value_option_comments",
+              "updated", "observed_by", "observed_by_reason", "value_option_code", "value_option", "value_option_definition", "value_option_comments",
               "value_option_created_by", "value_option_created", "value_option_updated"]
 
 
@@ -40,6 +40,8 @@ def fingerprint():
                     "coalesce(string_agg(item_type || ':' || item_id, ',' ORDER BY item_type, item_id) "
                     "FILTER (WHERE is_hidden), '') FROM characters_itemmeta")
         parts.append(repr(cur.fetchone()))
+        cur.execute("SELECT count(*), max(updated_at) FROM characters_photoaccess")
+        parts.append(repr(cur.fetchone()))
         cur.execute("SELECT coalesce(md5(string_agg(id || '=' || username, ',' ORDER BY id)), '') FROM auth_user "
                     "WHERE id IN (SELECT created_by_id FROM characters_itemmeta WHERE created_by_id IS NOT NULL)")
         parts.append(repr(cur.fetchone()))
@@ -50,12 +52,22 @@ def _day(value):
     return value.date().isoformat() if value else None
 
 
-def build():
-    """A fresh snapshot: {"built", "doc", "csv"}."""
+def photo_access():
+    """{code: {"access", "label", "reason"}} from the website table (the photo flag); {} if not loaded."""
+    from .models import PhotoAccess
+    from .photo_access import LABELS_EN
+    return {code: {"access": access, "label": LABELS_EN[access], "reason": reason}
+            for code, access, reason in PhotoAccess.objects.values_list("character__code", "access", "reason")}
+
+
+def build(published=False):
+    """A fresh snapshot: {"built", "doc", "csv", "value_type_ids", "access"}. The photo flag goes into the JSON and
+    CSV only once it is published (settings.RELEASE_PHOTO_FLAG_AND_SCHEMA)."""
     from .models import ItemMeta
     data = release.read_tables()
     release.drop_hidden(data)
-    views = release.build_views(data)
+    access = photo_access()
+    views = release.build_views(data, access if published else None)
     built = timezone.now()
     doc = release.json_doc(data, views, "live", None)
     doc.update({"generated": built.isoformat(timespec="seconds"), "notice": NOTICE})
@@ -71,7 +83,8 @@ def build():
                 "updated": _day(row["updated_at"])}
 
     out = io.StringIO()
-    writer = csv.DictWriter(out, fieldnames=CSV_FIELDS)
+    fields = CSV_FIELDS if published else [f for f in CSV_FIELDS if not f.startswith("observed_by")]
+    writer = csv.DictWriter(out, fieldnames=fields)
     writer.writeheader()
     for c in doc["characters"]:
         c.update(credit("MrCharacter", c["code"]))
@@ -83,6 +96,8 @@ def build():
                 "applies_to_fungus_types": ", ".join(c["applies_to_fungus_types"]) or "All",
                 "source": c["source"], "comments": c["comments"], "created_by": c["created_by"],
                 "created": c["created"], "updated": c["updated"]}
+        if published:
+            base.update({"observed_by": c.get("observed_by"), "observed_by_reason": c.get("observed_by_reason")})
         for o in c["value_options"] or [None]:
             writer.writerow({**base, **({
                 "value_option_code": o["code"], "value_option": o["name"], "value_option_definition": o["definition"],
@@ -90,14 +105,16 @@ def build():
                 "value_option_created": o["created"], "value_option_updated": o["updated"]} if o else {})})
     value_type_ids = {c["code"]: c["display_option_id"] for c in data["mr_characters"]}
     return {"built": built, "doc": doc, "csv": "\ufeff" + out.getvalue(),   # BOM: Excel and Numbers read UTF-8
-            "value_type_ids": value_type_ids}
+            "value_type_ids": value_type_ids, "access": access}
 
 
 def snapshot():
-    key = f"onepage:{FORMAT}:{fingerprint()}"
+    from django.conf import settings
+    published = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA
+    key = f"onepage:{FORMAT}:{int(published)}:{fingerprint()}"
     snap = cache.get(key)
     if snap is None:
-        snap = build()
+        snap = build(published)
         cache.set(key, snap, CACHE_SECONDS)
     return snap
 

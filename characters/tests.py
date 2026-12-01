@@ -1612,3 +1612,49 @@ class OnePageTests(TestCase):
 def json_dumps(doc):
     import json
     return json.dumps(doc, ensure_ascii=False)
+
+
+class OnePageAdditionsTests(TestCase):
+    """A–Z jump links, names in published languages, and the photo flag behind its switch (Will, 2026-12-01)."""
+
+    def setUp(self):
+        from django.core.cache import cache
+        cache.clear()
+
+    def test_letters(self):
+        r = self.client.get("/characters/all/").content.decode()
+        self.assertIn('aria-label="Jump to a letter"', r)
+        self.assertIn('href="#letter-C"', r)
+        self.assertIn('<h2 class="letter" id="letter-C">C</h2>', r)
+        self.assertEqual(r.count('class="letter"'), r.count('href="#letter-'))   # every link has its target
+
+    def test_names_in_published_languages_only(self):
+        c = Character.objects.get(code="FCC00019")
+        Label.objects.create(labelable_type=CHARACTER_TYPE, labelable_id=c.pk, language="es", label_type="name",
+                             text="Anchura del sombrero")
+        with override_settings(PUBLISHED_LANGUAGES=["en"]):
+            self.assertNotContains(self.client.get("/characters/all/"), "Anchura del sombrero")
+        with override_settings(PUBLISHED_LANGUAGES=["en", "es"]):
+            self.assertContains(self.client.get("/characters/all/"), "Anchura del sombrero")
+
+    def test_photo_flag_only_when_switched_on(self):
+        import json
+        from django.core.management import call_command
+        call_command("load_photo_access", stdout=io.StringIO())
+        with override_settings(SHOW_PROPOSALS=False, RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
+            self.assertNotContains(self.client.get("/characters/all/"), "What it takes to observe")
+            self.assertNotIn(b"observed_by", self.client.get("/characters/all.csv").content)
+            self.assertNotIn(b"observed_by", self.client.get("/characters/all.json").content)
+        with override_settings(SHOW_PROPOSALS=True, RELEASE_PHOTO_FLAG_AND_SCHEMA=False):
+            r = self.client.get("/characters/all/")
+            self.assertContains(r, "What it takes to observe")
+            self.assertContains(r, "proposal, not yet published")
+            self.assertNotIn(b"observed_by", self.client.get("/characters/all.json").content)
+        with override_settings(SHOW_PROPOSALS=False, RELEASE_PHOTO_FLAG_AND_SCHEMA=True):
+            r = self.client.get("/characters/all/")
+            self.assertContains(r, "What it takes to observe")
+            self.assertNotContains(r, "proposal, not yet published")
+            doc = json.loads(self.client.get("/characters/all.json").content)
+            gill = next(c for c in doc["characters"] if c["code"] == "FCC00082")
+            self.assertEqual(gill["observed_by"], "photo")
+            self.assertIn(b"observed_by_reason", self.client.get("/characters/all.csv").content)
