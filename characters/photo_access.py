@@ -28,7 +28,7 @@ LABELS_EN = {PHOTO: "Visible in photos", MICROSCOPE: "Needs microscope", FIELD_C
              LABORATORY: "Needs laboratory analysis",
              SMELL_TASTE: "Needs smell or taste", MEASUREMENT: "Needs measurement", OTHER: "Other"}
 DRAFT_FILE = settings.BASE_DIR / "data" / "proposals" / "photo_access_draft.csv"
-FIELDS = ["code", "name", "access", "reason", "doubtful"]
+FIELDS = ["code", "name", "access", "reason", "doubtful", "checked"]
 
 BY_METHOD = {
     "Admin": (OTHER, "Record keeping about the collection, not a feature of the fungus."),
@@ -68,64 +68,69 @@ RANGE = "A range compiled from records of many finds, not one reading."
 NOT_SEEN = "Known from records or study, not from the fungus itself."
 
 # Exceptions to the rules above: code -> (access, reason, doubtful).
+# The 70 doubtful cases were settled on 2026-12-01: Will approved Claude's recommendations for the first batch
+# (CHECKED_BY_WILL) and asked Claude to apply the same logic to the rest: "Visible in photos" when a photo can show it
+# (the AI leaves it out when the photos do not); otherwise what judging it needs (touch, watching over time, more than
+# one find, a microscope). Only CHECKED_BY_WILL count as checked by a person; all still get full verification before
+# publishing.
 EXCEPTIONS = {
     # Whole fungus
-    "FCC00012": (PHOTO, "How many fruitbodies are present; a wide photo of the site shows part of it.", True),
+    "FCC00012": (PHOTO, "How many fruitbodies are present; a wide photo of the site shows part of it.", False),
     "FCC00014": (OTHER, NOT_SEEN, False),
     "FCC00205": (OTHER, "A video file, not a character read from the fungus.", False),
     "FCC00236": (OTHER, "A photo file, not a character read from the fungus.", False),
     "FCC00237": (OTHER, "A photo file, not a character read from the fungus.", False),
     "FCC00231": (OTHER, TIME, False),
-    "FCC00234": (PHOTO, BRUISE, True),
-    "FCC00235": (PHOTO, BRUISE, True),
-    "FCC00239": (OTHER, "Needs darkness; a long-exposure photo in the dark may show it.", True),
+    "FCC00234": (PHOTO, BRUISE, False),
+    "FCC00235": (PHOTO, BRUISE, False),
+    "FCC00239": (OTHER, "Needs darkness; a long-exposure photo in the dark may show it.", False),
     "FCC00240": (OTHER, TIME, False),
     "FCC00249": (OTHER, TIME, False),
     "FCC00250": (OTHER, TIME, False),
-    "FCC00255": (PHOTO, "Aborted fruitbodies can be seen if present, but may be mistaken for young ones.", True),
+    "FCC00255": (PHOTO, "Aborted fruitbodies can be seen if present, but may be mistaken for young ones.", False),
     "FCC00260": (OTHER, NOT_SEEN, False),
-    "FCC00720": (OTHER, "Needs observing over years, or growth layers seen in a cut section.", True),
+    "FCC00720": (OTHER, "Needs observing over years, or growth layers seen in a cut section.", False),
     "FCC00731": (OTHER, HANDLING, False),
     # Cap
-    "FCC00028": (PHOTO, BRUISE, True),
-    "FCC00029": (PHOTO, MOISTURE, True),
-    "FCC00030": (PHOTO, MOISTURE, True),
-    "FCC00031": (PHOTO, "Shine shows in photos, but tackiness or slime is usually checked by touch.", True),
-    "FCC00032": (PHOTO, MOISTURE, True),
+    "FCC00028": (PHOTO, BRUISE, False),
+    "FCC00029": (PHOTO, MOISTURE, False),
+    "FCC00030": (PHOTO, MOISTURE, False),
+    "FCC00031": (OTHER, "Most options (viscid, glutinous, greasy) are judged by touch; shine alone cannot tell them apart.", False),
+    "FCC00032": (PHOTO, MOISTURE, False),
     "FCC00037": (OTHER, HANDLING, False),
     "FCC00051": (OTHER, HANDLING, False),
     "FCC00053": (OTHER, HANDLING, False),
-    "FCC00058": (PHOTO, MOISTURE, True),
-    "FCC00059": (PHOTO, MOISTURE, True),
+    "FCC00058": (PHOTO, MOISTURE, False),
+    "FCC00059": (PHOTO, MOISTURE, False),
     "FCC00062": (PHOTO, "A visible burn-like darkening of the surface.", False),
     # Latex
-    "FCC00068": (PHOTO, BRUISE, True),
-    "FCC00071": (PHOTO, BRUISE, True),
+    "FCC00068": (PHOTO, BRUISE, False),
+    "FCC00071": (PHOTO, BRUISE, False),
     # Gills
-    "FCC00085": (MICROSCOPE, "Whether gills make spores is confirmed by microscope or a spore print.", True),
-    "FCC00086": (MICROSCOPE, "Whether gills make spores is confirmed by microscope or a spore print.", True),
-    "FCC00102": (PHOTO, "Waxy look shows in photos; the feel needs touch.", True),
-    "FCC00103": (PHOTO, "Dry look shows in photos; the feel needs touch.", True),
+    "FCC00085": (MICROSCOPE, "Whether gills make spores is confirmed by microscope or a spore print.", False),
+    "FCC00086": (MICROSCOPE, "Whether gills make spores is confirmed by microscope or a spore print.", False),
+    "FCC00102": (OTHER, "No definition; waxiness is usually judged by feel.", False),
+    "FCC00103": (PHOTO, "Dry look shows in photos; the feel needs touch.", False),
     # Veil
     "FCC00113": (OTHER, HANDLING, False),
-    "FCC00115": (OTHER, TIME, True),
-    "FCC00120": (OTHER, TIME, True),
+    "FCC00115": (OTHER, TIME, False),
+    "FCC00120": (OTHER, TIME, False),
     "FCC00124": (OTHER, HANDLING, False),
-    "FCC00125": (OTHER, TIME, True),
-    "FCC00130": (OTHER, TIME, True),
-    "FCC00135": (OTHER, TIME, True),
+    "FCC00125": (OTHER, TIME, False),
+    "FCC00130": (OTHER, TIME, False),
+    "FCC00135": (OTHER, TIME, False),
     # Stem
-    "FCC00151": (PHOTO, BRUISE, True),
-    "FCC00152": (PHOTO, BRUISE, True),
-    "FCC00153": (PHOTO, MOISTURE, True),
-    "FCC00154": (PHOTO, MOISTURE, True),
+    "FCC00151": (PHOTO, BRUISE, False),
+    "FCC00152": (PHOTO, BRUISE, False),
+    "FCC00153": (PHOTO, MOISTURE, False),
+    "FCC00154": (PHOTO, MOISTURE, False),
     "FCC00156": (OTHER, HANDLING, False),
     "FCC00191": (OTHER, HANDLING, False),
     "FCC00199": (PHOTO, "A visible burn-like darkening of the surface.", False),
     # Habitat and ecology
     "FCC00206": (PHOTO, "Visible if the photos show the surroundings.", False),
-    "FCC00209": (PHOTO, "Visible if the photos show the trees; identifying them may need more.", True),
-    "FCC00210": (PHOTO, "A nearby plant can be seen, but an association needs more than one find.", True),
+    "FCC00209": (PHOTO, "Visible if the photos show the trees; identifying them may need more.", False),
+    "FCC00210": (OTHER, "An association needs more than one find; a photo shows only what grows nearby.", False),
     "FCC00211": (OTHER, NOT_SEEN, False),
     "FCC00212": (OTHER, NOT_SEEN, False),
     "FCC00213": (OTHER, NOT_SEEN, False),
@@ -134,20 +139,20 @@ EXCEPTIONS = {
     "FCC00216": (OTHER, NOT_SEEN, False),
     "FCC00220": (OTHER, "Needs examining the soil.", False),
     "FCC00225": (OTHER, NOT_SEEN, False),
-    "FCC00241": (PHOTO, "Visible if the photos show the fungus in water.", True),
-    "FCC00242": (OTHER, "Needs knowing the site's recent snowmelt; sometimes visible as nearby snow.", True),
-    "FCC00243": (OTHER, "Needs knowing the site's fire history; sometimes visible as burnt ground.", True),
+    "FCC00241": (PHOTO, "Visible if the photos show the fungus in water.", False),
+    "FCC00242": (OTHER, "Needs knowing the site's recent snowmelt; sometimes visible as nearby snow.", False),
+    "FCC00243": (OTHER, "Needs knowing the site's fire history; sometimes visible as burnt ground.", False),
     # Pores and tubes
-    "FCC00723": (PHOTO, "Visible in a photo of the cut tube layer.", True),
+    "FCC00723": (PHOTO, "Visible in a photo of the cut tube layer.", False),
     "FCC00724": (OTHER, HANDLING, False),
     # Low magnification
-    "FCC00267": (PHOTO, CLOSE, True),
-    "FCC00268": (PHOTO, CLOSE, True),
-    "FCC00269": (PHOTO, CLOSE, True),
-    "FCC00270": (PHOTO, CLOSE, True),
-    "FCC00271": (PHOTO, CLOSE, True),
+    "FCC00267": (PHOTO, CLOSE, False),
+    "FCC00268": (PHOTO, CLOSE, False),
+    "FCC00269": (PHOTO, CLOSE, False),
+    "FCC00270": (PHOTO, CLOSE, False),
+    "FCC00271": (PHOTO, CLOSE, False),
     # Gasteroid structures
-    "FCC00691": (PHOTO, "Hairs on the surface; a close-up may show them, small ones need a lens.", True),
+    "FCC00691": (PHOTO, "Hairs on the surface; a close-up may show them, small ones need a lens.", False),
     # Chemical analysis records that are not themselves results
     "FCC00408": (OTHER, "Records how a laboratory test was made.", False),
     "FCC00409": (OTHER, "Records what was tested.", False),
@@ -157,47 +162,51 @@ EXCEPTIONS = {
     "FCC00233": (OTHER, "Fragile, normal or tough: found by handling.", False),
     "FCC00189": (PHOTO, "How the surface tissue looks (peeling up or down).", False),
     "FCC00204": (OTHER, TIME, False),
-    "FCC00109": (OTHER, TIME, True),
-    "FCC00111": (OTHER, TIME, True),
-    "FCC00261": (PHOTO, "Flesh thickness shows in a photo of a cut fruitbody.", True),
-    "FCC00049": (PHOTO, "Striations can be counted in a clear photo.", True),
-    "FCC00184": (PHOTO, "Striations can be counted in a clear photo.", True),
+    "FCC00109": (OTHER, TIME, False),
+    "FCC00111": (OTHER, TIME, False),
+    "FCC00261": (PHOTO, "Flesh thickness shows in a photo of a cut fruitbody.", False),
+    "FCC00049": (PHOTO, "Striations can be counted in a clear photo.", False),
+    "FCC00184": (PHOTO, "Striations can be counted in a clear photo.", False),
     "FCC00217": (OTHER, "Where it was found (GPS); recorded by the collector, not seen in the fungus.", False),
     "FCC00218": (OTHER, "Where it was found (GPS); recorded by the collector, not seen in the fungus.", False),
     "FCC00219": (OTHER, "Where it was found (GPS); recorded by the collector, not seen in the fungus.", False),
-    "FCC00207": (PHOTO, "Its definition covers habitat and substrate, which photos of the surroundings show; the name suggests more.", True),
-    "FCC00066": (PHOTO, LATEX, True),
-    "FCC00067": (PHOTO, LATEX, True),
-    "FCC00070": (PHOTO, LATEX, True),
-    "FCC00073": (PHOTO, LATEX, True),
+    "FCC00207": (PHOTO, "Its definition covers habitat and substrate, which photos of the surroundings show; the name suggests more.", False),
+    "FCC00066": (PHOTO, LATEX, False),
+    "FCC00067": (PHOTO, LATEX, False),
+    "FCC00070": (OTHER, "How much latex flows is judged by watching the cut; a photo shows only a moment of it.", False),
+    "FCC00073": (OTHER, "How much latex flows is judged by watching the cut; a photo shows only a moment of it.", False),
     "FCC00081": (OTHER, "Found by lifting the thread with a needle or forceps.", False),
-    "FCC00095": (PHOTO, "The edge color shows in a close-up; whether cystidia cause it needs a microscope.", True),
-    "FCC00101": (PHOTO, "The edge color shows in a close-up; whether cystidia cause it needs a microscope.", True),
-    "FCC00060": (PHOTO, "Visible if the cuticle is peeled or the cap carefully cut, then photographed.", True),
-    "FCC00055": (PHOTO, CUT, True),
-    "FCC00099": (PHOTO, CUT, True),
-    "FCC00198": (PHOTO, CUT, True),
-    "FCC00133": (PHOTO, "Presence shows in photos; transitional attributes need several ages.", True),
-    "FCC00738": (PHOTO, "Most options are visible; Soft and Hard need touch.", True),
-    "FCC00742": (OTHER, "No definition: for polypores texture usually means the feel (corky, leathery, woody).", True),
-    "FCC00264": (PHOTO, UNDEFINED_TEXTURE, True),
-    "FCC00266": (PHOTO, UNDEFINED_TEXTURE, True),
-    "FCC00682": (PHOTO, "A small cord inside a peridiole; needs a hand lens or dissection.", True),
-    "FCC00244": (OTHER, RANGE, True),
-    "FCC00245": (OTHER, RANGE, True),
-    "FCC00246": (OTHER, RANGE, True),
-    "FCC00247": (OTHER, RANGE, True),
-    "FCC00238": (OTHER, "Needs an ultraviolet lamp; a photo taken under UV would show it.", True),
+    "FCC00095": (MICROSCOPE, "Its definition says the edge color comes from cheilocystidia, which a microscope confirms.", False),
+    "FCC00101": (MICROSCOPE, "Its definition says the edge color is not from cystidia, which a microscope confirms.", False),
+    "FCC00060": (PHOTO, "Visible if the cuticle is peeled or the cap carefully cut, then photographed.", False),
+    "FCC00055": (PHOTO, CUT, False),
+    "FCC00099": (PHOTO, CUT, False),
+    "FCC00198": (PHOTO, CUT, False),
+    "FCC00133": (OTHER, "Presence of a volva shows in photos; its transitional attributes need several ages.", False),
+    "FCC00738": (PHOTO, "Most options are visible; Soft and Hard need touch.", False),
+    "FCC00742": (OTHER, "No definition: for polypores texture usually means the feel (corky, leathery, woody).", False),
+    "FCC00264": (OTHER, "No definition: texture may mean the feel, which photos cannot show.", False),
+    "FCC00266": (OTHER, "No definition: texture may mean the feel, which photos cannot show.", False),
+    "FCC00682": (PHOTO, "A small cord inside a peridiole; needs a hand lens or dissection.", False),
+    "FCC00244": (OTHER, RANGE, False),
+    "FCC00245": (OTHER, RANGE, False),
+    "FCC00246": (OTHER, RANGE, False),
+    "FCC00247": (OTHER, RANGE, False),
+    "FCC00238": (OTHER, "Needs an ultraviolet lamp; a photo taken under UV would show it.", False),
     "FCC00061": (OTHER, HANDLING, False),
     "FCC00258": (OTHER, "Known from several collections, never from one find.", False),
     "FCC00421": (LABORATORY, "Needs DNA sequencing.", False),
     "FCC00425": (LABORATORY, "Needs DNA sequencing.", False),
     "FCC00313": (OTHER, "Records how the spores were measured.", False),
     "FCC00314": (OTHER, "Records how many spores were measured.", False),
-    "FCC00040": (PHOTO, SURFACE, True),
-    "FCC00097": (PHOTO, SURFACE, True),
-    "FCC00155": (PHOTO, SURFACE, True),
+    "FCC00040": (PHOTO, SURFACE, False),
+    "FCC00097": (PHOTO, SURFACE, False),
+    "FCC00155": (PHOTO, SURFACE, False),
 }
+
+# Seen and approved by Will himself (2026-12-01, first batch of the doubtful cases).
+CHECKED_BY_WILL = {"FCC00028", "FCC00151", "FCC00152", "FCC00234", "FCC00235", "FCC00068", "FCC00071", "FCC00066",
+                   "FCC00067", "FCC00070", "FCC00073"}
 
 VISIBLE = {
     "color": "A color, visible in good photos (light and camera can shift it).",
@@ -230,8 +239,8 @@ def draft(character):
 
 
 def draft_all(release_doc):
-    return [{"code": c["code"], "name": c["name"], **dict(zip(("access", "reason", "doubtful"), draft(c)))}
-            for c in release_doc["characters"]]
+    return [{"code": c["code"], "name": c["name"], **dict(zip(("access", "reason", "doubtful"), draft(c))),
+             "checked": c["code"] in CHECKED_BY_WILL} for c in release_doc["characters"]]
 
 
 def write_draft(rows, path=DRAFT_FILE):
@@ -240,13 +249,14 @@ def write_draft(rows, path=DRAFT_FILE):
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         for r in rows:
-            w.writerow(dict(r, doubtful="yes" if r["doubtful"] else ""))
+            w.writerow(dict(r, doubtful="yes" if r["doubtful"] else "", checked="yes" if r.get("checked") else ""))
 
 
 def read_draft(path=DRAFT_FILE):
-    """{code: {"access", "reason", "doubtful"}} from the draft file; {} if there is none."""
+    """{code: {"access", "reason", "doubtful", "checked"}} from the draft file; {} if there is none."""
     if not path.exists():
         return {}
     with open(path, encoding="utf-8") as f:
-        return {r["code"]: {"access": r["access"], "reason": r["reason"], "doubtful": r["doubtful"] == "yes"}
+        return {r["code"]: {"access": r["access"], "reason": r["reason"], "doubtful": r["doubtful"] == "yes",
+                           "checked": r.get("checked") == "yes"}
                 for r in csv.DictReader(f)}

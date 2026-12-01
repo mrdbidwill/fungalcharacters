@@ -850,9 +850,9 @@
    "x-part": "Cap",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "Shine shows in photos, but tackiness or slime is usually checked by touch."
+    "key": "other",
+    "label": "Other",
+    "reason": "Most options (viscid, glutinous, greasy) are judged by touch; shine alone cannot tell them apart."
    }
   },
   "FCC00032": {
@@ -1970,9 +1970,9 @@
    "x-part": "Latex",
    "x-value-type": "abundance",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    "key": "other",
+    "label": "Other",
+    "reason": "How much latex flows is judged by watching the cut; a photo shows only a moment of it."
    }
   },
   "FCC00071": {
@@ -2012,9 +2012,9 @@
    "x-part": "Latex",
    "x-value-type": "abundance",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
+    "key": "other",
+    "label": "Other",
+    "reason": "How much latex flows is judged by watching the cut; a photo shows only a moment of it."
    }
   },
   "FCC00074": {
@@ -2590,9 +2590,9 @@
     "Gills"
    ],
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
+    "key": "microscope",
+    "label": "Needs microscope",
+    "reason": "Its definition says the edge color comes from cheilocystidia, which a microscope confirms."
    }
   },
   "FCC00096": {
@@ -2782,9 +2782,9 @@
     "Gills"
    ],
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
+    "key": "microscope",
+    "label": "Needs microscope",
+    "reason": "Its definition says the edge color is not from cystidia, which a microscope confirms."
    }
   },
   "FCC00102": {
@@ -2803,9 +2803,9 @@
     "Gills"
    ],
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "Waxy look shows in photos; the feel needs touch."
+    "key": "other",
+    "label": "Other",
+    "reason": "No definition; waxiness is usually judged by feel."
    }
   },
   "FCC00103": {
@@ -3557,9 +3557,9 @@
    "x-part": "Veil",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "Presence shows in photos; transitional attributes need several ages."
+    "key": "other",
+    "label": "Other",
+    "reason": "Presence of a volva shows in photos; its transitional attributes need several ages."
    }
   },
   "FCC00134": {
@@ -5414,9 +5414,9 @@
    "x-part": "Habitat and Ecology",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "A nearby plant can be seen, but an association needs more than one find."
+    "key": "other",
+    "label": "Other",
+    "reason": "An association needs more than one find; a photo shows only what grows nearby."
    }
   },
   "FCC00211": {
@@ -6416,9 +6416,9 @@
    "x-part": "Rhizomorph",
    "x-value-type": "text_box_string",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
+    "key": "other",
+    "label": "Other",
+    "reason": "No definition: texture may mean the feel, which photos cannot show."
    }
   },
   "FCC00265": {
@@ -6442,9 +6442,9 @@
    "x-part": "Mycelium",
    "x-value-type": "radio",
    "x-observed-by": {
-    "key": "photo",
-    "label": "Visible in photos",
-    "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
+    "key": "other",
+    "label": "Other",
+    "reason": "No definition: texture may mean the feel, which photos cannot show."
    }
   },
   "FCC00267": {

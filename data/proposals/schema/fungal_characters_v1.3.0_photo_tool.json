@@ -411,55 +411,6 @@
      "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
     }
    },
-   "FCC00031": {
-    "title": "Cap Surface Wetness",
-    "description": "Wetness of pilei surfaces (Dry, Moist, Glutinous, Gelatinous, Viscid, Subviscid, etc.)",
-    "oneOf": [
-     {
-      "const": "FCV00074",
-      "title": "Dry"
-     },
-     {
-      "const": "FCV00075",
-      "title": "Moist"
-     },
-     {
-      "const": "FCV00076",
-      "title": "Glutinous",
-      "description": "slimy"
-     },
-     {
-      "const": "FCV00077",
-      "title": "Gelatinous"
-     },
-     {
-      "const": "FCV00078",
-      "title": "Viscid"
-     },
-     {
-      "const": "FCV00079",
-      "title": "Subviscid"
-     },
-     {
-      "const": "FCV00080",
-      "title": "Other"
-     },
-     {
-      "const": "FCV00081",
-      "title": "Lubricous (greasy)"
-     }
-    ],
-    "x-code": "FCC00031",
-    "x-id": "https://fungalcharacters.org/id/FCC00031",
-    "x-scientific-name": "Pileus Surface Wetness",
-    "x-part": "Cap",
-    "x-value-type": "radio",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "Shine shows in photos, but tackiness or slime is usually checked by touch."
-    }
-   },
    "FCC00032": {
     "title": "Cap Hygrophanous",
     "description": "Hygrophanous or non-hygrophanous pileus",
@@ -1397,20 +1348,6 @@
      "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
     }
    },
-   "FCC00070": {
-    "title": "Cap Latex Abundance",
-    "type": "string",
-    "x-code": "FCC00070",
-    "x-id": "https://fungalcharacters.org/id/FCC00070",
-    "x-scientific-name": "Pileus Latex Abundance",
-    "x-part": "Latex",
-    "x-value-type": "abundance",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
-    }
-   },
    "FCC00071": {
     "title": "Stem Latex Color After Exposure",
     "type": "string",
@@ -1423,20 +1360,6 @@
      "key": "photo",
      "label": "Visible in photos",
      "reason": "Visible only if the photos show a bruised, handled or cut area after the color has had time to change."
-    }
-   },
-   "FCC00073": {
-    "title": "Stem Latex Abundance",
-    "type": "string",
-    "x-code": "FCC00073",
-    "x-id": "https://fungalcharacters.org/id/FCC00073",
-    "x-scientific-name": "Stipe Latex Abundance",
-    "x-part": "Latex",
-    "x-value-type": "abundance",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "Visible only in a photo taken right after a fresh cut; a photo cannot show that latex is absent."
     }
    },
    "FCC00074": {
@@ -1929,28 +1852,6 @@
      "reason": "A visible feature of the fungus or its surroundings."
     }
    },
-   "FCC00095": {
-    "title": "Gill Edge Color Differs (Cheilocystidia)",
-    "description": "Gill edges (gill margins) exhibit a nuanced color from the rest of the gill tissue, due to cheilocystidia cells",
-    "type": "string",
-    "enum": [
-     "present",
-     "absent"
-    ],
-    "x-code": "FCC00095",
-    "x-id": "https://fungalcharacters.org/id/FCC00095",
-    "x-scientific-name": "Lamellae Edge Color Differs (Cheilocystidia)",
-    "x-part": "Gills",
-    "x-value-type": "boolean_present_absent",
-    "x-only-for": [
-     "Gills"
-    ],
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
-    }
-   },
    "FCC00096": {
     "title": "Gill Edge Color",
     "description": "Gill edges (gill margins) exhibit a nuanced color from the rest of the gill tissue, due to cheilocystidia cells",
@@ -2110,58 +2011,6 @@
      "key": "photo",
      "label": "Visible in photos",
      "reason": "A visible feature of the fungus or its surroundings."
-    }
-   },
-   "FCC00101": {
-    "title": "Gill Edge Pigmented (Not Cystidia)",
-    "description": "Partially or completely pigmented lamellar edges (nuanced from rest of lamellae) NOT as a result of cystidia appearance",
-    "oneOf": [
-     {
-      "const": "FCV00232",
-      "title": "None"
-     },
-     {
-      "const": "FCV00233",
-      "title": "Partially"
-     },
-     {
-      "const": "FCV00234",
-      "title": "Completely"
-     }
-    ],
-    "x-code": "FCC00101",
-    "x-id": "https://fungalcharacters.org/id/FCC00101",
-    "x-scientific-name": "Lamellae Edge Pigmented (Not Cystidia)",
-    "x-part": "Gills",
-    "x-value-type": "radio",
-    "x-only-for": [
-     "Gills"
-    ],
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "The edge color shows in a close-up; whether cystidia cause it needs a microscope."
-    }
-   },
-   "FCC00102": {
-    "title": "Gills Waxy",
-    "type": "string",
-    "enum": [
-     "yes",
-     "no"
-    ],
-    "x-code": "FCC00102",
-    "x-id": "https://fungalcharacters.org/id/FCC00102",
-    "x-scientific-name": "Lamellae Waxy",
-    "x-part": "Gills",
-    "x-value-type": "boolean_yes_no",
-    "x-only-for": [
-     "Gills"
-    ],
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "Waxy look shows in photos; the feel needs touch."
     }
    },
    "FCC00103": {
@@ -2707,20 +2556,6 @@
      "key": "photo",
      "label": "Visible in photos",
      "reason": "A visible feature of the fungus or its surroundings."
-    }
-   },
-   "FCC00133": {
-    "title": "Volva Transitional Attributes",
-    "description": "Presence or absence of volva and related transitional attributes",
-    "type": "string",
-    "x-code": "FCC00133",
-    "x-id": "https://fungalcharacters.org/id/FCC00133",
-    "x-part": "Veil",
-    "x-value-type": "text_box_string",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "Presence shows in photos; transitional attributes need several ages."
     }
    },
    "FCC00136": {
@@ -4172,19 +4007,6 @@
      "reason": "Visible if the photos show the trees; identifying them may need more."
     }
    },
-   "FCC00210": {
-    "title": "Plant Association",
-    "type": "string",
-    "x-code": "FCC00210",
-    "x-id": "https://fungalcharacters.org/id/FCC00210",
-    "x-part": "Habitat and Ecology",
-    "x-value-type": "radio",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "A nearby plant can be seen, but an association needs more than one find."
-    }
-   },
    "FCC00226": {
     "title": "Sclerotia",
     "description": "Presence or absence of sclerotia and/or pseudosclerotia",
@@ -4527,19 +4349,6 @@
      "reason": "A color, visible in good photos (light and camera can shift it)."
     }
    },
-   "FCC00264": {
-    "title": "Rhizomorph Texture",
-    "type": "string",
-    "x-code": "FCC00264",
-    "x-id": "https://fungalcharacters.org/id/FCC00264",
-    "x-part": "Rhizomorph",
-    "x-value-type": "text_box_string",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
-    }
-   },
    "FCC00265": {
     "title": "Mycelium Color (Field)",
     "type": "string",
@@ -4551,19 +4360,6 @@
      "key": "photo",
      "label": "Visible in photos",
      "reason": "A color, visible in good photos (light and camera can shift it)."
-    }
-   },
-   "FCC00266": {
-    "title": "Mycelium Texture (Field)",
-    "type": "string",
-    "x-code": "FCC00266",
-    "x-id": "https://fungalcharacters.org/id/FCC00266",
-    "x-part": "Mycelium",
-    "x-value-type": "radio",
-    "x-observed-by": {
-     "key": "photo",
-     "label": "Visible in photos",
-     "reason": "No definition: texture may mean the look (photo) or the feel (handling)."
     }
    },
    "FCC00267": {

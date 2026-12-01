@@ -27,7 +27,7 @@ class Command(BaseCommand):
             if code not in characters or (code in have and not replace):
                 continue
             PhotoAccess.objects.update_or_create(character=characters[code], defaults={
-                "access": row["access"], "reason": row["reason"], "doubtful": row["doubtful"], "checked": False})
+                "access": row["access"], "reason": row["reason"], "doubtful": row["doubtful"], "checked": row.get("checked", False)})
             replaced += code in have
             added += code not in have
         missing = sorted(set(draft) - set(characters))

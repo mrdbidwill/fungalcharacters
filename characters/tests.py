@@ -1334,7 +1334,7 @@ class PhotoAccessTests(TestCase):
     """The 'visible in photos' flag (Will, 2026-11-30)."""
 
     def test_every_character_has_a_value_and_a_reason(self):
-        from .photo_access import EXCEPTIONS, KEYS, draft_all, read_draft
+        from .photo_access import CHECKED_BY_WILL, EXCEPTIONS, KEYS, draft_all, read_draft
         from .schema import release_doc
         doc = release_doc("1.3.0")
         rows = draft_all(doc)
@@ -1344,7 +1344,11 @@ class PhotoAccessTests(TestCase):
             self.assertTrue(r["reason"] and "\n" not in r["reason"] and len(r["reason"]) <= 200)
         self.assertLessEqual(set(EXCEPTIONS), {c["code"] for c in doc["characters"]})
         # The committed draft is what the rules make.
-        self.assertEqual(read_draft(), {r["code"]: {k: r[k] for k in ("access", "reason", "doubtful")} for r in rows})
+        self.assertEqual(read_draft(), {r["code"]: {k: r[k] for k in ("access", "reason", "doubtful", "checked")}
+                                        for r in rows})
+        # The doubtful cases were settled on 2026-12-01; only those Will saw count as checked by a person.
+        self.assertFalse(any(r["doubtful"] for r in rows))
+        self.assertEqual({r["code"] for r in rows if r["checked"]}, CHECKED_BY_WILL)
 
     def test_load_into_the_website_table(self):
         from django.core.management import call_command
