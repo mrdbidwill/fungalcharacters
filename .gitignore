@@ -69,3 +69,6 @@ node_modules/
 
 # Server address and SSH key name
 /deploy/server.env
+
+# Quoted source passages behind drafted definitions (Will's verification rules); kept on the Mac, not published.
+data/definitions/evidence/
