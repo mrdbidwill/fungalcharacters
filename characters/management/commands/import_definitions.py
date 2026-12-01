@@ -65,8 +65,17 @@ class Command(BaseCommand):
                 meta.save()
                 hidden += 1
         blanked = ValueOption.objects.filter(code__in=data.get("blank_to_null", []), description="").update(description=None)
+        cleared = 0
+        for c in Character.objects.filter(code__in=data.get("clear_units", [])):
+            if (c.properties or {}).get("unit"):   # Will, 2026-12-01: a unit that does not fit is left blank
+                ensure_history_baseline(c)
+                c.properties = {k: v for k, v in c.properties.items() if k != "unit"}
+                c._change_reason, c._history_user = "Unit left blank: mg/g dry weight does not fit (Will, 2026-12-01).", user
+                c._definition_source_set = True
+                c.save()
+                cleared += 1
         self.stdout.write(f"Batch {batch}: {changed} definitions added, {linked} sources linked, {hidden} options hidden, "
-                          f"{blanked} blanks tidied.")
+                          f"{blanked} blanks tidied, {cleared} units cleared.")
 
     def source(self, spec, user):
         """The source in the shared list: an existing one (match_title), or found or added by title."""
@@ -88,7 +97,10 @@ class Command(BaseCommand):
 
     def link(self, kind, obj, sources, item):
         """Record the definition's source; returns 1 if it was new or changed."""
-        source = sources.get(item.get("source_key"))
+        if item.get("source_key") == "term":
+            source = obj.source   # plain wording that restates the name: it follows the term's own source
+        else:
+            source = sources.get(item.get("source_key"))
         if source is None:
             return 0
         _, created = DefinitionSource.objects.update_or_create(

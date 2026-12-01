@@ -1,0 +1,1395 @@
+{
+ "batch": 2,
+ "approved": "Reviewed by an independent reviewer, 2026-12-01 (Will: batches after the first go in once reviewed)",
+ "hide": [],
+ "blank_to_null": [],
+ "clear_units": [
+  "FCC00578",
+  "FCC00594",
+  "FCC00562",
+  "FCC00628"
+ ],
+ "sources": {
+  "pubchem": {
+   "title": "PubChem",
+   "author": "National Center for Biotechnology Information (NCBI)",
+   "ref": "https://pubchem.ncbi.nlm.nih.gov/",
+   "type": "Database"
+  },
+  "chebi": {
+   "title": "ChEBI (Chemical Entities of Biological Interest)",
+   "author": "EMBL-EBI",
+   "ref": "https://www.ebi.ac.uk/chebi/",
+   "type": "Database"
+  },
+  "lactarius2017": {
+   "title": "New Azulene-Type Sesquiterpenoids from the Fruiting Bodies of Lactarius deliciosus",
+   "author": "Feussi Tala, M. et al.",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5481275/",
+   "type": "Paper",
+   "comments": "Natural Products and Bioprospecting 7: 269 (2017)."
+  }
+ },
+ "items": [
+  {
+   "code": "FCC00461",
+   "name": "Cyanescin Present",
+   "definition": "Whether Cyanescin is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00462",
+   "name": "Cyanescin Quantity",
+   "definition": "The amount of Cyanescin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00467",
+   "name": "1-Methylpsilocin Present",
+   "definition": "Whether 1-Methylpsilocin, an indole derivative, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/44404883"
+  },
+  {
+   "code": "FCC00468",
+   "name": "1-Methylpsilocin Quantity",
+   "definition": "The amount of 1-Methylpsilocin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/44404883"
+  },
+  {
+   "code": "FCC00469",
+   "name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Present",
+   "definition": "Whether 4-Chloroindole-3-Acetic Acid (4-CI-IAA), a chlorinated indole-3-acetic acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/100413"
+  },
+  {
+   "code": "FCC00470",
+   "name": "4-Chloroindole-3-Acetic Acid (4-CI-IAA) Quantity",
+   "definition": "The amount of 4-Chloroindole-3-Acetic Acid (4-CI-IAA) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/100413"
+  },
+  {
+   "code": "FCC00471",
+   "name": "4-Hydroxytryptophan Present",
+   "definition": "Whether 4-Hydroxytryptophan, a hydroxylated form of the amino acid tryptophan, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/589768"
+  },
+  {
+   "code": "FCC00472",
+   "name": "4-Hydroxytryptophan Quantity",
+   "definition": "The amount of 4-Hydroxytryptophan measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/589768"
+  },
+  {
+   "code": "FCC00473",
+   "name": "4-Hydroxytryptamine Present",
+   "definition": "Whether 4-Hydroxytryptamine, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/11297"
+  },
+  {
+   "code": "FCC00474",
+   "name": "4-Hydroxytryptamine Quantity",
+   "definition": "The amount of 4-Hydroxytryptamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/11297"
+  },
+  {
+   "code": "FCC00475",
+   "name": "4-Hydroxy-L-Tryptophan Present",
+   "definition": "Whether 4-Hydroxy-L-Tryptophan, a non-protein amino acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/85479"
+  },
+  {
+   "code": "FCC00476",
+   "name": "4-Hydroxy-L-Tryptophan Quantity",
+   "definition": "The amount of 4-Hydroxy-L-Tryptophan measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/85479"
+  },
+  {
+   "code": "FCC00477",
+   "name": "4-Hydroxyindole Present",
+   "definition": "Whether 4-Hydroxyindole, a hydroxyindole, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/75421"
+  },
+  {
+   "code": "FCC00478",
+   "name": "4-Hydroxyindole Quantity",
+   "definition": "The amount of 4-Hydroxyindole measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/75421"
+  },
+  {
+   "code": "FCC00479",
+   "name": "4-HO-MET Present",
+   "definition": "Whether 4-HO-MET, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/21786582"
+  },
+  {
+   "code": "FCC00480",
+   "name": "4-HO-MET Quantity",
+   "definition": "The amount of 4-HO-MET measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/21786582"
+  },
+  {
+   "code": "FCC00481",
+   "name": "4-HO-MiPT Present",
+   "definition": "Whether 4-HO-MiPT, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10082683"
+  },
+  {
+   "code": "FCC00482",
+   "name": "4-HO-MiPT Quantity",
+   "definition": "The amount of 4-HO-MiPT measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10082683"
+  },
+  {
+   "code": "FCC00483",
+   "name": "5-Hydroxyindoleacetic Acid Present",
+   "definition": "Whether 5-Hydroxyindoleacetic Acid, an indoleacetic acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/1826"
+  },
+  {
+   "code": "FCC00484",
+   "name": "5-Hydroxyindoleacetic Acid Quantity",
+   "definition": "The amount of 5-Hydroxyindoleacetic Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/1826"
+  },
+  {
+   "code": "FCC00485",
+   "name": "5-Hydroxytryptamine Present",
+   "definition": "Whether 5-Hydroxytryptamine, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5202"
+  },
+  {
+   "code": "FCC00486",
+   "name": "5-Hydroxytryptamine Quantity",
+   "definition": "The amount of 5-Hydroxytryptamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5202"
+  },
+  {
+   "code": "FCC00487",
+   "name": "5-Hydroxytryptophan Present",
+   "definition": "Whether 5-Hydroxytryptophan, a tryptophan derivative, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/144"
+  },
+  {
+   "code": "FCC00488",
+   "name": "5-Hydroxytryptophan Quantity",
+   "definition": "The amount of 5-Hydroxytryptophan measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/144"
+  },
+  {
+   "code": "FCC00489",
+   "name": "5,6-Dihydroxyindole (DHI) Present",
+   "definition": "Whether 5,6-Dihydroxyindole (DHI), a dihydroxyindole, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/114683"
+  },
+  {
+   "code": "FCC00490",
+   "name": "5,6-Dihydroxyindole (DHI) Quantity",
+   "definition": "The amount of 5,6-Dihydroxyindole (DHI) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/114683"
+  },
+  {
+   "code": "FCC00491",
+   "name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Present",
+   "definition": "Whether 7-Acetyl-4-Methylazulene-1-Carbaldehyde, a sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/102251631"
+  },
+  {
+   "code": "FCC00492",
+   "name": "7-Acetyl-4-Methylazulene-1-Carbaldehyde Quantity",
+   "definition": "The amount of 7-Acetyl-4-Methylazulene-1-Carbaldehyde measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/102251631"
+  },
+  {
+   "code": "FCC00493",
+   "name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Present",
+   "definition": "Whether 7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid, a sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/129845800"
+  },
+  {
+   "code": "FCC00494",
+   "name": "7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid Quantity",
+   "definition": "The amount of 7-Isopropenyl-4-Methyl-Azulene-1-Carboxylic Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/129845800"
+  },
+  {
+   "code": "FCC00495",
+   "name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Present",
+   "definition": "Whether (7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate, a sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/57473060"
+  },
+  {
+   "code": "FCC00496",
+   "name": "(7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate Quantity",
+   "definition": "The amount of (7-Isopropenyl-4-Methylazulen-1-yl)methyl Stearate measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/57473060"
+  },
+  {
+   "code": "FCC00497",
+   "name": "15-Hydroxy-3,6-Dihydrolactarazulene Present",
+   "definition": "Whether 15-Hydroxy-3,6-Dihydrolactarazulene, an azulene-type sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "Feussi Tala et al. 2017",
+   "source_key": "lactarius2017",
+   "locator": ""
+  },
+  {
+   "code": "FCC00498",
+   "name": "15-Hydroxy-3,6-Dihydrolactarazulene Quantity",
+   "definition": "The amount of 15-Hydroxy-3,6-Dihydrolactarazulene measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "Feussi Tala et al. 2017",
+   "source_key": "lactarius2017",
+   "locator": ""
+  },
+  {
+   "code": "FCC00499",
+   "name": "15-Hydroxy-6,7-Dihydrolactarazulene Present",
+   "definition": "Whether 15-Hydroxy-6,7-Dihydrolactarazulene, an azulene-type sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "Feussi Tala et al. 2017",
+   "source_key": "lactarius2017",
+   "locator": ""
+  },
+  {
+   "code": "FCC00500",
+   "name": "15-Hydroxy-6,7-Dihydrolactarazulene Quantity",
+   "definition": "The amount of 15-Hydroxy-6,7-Dihydrolactarazulene measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "Feussi Tala et al. 2017",
+   "source_key": "lactarius2017",
+   "locator": ""
+  },
+  {
+   "code": "FCC00503",
+   "name": "Amanitins Present",
+   "definition": "Whether Amanitins, cyclic peptides of eight amino acids, are detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9543442"
+  },
+  {
+   "code": "FCC00504",
+   "name": "Amanitins Quantity",
+   "definition": "The total amount of Amanitins measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/118984393"
+  },
+  {
+   "code": "FCC00505",
+   "name": "Azulene Present",
+   "definition": "Whether Azulene, a bicyclic aromatic hydrocarbon, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9231"
+  },
+  {
+   "code": "FCC00506",
+   "name": "Azulene Quantity",
+   "definition": "The amount of Azulene measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9231"
+  },
+  {
+   "code": "FCC00507",
+   "name": "β-Carbolines Present",
+   "definition": "Whether β-Carbolines, compounds built on a three-ring system of indole fused to pyridine, are detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/64961"
+  },
+  {
+   "code": "FCC00508",
+   "name": "β-Carbolines Quantity",
+   "definition": "The total amount of β-Carbolines measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/64961"
+  },
+  {
+   "code": "FCC00515",
+   "name": "Bufotenin Present",
+   "definition": "Whether Bufotenin, a tryptamine alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10257"
+  },
+  {
+   "code": "FCC00516",
+   "name": "Bufotenin Quantity",
+   "definition": "The amount of Bufotenin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10257"
+  },
+  {
+   "code": "FCC00517",
+   "name": "Bufotenidine Present",
+   "definition": "Whether Bufotenidine, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3083591"
+  },
+  {
+   "code": "FCC00518",
+   "name": "Bufotenidine Quantity",
+   "definition": "The amount of Bufotenidine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3083591"
+  },
+  {
+   "code": "FCC00519",
+   "name": "Cathinone Present",
+   "definition": "Whether Cathinone, a monoamine alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/62258"
+  },
+  {
+   "code": "FCC00520",
+   "name": "Cathinone Quantity",
+   "definition": "The amount of Cathinone measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/62258"
+  },
+  {
+   "code": "FCC00521",
+   "name": "Chamazulene Present",
+   "definition": "Whether Chamazulene, a sesquiterpenoid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10719"
+  },
+  {
+   "code": "FCC00522",
+   "name": "Chamazulene Quantity",
+   "definition": "The amount of Chamazulene measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/10719"
+  },
+  {
+   "code": "FCC00523",
+   "name": "D-Lysergic Acid Present",
+   "definition": "Whether D-Lysergic Acid, an ergoline alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6717"
+  },
+  {
+   "code": "FCC00524",
+   "name": "D-Lysergic Acid Quantity",
+   "definition": "The amount of D-Lysergic Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6717"
+  },
+  {
+   "code": "FCC00525",
+   "name": "Dopa Present",
+   "definition": "Whether Dopa, a non-protein amino acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/836"
+  },
+  {
+   "code": "FCC00526",
+   "name": "Dopa Quantity",
+   "definition": "The amount of Dopa measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/836"
+  },
+  {
+   "code": "FCC00527",
+   "name": "Dopamine Present",
+   "definition": "Whether Dopamine, a catechol with an aminoethyl side chain, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/681"
+  },
+  {
+   "code": "FCC00528",
+   "name": "Dopamine Quantity",
+   "definition": "The amount of Dopamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/681"
+  },
+  {
+   "code": "FCC00529",
+   "name": "Dopaminechrome Present",
+   "definition": "Whether Dopaminechrome, an indoledione, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/170262"
+  },
+  {
+   "code": "FCC00530",
+   "name": "Dopaminechrome Quantity",
+   "definition": "The amount of Dopaminechrome measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/170262"
+  },
+  {
+   "code": "FCC00531",
+   "name": "Dopamine Quinone Present",
+   "definition": "Whether Dopamine Quinone, an ortho-benzoquinone, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/162602"
+  },
+  {
+   "code": "FCC00532",
+   "name": "Dopamine Quinone Quantity",
+   "definition": "The amount of Dopamine Quinone measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/162602"
+  },
+  {
+   "code": "FCC00533",
+   "name": "Guaiazulene Present",
+   "definition": "Whether Guaiazulene, a sesquiterpene, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3515"
+  },
+  {
+   "code": "FCC00534",
+   "name": "Guaiazulene Quantity",
+   "definition": "The amount of Guaiazulene measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3515"
+  },
+  {
+   "code": "FCC00535",
+   "name": "Gyrocyanin Present",
+   "definition": "Whether Gyrocyanin, a phenolic compound, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/71438153"
+  },
+  {
+   "code": "FCC00536",
+   "name": "Gyrocyanin Quantity",
+   "definition": "The amount of Gyrocyanin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/71438153"
+  },
+  {
+   "code": "FCC00537",
+   "name": "Harmane Present",
+   "definition": "Whether Harmane, a β-carboline alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5281404"
+  },
+  {
+   "code": "FCC00538",
+   "name": "Harmane Quantity",
+   "definition": "The amount of Harmane measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5281404"
+  },
+  {
+   "code": "FCC00539",
+   "name": "Harmine Present",
+   "definition": "Whether Harmine, a harmala alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5280953"
+  },
+  {
+   "code": "FCC00540",
+   "name": "Harmine Quantity",
+   "definition": "The amount of Harmine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5280953"
+  },
+  {
+   "code": "FCC00541",
+   "name": "Harmol Present",
+   "definition": "Whether Harmol, a β-carboline alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/68094"
+  },
+  {
+   "code": "FCC00542",
+   "name": "Harmol Quantity",
+   "definition": "The amount of Harmol measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/68094"
+  },
+  {
+   "code": "FCC00543",
+   "name": "Hispidin Present",
+   "definition": "Whether Hispidin, a pyranone, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/54685921"
+  },
+  {
+   "code": "FCC00544",
+   "name": "Hispidin Quantity",
+   "definition": "The amount of Hispidin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/54685921"
+  },
+  {
+   "code": "FCC00545",
+   "name": "Indigoidine Present",
+   "definition": "Whether Indigoidine, a blue pyridone pigment, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/193349"
+  },
+  {
+   "code": "FCC00546",
+   "name": "Indigoidine Quantity",
+   "definition": "The amount of Indigoidine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/193349"
+  },
+  {
+   "code": "FCC00547",
+   "name": "Indole Present",
+   "definition": "Whether Indole, an aromatic heterocyclic compound, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/798"
+  },
+  {
+   "code": "FCC00548",
+   "name": "Indole Quantity",
+   "definition": "The amount of Indole measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/798"
+  },
+  {
+   "code": "FCC00549",
+   "name": "Indole-3-Acetic Acid Present",
+   "definition": "Whether Indole-3-Acetic Acid, an indole carboxylic acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/802"
+  },
+  {
+   "code": "FCC00550",
+   "name": "Indole-3-Acetic Acid Quantity",
+   "definition": "The amount of Indole-3-Acetic Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/802"
+  },
+  {
+   "code": "FCC00551",
+   "name": "Indole-3-Butyric Acid Present",
+   "definition": "Whether Indole-3-Butyric Acid, an indole carboxylic acid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/8617"
+  },
+  {
+   "code": "FCC00552",
+   "name": "Indole-3-Butyric Acid Quantity",
+   "definition": "The amount of Indole-3-Butyric Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/8617"
+  },
+  {
+   "code": "FCC00553",
+   "name": "Indolyl Present",
+   "definition": "Whether Indolyl, a chemical group derived from indole, is detected in the fungus by laboratory analysis.",
+   "source": "ChEBI",
+   "source_key": "chebi",
+   "locator": "https://www.ebi.ac.uk/chebi/CHEBI:51609"
+  },
+  {
+   "code": "FCC00554",
+   "name": "Indolyl Quantity",
+   "definition": "The amount of Indolyl measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "ChEBI",
+   "source_key": "chebi",
+   "locator": "https://www.ebi.ac.uk/chebi/CHEBI:51609"
+  },
+  {
+   "code": "FCC00555",
+   "name": "Isatin Present",
+   "definition": "Whether Isatin, an indoledione, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/7054"
+  },
+  {
+   "code": "FCC00556",
+   "name": "Isatin Quantity",
+   "definition": "The amount of Isatin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/7054"
+  },
+  {
+   "code": "FCC00557",
+   "name": "Leucochrome Present",
+   "definition": "Whether Leucochrome is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00558",
+   "name": "Leucochrome Quantity",
+   "definition": "The amount of Leucochrome measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00559",
+   "name": "Luciferin Present",
+   "definition": "Whether Luciferin, a compound that gives off light when it is oxidized, is detected in the fungus by laboratory analysis.",
+   "source": "ChEBI",
+   "source_key": "chebi",
+   "locator": "https://www.ebi.ac.uk/chebi/CHEBI:25078"
+  },
+  {
+   "code": "FCC00560",
+   "name": "Luciferin Quantity",
+   "definition": "The amount of Luciferin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "ChEBI",
+   "source_key": "chebi",
+   "locator": "https://www.ebi.ac.uk/chebi/CHEBI:25078"
+  },
+  {
+   "code": "FCC00561",
+   "name": "Luciferase Present",
+   "definition": "Whether Luciferase is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00562",
+   "name": "Luciferase Quantity",
+   "definition": "The amount of Luciferase measured in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00563",
+   "name": "Matricin Present",
+   "definition": "Whether Matricin, a sesquiterpene lactone, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/92265"
+  },
+  {
+   "code": "FCC00564",
+   "name": "Matricin Quantity",
+   "definition": "The amount of Matricin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/92265"
+  },
+  {
+   "code": "FCC00565",
+   "name": "Melatonin Present",
+   "definition": "Whether Melatonin, an indole acetamide, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/896"
+  },
+  {
+   "code": "FCC00566",
+   "name": "Melatonin Quantity",
+   "definition": "The amount of Melatonin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/896"
+  },
+  {
+   "code": "FCC00567",
+   "name": "Monoamine Oxidase Inhibitors Present",
+   "definition": "Whether any Monoamine Oxidase Inhibitors are detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00568",
+   "name": "Monoamine Oxidase Inhibitors Quantity",
+   "definition": "The total amount of Monoamine Oxidase Inhibitors measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00571",
+   "name": "N-Methyltryptamine Present",
+   "definition": "Whether N-Methyltryptamine, a tryptamine alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6088"
+  },
+  {
+   "code": "FCC00572",
+   "name": "N-Methyltryptamine Quantity",
+   "definition": "The amount of N-Methyltryptamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6088"
+  },
+  {
+   "code": "FCC00573",
+   "name": "N,N-Dimethyltryptamine Present",
+   "definition": "Whether N,N-Dimethyltryptamine, a tryptamine alkaloid, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6089"
+  },
+  {
+   "code": "FCC00574",
+   "name": "N,N-Dimethyltryptamine Quantity",
+   "definition": "The amount of N,N-Dimethyltryptamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/6089"
+  },
+  {
+   "code": "FCC00575",
+   "name": "N-Acetylserotonin (NAS, Normelatonin) Present",
+   "definition": "Whether N-Acetylserotonin (NAS, Normelatonin), an N-acylserotonin, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/903"
+  },
+  {
+   "code": "FCC00576",
+   "name": "N-Acetylserotonin (NAS, Normelatonin) Quantity",
+   "definition": "The amount of N-Acetylserotonin (NAS, Normelatonin) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/903"
+  },
+  {
+   "code": "FCC00577",
+   "name": "Nitric Oxide Present",
+   "definition": "Whether Nitric Oxide, a nitrogen oxide, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/145068"
+  },
+  {
+   "code": "FCC00578",
+   "name": "Nitric Oxide Quantity",
+   "definition": "The amount of Nitric Oxide measured in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/145068"
+  },
+  {
+   "code": "FCC00579",
+   "name": "Norepinephrine Present",
+   "definition": "Whether Norepinephrine, a catecholamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/439260"
+  },
+  {
+   "code": "FCC00580",
+   "name": "Norepinephrine Quantity",
+   "definition": "The amount of Norepinephrine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/439260"
+  },
+  {
+   "code": "FCC00581",
+   "name": "Norharmine Present",
+   "definition": "Whether Norharmine, a methoxy-substituted β-carboline, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9815570"
+  },
+  {
+   "code": "FCC00582",
+   "name": "Norharmine Quantity",
+   "definition": "The amount of Norharmine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9815570"
+  },
+  {
+   "code": "FCC00583",
+   "name": "Norpsilocin Present",
+   "definition": "Whether Norpsilocin, a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/14107683"
+  },
+  {
+   "code": "FCC00584",
+   "name": "Norpsilocin Quantity",
+   "definition": "The amount of Norpsilocin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/14107683"
+  },
+  {
+   "code": "FCC00585",
+   "name": "Oxindole (2-Indolone) Present",
+   "definition": "Whether Oxindole (2-Indolone), an indolinone, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/321710"
+  },
+  {
+   "code": "FCC00586",
+   "name": "Oxindole (2-Indolone) Quantity",
+   "definition": "The amount of Oxindole (2-Indolone) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/321710"
+  },
+  {
+   "code": "FCC00587",
+   "name": "Oxytocin Present",
+   "definition": "Whether Oxytocin, a cyclic peptide of nine amino acids, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/439302"
+  },
+  {
+   "code": "FCC00588",
+   "name": "Oxytocin Quantity",
+   "definition": "The amount of Oxytocin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/439302"
+  },
+  {
+   "code": "FCC00589",
+   "name": "Phallotoxins and Phalloidins Present",
+   "definition": "Whether Phallotoxins and Phalloidins, cyclic peptides, are detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/441542"
+  },
+  {
+   "code": "FCC00590",
+   "name": "Phallotoxins and Phalloidins Quantity",
+   "definition": "The total amount of Phallotoxins and Phalloidins measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/441542"
+  },
+  {
+   "code": "FCC00591",
+   "name": "Phenylethylamine Present",
+   "definition": "Whether Phenylethylamine, an aralkylamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/1001"
+  },
+  {
+   "code": "FCC00592",
+   "name": "Phenylethylamine Quantity",
+   "definition": "The amount of Phenylethylamine measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/1001"
+  },
+  {
+   "code": "FCC00593",
+   "name": "Prolactin Present",
+   "definition": "Whether Prolactin is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00594",
+   "name": "Prolactin Quantity",
+   "definition": "The amount of Prolactin measured in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00595",
+   "name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Present",
+   "definition": "Whether Psilacetin (O-Acetylpsilocin, 4-AcO-DMT), a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/15429212"
+  },
+  {
+   "code": "FCC00596",
+   "name": "Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) Quantity",
+   "definition": "The amount of Psilacetin (O-Acetylpsilocin, 4-AcO-DMT) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/15429212"
+  },
+  {
+   "code": "FCC00597",
+   "name": "Psilocybin(1-) Present",
+   "definition": "Whether Psilocybin(1-), an organophosphate oxoanion that is the singly charged form of psilocybin, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/36688142"
+  },
+  {
+   "code": "FCC00598",
+   "name": "Psilocybin(1-) Quantity",
+   "definition": "The amount of Psilocybin(1-) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/36688142"
+  },
+  {
+   "code": "FCC00599",
+   "name": "Pulvinic Acids Present",
+   "definition": "Whether Pulvinic Acids, butenolides related to pulvinic acid, are detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/54682513"
+  },
+  {
+   "code": "FCC00600",
+   "name": "Pulvinic Acids Quantity",
+   "definition": "The total amount of Pulvinic Acids measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/54682513"
+  },
+  {
+   "code": "FCC00601",
+   "name": "Quinone Methide Present",
+   "definition": "Whether Quinone Methide, a quinone-like compound (a quinomethane), is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/136328"
+  },
+  {
+   "code": "FCC00602",
+   "name": "Quinone Methide Quantity",
+   "definition": "The amount of Quinone Methide measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/136328"
+  },
+  {
+   "code": "FCC00603",
+   "name": "Sanguinone A Present",
+   "definition": "Whether Sanguinone A, a quinoline, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/135796734"
+  },
+  {
+   "code": "FCC00604",
+   "name": "Sanguinone A Quantity",
+   "definition": "The amount of Sanguinone A measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/135796734"
+  },
+  {
+   "code": "FCC00605",
+   "name": "Sanguinone B Present",
+   "definition": "Whether Sanguinone B, a quinoline, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/135796735"
+  },
+  {
+   "code": "FCC00606",
+   "name": "Sanguinone B Quantity",
+   "definition": "The amount of Sanguinone B measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/135796735"
+  },
+  {
+   "code": "FCC00607",
+   "name": "Serotonin (5-HT) Present",
+   "definition": "Whether Serotonin (5-HT), a tryptamine, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5202"
+  },
+  {
+   "code": "FCC00608",
+   "name": "Serotonin (5-HT) Quantity",
+   "definition": "The amount of Serotonin (5-HT) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/5202"
+  },
+  {
+   "code": "FCC00611",
+   "name": "Tryptophan Variegatic Acid Present",
+   "definition": "Whether Tryptophan Variegatic Acid is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00612",
+   "name": "Tryptophan Variegatic Acid Quantity",
+   "definition": "The amount of Tryptophan Variegatic Acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00613",
+   "name": "Vasopressin Present",
+   "definition": "Whether Vasopressin, a peptide of nine amino acids, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/644077"
+  },
+  {
+   "code": "FCC00614",
+   "name": "Vasopressin Quantity",
+   "definition": "The amount of Vasopressin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/644077"
+  },
+  {
+   "code": "FCC00615",
+   "name": "Novel Monoamine Oxidase Inhibitors Present",
+   "definition": "Whether any Novel Monoamine Oxidase Inhibitors are detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00616",
+   "name": "Novel Monoamine Oxidase Inhibitors Quantity",
+   "definition": "The total amount of Novel Monoamine Oxidase Inhibitors measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00621",
+   "name": "Antamanide Present",
+   "definition": "Whether Antamanide, a cyclic decapeptide, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3036887"
+  },
+  {
+   "code": "FCC00622",
+   "name": "Antamanide Quantity",
+   "definition": "The amount of Antamanide measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3036887"
+  },
+  {
+   "code": "FCC00623",
+   "name": "Novel Amatoxins Present",
+   "definition": "Whether Novel Amatoxins, new cyclic octapeptides of the amatoxin group, are detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/118984393"
+  },
+  {
+   "code": "FCC00624",
+   "name": "Novel Amatoxins Quantity",
+   "definition": "The total amount of Novel Amatoxins measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/118984393"
+  },
+  {
+   "code": "FCC00627",
+   "name": "Phallolysin Present",
+   "definition": "Whether Phallolysin is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00628",
+   "name": "Phallolysin Quantity",
+   "definition": "The amount of Phallolysin measured in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00629",
+   "name": "Virotoxins Present",
+   "definition": "Whether Virotoxins is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00630",
+   "name": "Virotoxins Quantity",
+   "definition": "The total amount of Virotoxins measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00631",
+   "name": "α-Amanitin Present",
+   "definition": "Whether α-Amanitin, a cyclic peptide of eight amino acids, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9543442"
+  },
+  {
+   "code": "FCC00632",
+   "name": "α-Amanitin Quantity",
+   "definition": "The amount of α-Amanitin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/9543442"
+  },
+  {
+   "code": "FCC00633",
+   "name": "β-Amanitin Present",
+   "definition": "Whether β-Amanitin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/76959217"
+  },
+  {
+   "code": "FCC00634",
+   "name": "β-Amanitin Quantity",
+   "definition": "The amount of β-Amanitin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/76959217"
+  },
+  {
+   "code": "FCC00635",
+   "name": "δ-Amanitin Present",
+   "definition": "Whether δ-Amanitin is detected in the fungus by laboratory analysis.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00636",
+   "name": "δ-Amanitin Quantity",
+   "definition": "The amount of δ-Amanitin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "the source of the term",
+   "source_key": "term",
+   "locator": ""
+  },
+  {
+   "code": "FCC00637",
+   "name": "ε-Amanitin Present",
+   "definition": "Whether ε-Amanitin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/30508"
+  },
+  {
+   "code": "FCC00638",
+   "name": "ε-Amanitin Quantity",
+   "definition": "The amount of ε-Amanitin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/30508"
+  },
+  {
+   "code": "FCC00639",
+   "name": "γ-Amanitin Present",
+   "definition": "Whether γ-Amanitin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/125121811"
+  },
+  {
+   "code": "FCC00640",
+   "name": "γ-Amanitin Quantity",
+   "definition": "The amount of γ-Amanitin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/125121811"
+  },
+  {
+   "code": "FCC00641",
+   "name": "Amanullin Present",
+   "definition": "Whether Amanullin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/114856"
+  },
+  {
+   "code": "FCC00642",
+   "name": "Amanullin Quantity",
+   "definition": "The amount of Amanullin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/114856"
+  },
+  {
+   "code": "FCC00643",
+   "name": "Amanullinic acid Present",
+   "definition": "Whether Amanullinic acid, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/171349"
+  },
+  {
+   "code": "FCC00644",
+   "name": "Amanullinic acid Quantity",
+   "definition": "The amount of Amanullinic acid measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/171349"
+  },
+  {
+   "code": "FCC00645",
+   "name": "Amaninamide Present",
+   "definition": "Whether Amaninamide, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/119057383"
+  },
+  {
+   "code": "FCC00646",
+   "name": "Amaninamide Quantity",
+   "definition": "The amount of Amaninamide measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/119057383"
+  },
+  {
+   "code": "FCC00647",
+   "name": "Amanin Present",
+   "definition": "Whether Amanin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/118984393"
+  },
+  {
+   "code": "FCC00648",
+   "name": "Amanin Quantity",
+   "definition": "The amount of Amanin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/118984393"
+  },
+  {
+   "code": "FCC00649",
+   "name": "Proamanullin Present",
+   "definition": "Whether Proamanullin, a cyclic peptide of the amatoxin group, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/171350"
+  },
+  {
+   "code": "FCC00650",
+   "name": "Proamanullin Quantity",
+   "definition": "The amount of Proamanullin measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/171350"
+  },
+  {
+   "code": "FCC00743",
+   "name": "Baeocystin(1-) Present",
+   "definition": "Whether Baeocystin(1-), an organophosphate oxoanion that is the singly charged form of baeocystin, is detected in the fungus by laboratory analysis.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/131801260"
+  },
+  {
+   "code": "FCC00744",
+   "name": "Baeocystin(1-) Quantity",
+   "definition": "The amount of Baeocystin(1-) measured in the fungus by laboratory analysis, in mg/g dry weight.",
+   "source": "PubChem",
+   "source_key": "pubchem",
+   "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/131801260"
+  }
+ ]
+}
