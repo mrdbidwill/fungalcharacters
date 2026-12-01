@@ -45,6 +45,8 @@ light and dark.
 aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
 2026-12-01 (recognized experts): Sources, a source page with the "Unpublished work" note, Add a source (signed in):
 **0 violations**, light and dark.
+2026-12-01 (definition sources): two character pages, a source page with its definitions list, All on one page:
+**0 violations**, light and dark.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

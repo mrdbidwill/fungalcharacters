@@ -26,7 +26,7 @@
   <dt>{% translate "Name" %}</dt><dd lang="en">{{ c.name|default:"—" }}</dd>
   {% if translated_name %}<dt>{% blocktranslate trimmed with language=current_language_name %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_name }}</dd>{% endif %}
   <dt>{% translate "Scientific name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
-  <dt>{% translate "Definition" %}</dt><dd lang="en">{{ c.description|default:"—" }}</dd>
+  <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}</dd>
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}
   <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
@@ -50,7 +50,7 @@
     <tr id="{{ v.code }}">
       <td><code>{{ v.code }}</code></td>
       <td>{% if v.translated %}<span>{{ v.translated }}</span><br><span class="muted small" lang="en">{{ v.name }}</span>{% else %}<span{% if not_english %} lang="en"{% endif %}>{{ v.name }}</span>{% endif %}{% if v.hidden %} <strong>({% translate "hidden" %})</strong>{% endif %}</td>
-      <td{% if not_english and not v.translated_definition %} lang="en"{% endif %}>{{ v.translated_definition|default:v.description|default:"" }}</td><td>{{ v.comments|default:"" }}</td><td>{{ v.source|default:"" }}</td>
+      <td><span{% if not_english and not v.translated_definition %} lang="en"{% endif %}>{{ v.translated_definition|default:v.description|default:"" }}</span>{% if v.def_source %}<br>{% include "characters/_def_source.html" with d=v.def_source %}{% endif %}</td><td>{{ v.comments|default:"" }}</td><td>{{ v.source|default:"" }}</td>
       <td class="muted">{% if v.created_by_name %}{{ v.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td>
       <td><div class="actions">
         {% if v|editable_by:user %}<a href="{% url 'characters:edit' v.code %}">{% translate "Edit" %}</a> <a href="{% url 'characters:delete' v.code %}">{% translate "Delete" %}</a>{% endif %}

@@ -69,3 +69,7 @@ docker-compose.prod.yml (otherwise Docker makes a directory there), then switch 
 
 Deploy of 2026-12-01 (review fixes): after deploy.sh, once: `manage.py credit_history` and
 `manage.py apply_review_2026_12_01` (both safe to run again).
+
+Deploy of 2026-12-01 (definition sources): migration 0014 runs at start; then once, in this order:
+`manage.py apply_review_2026_12_01` (renames the MushroomExpert source) and `manage.py import_definitions 1` (adds
+the glossary sources and links batch 1's definitions). Both safe to run again.

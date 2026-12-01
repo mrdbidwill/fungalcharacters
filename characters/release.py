@@ -146,7 +146,20 @@ def write_mysql(data, version, prev_file, out_file):
 
 # ---------- the other formats (ported from export.py) ----------
 
-def build_views(data, access=None):
+def definition_sources(data):
+    """{(item type, id): {"title", "url"}}: where each definition comes from (website table DefinitionSource, Will
+    2026-12-01), for the visible items and sources in `data` (after drop_hidden)."""
+    from .models import DefinitionSource
+    sources = {s["id"]: s for s in data["source_data"]}
+    out = {}
+    for item_type, item_id, source_id, locator in DefinitionSource.objects.values_list(
+            "item_type", "item_id", "source_id", "locator"):
+        if source_id in sources:
+            out[(item_type, item_id)] = {"title": sources[source_id]["title"], "url": locator or sources[source_id]["ref"] or None}
+    return out
+
+
+def build_views(data, access=None, def_sources=None):
     by = lambda t: {r["id"]: r for r in data[t]}
     parts, meths, disps, fts, srcs = by("parts"), by("observation_methods"), by("display_options"), by("fungus_types"), by("source_data")
     vals, tags = {}, {}
@@ -173,16 +186,21 @@ def build_views(data, access=None):
         if access is not None:
             a = access.get(c["code"], {})
             flat[-1]["observed_by"], flat[-1]["observed_by_reason"] = a.get("access"), a.get("reason")
+        if def_sources is not None:
+            flat[-1]["definition_source"] = (def_sources.get(("MrCharacter", c["id"])) or {}).get("title")
     code_of = {c["id"]: c for c in data["mr_characters"]}
     flat_vals = [{"value_option_code": v["code"], "character_code": code_of[v["mr_character_id"]]["code"],
                   "character": code_of[v["mr_character_id"]]["name"], "value_option": v["name"], "definition": v["description"]}
                  for v in data["lookup_items"]]
+    if def_sources is not None:
+        for row, item in zip(flat_vals, data["lookup_items"]):
+            row["definition_source"] = (def_sources.get(("LookupItem", item["id"])) or {}).get("title")
     labels = {}
     for l in data["labels"]:
         labels.setdefault((l["labelable_type"], l["labelable_id"]), []).append(
             {"language": l["language"], "type": l["label_type"], "text": l["text"]})
     return {"vals": vals, "tags": tags, "flat": flat, "flat_vals": flat_vals, "labels": labels, "vt_labels": vt_labels,
-            "access": access}
+            "access": access, "def_sources": def_sources}
 
 
 def jsonable(v):
@@ -239,7 +257,11 @@ def json_doc(data, v, version, released):
             "xde_lines": p.get("xde_lines", []), "source": f["source"], "comments": c["comments"],
             "labels": v["labels"].get(("MrCharacter", c["id"]), []),
             "value_options": [{"code": o["code"], "name": o["name"], "definition": o["description"],
+                               **({"definition_source": v["def_sources"].get(("LookupItem", o["id"]))}
+                                  if v.get("def_sources") is not None else {}),
                                "labels": v["labels"].get(("LookupItem", o["id"]), [])} for o in v["vals"].get(c["id"], [])]})
+        if v.get("def_sources") is not None:
+            doc["characters"][-1]["definition_source"] = v["def_sources"].get(("MrCharacter", c["id"]))
         if v.get("access") is not None:
             a = v["access"].get(c["code"], {})
             doc["characters"][-1]["observed_by"] = a.get("access")
@@ -511,7 +533,7 @@ def build_release(version, released, notes="", out_root=None, previous=None):
     stem = f"fungal_characters_v{version}"
     # The photo flag and the schema files (Will, 2026-11-30) join releases once Will has approved them.
     access = photo_access_for_release() if settings.RELEASE_PHOTO_FLAG_AND_SCHEMA else None
-    v = build_views(data, access)
+    v = build_views(data, access, definition_sources(data))   # where each definition comes from (from 1.5.0)
     write_postgresql(data, version, prev_dir / f"fungal_characters_v{previous}_postgresql.sql", out / f"{stem}_postgresql.sql")
     write_mysql(data, version, prev_dir / f"fungal_characters_v{previous}.sql", out / f"{stem}.sql")
     write_csv(out / "csv" / "characters_flat.csv", v["flat"])

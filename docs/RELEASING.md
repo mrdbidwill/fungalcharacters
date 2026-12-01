@@ -46,3 +46,7 @@ SDD 1.1 (XML), README.md and CHANGELOG.md (with what changed since the previous 
 ## Why the release file in migration 0001 stays 1.0.0
 Migration `characters/0001_initial` loads `data/releases/1.0.0/` into an empty database (a reset or a fresh server).
 The live site is never reloaded from a release: its database is the source, and releases are made from it.
+
+## Definition sources (from the release after 1.4.0)
+JSON: `definition_source` ({"title", "url"} or null) on each character and value option; flat CSVs: a `definition_source`
+column (the source's title). From the website table DefinitionSource; hidden sources are left out.

@@ -51,6 +51,22 @@ def visible(model, user):
     return qs
 
 
+def definition_sources(kind, ids):
+    """{item id: DefinitionSource} for definitions whose source is recorded (Will, 2026-12-01). Each gets
+    .page_label, a short name for the exact page or entry (e.g. a Wikipedia article's title)."""
+    from urllib.parse import unquote, urlparse
+    from .models import DefinitionSource
+    out = {}
+    for d in (DefinitionSource.objects.filter(item_type=kind, item_id__in=list(ids))
+              .exclude(source_id__in=hidden_ids(Source)).select_related("source")):
+        d.page_label = ""
+        if d.locator and d.locator != d.source.ref:
+            path = urlparse(d.locator).path.rstrip("/").rsplit("/", 1)[-1]
+            d.page_label = unquote(path).replace("_", " ") if "wiki" in d.locator else ""
+        out[d.item_id] = d
+    return out
+
+
 def is_hidden(obj):
     return ItemMeta.objects.filter(item_type=item_type_of(obj), item_id=obj.pk, is_hidden=True).exists()
 
@@ -451,9 +467,11 @@ def character_detail(request, c):
     values = list(visible(ValueOption, request.user).filter(character=c).select_related("source"))
     value_by = creators(ValueOption, [v.pk for v in values])
     hidden_values = set(hidden_ids(ValueOption).values_list("item_id", flat=True)) if is_admin(request.user) else set()
+    v_sources = definition_sources(VALUE_TYPE, [v.pk for v in values])
     for v in values:
         v.created_by_name = value_by.get(v.pk)
         v.hidden = v.pk in hidden_values
+        v.def_source = v_sources.get(v.pk)
     sci = labels_for(CHARACTER_TYPE, [c.pk], "scientific_name").get(c.pk, "")
     lang = data_language()
     translated_name = translated_definition = ""
@@ -494,6 +512,7 @@ def character_detail(request, c):
         "page_title": f"{c.name}" + (f" ({sci})" if sci and sci != c.name else "") + f" — {c.code}",
         "related": related_qs[:12], "related_total": related_qs.count(),
         "c": c, "scientific": sci, "values": values,
+        "def_source": definition_sources(CHARACTER_TYPE, [c.pk]).get(c.pk),
         "heading": heading, "heading_lang": heading_lang, "not_english": lang != "en",
         "translated_name": translated_name, "translated_definition": translated_definition,
         "current_language_name": language_name(lang),
@@ -588,6 +607,18 @@ def source_list(request):
     return render(request, "characters/source_list.html", {"items": items})
 
 
+def defined_after(request, source):
+    """The visible characters and value options whose definitions were written after this source."""
+    from .models import DefinitionSource
+    links = DefinitionSource.objects.filter(source=source)
+    chars = visible(Character, request.user).filter(
+        pk__in=links.filter(item_type=CHARACTER_TYPE).values("item_id")).order_by("name")
+    options = visible(ValueOption, request.user).filter(
+        pk__in=links.filter(item_type=VALUE_TYPE).values("item_id")).select_related("character").order_by(
+        "character__name", "name")
+    return [(c, None) for c in chars] + [(o.character, o) for o in options]
+
+
 def source_detail(request, pk):
     from .models import UNPUBLISHED_WORK, RecognizedExpert
     obj = get_object_or_404(visible(Source, request.user).select_related("source_type"), pk=pk)
@@ -596,6 +627,7 @@ def source_detail(request, pk):
     return render(request, "characters/source_detail.html", {
         "obj": obj, "characters": visible(Character, request.user).filter(source=obj).order_by("name"),
         "created_by_name": creator, "hidden": is_hidden(obj), "unpublished": unpublished,
+        "definitions": defined_after(request, obj),
         "by_expert": unpublished and creator is not None
                      and RecognizedExpert.objects.filter(user__username=creator).exists(),
     })

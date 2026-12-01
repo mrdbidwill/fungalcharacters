@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 20:56+0000\n"
+"POT-Creation-Date: 2026-12-01 21:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -41,7 +41,7 @@ msgstr ""
 
 #: characters/examples.py:126
 #: characters/templates/characters/describe_result.html:44
-#: characters/templates/characters/example.html:48 characters/views.py:125
+#: characters/templates/characters/example.html:48 characters/views.py:141
 msgid "Saved."
 msgstr ""
 
@@ -104,7 +104,7 @@ msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
 #: characters/forms.py:175 characters/templates/characters/detail.html:35
-#: characters/templates/characters/one_page.html:35 characters/views.py:703
+#: characters/templates/characters/one_page.html:35 characters/views.py:735
 msgid "Applies to"
 msgstr ""
 
@@ -159,7 +159,7 @@ msgstr ""
 #: characters/forms.py:310 characters/templates/characters/detail.html:37
 #: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:37
-#: characters/templates/characters/source_detail.html:21
+#: characters/templates/characters/source_detail.html:25
 #: characters/templates/characters/value_type_detail.html:15
 msgid "Comments"
 msgstr ""
@@ -203,23 +203,23 @@ msgid "Title"
 msgstr ""
 
 #: characters/forms.py:309
-#: characters/templates/characters/source_detail.html:17
+#: characters/templates/characters/source_detail.html:21
 #: characters/templates/characters/source_list.html:10
 msgid "Author"
 msgstr ""
 
 #: characters/forms.py:309
-#: characters/templates/characters/source_detail.html:18
+#: characters/templates/characters/source_detail.html:22
 msgid "Reference / URL"
 msgstr ""
 
 #: characters/forms.py:309
-#: characters/templates/characters/source_detail.html:19
+#: characters/templates/characters/source_detail.html:23
 msgid "Item code"
 msgstr ""
 
 #: characters/forms.py:310
-#: characters/templates/characters/source_detail.html:20
+#: characters/templates/characters/source_detail.html:24
 #: characters/templates/characters/source_list.html:10
 msgid "Type"
 msgstr ""
@@ -386,6 +386,10 @@ msgstr ""
 msgid "recognized expert"
 msgstr ""
 
+#: characters/models.py:565
+msgid "page or entry"
+msgstr ""
+
 #: characters/permissions.py:43
 #, python-format
 msgid "%(n)d value option on it was added by another user."
@@ -418,7 +422,13 @@ msgid_plural "%(n)d value options cite this source. Change them first."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:61
+#: characters/permissions.py:62
+#, python-format
+msgid "%(n)d definition was written after this source."
+msgid_plural "%(n)d definitions were written after this source."
+msgstr[0] ""
+
+#: characters/permissions.py:64
 msgid "This kind of item is managed by the admin."
 msgstr ""
 
@@ -539,6 +549,14 @@ msgstr ""
 
 #: characters/templates/characters/_admin_hide.html:1
 msgid "Hide"
+msgstr ""
+
+#: characters/templates/characters/_def_source.html:1
+msgid "Definition after"
+msgstr ""
+
+#: characters/templates/characters/_def_source.html:1
+msgid "page"
 msgstr ""
 
 #: characters/templates/characters/_describe_intro.html:3
@@ -767,7 +785,7 @@ msgstr ""
 #: characters/templates/characters/detail.html:67
 #: characters/templates/characters/report.html:20
 #: characters/templates/characters/report.html:25
-#: characters/templates/characters/source_detail.html:24
+#: characters/templates/characters/source_detail.html:28
 #: characters/templates/characters/suggestions.html:21
 #: characters/templates/characters/suggestions.html:29
 #: characters/templates/characters/value_type_detail.html:17
@@ -1123,7 +1141,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:31
-#: characters/templates/characters/list.html:12 characters/views.py:511
+#: characters/templates/characters/list.html:12 characters/views.py:530
 msgid "Add a character"
 msgstr ""
 
@@ -1520,7 +1538,7 @@ msgstr[1] ""
 #: characters/templates/characters/describe_result.html:67
 #: characters/templates/characters/detail.html:17
 #: characters/templates/characters/detail.html:56
-#: characters/templates/characters/source_detail.html:10
+#: characters/templates/characters/source_detail.html:14
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Delete"
 msgstr ""
@@ -1904,14 +1922,14 @@ msgid "permanent address"
 msgstr ""
 
 #: characters/templates/characters/detail.html:14
-#: characters/templates/characters/source_detail.html:8
+#: characters/templates/characters/source_detail.html:12
 #: characters/templates/characters/value_type_detail.html:8
 #, python-format
 msgid "added by %(created_by_name)s"
 msgstr ""
 
 #: characters/templates/characters/detail.html:14
-#: characters/templates/characters/source_detail.html:8
+#: characters/templates/characters/source_detail.html:12
 #: characters/templates/characters/value_type_detail.html:8
 #, python-format
 msgid "from release %(version)s"
@@ -1923,21 +1941,21 @@ msgid "updated %(date)s"
 msgstr ""
 
 #: characters/templates/characters/detail.html:15
-#: characters/templates/characters/source_detail.html:8
+#: characters/templates/characters/source_detail.html:12
 #: characters/templates/characters/value_type_detail.html:8
 msgid "HIDDEN"
 msgstr ""
 
 #: characters/templates/characters/detail.html:17
 #: characters/templates/characters/detail.html:56
-#: characters/templates/characters/source_detail.html:10
+#: characters/templates/characters/source_detail.html:14
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Edit"
 msgstr ""
 
 #: characters/templates/characters/detail.html:19
 #: characters/templates/characters/retired.html:6
-#: characters/templates/characters/source_detail.html:12
+#: characters/templates/characters/source_detail.html:16
 #: characters/templates/characters/value_type_detail.html:12
 msgid "Edit history"
 msgstr ""
@@ -1950,7 +1968,7 @@ msgstr ""
 #: characters/templates/characters/detail.html:21
 #: characters/templates/characters/review_request.html:3
 #: characters/templates/characters/review_request.html:6
-#: characters/templates/characters/source_detail.html:13
+#: characters/templates/characters/source_detail.html:17
 #: characters/templates/characters/value_type_detail.html:13
 msgid "Needs review"
 msgstr ""
@@ -1984,7 +2002,7 @@ msgstr ""
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:709
+#: characters/templates/characters/detail.html:38 characters/views.py:741
 msgid "Core order"
 msgstr ""
 
@@ -2654,8 +2672,8 @@ msgstr ""
 msgid "not added:"
 msgstr ""
 
-#: characters/templates/characters/inat_post.html:16 characters/views.py:702
-#: characters/views.py:708
+#: characters/templates/characters/inat_post.html:16 characters/views.py:734
+#: characters/views.py:740
 msgid "added"
 msgstr ""
 
@@ -2950,6 +2968,11 @@ msgstr ""
 
 #: characters/templates/characters/one_page.html:23
 msgid "Jump to a letter"
+msgstr ""
+
+#: characters/templates/characters/one_page.html:31
+#: characters/templates/characters/one_page.html:45
+msgid "after"
 msgstr ""
 
 #: characters/templates/characters/one_page.html:32
@@ -3289,23 +3312,28 @@ msgstr ""
 
 #: characters/templates/characters/source_detail.html:4
 #, python-format
+msgid "Definitions written after this source (%(count)s)"
+msgstr ""
+
+#: characters/templates/characters/source_detail.html:8
+#, python-format
 msgid "“%(title)s”, a published source cited by %(count)s fungal characters."
 msgstr ""
 
-#: characters/templates/characters/source_detail.html:6
+#: characters/templates/characters/source_detail.html:10
 msgid "All sources"
 msgstr ""
 
-#: characters/templates/characters/source_detail.html:15
+#: characters/templates/characters/source_detail.html:19
 #, python-format
 msgid "Unpublished work by %(name)s, recognized expert."
 msgstr ""
 
-#: characters/templates/characters/source_detail.html:15
+#: characters/templates/characters/source_detail.html:19
 msgid "Unpublished work."
 msgstr ""
 
-#: characters/templates/characters/source_detail.html:23
+#: characters/templates/characters/source_detail.html:27
 #, python-format
 msgid "Characters citing this source (%(count)s)"
 msgstr ""
@@ -3314,7 +3342,7 @@ msgstr ""
 msgid "Published sources anyone can cite or add to."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:607
+#: characters/templates/characters/source_list.html:7 characters/views.py:639
 msgid "Add a source"
 msgstr ""
 
@@ -3523,7 +3551,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:564
+#: characters/views.py:583
 msgid "Add a value type"
 msgstr ""
 
@@ -3587,232 +3615,232 @@ msgstr ""
 msgid "Please wait a minute before posting again."
 msgstr ""
 
-#: characters/views.py:134
+#: characters/views.py:150
 msgid "You can edit only your own work."
 msgstr ""
 
-#: characters/views.py:136
+#: characters/views.py:152
 #, python-format
 msgid "Edit %(kind)s: %(name)s"
 msgstr ""
 
-#: characters/views.py:158
+#: characters/views.py:174
 msgid "You can delete only your own work."
 msgstr ""
 
-#: characters/views.py:186
+#: characters/views.py:202
 #, python-format
 msgid "Deleted %(kind)s “%(name)s”."
 msgstr ""
 
-#: characters/views.py:220
+#: characters/views.py:236
 msgid "Excel workbook"
 msgstr ""
 
-#: characters/views.py:220
+#: characters/views.py:236
 msgid "Browse in Excel or Numbers."
 msgstr ""
 
-#: characters/views.py:221
+#: characters/views.py:237
 msgid "CSV: characters"
 msgstr ""
 
-#: characters/views.py:221
+#: characters/views.py:237
 msgid "One row per character."
 msgstr ""
 
-#: characters/views.py:222 characters/views.py:223
+#: characters/views.py:238 characters/views.py:239
 msgid "CSV: value options"
 msgstr ""
 
-#: characters/views.py:222
+#: characters/views.py:238
 msgid "One row per value option."
 msgstr ""
 
-#: characters/views.py:223
+#: characters/views.py:239
 msgid "One row per value option (called “values” in this release)."
 msgstr ""
 
-#: characters/views.py:224
+#: characters/views.py:240
 msgid "JSON Schema for AI tools"
 msgstr ""
 
-#: characters/views.py:224
+#: characters/views.py:240
 msgid ""
 "Every character with its permanent code, value options, unit, and what it "
 "takes to observe it."
 msgstr ""
 
-#: characters/views.py:225
+#: characters/views.py:241
 msgid "Tool definition for AI vision"
 msgstr ""
 
-#: characters/views.py:225
+#: characters/views.py:241
 msgid ""
 "Only the characters a photo can show, ready to give to an AI model as a tool."
 msgstr ""
 
-#: characters/views.py:226
+#: characters/views.py:242
 msgid "For programmers."
 msgstr ""
 
-#: characters/views.py:227
+#: characters/views.py:243
 msgid "SQL for PostgreSQL 16/17"
 msgstr ""
 
-#: characters/views.py:227 characters/views.py:228
+#: characters/views.py:243 characters/views.py:244
 msgid "Creates the tables and loads all data."
 msgstr ""
 
-#: characters/views.py:228
+#: characters/views.py:244
 msgid "SQL for MySQL 8"
 msgstr ""
 
-#: characters/views.py:229
+#: characters/views.py:245
 msgid "SKOS vocabulary (Turtle)"
 msgstr ""
 
-#: characters/views.py:229
+#: characters/views.py:245
 msgid "For vocabulary tools (W3C SKOS)."
 msgstr ""
 
-#: characters/views.py:230
+#: characters/views.py:246
 msgid "SDD 1.1 (TDWG XML)"
 msgstr ""
 
-#: characters/views.py:230
+#: characters/views.py:246
 msgid "For identification-key tools."
 msgstr ""
 
-#: characters/views.py:231
+#: characters/views.py:247
 msgid "Release notes"
 msgstr ""
 
-#: characters/views.py:231
+#: characters/views.py:247
 msgid "What is in the release, and how to cite it."
 msgstr ""
 
-#: characters/views.py:232
+#: characters/views.py:248
 msgid "Changelog"
 msgstr ""
 
-#: characters/views.py:232
+#: characters/views.py:248
 msgid "What changed in each release."
 msgstr ""
 
-#: characters/views.py:423
+#: characters/views.py:439
 msgid "Please write a few words first."
 msgstr ""
 
-#: characters/views.py:427
+#: characters/views.py:443
 msgid "Thank you. Your feedback will help."
 msgstr ""
 
-#: characters/views.py:431
+#: characters/views.py:447
 msgid ""
 "Not sent: too many messages from you in the last hour. Your text is still "
 "below; try again later or email contact@fungalcharacters.org."
 msgstr ""
 
-#: characters/views.py:480
+#: characters/views.py:498
 msgid "A character used to describe fungi."
 msgstr ""
 
-#: characters/views.py:481
+#: characters/views.py:499
 #, python-format
 msgid "Part: %(part)s."
 msgstr ""
 
-#: characters/views.py:482
+#: characters/views.py:500
 #, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:538
+#: characters/views.py:557
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:633
+#: characters/views.py:665
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:633
+#: characters/views.py:665
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:702 characters/views.py:708
+#: characters/views.py:734 characters/views.py:740
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:702 characters/views.py:708
+#: characters/views.py:734 characters/views.py:740
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:882
+#: characters/views.py:914
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:882
+#: characters/views.py:914
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:902
+#: characters/views.py:934
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:953
+#: characters/views.py:985
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:963
+#: characters/views.py:995
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1006
+#: characters/views.py:1038
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1054
+#: characters/views.py:1086
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1055
+#: characters/views.py:1087
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1056
+#: characters/views.py:1088
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1057
+#: characters/views.py:1089
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1058
+#: characters/views.py:1090
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1059
+#: characters/views.py:1091
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1060
+#: characters/views.py:1092
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1083
+#: characters/views.py:1115
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1085
+#: characters/views.py:1117
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

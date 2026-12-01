@@ -19,7 +19,7 @@ from pathlib import Path
 
 from django.conf import settings
 from django.db import models, transaction
-from django.db.models.signals import post_delete
+from django.db.models.signals import post_delete, pre_save
 from django.dispatch import receiver
 from django.urls import reverse
 from django.utils import timezone
@@ -552,3 +552,33 @@ def is_expert(user):
     """Admins, and accounts an admin has marked as recognized experts."""
     return bool(user and user.is_authenticated and user.is_active
                 and (user.is_superuser or RecognizedExpert.objects.filter(user=user).exists()))
+
+
+class DefinitionSource(models.Model):
+    """Where a definition's meaning comes from (Will, 2026-12-01): the source in the shared list, and optionally the
+    exact page or entry (locator, e.g. a Wikipedia article). Separate from an item's own "source", which is where the
+    term came from. Website table. Removed when someone later changes the definition (the edit history keeps it)."""
+
+    item_type = models.CharField(max_length=50)    # MrCharacter or LookupItem
+    item_id = models.BigIntegerField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="definitions", db_constraint=False)
+    locator = models.CharField(_("page or entry"), max_length=300, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["item_type", "item_id"], name="unique_definition_source")]
+
+    def __str__(self):
+        return f"{self.item_type} {self.item_id}: {self.source}"
+
+
+@receiver(pre_save, sender=Character)
+@receiver(pre_save, sender=ValueOption)
+def _definition_changed(sender, instance, **kwargs):
+    """A changed definition no longer follows its recorded source, unless the change sets a new one."""
+    if instance.pk is None or getattr(instance, "_definition_source_set", False):
+        return
+    old = sender.objects.filter(pk=instance.pk).values_list("description", flat=True).first()
+    if old != instance.description:
+        kind = CHARACTER_TYPE if sender is Character else VALUE_TYPE
+        DefinitionSource.objects.filter(item_type=kind, item_id=instance.pk).delete()

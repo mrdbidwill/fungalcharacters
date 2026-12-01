@@ -21,10 +21,11 @@ from . import release
 NOTICE = ("Live data from https://fungalcharacters.org/: changes with every edit; not a release. To cite, use a "
           "release (https://fungalcharacters.org/downloads/). No advice about consumption.")
 CACHE_SECONDS = 7 * 24 * 3600
-FORMAT = 5   # raise when the snapshot's shape changes, so a deploy never serves an old one
+FORMAT = 6   # raise when the snapshot's shape changes, so a deploy never serves an old one
 CSV_FIELDS = ["character_code", "character", "scientific_name", "definition", "part", "observation_method",
               "value_type", "unit", "applies_to_fungus_types", "source", "comments", "created_by", "created",
-              "updated", "observed_by", "observed_by_reason", "value_option_code", "value_option", "value_option_definition", "value_option_comments",
+              "updated", "observed_by", "observed_by_reason", "definition_source", "value_option_code", "value_option",
+              "value_option_definition", "value_option_definition_source", "value_option_comments",
               "value_option_created_by", "value_option_created", "value_option_updated"]
 
 
@@ -48,6 +49,8 @@ def fingerprint():
         cur.execute("SELECT count(*), coalesce(max(id), 0), max(changed_at), "
                     "coalesce(string_agg(item_type || ':' || item_id, ',' ORDER BY item_type, item_id) "
                     "FILTER (WHERE is_hidden), '') FROM characters_itemmeta")
+        parts.append(repr(cur.fetchone()))
+        cur.execute("SELECT count(*), coalesce(max(id), 0) FROM characters_definitionsource")
         parts.append(repr(cur.fetchone()))
         cur.execute("SELECT count(*), max(updated_at) FROM characters_photoaccess")
         parts.append(repr(cur.fetchone()))
@@ -76,7 +79,7 @@ def build(published=False):
     data = release.read_tables()
     release.drop_hidden(data)
     access = photo_access()
-    views = release.build_views(data, access if published else None)
+    views = release.build_views(data, access if published else None, release.definition_sources(data))
     built = timezone.now()
     doc = release.json_doc(data, views, "live", None)
     doc.update({"generated": built.isoformat(timespec="seconds"), "notice": NOTICE})
@@ -105,12 +108,14 @@ def build(published=False):
                 "value_type": c["value_type_label"] or c["value_type"], "unit": c["unit"],
                 "applies_to_fungus_types": ", ".join(c["applies_to_fungus_types"]) or "All",
                 "source": c["source"], "comments": c["comments"], "created_by": c["created_by"],
+                "definition_source": (c.get("definition_source") or {}).get("title"),
                 "created": c["created"], "updated": c["updated"]}
         if published:
             base.update({"observed_by": c.get("observed_by"), "observed_by_reason": c.get("observed_by_reason")})
         for o in c["value_options"] or [None]:
             row = {**base, **({
                 "value_option_code": o["code"], "value_option": o["name"], "value_option_definition": o["definition"],
+                "value_option_definition_source": (o.get("definition_source") or {}).get("title"),
                 "value_option_comments": rows[o["code"]]["comments"], "value_option_created_by": o["created_by"],
                 "value_option_created": o["created"], "value_option_updated": o["updated"]} if o else {})}
             writer.writerow({k: release.safe_cell(v) for k, v in row.items()})

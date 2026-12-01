@@ -57,5 +57,8 @@ def delete_blockers(user, obj):
         n = obj.value_options.count()
         if n:
             reasons.append(ngettext("%(n)d value option cites this source. Change it first.", "%(n)d value options cite this source. Change them first.", n) % {"n": n})
+        n = obj.definitions.count()
+        if n:
+            reasons.append(ngettext("%(n)d definition was written after this source.", "%(n)d definitions were written after this source.", n) % {"n": n})
         return reasons
     return [_("This kind of item is managed by the admin.")]

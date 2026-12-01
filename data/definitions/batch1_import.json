@@ -17,931 +17,1316 @@
    "code": "FCV00400",
    "name": "Terrestrial (on soil - bare)",
    "definition": "Growing on the ground, on bare soil with little or no plant litter.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00401",
    "name": "Terrestrial (on soil - burned)",
    "definition": "Growing on the ground where the soil has been burned, as after a fire.",
-   "source": "Wikipedia, Geopyxis carbonaria"
+   "source": "Wikipedia, Geopyxis carbonaria",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Geopyxis_carbonaria"
   },
   {
    "code": "FCV00402",
    "name": "Terrestrial (on soil - disturbed)",
    "definition": "Growing on the ground where the soil has been disturbed, as along roads, paths or waste ground.",
-   "source": "Wikipedia, Coprinus comatus"
+   "source": "Wikipedia, Coprinus comatus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Coprinus_comatus"
   },
   {
    "code": "FCV00403",
    "name": "Lignicolous (on wood) - what kind of tree?",
    "definition": "Growing on wood; note the kind of tree if known.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00404",
    "name": "Humicolous (on humus, duff) - conifer, other?",
    "definition": "Growing in humus or duff; note whether under conifers or other trees.",
-   "source": "Wiktionary, humicolous"
+   "source": "Wiktionary, humicolous",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/humicolous"
   },
   {
    "code": "FCV00405",
    "name": "Coprophilous (on dung) what kind?",
    "definition": "Growing on dung; note the kind of animal if known.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00406",
    "name": "In grassy area - lawn, pasture, etc?",
    "definition": "Growing in grass, such as a lawn, meadow or pasture.",
-   "source": "Wikipedia, Marasmius oreades"
+   "source": "Wikipedia, Marasmius oreades",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Marasmius_oreades"
   },
   {
    "code": "FCV00407",
    "name": "In forest - conifer, hardwood, mixed?",
    "definition": "Growing in woodland; note whether conifer, hardwood or mixed.",
-   "source": "Wikipedia, Forest"
+   "source": "Wikipedia, Forest",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Forest"
   },
   {
    "code": "FCV00409",
    "name": "On Soil",
    "definition": "Growing directly on soil.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00410",
    "name": "Decaying Wood",
    "definition": "Growing on dead, rotting wood.",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCV00411",
    "name": "Humus",
    "definition": "Growing in humus, the dark decomposed organic layer of the soil.",
-   "source": "Wiktionary, humicolous"
+   "source": "Wiktionary, humicolous",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/humicolous"
   },
   {
    "code": "FCV00412",
    "name": "Duff",
    "definition": "Growing in duff, the layer of decaying leaves, needles and other litter on the forest floor.",
-   "source": "Wikipedia, Forest floor"
+   "source": "Wikipedia, Forest floor",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Forest_floor"
   },
   {
    "code": "FCV00413",
    "name": "Bryophytes",
    "definition": "Growing on or among mosses or liverworts.",
-   "source": "Wikipedia, Bryophilous lichen"
+   "source": "Wikipedia, Bryophilous lichen",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Bryophilous_lichen"
   },
   {
    "code": "FCV00414",
    "name": "Dung",
    "definition": "Growing on animal dung.",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCV00415",
    "name": "Grass",
    "definition": "Growing on or among grass.",
-   "source": "Wikipedia, Marasmius oreades"
+   "source": "Wikipedia, Marasmius oreades",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Marasmius_oreades"
   },
   {
    "code": "FCV00416",
    "name": "Tree Cones",
    "definition": "Growing on fallen tree cones.",
-   "source": "Wikipedia, Mycena leptocephala"
+   "source": "Wikipedia, Mycena leptocephala",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mycena_leptocephala"
   },
   {
    "code": "FCV00417",
    "name": "Tree Needles",
    "definition": "Growing on fallen conifer needles.",
-   "source": "Wikipedia, Mycena leptocephala"
+   "source": "Wikipedia, Mycena leptocephala",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mycena_leptocephala"
   },
   {
    "code": "FCV00418",
    "name": "Leaves",
    "definition": "Growing on leaves, living or fallen.",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCV00038",
    "name": "Solitary",
    "definition": "A growth habit: fruit bodies appear one at a time, apart from one another.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00042",
    "name": "Troops",
    "definition": "Several fruit bodies growing loosely near one another, not packed into clusters.",
-   "source": "Wiktionary, troop"
+   "source": "Wiktionary, troop",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/troop"
   },
   {
    "code": "FCV00043",
    "name": "Rings",
    "definition": "Growing in a circle or arc (a fairy ring).",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCV00045",
    "name": "Single, solitary",
    "definition": "Only a single fruit body was found at the site.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00046",
    "name": "Scattered (1-2 feet apart)",
    "definition": "Growing singly but spread over an area, about 30 to 60 cm (1 to 2 feet) apart.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00047",
    "name": "In troops or rings",
    "definition": "Growing either in a loose group (troop) or in a circle or arc (ring).",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCC00013",
    "name": "Mushroom Age",
    "definition": "The stage of development of the mushroom when observed, from button to past its prime.",
-   "source": "Wikipedia, Mushroom"
+   "source": "Wikipedia, Mushroom",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mushroom"
   },
   {
    "code": "FCV00032",
    "name": "Young",
    "definition": "Past the button stage but not yet fully expanded or mature.",
-   "source": "Wikipedia, Mushroom"
+   "source": "Wikipedia, Mushroom",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mushroom"
   },
   {
    "code": "FCV00033",
    "name": "Mature",
    "definition": "Fully developed, with the cap expanded and spores being produced.",
-   "source": "Wikipedia, Mushroom"
+   "source": "Wikipedia, Mushroom",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mushroom"
   },
   {
    "code": "FCV00034",
    "name": "Past Prime",
    "definition": "Older than mature: fading, decaying or losing features, and no longer producing spores.",
-   "source": "Wikipedia, Mushroom"
+   "source": "Wikipedia, Mushroom",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mushroom"
   },
   {
    "code": "FCV00050",
    "name": "Spherical",
    "definition": "Round like a ball.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCV00052",
    "name": "Conical",
    "definition": "Shaped like a cone, often taller than wide and pointed.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00054",
    "name": "Flat",
    "definition": "Level across the top, with no rise or dip.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00056",
    "name": "Funnel-Shaped",
    "definition": "Shaped like a funnel: deeply sunken in the center, rising to the edge.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00088",
    "name": "Downy-Wooly",
    "definition": "Covered with soft, fine, cottony down.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00089",
    "name": "Matted-Fibrillose",
    "definition": "Covered with fine fibers that are tangled and pressed down into a mat.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00094",
    "name": "Squamulose",
    "definition": "Bearing very small scales.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00095",
    "name": "Scaly",
    "definition": "Covered with scales.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00096",
    "name": "Hairy",
    "definition": "Covered with hairs of any kind.",
-   "source": "Wiktionary, hairy"
+   "source": "Wiktionary, hairy",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/hairy"
   },
   {
    "code": "FCV00097",
    "name": "Shaggy",
    "definition": "Rough and ragged, with coarse, uneven tufts or scales like untidy hair.",
-   "source": "Wiktionary, shaggy"
+   "source": "Wiktionary, shaggy",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/shaggy"
   },
   {
    "code": "FCV00098",
    "name": "Bristled/Bristly",
    "definition": "Covered with short, stiff bristles.",
-   "source": "Wiktionary, bristly"
+   "source": "Wiktionary, bristly",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/bristly"
   },
   {
    "code": "FCV00099",
    "name": "Strigose",
    "definition": "Bearing coarse, stiff hairs.",
-   "source": "Wikipedia, Glossary of botanical terms"
+   "source": "Wikipedia, Glossary of botanical terms",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_botanical_terms"
   },
   {
    "code": "FCV00100",
    "name": "Warted",
    "definition": "Bearing warts: small, raised, rounded bumps or patches.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00101",
    "name": "Appressed",
    "definition": "With scales, fibers or hairs pressed down onto the surface.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00102",
    "name": "Appressed-Fibrillose",
    "definition": "Covered with fine fibers lying flat against the surface.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00103",
    "name": "Tomentose",
    "definition": "Thickly coated with soft, matted, wool-like hairs.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00106",
    "name": "Alveolate",
    "definition": "Marked with honeycomb-like pits.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00107",
    "name": "Lacunose",
    "definition": "Marked with irregular pits or deep hollows.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00108",
    "name": "Lacinate",
    "definition": "Torn or cut into narrow, ragged strips.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00112",
    "name": "Superficial",
    "definition": "With fibers or scales lying on top of the surface rather than grown into it.",
-   "source": "Wiktionary, superficial"
+   "source": "Wiktionary, superficial",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/superficial"
   },
   {
    "code": "FCV00113",
    "name": "Innate",
    "definition": "With fibers or scales grown into the surface, part of it and not standing free.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00114",
    "name": "Venose",
    "definition": "Marked with raised veins, lines or ridges.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00074",
    "name": "Dry",
    "definition": "Not sticky, slimy or wet to the touch.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00075",
    "name": "Moist",
    "definition": "Slightly damp to the touch but not sticky.",
-   "source": "Wiktionary, moist"
+   "source": "Wiktionary, moist",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/moist"
   },
   {
    "code": "FCV00077",
    "name": "Gelatinous",
    "definition": "Covered with a clear, jelly-like layer.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00078",
    "name": "Viscid",
    "definition": "Sticky or tacky to the touch, especially when moist.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00079",
    "name": "Subviscid",
    "definition": "Slightly sticky; only faintly tacky when moist.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00081",
    "name": "Lubricous (greasy)",
    "definition": "Slippery or greasy to the touch, with little or no slime.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCC00028",
    "name": "Cap Bruise Color",
    "definition": "The color the cap turns where it is bruised, cut or handled.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00196",
    "name": "Adnate",
    "definition": "Gills joined to the stem across all or most of their depth.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00198",
    "name": "Sinuate",
    "definition": "Gills curving up in a smooth notch just before they join the stem.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00199",
    "name": "Decurrent",
    "definition": "Gills that extend down the stem from where they meet it.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00201",
    "name": "Free",
    "definition": "Gills not joined to the stem.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00203",
    "name": "Free - remote",
    "definition": "Free, ending well short of the stem and leaving a clear gap around it.",
-   "source": "Wisconsin Mycological Society, How To Look at Fungi: Gill Attachment"
+   "source": "Wisconsin Mycological Society, How To Look at Fungi: Gill Attachment",
+   "source_key": "wisconsin",
+   "locator": ""
   },
   {
    "code": "FCV00204",
    "name": "Free - close",
    "definition": "Free, but ending just short of the stem with only a narrow gap.",
-   "source": "Wisconsin Mycological Society, How To Look at Fungi: Gill Attachment"
+   "source": "Wisconsin Mycological Society, How To Look at Fungi: Gill Attachment",
+   "source_key": "wisconsin",
+   "locator": ""
   },
   {
    "code": "FCV00205",
    "name": "Adnate - horizontal",
    "definition": "Joined to the stem straight across, neither rising toward the cap nor running down the stem.",
-   "source": "MykoWeb, California Fungi: Glossary"
+   "source": "MykoWeb, California Fungi: Glossary",
+   "source_key": "mykoweb",
+   "locator": ""
   },
   {
    "code": "FCV00206",
    "name": "Adnate - ascending",
    "definition": "Joined to the stem, but the gills rise toward the cap where they meet it.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00207",
    "name": "Emarginate (notched)",
    "definition": "Gills abruptly notched just before they join the stem.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00208",
    "name": "Decurrent - long",
    "definition": "Gills running a long way down the stem.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00209",
    "name": "Decurrent - short",
    "definition": "Gills that extend down the stem only a little way.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00210",
    "name": "Seceding (breaking away)",
    "definition": "Attached to the stem when young, then separating from it as the cap expands.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCV00211",
    "name": "Uncinate (w/decurrent tooth)",
    "definition": "Gills joined to the stem by a small tooth that runs down it.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00183",
    "name": "Close",
    "definition": "Gills packed fairly tightly, with little room between them.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00184",
    "name": "Crowded",
    "definition": "Gills packed very tightly together.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00185",
    "name": "Distant",
    "definition": "Gills spaced widely, with clear gaps between them.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00186",
    "name": "Sub-Distant",
    "definition": "Gills fairly well apart, but less widely than distant.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCC00722",
    "name": "Pore Surface Color",
    "definition": "The color of the pore surface: the underside of the cap where the tube mouths open.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCC00721",
    "name": "Tube Color",
    "definition": "The color of the tubes under the cap, seen when the cap is cut or the tube layer is pulled away (compare Pore Surface Color).",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCC00142",
    "name": "Stem Width at Middle",
    "definition": "Width of the stem measured halfway along its length.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCC00146",
    "name": "Stem Shape",
    "definition": "The overall form of the stem along its length, such as equal, club-shaped or tapering.",
-   "source": "Wikipedia, Stipe (mycology)"
+   "source": "Wikipedia, Stipe (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Stipe_(mycology)"
   },
   {
    "code": "FCV00293",
    "name": "Terete (round)",
    "definition": "Circular in cross-section and smooth all round.",
-   "source": "Wikipedia, Glossary of botanical terms"
+   "source": "Wikipedia, Glossary of botanical terms",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_botanical_terms"
   },
   {
    "code": "FCV00294",
    "name": "Compressed (flattened)",
    "definition": "Flattened, so the stem is oval or flat in cross-section.",
-   "source": "Wikipedia, Glossary of botanical terms"
+   "source": "Wikipedia, Glossary of botanical terms",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_botanical_terms"
   },
   {
    "code": "FCV00295",
    "name": "Equal",
    "definition": "The same width from top to bottom.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00296",
    "name": "Clavate (club)",
    "definition": "Club-shaped: widening gradually toward one end, usually the base.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00297",
    "name": "Radicating (w/\"root\")",
    "definition": "Extending into the ground in a long, root-like base.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00298",
    "name": "Flexuous",
    "definition": "Wavy or bent, not straight.",
-   "source": "Wikipedia, Glossary of mycology"
+   "source": "Wikipedia, Glossary of mycology",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Glossary_of_mycology"
   },
   {
    "code": "FCV00299",
    "name": "Ventricose Fusiform",
    "definition": "Swollen in the middle and tapering toward both ends, like a spindle.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00300",
    "name": "Tapering",
    "definition": "Narrowing gradually toward one end.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00301",
    "name": "Abruptly bulbous",
    "definition": "Ending in a bulb that swells out sharply from the stem.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00303",
    "name": "Oblique (angle)",
    "definition": "Set at a slant rather than upright.",
-   "source": "Wiktionary, oblique"
+   "source": "Wiktionary, oblique",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/oblique"
   },
   {
    "code": "FCV00304",
    "name": "Marginate",
    "definition": "Ending in an abrupt bulb with a distinct rim around its upper edge.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00371",
    "name": "Napiform (turnip)",
    "definition": "Swollen like a turnip: a rounded bulb narrowing sharply below.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00372",
    "name": "Saccate",
    "definition": "With a loose, sack-like volva around the base.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00373",
    "name": "Sheathing",
    "definition": "A volva that fits closely around the stem base, with no free cup edge.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00374",
    "name": "Collar",
    "definition": "A rolled rim of volva left around the top of the basal bulb.",
-   "source": "Wikipedia, Amanita pantherina"
+   "source": "Wikipedia, Amanita pantherina",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Amanita_pantherina"
   },
   {
    "code": "FCV00375",
    "name": "Granular",
    "definition": "Covered with fine granules, often left from the veil.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00376",
    "name": "Concentric rings or scales",
    "definition": "With volva remnants left as rings or rows of scales around the bulb.",
-   "source": "Wikipedia, Amanita muscaria"
+   "source": "Wikipedia, Amanita muscaria",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Amanita_muscaria"
   },
   {
    "code": "FCV00377",
    "name": "Friable, disappearing",
    "definition": "With a fragile volva that crumbles easily and may soon disappear.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00378",
    "name": "Fusiform",
    "definition": "Spindle-shaped at the base, swollen then tapering to a point below.",
-   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)"
+   "source": "First Nature, Glossary of Mycological Terminology (after P. O'Reilly, Fascinated by Fungi)",
+   "source_key": "firstnature",
+   "locator": ""
   },
   {
    "code": "FCV00379",
    "name": "Marginate-depressed",
    "definition": "A bulb with a distinct rim and a flattened or sunken top around the stem.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00380",
    "name": "Cleft",
    "definition": "With a bulb split by vertical clefts.",
-   "source": "Wikipedia, Amanita brunnescens"
+   "source": "Wikipedia, Amanita brunnescens",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Amanita_brunnescens"
   },
   {
    "code": "FCV00306",
    "name": "Banded",
    "definition": "Marked with bands of different color or texture around the stem.",
-   "source": "Wiktionary, banded"
+   "source": "Wiktionary, banded",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/banded"
   },
   {
    "code": "FCV00307",
    "name": "Peronate",
    "definition": "Wrapped from the base upward in a stocking-like layer of veil tissue.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00308",
    "name": "Fibrose",
    "definition": "Same meaning as Fibrous: tough and stringy, made of lengthwise fibers.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00310",
    "name": "Longitudinally Striate",
    "definition": "Marked with fine lines or grooves running along the length of the stem.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00314",
    "name": "Speckled",
    "definition": "Marked with small spots or dots.",
-   "source": "Wiktionary, speckled"
+   "source": "Wiktionary, speckled",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/speckled"
   },
   {
    "code": "FCV00350",
    "name": "Fibrous",
    "definition": "Tough and stringy, made of lengthwise fibers.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCV00351",
    "name": "Ribbed/Costate",
    "definition": "Bearing raised ribs.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00363",
    "name": "Centrally solid",
    "definition": "Firm all the way through the center, with no hollow.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00364",
    "name": "Stuffed (with hyphae)",
    "definition": "The center of the stem is filled with soft, cotton-like tissue.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCV00365",
    "name": "Hollow",
    "definition": "Empty in the center.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00366",
    "name": "Fistulose",
    "definition": "Hollow with a narrow, pipe-like central tube.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00367",
    "name": "Broadly fistulose",
    "definition": "Hollow with a wide central tube.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00368",
    "name": "Partially stuffed/partially hollow",
    "definition": "Stuffed with soft tissue in part of the stem and hollow elsewhere.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCV00369",
    "name": "Chambered",
    "definition": "Divided inside into separate hollow chambers.",
-   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora"
+   "source": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978), Universidade de Évora",
+   "source_key": "evora",
+   "locator": ""
   },
   {
    "code": "FCV00370",
    "name": "Stuffed (w/hyphae)",
    "definition": "Same as Stuffed (with hyphae): the center of the stem is filled with soft, cotton-like tissue.",
-   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)"
+   "source": "Fungi of Saskatchewan, Glossary (University of Saskatchewan)",
+   "source_key": "usask",
+   "locator": ""
   },
   {
    "code": "FCC00151",
    "name": "Stem Bruise Color",
    "definition": "The color the stem turns where it is bruised, cut or handled.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00235",
    "name": "Annulus",
    "definition": "A ring of tissue on the stem, left from the partial veil.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00236",
    "name": "Annular zone",
    "definition": "Only a faint band or traces where a ring was; no distinct ring.",
-   "source": "Wikipedia, Annulus (mycology)"
+   "source": "Wikipedia, Annulus (mycology)",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Annulus_(mycology)"
   },
   {
    "code": "FCC00070",
    "name": "Cap Latex Abundance",
    "definition": "How much latex (milk) flows from the cap when it is cut or broken.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCC00067",
    "name": "Cap Latex Color",
    "definition": "The color of the latex (milk) as it first appears from the cut or broken cap.",
-   "source": "Wikipedia, Lactarius"
+   "source": "Wikipedia, Lactarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Lactarius"
   },
   {
    "code": "FCC00068",
    "name": "Cap Latex Color After Exposure",
    "definition": "The color the latex (milk) turns after some time in the air.",
-   "source": "Wikipedia, Lactarius"
+   "source": "Wikipedia, Lactarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Lactarius"
   },
   {
    "code": "FCV00454",
    "name": "Almond-like",
    "definition": "Smelling of almonds or marzipan.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00455",
    "name": "Bakery-like",
    "definition": "Smelling like a bakery, of fresh bread or dough; close to Farinaceous.",
-   "source": "Mushroom Appreciation, Twenty smelliest mushrooms"
+   "source": "Mushroom Appreciation, Twenty smelliest mushrooms",
+   "source_key": "appreciation",
+   "locator": ""
   },
   {
    "code": "FCV00457",
    "name": "Apricot-like",
    "definition": "Smelling fruity, like apricots.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00459",
    "name": "Normal/common",
    "definition": "An ordinary mushroom smell, with nothing distinctive.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00460",
    "name": "Cucumber-like",
    "definition": "Smelling like fresh cucumber.",
-   "source": "Wikipedia, Macrocystidia cucumis"
+   "source": "Wikipedia, Macrocystidia cucumis",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Macrocystidia_cucumis"
   },
   {
    "code": "FCV00461",
    "name": "Anise-like",
    "definition": "Smelling of anise, sweet like licorice.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00462",
    "name": "Garlic-like",
    "definition": "Smelling of garlic.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00463",
    "name": "Coal-tar-like",
    "definition": "Smelling of coal tar or coal gas.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00464",
    "name": "Radish-like",
    "definition": "Smelling of radish.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00466",
    "name": "Bleach-like",
    "definition": "Smelling of chlorine bleach.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00467",
    "name": "Spermatic",
    "definition": "Smelling like semen; common in fibercaps (Inocybe).",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00468",
    "name": "Shrimp-like",
    "definition": "Smelling of shrimp or crab, sometimes fishy.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00469",
    "name": "Maraschino-cherry-like",
    "definition": "Smelling sweet, like maraschino cherries.",
-   "source": "Wikipedia, Agaricus augustus"
+   "source": "Wikipedia, Agaricus augustus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Agaricus_augustus"
   },
   {
    "code": "FCV00470",
    "name": "Acrid",
    "definition": "A sharp, harsh smell that stings the nose.",
-   "source": "Wiktionary, acrid"
+   "source": "Wiktionary, acrid",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/acrid"
   },
   {
    "code": "FCV00473",
    "name": "Fruity",
    "definition": "Smelling sweetly of fruit.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00474",
    "name": "Lemony",
    "definition": "Smelling of lemon.",
-   "source": "Wikipedia, Pholiota squarrosa"
+   "source": "Wikipedia, Pholiota squarrosa",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Pholiota_squarrosa"
   },
   {
    "code": "FCV00475",
    "name": "Anise (licorice)",
    "definition": "Smelling of anise, sweet like licorice.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00476",
    "name": "Farinaceous (like fresh meal)",
    "definition": "Smelling mealy, like fresh flour or meal.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00477",
    "name": "Pungent",
    "definition": "A strong, penetrating smell.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00478",
    "name": "Nauseous",
    "definition": "An unpleasant, sickening smell.",
-   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features"
+   "source": "Australian National Botanic Gardens, Fungi: Examples of macroscopic features",
+   "source_key": "anbg",
+   "locator": ""
   },
   {
    "code": "FCV00479",
    "name": "Nitrous",
    "definition": "A sharp chemical smell like bleach, as in some small Mycena species.",
-   "source": "Wikipedia, Mycena leptocephala"
+   "source": "Wikipedia, Mycena leptocephala",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Mycena_leptocephala"
   },
   {
    "code": "FCV00480",
    "name": "Earthy",
    "definition": "Smelling of damp soil.",
-   "source": "Cascade Mycological Society, What is that odor?"
+   "source": "Cascade Mycological Society, What is that odor?",
+   "source_key": "cascade",
+   "locator": ""
   },
   {
    "code": "FCV00481",
    "name": "Garlic",
    "definition": "Smelling of garlic.",
-   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste"
+   "source": "MushroomExpert.com (M. Kuo), Studying Mushrooms: Determining Odor and Taste",
+   "source_key": "mushroomexpert",
+   "locator": "https://www.mushroomexpert.com/studying.html"
   },
   {
    "code": "FCV00482",
    "name": "Maraschino cherries",
    "definition": "Smelling sweet, like maraschino cherries.",
-   "source": "Wikipedia, Agaricus augustus"
+   "source": "Wikipedia, Agaricus augustus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Agaricus_augustus"
   },
   {
    "code": "FCV00484",
    "name": "Spicy - red hots - dirty socks",
    "definition": "A spicy, cinnamon-candy smell mixed with a note of dirty socks, as in matsutake.",
-   "source": "Mushroom Appreciation, Twenty smelliest mushrooms"
+   "source": "Mushroom Appreciation, Twenty smelliest mushrooms",
+   "source_key": "appreciation",
+   "locator": ""
   },
   {
    "code": "FCV00485",
    "name": "Mildly bitter",
    "definition": "Slightly bitter.",
-   "source": "Wikipedia, Lactarius"
+   "source": "Wikipedia, Lactarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Lactarius"
   },
   {
    "code": "FCV00486",
    "name": "Acrid",
    "definition": "A hot, burning or peppery sensation on the tongue.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00488",
    "name": "Spicy",
    "definition": "A hot, spicy taste with a burning feel on the tongue.",
-   "source": "Wiktionary, spicy"
+   "source": "Wiktionary, spicy",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/spicy"
   },
   {
    "code": "FCV00490",
    "name": "Common",
    "definition": "An ordinary taste, with nothing distinctive.",
-   "source": "Wikipedia, Agaricus augustus"
+   "source": "Wikipedia, Agaricus augustus",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Agaricus_augustus"
   },
   {
    "code": "FCV00492",
    "name": "Mild",
    "definition": "Without sharpness, heat or bitterness.",
-   "source": "Wikipedia, Lactarius"
+   "source": "Wikipedia, Lactarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Lactarius"
   },
   {
    "code": "FCV00493",
    "name": "Bitter",
    "definition": "Distinctly bitter.",
-   "source": "Wikipedia, Lactarius"
+   "source": "Wikipedia, Lactarius",
+   "source_key": "wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/Lactarius"
   },
   {
    "code": "FCV00494",
    "name": "Acrid (= puckery? astringent)/Peppery",
    "definition": "Acrid: hot, burning or peppery. The name also mentions an astringent, puckering feel, which is a different sensation.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00495",
    "name": "Agreeable",
    "definition": "A pleasant taste.",
-   "source": "Wiktionary, agreeable"
+   "source": "Wiktionary, agreeable",
+   "source_key": "wiktionary",
+   "locator": "https://en.wiktionary.org/wiki/agreeable"
   },
   {
    "code": "FCV00496",
    "name": "Farinaceous (like fresh meal)",
    "definition": "Tasting mealy, like fresh flour or meal.",
-   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013"
+   "source": "R.E. Halling, Glossary of terminology (Boletineae project, New York Botanical Garden), 2013",
+   "source_key": "halling",
+   "locator": ""
   },
   {
    "code": "FCV00497",
    "name": "Mushroom",
    "definition": "Tastes the way many mushrooms do: a general, ordinary mushroom taste with nothing distinctive.",
-   "source": "Will Johnston, 2026-12-01"
+   "source": "Will Johnston, 2026-12-01",
+   "source_key": "will",
+   "locator": ""
   }
- ]
+ ],
+ "sources": {
+  "halling": {
+   "title": "Glossary of terminology (Boletineae project)",
+   "author": "R. E. Halling",
+   "ref": "https://sweetgum.nybg.org/science/projects/boletineae/wp-content/uploads/sites/6/2016/08/Glossary.pdf",
+   "type": "Website",
+   "comments": "New York Botanical Garden, (c) 2013."
+  },
+  "evora": {
+   "title": "Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)",
+   "author": "Universidade de Évora",
+   "ref": "https://gume.dbio.uevora.pt/Glossary.html",
+   "type": "Website"
+  },
+  "mushroomexpert": {
+   "match_title": "MushroomExpert.com"
+  },
+  "anbg": {
+   "title": "Fungi: Examples of macroscopic features",
+   "author": "Australian National Botanic Gardens",
+   "ref": "https://www.anbg.gov.au/fungi/macroscopic.html",
+   "type": "Website"
+  },
+  "usask": {
+   "title": "Fungi of Saskatchewan: Glossary",
+   "author": "University of Saskatchewan",
+   "ref": "https://biolwww.usask.ca/fungi/glossary.html",
+   "type": "Website"
+  },
+  "firstnature": {
+   "title": "Glossary of Mycological Terminology",
+   "author": "First Nature (after P. O'Reilly, Fascinated by Fungi)",
+   "ref": "https://www.first-nature.com/fungi/~glossary.php",
+   "type": "Website"
+  },
+  "wisconsin": {
+   "title": "How To Look at Fungi: Gill Attachment",
+   "author": "Wisconsin Mycological Society",
+   "ref": "https://wisconsinmycologicalsociety.org/how-to-look-at-fungi-gill-attachment.html",
+   "type": "Website"
+  },
+  "appreciation": {
+   "title": "Twenty smelliest mushrooms",
+   "author": "Mushroom Appreciation",
+   "ref": "https://www.mushroom-appreciation.com/twenty-smelliest-mushrooms.html",
+   "type": "Website"
+  },
+  "mykoweb": {
+   "title": "California Fungi: Glossary",
+   "author": "MykoWeb",
+   "ref": "https://www.mykoweb.com/CAF/glossary.html",
+   "type": "Website"
+  },
+  "cascade": {
+   "title": "What is that odor?",
+   "author": "Cascade Mycological Society",
+   "ref": "https://cascademyco.org/?p=23218",
+   "type": "Website"
+  },
+  "wikipedia": {
+   "title": "Wikipedia",
+   "author": "Wikipedia contributors",
+   "ref": "https://en.wikipedia.org/",
+   "type": "Website"
+  },
+  "wiktionary": {
+   "title": "Wiktionary",
+   "author": "Wiktionary contributors",
+   "ref": "https://en.wiktionary.org/",
+   "type": "Website"
+  },
+  "will": {
+   "match_title": "Unpublished observations"
+  }
+ }
 }

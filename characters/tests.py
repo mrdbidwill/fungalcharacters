@@ -1834,3 +1834,32 @@ class ImportDefinitionsTests(TestCase):
         self.assertEqual(option.description, "A test definition.")
         self.assertNotEqual(written.description, "Should not replace.")
         self.assertEqual(option.history.first().history_user, will)
+
+
+class DefinitionSourceTests(TestCase):
+    """Each definition can name where it comes from, linked to the Sources list (Will, 2026-12-01)."""
+
+    def test_shown_linked_and_dropped_when_the_definition_changes(self):
+        import json
+        from django.core.cache import cache
+        from .models import VALUE_TYPE, DefinitionSource, Source, SourceType
+        from django.utils import timezone
+        cache.clear()
+        now = timezone.now()
+        glossary = Source.objects.create(title="A Test Glossary", ref="https://example.org/glossary",
+                                         source_type=SourceType.objects.first(), created_at=now, updated_at=now)
+        option = ValueOption.objects.filter(character__code="FCC00082").first()
+        option.description = "Defined for the test."
+        option.save()
+        DefinitionSource.objects.create(item_type=VALUE_TYPE, item_id=option.pk, source=glossary)
+        page = self.client.get("/id/FCC00082")
+        self.assertContains(page, f'Definition after <a href="/sources/{glossary.pk}/">A Test Glossary</a>')
+        self.assertContains(self.client.get(f"/sources/{glossary.pk}/"), "Definitions written after this source (1)")
+        doc = json.loads(self.client.get("/characters/all.json").content)
+        gill = next(c for c in doc["characters"] if c["code"] == "FCC00082")
+        self.assertEqual(gill["value_options"][0]["definition_source"]["title"], "A Test Glossary")
+        self.assertIn(b"value_option_definition_source", self.client.get("/characters/all.csv").content)
+        # Someone rewrites the definition: the recorded source no longer applies.
+        option.description = "Rewritten by a contributor."
+        option.save()
+        self.assertFalse(DefinitionSource.objects.filter(item_id=option.pk).exists())

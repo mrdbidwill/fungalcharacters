@@ -28,7 +28,7 @@
   <h3><a href="{% url 'characters:by_code' c.code %}"><span lang="en">{{ c.name }}</span></a>{% if c.scientific_name and c.scientific_name != c.name %} <span class="sci">({{ c.scientific_name }})</span>{% endif %} <code>{{ c.code }}</code></h3>
   <dl class="fields compact">
     {% for language, name in c.translations %}<dt>{% blocktranslate trimmed %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ name }}</dd>{% endfor %}
-    <dt>{% translate "Definition" %}</dt><dd lang="en">{{ c.definition|default:"—" }}</dd>
+    <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.definition|default:"—" }}</span>{% if c.definition_source %} <span class="muted small">({% translate "after" %} {% if c.definition_source.url %}<a href="{{ c.definition_source.url }}" rel="nofollow noopener">{{ c.definition_source.title }}</a>{% else %}{{ c.definition_source.title }}{% endif %})</span>{% endif %}</dd>
     <dt>{% translate "Value type" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.show_unit %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
     <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
     <dt>{% translate "Observation method" %}</dt><dd>{{ c.observation_method|default:"—" }}</dd>
@@ -42,7 +42,7 @@
   <table class="options">
     <caption>{% blocktranslate trimmed with name=c.name count n=c.value_options|length %}{{ name }}: {{ n }} value option{% plural %}{{ name }}: {{ n }} value options{% endblocktranslate %}</caption>
     <thead><tr><th scope="col">{% translate "Code" %}</th><th scope="col">{% translate "Value option" %}</th><th scope="col">{% translate "Definition" %}</th></tr></thead>
-    <tbody>{% for o in c.value_options %}<tr id="{{ o.code }}"><td><code>{{ o.code }}</code></td><td><span lang="en">{{ o.name }}</span>{% for language, name in o.translations %}<br><span class="muted small">{{ language }}: {{ name }}</span>{% endfor %}</td><td lang="en">{{ o.definition|default:"" }}</td></tr>{% endfor %}</tbody>
+    <tbody>{% for o in c.value_options %}<tr id="{{ o.code }}"><td><code>{{ o.code }}</code></td><td><span lang="en">{{ o.name }}</span>{% for language, name in o.translations %}<br><span class="muted small">{{ language }}: {{ name }}</span>{% endfor %}</td><td><span lang="en">{{ o.definition|default:"" }}</span>{% if o.definition_source %} <span class="muted small">({% translate "after" %} {% if o.definition_source.url %}<a href="{{ o.definition_source.url }}" rel="nofollow noopener">{{ o.definition_source.title }}</a>{% else %}{{ o.definition_source.title }}{% endif %})</span>{% endif %}</td></tr>{% endfor %}</tbody>
   </table>
   {% endif %}
 </article>

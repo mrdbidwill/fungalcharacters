@@ -77,6 +77,7 @@ SOURCES = [
     ("Shanleys's Quest Patterns in Plants Card Game", {"title": "Shanleya's Quest: Patterns in Plants Card Game"}),
     ("Methods in Microbiology Volume 4",
          {"author": "C. Booth (editor), Commonwealth Mycological Institute, Kew, Surrey, England"}),
+    ("www.mushroomexpert.com/index.html", {"title": "MushroomExpert.com", "ref": "https://www.mushroomexpert.com/"}),
     # Will, 2026-12-01: a U.S. Department of Agriculture, Forest Service book, copyright 1968 Western Publishing Co.;
     # the author field held another book's credits (a Golden Field Guide by C. Frank Brockman).
     ("Important Trees of Eastern Forests - U. Sl Department of Agriculture - Forest Service",

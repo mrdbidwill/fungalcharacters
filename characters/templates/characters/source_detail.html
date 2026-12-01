@@ -1,6 +1,10 @@
 {% extends "characters/base.html" %}
 {% load i18n charperms %}
-{% block title %}{{ obj.title }} · Fungal Characters{% endblock %}
+{% block title %}{{ obj.title }} · Fungal Characters{% if definitions %}
+<h2>{% blocktranslate trimmed with count=definitions|length %}Definitions written after this source ({{ count }}){% endblocktranslate %}</h2>
+<ul>{% for c, o in definitions %}<li><a href="{{ c.get_absolute_url }}{% if o %}#{{ o.code }}{% endif %}">{{ c.name }}</a>{% if o %}: {{ o.name }}{% endif %}</li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}
 {% block meta_description %}{% blocktranslate trimmed with title=obj.title count=characters|length %}“{{ title }}”, a published source cited by {{ count }} fungal characters.{% endblocktranslate %}{% if obj.author %} {{ obj.author }}.{% endif %}{% endblock %}
 {% block content %}
 <p><a href="{% url 'characters:source_list' %}">← {% translate "All sources" %}</a></p>
