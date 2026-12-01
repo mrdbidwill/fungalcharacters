@@ -204,6 +204,13 @@ def write_csv(path, rows):
 
 
 def write_json(data, v, version, released, path):
+    doc = json_doc(data, v, version, released)
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    return doc
+
+
+def json_doc(data, v, version, released):
+    """The release JSON document (also used for the live download, characters/onepage.py)."""
     doc = {"name": "fungal_characters", "version": version, "released": released, "license": LICENSE, "license_url": LICENSE_URL,
            "homepage": "https://fungalcharacters.org/", "id_base": BASE,
            "identifiers": "Character codes FCC#####, value option codes FCV##### are permanent and never reused.",
@@ -228,7 +235,6 @@ def write_json(data, v, version, released, path):
             a = v["access"].get(c["code"], {})
             doc["characters"][-1]["observed_by"] = a.get("access")
             doc["characters"][-1]["observed_by_reason"] = a.get("reason")
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     return doc
 
 

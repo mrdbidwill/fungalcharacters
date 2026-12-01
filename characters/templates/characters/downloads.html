@@ -30,6 +30,15 @@
 </table>
 </div>
 {% endif %}
+<div class="prose">
+<h2>{% translate "Live data" %}</h2>
+<p>{% translate "Everything on the site as it is now, free to use in any way (CC0 1.0). It changes with every edit and is not a release: to cite, use a release above." %}</p>
+<ul>
+  <li><a href="{% url 'characters:one_page' %}">{% translate "All characters on one page" %}</a> {% translate "(to read, compare or print)" %}</li>
+  <li><a href="{% url 'characters:one_page_csv' %}" download>fungal_characters_live.csv</a> {% translate "(one row per value option; opens in Excel and Numbers)" %}</li>
+  <li><a href="{% url 'characters:one_page_json' %}" download>fungal_characters_live.json</a> {% translate "(the same layout as a release's JSON file)" %}</li>
+</ul>
+</div>
 {% if proposal %}<div class="prose">{% include "characters/_schema_proposal.html" with files=proposal %}</div>{% endif %}
 {% if other %}
 <h2>{% translate "One CSV file per database table" %}</h2>

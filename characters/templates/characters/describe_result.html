@@ -25,6 +25,7 @@
   <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
   <p>{% translate "Open “Change” beside any value to correct or remove it, and add what you observed yourself further down. Save. You can come back and change it again at any time; the AI’s proposal stays visible." %}</p>
   <p>{% translate "Grouped by part of the mushroom. Close a part when you are done with it; it stays closed when you come back." %}</p>
+  <div class="expand-all no-print" data-target="details.part" data-open="{% translate "Expand all parts" %}" data-close="{% translate "Collapse all parts" %}"></div>
   {% for part in parts %}
   <details class="part" open data-part="{{ part.name }}">
     <summary><h3>{{ part.name }}</h3> <span class="muted">{% blocktranslate trimmed with n=part.n changed=part.changed %}values: {{ n }}; your changes: {{ changed }}{% endblocktranslate %}</span></summary>
@@ -69,4 +70,4 @@
 </form>
 <p><a href="{% url 'characters:feedback' %}?from=/describe/">{% translate "Tell us what would help" %}</a></p>
 {% endblock %}
-{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script><script src="{% static 'characters/review.js' %}" defer></script>{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script><script src="{% static 'characters/review.js' %}" defer></script><script src="{% static 'characters/expandall.js' %}" defer></script>{% endblock %}

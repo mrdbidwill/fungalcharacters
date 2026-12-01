@@ -1,0 +1,47 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "All characters on one page" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% translate "Every fungal character on one page: definitions, scientific names, value types, units and every value option, for quick comparison with other sources." %}{% endblock %}
+{% block robots %}{% if filtered %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
+{% block content %}
+<div class="one-page">
+<h1>{% translate "All characters on one page" %}</h1>
+<p class="muted">{% blocktranslate trimmed with when=built|date:"Y-m-d H:i T" %}Last updated: {{ when }}{% endblocktranslate %}</p>
+<p>{% translate "Every character with its definition, value type and every value option, all open on one page, for comparing with other sources. Use your browser's Find to search it, or print it." %}</p>
+{% if filtered %}
+<p class="note">{% blocktranslate trimmed with total=total count n=characters|length %}Showing {{ n }} character of {{ total }}{% plural %}Showing {{ n }} characters of {{ total }}{% endblocktranslate %}{% if q %} · {% blocktranslate trimmed %}matching “{{ q }}”{% endblocktranslate %}{% endif %}{% if part_name %} · {% blocktranslate trimmed %}part: {{ part_name }}{% endblocktranslate %}{% endif %}{% if fungus_name %} · {% blocktranslate trimmed %}applies to: {{ fungus_name }}{% endblocktranslate %}{% elif fungus_all %} · {% translate "applies to all fungi" %}{% endif %}.
+  <a href="{% url 'characters:one_page' %}">{% translate "Show every character" %}</a></p>
+{% else %}
+<p class="muted">{% blocktranslate trimmed with options=n_options count n=characters|length %}{{ n }} character, {{ options }} value options.{% plural %}{{ n }} characters, {{ options }} value options.{% endblocktranslate %}</p>
+{% endif %}
+<p class="downloads-live">{% translate "The same data, free to use in any way (CC0):" %}
+  <a href="{% url 'characters:one_page_csv' %}" download>{% translate "CSV (spreadsheets)" %}</a> ·
+  <a href="{% url 'characters:one_page_json' %}" download>JSON</a>.
+  <span class="muted">{% translate "Live data: changes with every edit; not a release. To cite, use a release from" %} <a href="{% url 'characters:downloads' %}">{% translate "Downloads" %}</a>.</span></p>
+
+{% for c in characters %}
+<article class="entry" id="{{ c.code }}">
+  <h2><a href="{% url 'characters:by_code' c.code %}"><span lang="en">{{ c.name }}</span></a>{% if c.scientific_name and c.scientific_name != c.name %} <span class="sci">({{ c.scientific_name }})</span>{% endif %} <code>{{ c.code }}</code></h2>
+  <dl class="fields compact">
+    <dt>{% translate "Definition" %}</dt><dd lang="en">{{ c.definition|default:"—" }}</dd>
+    <dt>{% translate "Value type" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.unit and c.unit not in c.value_type_label %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
+    <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
+    <dt>{% translate "Observation method" %}</dt><dd>{{ c.observation_method|default:"—" }}</dd>
+    <dt>{% translate "Applies to" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
+    {% if c.source %}<dt>{% translate "Source" %}</dt><dd>{{ c.source }}</dd>{% endif %}
+    {% if c.comments %}<dt>{% translate "Comments" %}</dt><dd lang="en">{{ c.comments }}</dd>{% endif %}
+    <dt>{% translate "Added by" %}</dt><dd>{% if c.created_by == "release" %}{% translate "release" %}{% else %}{{ c.created_by }}{% endif %} · {% blocktranslate trimmed with created=c.created updated=c.updated %}created {{ created }}, updated {{ updated }}{% endblocktranslate %}</dd>
+  </dl>
+  {% if c.value_options %}
+  <table class="options">
+    <caption>{% blocktranslate trimmed with name=c.name count n=c.value_options|length %}{{ name }}: {{ n }} value option{% plural %}{{ name }}: {{ n }} value options{% endblocktranslate %}</caption>
+    <thead><tr><th scope="col">{% translate "Code" %}</th><th scope="col">{% translate "Value option" %}</th><th scope="col">{% translate "Definition" %}</th></tr></thead>
+    <tbody>{% for o in c.value_options %}<tr id="{{ o.code }}"><td><code>{{ o.code }}</code></td><td lang="en">{{ o.name }}</td><td lang="en">{{ o.definition|default:"" }}</td></tr>{% endfor %}</tbody>
+  </table>
+  {% endif %}
+</article>
+{% empty %}
+<p>{% translate "No characters match." %}</p>
+{% endfor %}
+</div>
+{% endblock %}

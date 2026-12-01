@@ -11,7 +11,8 @@
 <p class="muted">{% translate "Characters are listed in alphabetical order, with names that begin with numbers first. Don't be alarmed by the chemical names: the list is meant to include everything, on the understanding that no one will use every character." %}</p>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:create' %}">+ {% translate "Add a character" %}</a></p>{% endif %}
 {% include "characters/_filter.html" %}
-<p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}</p>
+<p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}
+  <a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a></p>
 <div class="table-wrap">
 <table>
   <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Scientific name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Scientific name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Value type" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>

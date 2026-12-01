@@ -1094,3 +1094,49 @@ def bing_site_auth(request):
     from django.http import HttpResponse
     body = ('<?xml version="1.0"?>\n<users>\n\t<user>%s</user>\n</users>\n' % settings.BING_SITE_VERIFICATION)
     return HttpResponse(body, content_type="application/xml; charset=utf-8")
+
+
+# ---------- Every character on one page, and the same live data as CSV and JSON (Will, 2026-12-01) ----------
+
+def one_page(request):
+    """Every character, its value type and every value option, already open (characters/onepage.py). The same for
+    everyone: hidden items never appear, even for the admin. Takes the characters list's filters."""
+    from . import onepage
+    snap = onepage.snapshot()
+    q = request.GET.get("q", "").strip()
+    part = request.GET.get("part", "")
+    fungus = request.GET.get("fungus", "")
+    part_name = Part.objects.filter(pk=int(part)).values_list("name", flat=True).first() if part.isdigit() else None
+    fungus_name = (FungusType.objects.filter(pk=int(fungus)).values_list("name", flat=True).first()
+                   if fungus.isdigit() else None)
+    characters = snap["doc"]["characters"]
+    if q:
+        characters = [c for c in characters if onepage.matches(c, q)]
+    if part_name:
+        characters = [c for c in characters if c["part"] == part_name]
+    if fungus == "all":
+        characters = [c for c in characters if not c["applies_to_fungus_types"]]
+    elif fungus_name:
+        characters = [c for c in characters if fungus_name in c["applies_to_fungus_types"]]
+    characters = sorted(characters, key=lambda c: ((c["name"] or "").lower(), c["code"]))
+    characters = [{**c, "value_type_id": snap["value_type_ids"].get(c["code"])} for c in characters]
+    filtered = bool(q or part_name or fungus == "all" or fungus_name)
+    return render(request, "characters/one_page.html", {
+        "characters": characters, "built": snap["built"], "total": len(snap["doc"]["characters"]),
+        "n_options": sum(len(c["value_options"]) for c in characters), "filtered": filtered, "q": q,
+        "part_name": part_name, "fungus_name": fungus_name, "fungus_all": fungus == "all",
+    })
+
+
+def one_page_download(request, kind):
+    from django.http import HttpResponse
+    from . import onepage
+    snap = onepage.snapshot()
+    if kind == "csv":
+        response = HttpResponse(snap["csv"], content_type="text/csv; charset=utf-8")
+    else:
+        response = HttpResponse(onepage.json_text(snap), content_type="application/json; charset=utf-8")
+    response["Content-Disposition"] = f'attachment; filename="fungal_characters_live.{kind}"'
+    response["Last-Modified"] = snap["built"].strftime("%a, %d %b %Y %H:%M:%S GMT")
+    response["Access-Control-Allow-Origin"] = "*"
+    return response

@@ -32,6 +32,10 @@ signed in: account, add character / value option / value type / source, email, p
 Observer notes, and the "Add to iNaturalist" page: 4 pages × 2 colour schemes, **0 violations**.
 2026-12-01: the same 4 pages after the chemical-test split and the iNaturalist field conversions ("sent as … cm",
 notes-only list): **0 violations**.
+2026-12-01: All on one page (all and filtered), the characters list (Basic and all), Describe a mushroom, a description
+result, Downloads and Home after the one-page list and "Expand all": 8 pages × 2 colour schemes, **0 violations**.
+Checked in Chrome: "Expand all" opens and closes every section and Find reaches text in the last one; without
+JavaScript no button appears and each section still opens; at 390 px no page scrolls sideways.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

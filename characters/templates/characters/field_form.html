@@ -12,6 +12,7 @@
 <noscript><p class="warn">{% translate "Copying, and printing the long lists of options, need JavaScript." %}</p></noscript>
 </div>
 <p class="print-only">{% translate "Name or number:" %} ______________________ &nbsp; {% translate "Date:" %} ______________ &nbsp; {% translate "Place:" %} ______________________</p>
+<div class="expand-all no-print" data-target="details.long-options" data-open="{% translate "Expand all option lists" %}" data-close="{% translate "Collapse all option lists" %}"></div>
 <form id="field-form" autocomplete="off">
 {% for key, title, characters in groups %}
   <h2>{{ title }}</h2>
@@ -32,7 +33,7 @@
     {% elif c.control == "text" %}
       <input type="text" class="wide" aria-label="{{ c.label }}"{% if c.is_color %} placeholder="{% translate "Color, in your own words" %}"{% endif %}>
     {% else %}
-      {% if c.options|length > 8 %}<details><summary>{% blocktranslate trimmed with n=c.options|length %}Choose from {{ n }} options{% endblocktranslate %}</summary>{% endif %}
+      {% if c.options|length > 8 %}<details class="long-options"><summary>{% blocktranslate trimmed with n=c.options|length %}Choose from {{ n }} options{% endblocktranslate %}</summary>{% endif %}
       <div class="choices">
       {% for o in c.options %}
         <label><input type="{% if c.control == "choice" %}radio{% else %}checkbox{% endif %}" name="c{{ c.pk }}" value="{{ o.shown }}"> <span{% if o.lang %} lang="{{ o.lang }}"{% endif %}>{{ o.shown }}</span>{% if o.description and c.options|length <= 8 %} <span class="helptext" lang="en">{{ o.description }}</span>{% endif %}</label>
@@ -63,4 +64,4 @@
 </section>
 <p id="nothing" role="status" data-message="{% translate "Nothing is filled in yet." %}"></p>
 {% endblock %}
-{% block extra_body %}<script src="{% static 'characters/fieldform.js' %}" defer></script>{% endblock %}
+{% block extra_body %}<script src="{% static 'characters/fieldform.js' %}" defer></script><script src="{% static 'characters/expandall.js' %}" defer></script>{% endblock %}

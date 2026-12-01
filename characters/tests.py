@@ -1503,3 +1503,112 @@ class InatTests(TestCase):
         self.assertEqual(observation_id("https://www.inaturalist.org/observations/42"), 42)
         self.assertIsNone(observation_id("https://evil.example/observations/42"))
         self.assertIsNone(observation_id("42,43"))
+
+
+class OnePageTests(TestCase):
+    """Every character on one page, live CSV and JSON, and Expand all (nolo_mode's suggestion, Will 2026-12-01)."""
+
+    def setUp(self):
+        from django.core.cache import cache
+        cache.clear()
+
+    def snapshot_files(self):
+        import csv
+        import json
+        page = self.client.get("/characters/all/").content.decode()
+        raw = self.client.get("/characters/all.csv").content
+        rows = list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
+        doc = json.loads(self.client.get("/characters/all.json").content)
+        return page, raw, rows, doc
+
+    def test_everything_open_on_one_page(self):
+        page, raw, rows, doc = self.snapshot_files()
+        self.assertEqual(page.count('<article class="entry"'), Character.objects.count())
+        self.assertEqual(page.count('<tr id="FCV'), ValueOption.objects.count())
+        self.assertNotIn("<details", page)                       # nothing to open: all of it is in the page
+        self.assertNotIn("noindex", page)
+        self.assertIn("Last updated:", page)
+        self.assertIn("No advice about consumption.", page)
+        self.assertEqual(len(doc["characters"]), Character.objects.count())
+        self.assertEqual(doc["version"], "live")
+        self.assertIn("not a release", doc["notice"])
+        self.assertEqual({r["character_code"] for r in rows}, set(Character.objects.values_list("code", flat=True)))
+        self.assertEqual({r["value_option_code"] for r in rows} - {""}, set(ValueOption.objects.values_list("code", flat=True)))
+        self.assertTrue(raw.startswith(b"\xef\xbb\xbf"))           # UTF-8 with a BOM, so Excel and Numbers read it
+        self.assertEqual(rows[0]["created_by"], "release")
+
+    def test_filters_and_links(self):
+        cap = Character.objects.get(code="FCC00019").part
+        r = self.client.get(f"/characters/all/?part={cap.pk}")
+        self.assertContains(r, "noindex")                           # filtered views are not indexed, as on the list
+        self.assertEqual(r.content.decode().count('<article class="entry"'), Character.objects.filter(part=cap).count())
+        self.assertContains(self.client.get("/characters/?set=all"), 'href="/characters/all/"')
+        self.assertContains(self.client.get(f"/characters/?set=all&part={cap.pk}"), "View these on one page")
+        self.assertContains(self.client.get("/downloads/"), "fungal_characters_live.csv")
+        self.assertContains(self.client.get("/sitemap.xml"), "/characters/all/")
+
+    def test_an_edit_shows_on_the_next_load(self):
+        import time
+        before = self.snapshot_files()
+        from .onepage import snapshot
+        built = snapshot()["built"]
+        time.sleep(0.01)
+        c = Character.objects.get(code="FCC00019")
+        c.description = "Edited for the one-page test"
+        c.save()
+        page, raw, rows, doc = self.snapshot_files()
+        self.assertIn("Edited for the one-page test", page)
+        self.assertIn("Edited for the one-page test", raw.decode("utf-8-sig"))
+        self.assertIn("Edited for the one-page test", [x["definition"] for x in doc["characters"]])
+        self.assertGreater(snapshot()["built"], built)              # "Last updated" moves forward
+        self.assertGreaterEqual(doc["generated"], before[3]["generated"])
+
+    def test_hidden_and_deleted_never_appear(self):
+        from .models import ItemMeta
+        self.snapshot_files()
+        hidden = Character.objects.get(code="FCC00019")
+        ItemMeta.objects.update_or_create(item_type="MrCharacter", item_id=hidden.pk, defaults={"is_hidden": True})
+        option = ValueOption.objects.exclude(character=hidden).first()
+        ItemMeta.objects.update_or_create(item_type="LookupItem", item_id=option.pk, defaults={"is_hidden": True})
+        self.client.force_login(make_admin())                      # not even the admin sees hidden items here
+        page, raw, rows, doc = self.snapshot_files()
+        for text in (page, raw.decode("utf-8-sig"), json_dumps(doc)):
+            self.assertNotIn("FCC00019", text)
+            self.assertNotIn(option.code, text)
+        gone = Character.objects.filter(value_options__isnull=True).exclude(pk=hidden.pk).first()
+        Label.objects.filter(labelable_type=CHARACTER_TYPE, labelable_id=gone.pk).delete()
+        CharacterFungusType.objects.filter(character=gone).delete()
+        from .models import CoreSequence
+        CoreSequence.objects.filter(character=gone).delete()
+        gone.delete()
+        page, raw, rows, doc = self.snapshot_files()
+        for text in (page, raw.decode("utf-8-sig"), json_dumps(doc)):
+            self.assertNotIn(gone.code, text)
+
+    def test_names_with_accents_and_symbols_survive(self):
+        c = Character.objects.get(code="FCC00019")
+        c.name = "Cap Width (Größe µm é)"
+        c.save()
+        page, raw, rows, doc = self.snapshot_files()
+        self.assertIn("Cap Width (Größe µm é)", [r["character"] for r in rows])
+        self.assertIn("Cap Width (Größe µm é)", [x["name"] for x in doc["characters"]])
+
+    def test_expand_all_on_folding_pages(self):
+        r = self.client.get("/characters/basic/form/")
+        if r.status_code == 404:                                     # no Basic set in this test database
+            from django.core.management import call_command
+            make_admin()
+            call_command("setup_basic", "--as", "will", stdout=io.StringIO())
+            r = self.client.get("/characters/basic/form/")
+        self.assertContains(r, 'class="expand-all no-print" data-target="details.long-options"')
+        self.assertContains(r, "expandall.js")
+        self.assertContains(r, '<details class="long-options">')     # without JavaScript each list still opens
+
+    def test_character_page_canonical_is_itself(self):
+        r = self.client.get("/id/FCC00019")
+        self.assertContains(r, '<link rel="canonical" href="https://fungalcharacters.org/id/FCC00019">')
+
+
+def json_dumps(doc):
+    import json
+    return json.dumps(doc, ensure_ascii=False)

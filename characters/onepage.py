@@ -1,0 +1,112 @@
+"""Every character on one page, already open, plus the same live data as CSV and JSON (suggested by nolo_mode,
+approved by Will 2026-12-01; docs/DECISIONS.md). An add-on: the existing pages are unchanged.
+
+One snapshot feeds all three. It is built from the live tables exactly as a release is (characters/release.py), so
+hidden items are left out the same way, and kept in the cache under a fingerprint of the data. Any save, from any
+place (site forms, suggestions, translations, hiding, the admin, maintenance commands), changes the fingerprint, so
+the next request builds a fresh snapshot. "Last updated" is when that snapshot was built.
+
+The live files are not a release: they change with every edit. To cite, use a release."""
+import csv
+import hashlib
+import io
+import json
+
+from django.core.cache import cache
+from django.db import connection
+from django.utils import timezone
+
+from . import release
+
+NOTICE = ("Live data from https://fungalcharacters.org/: changes with every edit; not a release. To cite, use a "
+          "release (https://fungalcharacters.org/downloads/). No advice about consumption.")
+CACHE_SECONDS = 7 * 24 * 3600
+FORMAT = 3   # raise when the snapshot's shape changes, so a deploy never serves an old one
+CSV_FIELDS = ["character_code", "character", "scientific_name", "definition", "part", "observation_method",
+              "value_type", "unit", "applies_to_fungus_types", "source", "comments", "created_by", "created",
+              "updated", "value_option_code", "value_option", "value_option_definition", "value_option_comments",
+              "value_option_created_by", "value_option_created", "value_option_updated"]
+
+
+def fingerprint():
+    """Changes whenever anything shown changes: counts and latest edit time of each release table, which items are
+    hidden, and the names of the accounts credited."""
+    parts = []
+    with connection.cursor() as cur:
+        for table in release.TABLES:
+            cur.execute(f"SELECT count(*), max(updated_at) FROM {table}")
+            parts.append(repr(cur.fetchone()))
+        cur.execute("SELECT count(*), coalesce(max(id), 0), "
+                    "coalesce(string_agg(item_type || ':' || item_id, ',' ORDER BY item_type, item_id) "
+                    "FILTER (WHERE is_hidden), '') FROM characters_itemmeta")
+        parts.append(repr(cur.fetchone()))
+        cur.execute("SELECT coalesce(md5(string_agg(id || '=' || username, ',' ORDER BY id)), '') FROM auth_user "
+                    "WHERE id IN (SELECT created_by_id FROM characters_itemmeta WHERE created_by_id IS NOT NULL)")
+        parts.append(repr(cur.fetchone()))
+    return hashlib.sha256("|".join(parts).encode()).hexdigest()[:32]
+
+
+def _day(value):
+    return value.date().isoformat() if value else None
+
+
+def build():
+    """A fresh snapshot: {"built", "doc", "csv"}."""
+    from .models import ItemMeta
+    data = release.read_tables()
+    release.drop_hidden(data)
+    views = release.build_views(data)
+    built = timezone.now()
+    doc = release.json_doc(data, views, "live", None)
+    doc.update({"generated": built.isoformat(timespec="seconds"), "notice": NOTICE})
+    by = {}
+    for item_type, item_id, username in ItemMeta.objects.filter(created_by__isnull=False).values_list(
+            "item_type", "item_id", "created_by__username"):
+        by[(item_type, item_id)] = username
+    rows = {(row["code"]): row for row in data["mr_characters"] + data["lookup_items"]}
+
+    def credit(kind, code):
+        row = rows[code]
+        return {"created_by": by.get((kind, row["id"]), "release"), "created": _day(row["created_at"]),
+                "updated": _day(row["updated_at"])}
+
+    out = io.StringIO()
+    writer = csv.DictWriter(out, fieldnames=CSV_FIELDS)
+    writer.writeheader()
+    for c in doc["characters"]:
+        c.update(credit("MrCharacter", c["code"]))
+        for o in c["value_options"]:
+            o.update(credit("LookupItem", o["code"]))
+        base = {"character_code": c["code"], "character": c["name"], "scientific_name": c["scientific_name"],
+                "definition": c["definition"], "part": c["part"], "observation_method": c["observation_method"],
+                "value_type": c["value_type_label"] or c["value_type"], "unit": c["unit"],
+                "applies_to_fungus_types": ", ".join(c["applies_to_fungus_types"]) or "All",
+                "source": c["source"], "comments": c["comments"], "created_by": c["created_by"],
+                "created": c["created"], "updated": c["updated"]}
+        for o in c["value_options"] or [None]:
+            writer.writerow({**base, **({
+                "value_option_code": o["code"], "value_option": o["name"], "value_option_definition": o["definition"],
+                "value_option_comments": rows[o["code"]]["comments"], "value_option_created_by": o["created_by"],
+                "value_option_created": o["created"], "value_option_updated": o["updated"]} if o else {})})
+    value_type_ids = {c["code"]: c["display_option_id"] for c in data["mr_characters"]}
+    return {"built": built, "doc": doc, "csv": "\ufeff" + out.getvalue(),   # BOM: Excel and Numbers read UTF-8
+            "value_type_ids": value_type_ids}
+
+
+def snapshot():
+    key = f"onepage:{FORMAT}:{fingerprint()}"
+    snap = cache.get(key)
+    if snap is None:
+        snap = build()
+        cache.set(key, snap, CACHE_SECONDS)
+    return snap
+
+
+def matches(c, q):
+    q = q.lower()
+    texts = [c["name"], c["definition"], c["scientific_name"]] + [l["text"] for l in c["labels"]]
+    return c["code"].lower() == q or any(q in (t or "").lower() for t in texts)
+
+
+def json_text(snap):
+    return json.dumps(snap["doc"], ensure_ascii=False, indent=1)
