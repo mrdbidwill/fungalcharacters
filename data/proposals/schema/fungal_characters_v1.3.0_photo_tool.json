@@ -427,7 +427,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+     "reason": "Visible if the photos show the cap drying in zones (two-toned), or show it both wet and dry."
     }
    },
    "FCC00033": {
@@ -829,7 +829,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+     "reason": "Most options are visible; Pruinose, Granulose and Pulverulent may need a close-up, and Viscid and Glutinous are judged by touch."
     }
    },
    "FCC00041": {
@@ -1203,7 +1203,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+     "reason": "Visible in a photo of the cut cap flesh, if the fungus was moist then."
     }
    },
    "FCC00059": {
@@ -1217,7 +1217,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Visible only if the fungus was in that state (wet, moist or dry) when photographed."
+     "reason": "Visible in a photo of the cut cap flesh, if the fungus was dry then."
     }
    },
    "FCC00060": {
@@ -1640,7 +1640,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of a spore print, which is made by hand beforehand."
     }
    },
    "FCC00084": {
@@ -1948,7 +1948,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+     "reason": "Visible in a close-up of the gill edges; Fimbriate and Serrulate may need a hand lens."
     }
    },
    "FCC00098": {
@@ -2733,7 +2733,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00150": {
@@ -3053,7 +3053,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "Most options are visible; some (such as pruinose, granulose, fimbriate) need a hand lens or a sharp close-up."
+     "reason": "Most options are visible; Pruinose, Granulose and Pulverulent may need a close-up, and Viscid and Glutinous are judged by touch."
     }
    },
    "FCC00157": {
@@ -3139,7 +3139,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00160": {
@@ -3771,7 +3771,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00198": {
@@ -4673,7 +4673,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00665": {
@@ -4689,7 +4689,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00666": {
@@ -4705,7 +4705,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00667": {
@@ -4721,7 +4721,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00668": {
@@ -4882,7 +4882,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00678": {
@@ -4962,7 +4962,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A small cord inside a peridiole; needs a hand lens or dissection."
+     "reason": "A small cord inside a peridiole; a sharp close-up of an opened peridiole may show it."
     }
    },
    "FCC00683": {
@@ -5026,7 +5026,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00687": {
@@ -5042,7 +5042,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00688": {
@@ -5058,7 +5058,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00689": {
@@ -5074,7 +5074,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00690": {
@@ -5154,7 +5154,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00695": {
@@ -5689,7 +5689,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00732": {
@@ -5715,7 +5715,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00733": {
@@ -5736,7 +5736,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00735": {
@@ -5753,7 +5753,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A color, visible in good photos (light and camera can shift it)."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00736": {
@@ -5779,7 +5779,7 @@
     "x-observed-by": {
      "key": "photo",
      "label": "Visible in photos",
-     "reason": "A visible feature of the fungus or its surroundings."
+     "reason": "Visible in a photo of the fungus cut open (the cut is made by hand)."
     }
    },
    "FCC00738": {

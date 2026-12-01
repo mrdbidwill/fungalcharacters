@@ -204,6 +204,38 @@ EXCEPTIONS = {
     "FCC00155": (PHOTO, SURFACE, False),
 }
 
+# After the second independent review (2026-12-01): values and reasons corrected; the reasons now say when a photo
+# shows a character only after a cut, a print or a particular state.
+CUT_OPEN = "Visible in a photo of the fungus cut open (the cut is made by hand)."
+EXCEPTIONS.update({
+    "FCC00217": (MEASUREMENT, "Needs a GPS reading; photos' own location data is removed.", False),
+    "FCC00218": (MEASUREMENT, "Needs a GPS reading; photos' own location data is removed.", False),
+    "FCC00219": (MEASUREMENT, "Needs an altimeter or GPS reading.", False),
+    "FCC00040": (PHOTO, "Most options are visible; Pruinose, Granulose and Pulverulent may need a close-up, and Viscid "
+                        "and Glutinous are judged by touch.", False),
+    "FCC00155": (PHOTO, "Most options are visible; Pruinose, Granulose and Pulverulent may need a close-up, and Viscid "
+                        "and Glutinous are judged by touch.", False),
+    "FCC00097": (PHOTO, "Visible in a close-up of the gill edges; Fimbriate and Serrulate may need a hand lens.", False),
+    "FCC00032": (PHOTO, "Visible if the photos show the cap drying in zones (two-toned), or show it both wet and dry.",
+                 False),
+    "FCC00682": (PHOTO, "A small cord inside a peridiole; a sharp close-up of an opened peridiole may show it.", False),
+    "FCC00085": (MICROSCOPE, "Whether the gills make spores is checked under a microscope; a spore print gives a hint.",
+                 False),
+    "FCC00086": (MICROSCOPE, "Whether the gills make spores is checked under a microscope; a spore print gives a hint.",
+                 False),
+    "FCC00095": (MICROSCOPE, "The colored edge shows in photos, but this character is about cheilocystidia causing it, "
+                             "which needs a microscope.", False),
+    "FCC00101": (MICROSCOPE, "The pigmented edge shows in photos, but this character is about it not coming from "
+                             "cystidia, which needs a microscope.", False),
+    "FCC00058": (PHOTO, "Visible in a photo of the cut cap flesh, if the fungus was moist then.", False),
+    "FCC00059": (PHOTO, "Visible in a photo of the cut cap flesh, if the fungus was dry then.", False),
+    "FCC00083": (PHOTO, "Visible in a photo of a spore print, which is made by hand beforehand.", False),
+    **{code: (PHOTO, CUT_OPEN, False) for code in (
+        "FCC00159", "FCC00197", "FCC00732", "FCC00733", "FCC00736", "FCC00149", "FCC00730", "FCC00735",
+        "FCC00664", "FCC00665", "FCC00666", "FCC00667", "FCC00677", "FCC00686", "FCC00687", "FCC00688", "FCC00689",
+        "FCC00694")},
+})
+
 # Seen and approved by Will himself (2026-12-01, first batch of the doubtful cases).
 CHECKED_BY_WILL = {"FCC00028", "FCC00151", "FCC00152", "FCC00234", "FCC00235", "FCC00068", "FCC00071", "FCC00066",
                    "FCC00067", "FCC00070", "FCC00073"}
