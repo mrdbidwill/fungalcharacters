@@ -447,6 +447,11 @@ or changed. Each code's permanent web address is {BASE}<code>, e.g. {BASE}FCC000
 Every character has an English name and a scientific name, plus a definition where available. Translations written by
 volunteers on fungalcharacters.org are included in the labels table, by language.
 
+## Where definitions come from
+Definitions are written in our own words. Where a definition's source is recorded, the JSON gives it as
+`definition_source` (title and address) on the character or value option, and the flat CSVs have a `definition_source`
+column. This is separate from `source`, which says where the term itself came from.
+
 ## License and citation
 {LICENSE} (public domain dedication, {LICENSE_URL}). Free to use in any way, including commercially, with no permission or credit required.
 {cite(version)}
