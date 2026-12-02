@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 11:19+0000\n"
+"POT-Creation-Date: 2026-12-02 11:47+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -468,6 +468,34 @@ msgstr ""
 msgid "page or entry"
 msgstr ""
 
+#: characters/models.py:624
+msgid "show it"
+msgstr ""
+
+#: characters/models.py:625
+msgid "heading"
+msgstr ""
+
+#: characters/models.py:626
+msgid "Leave empty for the site's own, translated wording."
+msgstr ""
+
+#: characters/models.py:627
+msgid "text"
+msgstr ""
+
+#: characters/models.py:628
+msgid "Leave empty for the site's own, translated wording. Plain text."
+msgstr ""
+
+#: characters/models.py:632 characters/models.py:633
+msgid "notice to visitors"
+msgstr ""
+
+#: characters/models.py:636
+msgid "Notice to visitors"
+msgstr ""
+
 #: characters/permissions.py:43
 #, python-format
 msgid "%(n)d value option on it was added by another user."
@@ -859,6 +887,44 @@ msgstr ""
 msgid "Photo %(n)s"
 msgstr ""
 
+#: characters/templates/characters/_site_notice.html:2
+msgid "We need your eyes on this"
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:4
+msgid ""
+"If you are here, you have more than a passing interest in mushrooms. This "
+"list of characters is a niche subject, but it is the groundwork for "
+"describing fungi, and it is only as good as the people who check it."
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:5
+msgid ""
+"If a definition is unclear, wrong or missing something, please say so: no "
+"account needed. Don't assume someone else already has. Right now, very few "
+"people have."
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:7
+msgid "Send feedback"
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:8
+#: characters/templates/characters/base.html:53
+#: characters/templates/characters/form.html:6
+#: characters/templates/characters/help.html:3
+#: characters/templates/characters/help.html:7
+msgid "How to help"
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:9
+msgid "Hide for now"
+msgstr ""
+
+#: characters/templates/characters/_site_notice.html:9
+msgid "(30 days)"
+msgstr ""
+
 #: characters/templates/characters/_suggest_link.html:1
 msgid "Suggest an improvement"
 msgstr ""
@@ -978,7 +1044,7 @@ msgstr ""
 
 #: characters/templates/characters/accessibility.html:3
 #: characters/templates/characters/accessibility.html:6
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 msgid "Accessibility"
 msgstr ""
 
@@ -1257,7 +1323,7 @@ msgid "Your data"
 msgstr ""
 
 #: characters/templates/characters/account.html:20
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 #: characters/templates/characters/describe.html:42
 #: characters/templates/characters/describe.html:79
 #: characters/templates/characters/privacy.html:3
@@ -1364,7 +1430,7 @@ msgid "Cancel"
 msgstr ""
 
 #: characters/templates/characters/api_docs.html:3
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 msgid "API"
 msgstr ""
 
@@ -1541,13 +1607,6 @@ msgstr ""
 msgid "Recent changes"
 msgstr ""
 
-#: characters/templates/characters/base.html:53
-#: characters/templates/characters/form.html:6
-#: characters/templates/characters/help.html:3
-#: characters/templates/characters/help.html:7
-msgid "How to help"
-msgstr ""
-
 #: characters/templates/characters/base.html:57
 msgid "language and translation"
 msgstr ""
@@ -1586,50 +1645,50 @@ msgstr ""
 msgid "Sign up"
 msgstr ""
 
-#: characters/templates/characters/base.html:84
+#: characters/templates/characters/base.html:85
 #, python-format
 msgid "Character data: Fungal Characters release %(version)s (%(date)s)."
 msgstr ""
 
-#: characters/templates/characters/base.html:84
+#: characters/templates/characters/base.html:85
 msgid "Character data."
 msgstr ""
 
-#: characters/templates/characters/base.html:85
+#: characters/templates/characters/base.html:86
 msgid ""
 "Dedicated to the public domain under <a href=\"https://creativecommons.org/"
 "publicdomain/zero/1.0/\">CC0 1.0</a>: free to use in any way. Code: MIT."
 msgstr ""
 
-#: characters/templates/characters/base.html:86
+#: characters/templates/characters/base.html:87
 #, python-format
 msgid ""
 "Please cite as: Fungal Characters, release %(version)s, https://"
 "fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:86
+#: characters/templates/characters/base.html:87
 msgid "Please cite as: Fungal Characters, https://fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 #: characters/templates/characters/value_type_list.html:3
 #: characters/templates/characters/value_type_list.html:5
 msgid "Value types"
 msgstr ""
 
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 #: characters/templates/characters/thanks.html:3
 msgid "Thanks"
 msgstr ""
 
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 #: characters/templates/characters/feedback.html:3
 #: characters/templates/characters/feedback.html:7
 msgid "Feedback"
 msgstr ""
 
-#: characters/templates/characters/base.html:87
+#: characters/templates/characters/base.html:88
 msgid "Help translate this site"
 msgstr ""
 
@@ -3463,9 +3522,10 @@ msgstr ""
 #: characters/templates/characters/privacy.html:32
 msgid ""
 "Cookies: for signing in and security, for one-time notices on the next page, "
-"and to remember your choice of language and of common or scientific names. "
-"No advertising, analytics or tracking cookies; no scripts or fonts from "
-"other companies."
+"and to remember your choice of language and of common or scientific names, "
+"and that you chose “Hide for now” on the notice at the top of the page (30 "
+"days). No advertising, analytics or tracking cookies; no scripts or fonts "
+"from other companies."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:35

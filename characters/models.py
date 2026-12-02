@@ -614,3 +614,27 @@ def from_original_list(character):
         return True
     title = character.source.title if character.source_id and character.source else ""
     return title.startswith(XDE_SOURCE_PREFIXES)
+
+
+class SiteNotice(models.Model):
+    """The appeal to visitors at the top of every page (Will, 2026-12-02). One row, edited in the Django admin.
+    Empty heading or text means the site's own wording, which is translated; anything typed here is shown as typed.
+    A visitor may hide it for 30 days (a cookie); it always shows on the home page. Changing it shows it again."""
+
+    enabled = models.BooleanField(_("show it"), default=True)
+    heading = models.CharField(_("heading"), max_length=120, blank=True,
+                               help_text=_("Leave empty for the site's own, translated wording."))
+    text = models.TextField(_("text"), max_length=1500, blank=True,
+                            help_text=_("Leave empty for the site's own, translated wording. Plain text."))
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = _("notice to visitors")
+        verbose_name_plural = _("notice to visitors")
+
+    def __str__(self):
+        return str(_("Notice to visitors"))
+
+    @classmethod
+    def current(cls):
+        return cls.objects.order_by("pk").first()

@@ -184,3 +184,17 @@ class PhotoAccessAdmin(admin.ModelAdmin):
     @admin.display(ordering="character__name")
     def name(self, obj):
         return obj.character.name
+
+
+@admin.register(models.SiteNotice)
+class SiteNoticeAdmin(admin.ModelAdmin):
+    """The appeal at the top of every page (Will, 2026-12-02): untick "show it" to switch it off; type a heading or
+    text to replace the site's wording. One notice only."""
+    fields = ("enabled", "heading", "text")
+    list_display = ("__str__", "enabled", "updated_at")
+
+    def has_add_permission(self, request):
+        return not models.SiteNotice.objects.exists()
+
+    def has_delete_permission(self, request, obj=None):
+        return False

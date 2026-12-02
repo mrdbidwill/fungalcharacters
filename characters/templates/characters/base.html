@@ -75,6 +75,7 @@
 <script src="{% static 'characters/menu.js' %}" defer></script>
 {% endwith %}
 <main id="main" class="wrap">
+{% include "characters/_site_notice.html" %}
 {% if messages %}<div role="status"><ul class="messages">{% for m in messages %}<li class="note">{{ m }}</li>{% endfor %}</ul></div>{% endif %}
 {% block content_before %}{% endblock %}{% block content %}{% endblock %}{% block content_after %}{% endblock %}
 {% include "characters/_disclaimer.html" %}

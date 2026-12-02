@@ -1235,3 +1235,18 @@ def one_page_download(request, kind):
     response["Last-Modified"] = snap["built"].strftime("%a, %d %b %Y %H:%M:%S GMT")
     response["Access-Control-Allow-Origin"] = "*"
     return response
+
+
+@require_POST
+def hide_notice(request):
+    """"Hide for now": the notice to visitors stays hidden for 30 days, or until it is changed (a cookie only)."""
+    from .context_processors import NOTICE_COOKIE
+    nxt = request.POST.get("next") or "/"
+    if not url_has_allowed_host_and_scheme(nxt, allowed_hosts={request.get_host()}) or not nxt.startswith("/"):
+        nxt = "/"
+    response = redirect(nxt)
+    version = request.POST.get("version", "")
+    if version.isdigit():
+        response.set_cookie(NOTICE_COOKIE, version, max_age=30 * 86400, samesite="Lax",
+                            secure=request.is_secure(), httponly=True)
+    return response

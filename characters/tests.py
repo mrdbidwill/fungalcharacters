@@ -2013,3 +2013,31 @@ class RecentChangesGroupingTests(TestCase):
         r = self.client.get("/changes/").content.decode()
         self.assertEqual(r.count("One reason for all"), 1)
         self.assertIn("5 items", r)
+
+
+from django.utils import timezone  # noqa: E402
+
+
+class SiteNoticeTests(TestCase):
+    """The notice to visitors (Will, 2026-12-02): on every page, hideable for 30 days except on Home, switchable."""
+
+    def test_shows_hides_and_comes_back_when_changed(self):
+        from .models import SiteNotice
+        self.assertContains(self.client.get("/"), "We need your eyes on this")
+        page = self.client.get("/help/")
+        self.assertContains(page, "We need your eyes on this")
+        version = page.context["site_notice"].version
+        r = self.client.post("/notice/hide/", {"next": "/help/", "version": version})
+        self.assertEqual(r["Location"], "/help/")
+        self.assertNotContains(self.client.get("/help/"), "We need your eyes on this")
+        self.assertContains(self.client.get("/"), "We need your eyes on this")          # always on Home
+        self.assertEqual(self.client.post("/notice/hide/", {"next": "https://evil.example/"})["Location"], "/")
+        notice = SiteNotice.current()
+        notice.heading, notice.text = "Please check the cap terms", "Line one.\n\nLine two."
+        notice.save()                                                                    # a change shows it again
+        page = self.client.get("/help/")
+        self.assertContains(page, "Please check the cap terms")
+        self.assertContains(page, "<p>Line two.</p>", html=True)
+        notice.enabled = False
+        notice.save()
+        self.assertNotContains(self.client.get("/"), "plea-heading")

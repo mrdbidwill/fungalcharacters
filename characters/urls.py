@@ -18,6 +18,7 @@ register_converter(CodeConverter, "code")
 app_name = "characters"
 urlpatterns = [
     path("", views.home, name="home"),
+    path("notice/hide/", views.hide_notice, name="hide_notice"),
     path("robots.txt", views.robots_txt, name="robots_txt"),
     path("BingSiteAuth.xml", views.bing_site_auth, name="bing_site_auth"),
     path("characters/", views.character_list, name="list"),

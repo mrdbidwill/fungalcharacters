@@ -346,3 +346,13 @@ ul.compact li { margin: .1rem 0; }
 
 /* Long web addresses wrap instead of pushing the page sideways on phones (2026-12-02) */
 .fields dd { overflow-wrap: anywhere; min-width: 0; }
+
+/* Notice to visitors (Will, 2026-12-02): full width of the page, right under the header */
+.plea { background: var(--warn-bg); border: 1px solid var(--border); border-left: 6px solid var(--focus); border-radius: 8px;
+  padding: 1rem 1.25rem; margin: 1rem 0 1.25rem; }
+.plea h2 { margin: 0 0 .5rem; border: 0; font-size: 1.25rem; padding: 0; }
+.plea p { max-width: 60rem; margin: 0 0 .6rem; }
+.plea-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .75rem; }
+.plea-actions form { margin: 0; margin-inline-start: auto; }
+.button.secondary, .button.secondary:link, .button.secondary:visited { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
+@media (forced-colors: active) { .plea { border: 2px solid CanvasText; } }
