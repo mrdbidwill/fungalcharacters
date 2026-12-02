@@ -1,8 +1,8 @@
-# Latin names left for Will
+# Latin names left as they are
 
 Will's rule (2026-12-01/02): only cap = pileus, stem or stalk = stipe, gills = lamellae are swapped, plus Latin descriptive terms such as those on Kit Scates' charts; other words stay English. Spore Print and Spore Deposit are different and both stay; Short Gills is not Lamellulae.
 
-57 Latin names were set by that rule on 2026-12-02 (`manage.py latin_names_2026_12_02`). These 25 were left as they are because they use technical terms or Claude was not sure; edit them on the site if needed.
+57 Latin names were set by that rule on 2026-12-02 (`manage.py latin_names_2026_12_02`). These 25 were left as they are (technical terms, or not certain); site users correct them as needed.
 
 | Code | Name | Latin name now | Latin name by the rule |
 |---|---|---|---|
