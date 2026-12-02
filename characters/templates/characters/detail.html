@@ -25,19 +25,19 @@
 <dl class="fields">
   <dt>{% translate "Name" %}</dt><dd lang="en">{{ c.name|default:"—" }}</dd>
   {% if translated_name %}<dt>{% blocktranslate trimmed with language=current_language_name %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_name }}</dd>{% endif %}
-  <dt>{% translate "Scientific name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
+  <dt>{% translate "Latin name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
   <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}</dd>
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}
-  <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
-  <dt>{% translate "Observation method" %}</dt><dd>{{ c.observation_method|default:"—" }}</dd>
-  <dt>{% translate "Value type" %}</dt><dd>{% if c.display_option %}<a href="{% url 'characters:value_type_detail' c.display_option.pk %}">{{ c.display_option }}</a>{% else %}—{% endif %}</dd>
-  <dt>{% translate "Applies to" %}</dt><dd>{% for f in applies_to %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
+  <dt>{% translate "Recorded as" %}</dt><dd>{% if c.display_option %}<a href="{% url 'characters:value_type_detail' c.display_option.pk %}">{{ c.display_option }}</a>{% else %}—{% endif %}</dd>
+  <dt>{% translate "Fungus type" %}</dt><dd>{% for f in applies_to %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
+  <dt>{% translate "Listed under" %}</dt><dd>{{ c.part|default:"—" }} · {{ c.observation_method|default:"—" }}</dd>
   <dt>{% translate "Source" %}</dt><dd>{% if c.source %}<a href="{% url 'characters:source_detail' c.source.pk %}">{{ c.source.title }}</a>{% if c.source.author %} — {{ c.source.author }}{% endif %}{% else %}—{% endif %}</dd>
   <dt>{% translate "Comments" %}</dt><dd>{{ c.comments|default:"—" }}</dd>
   {% for s in core_sequences %}<dt>{% translate "Core order" %}</dt><dd>{{ s.fungus_type }}: #{{ s.sequence }}</dd>{% endfor %}
   <dt>{% translate "Translations" %}</dt><dd>{% for code, name in translations %}{{ name }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "None yet." %}{% endfor %}</dd>
 </dl>
+{% include "characters/_terms_note.html" %}
 
 <h2>{% blocktranslate trimmed with count=values|length %}Value options ({{ count }}){% endblocktranslate %}</h2>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:value_create' c.code %}">+ {% translate "Add a value option" %}</a></p>{% endif %}

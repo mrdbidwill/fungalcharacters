@@ -15,7 +15,7 @@
   <a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a></p>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Scientific name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Scientific name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Value type" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>
+  <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Value type" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>
   <tbody>
   {% for c in page %}
     <tr>

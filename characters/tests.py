@@ -1880,3 +1880,28 @@ class OriginalListStaysVisibleTests(TestCase):
         other = next(c for c in Character.objects.select_related("source") if not from_original_list(c))
         self.client.post(f"/hide/character/{other.pk}/")
         self.assertTrue(ItemMeta.objects.filter(item_type="MrCharacter", item_id=other.pk, is_hidden=True).exists())
+
+
+class PasswordResetTests(TestCase):
+    """Setting a password from the emailed link signs the person in; a used link explains itself (Will, 2026-12-01)."""
+
+    def test_reset_then_reopen_the_link(self):
+        import re
+        from django.core import mail
+        from allauth.account.models import EmailAddress
+        u = User.objects.create_user("newcomer", email="newcomer@example.org")
+        u.set_unusable_password(); u.save()
+        EmailAddress.objects.create(user=u, email="newcomer@example.org", primary=True, verified=True)
+        self.client.post("/accounts/password/reset/", {"email": "newcomer@example.org"})
+        path = "/" + re.search(r"https?://[^/\s]+/(accounts/password/reset/key/\S+)", mail.outbox[-1].body).group(1)
+        r = self.client.get(path, follow=True)
+        form_url = r.redirect_chain[-1][0]
+        r = self.client.post(form_url, {"password1": "Very-long-pass-123!", "password2": "Very-long-pass-123!"}, follow=True)
+        self.assertEqual(int(self.client.session["_auth_user_id"]), u.pk)      # signed in straight away
+        r = self.client.get(path, follow=True)                                  # the link opened again
+        self.assertNotContains(r, "Bad Token")
+        self.assertContains(r, "your password is set")
+        self.client.logout()
+        r = self.client.get(path, follow=True)
+        self.assertContains(r, "ask for a new link")
+        self.assertContains(r, "No advice about consumption.")

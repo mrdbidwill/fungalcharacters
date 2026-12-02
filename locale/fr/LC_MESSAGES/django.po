@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 21:38+0000\n"
+"POT-Creation-Date: 2026-12-02 00:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -85,9 +85,7 @@ msgid ""
 "then tick “Save anyway”."
 msgstr ""
 
-#: characters/forms.py:169 characters/suggestions.py:20
-#: characters/templates/characters/detail.html:28
-#: characters/templates/characters/list.html:18 characters/views.py:32
+#: characters/forms.py:169 characters/suggestions.py:20 characters/views.py:32
 msgid "Scientific name"
 msgstr ""
 
@@ -103,8 +101,7 @@ msgstr ""
 msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
-#: characters/forms.py:175 characters/templates/characters/detail.html:35
-#: characters/templates/characters/one_page.html:35 characters/views.py:740
+#: characters/forms.py:175 characters/views.py:740
 msgid "Applies to"
 msgstr ""
 
@@ -123,40 +120,35 @@ msgstr ""
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:29
 #: characters/templates/characters/detail.html:47
-#: characters/templates/characters/one_page.html:31
+#: characters/templates/characters/one_page.html:32
 #: characters/templates/characters/one_page.html:44 characters/views.py:32
 msgid "Definition"
 msgstr ""
 
 #: characters/forms.py:184 characters/templates/characters/_filter.html:5
-#: characters/templates/characters/detail.html:32
 #: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:33
 msgid "Part"
 msgstr ""
 
-#: characters/forms.py:185 characters/templates/characters/detail.html:33
-#: characters/templates/characters/one_page.html:34
+#: characters/forms.py:185
 msgid "Observation method"
 msgstr ""
 
 #: characters/forms.py:185 characters/forms.py:256
-#: characters/templates/characters/detail.html:34
 #: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:32
 #: characters/templates/characters/value_type_list.html:9
 msgid "Value type"
 msgstr ""
 
 #: characters/forms.py:186 characters/forms.py:239
-#: characters/templates/characters/detail.html:36
+#: characters/templates/characters/detail.html:35
 #: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:36
 msgid "Source"
 msgstr ""
 
 #: characters/forms.py:186 characters/forms.py:239 characters/forms.py:262
-#: characters/forms.py:310 characters/templates/characters/detail.html:37
+#: characters/forms.py:310 characters/templates/characters/detail.html:36
 #: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:37
 #: characters/templates/characters/source_detail.html:25
@@ -513,6 +505,7 @@ msgstr ""
 #: characters/templates/characters/_account_menu.html:3
 #: characters/templates/characters/account.html:3
 #: characters/templates/characters/base.html:63
+#: templates/account/password_reset_from_key.html:13
 msgid "Your account"
 msgstr ""
 
@@ -688,7 +681,7 @@ msgid "Search characters"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:4
-msgid "Search name, scientific name, definition or code"
+msgid "Search name, Latin name, definition or code"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:7
@@ -696,6 +689,8 @@ msgid "All parts"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:10
+#: characters/templates/characters/detail.html:33
+#: characters/templates/characters/one_page.html:34
 msgid "Fungus type"
 msgstr ""
 
@@ -791,6 +786,18 @@ msgstr ""
 #: characters/templates/characters/suggestions.html:29
 #: characters/templates/characters/value_type_detail.html:17
 msgid "None."
+msgstr ""
+
+#: characters/templates/characters/_terms_note.html:1
+#, python-format
+msgid ""
+"<strong>Recorded as</strong>: how a value for this character is written down "
+"when describing a mushroom (<a href=\"%(types_url)s\">all value types</a>). "
+"<strong>Fungus type</strong>: a rough grouping by common kind of mushroom "
+"(gilled mushrooms, boletes, polypores and so on), used to narrow the list; "
+"not a scientific classification. <strong>Listed under</strong>: the part of "
+"the fungus and the way it is observed, categories that break the list into "
+"manageable groups."
 msgstr ""
 
 #: characters/templates/characters/_translate_field.html:3
@@ -929,8 +936,9 @@ msgstr ""
 
 #: characters/templates/characters/accessibility.html:33
 msgid ""
-"Names: the “Names: Common · Scientific” switch at the top shows character "
-"names in your language or their scientific (Latin) form."
+"Names: the “Names: English · Latin” switch at the top (with your language in "
+"place of English) shows character names in your language or in their Latin "
+"form."
 msgstr ""
 
 #: characters/templates/characters/accessibility.html:34
@@ -1137,7 +1145,7 @@ msgstr ""
 #: characters/templates/characters/account.html:30
 #: characters/templates/characters/account.html:32
 #: characters/templates/characters/account.html:34
-#: characters/templates/characters/detail.html:39
+#: characters/templates/characters/detail.html:38
 msgid "None yet."
 msgstr ""
 
@@ -1378,7 +1386,7 @@ msgstr ""
 #: characters/templates/characters/downloads.html:5
 #: characters/templates/characters/downloads.html:9
 #: characters/templates/characters/home.html:26
-#: characters/templates/characters/one_page.html:20
+#: characters/templates/characters/one_page.html:21
 msgid "Downloads"
 msgstr ""
 
@@ -1404,13 +1412,7 @@ msgstr ""
 #: characters/templates/characters/base.html:59
 #: characters/templates/characters/base.html:60
 msgctxt "names"
-msgid "Common"
-msgstr ""
-
-#: characters/templates/characters/base.html:59
-#: characters/templates/characters/base.html:60
-msgctxt "names"
-msgid "Scientific"
+msgid "Latin"
 msgstr ""
 
 #: characters/templates/characters/base.html:64
@@ -1985,9 +1987,14 @@ msgid "Marked as needing review."
 msgstr ""
 
 #: characters/templates/characters/detail.html:27
-#: characters/templates/characters/one_page.html:30
+#: characters/templates/characters/one_page.html:31
 #, python-format
 msgid "Name in %(language)s"
+msgstr ""
+
+#: characters/templates/characters/detail.html:28
+#: characters/templates/characters/list.html:18
+msgid "Latin name"
 msgstr ""
 
 #: characters/templates/characters/detail.html:28
@@ -1999,16 +2006,26 @@ msgstr ""
 msgid "Definition in %(language)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:35
-#: characters/templates/characters/one_page.html:35
+#: characters/templates/characters/detail.html:32
+#: characters/templates/characters/one_page.html:33
+msgid "Recorded as"
+msgstr ""
+
+#: characters/templates/characters/detail.html:33
+#: characters/templates/characters/one_page.html:34
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:746
+#: characters/templates/characters/detail.html:34
+#: characters/templates/characters/one_page.html:35
+msgid "Listed under"
+msgstr ""
+
+#: characters/templates/characters/detail.html:37 characters/views.py:746
 msgid "Core order"
 msgstr ""
 
-#: characters/templates/characters/detail.html:39
+#: characters/templates/characters/detail.html:38
 msgid "Translations"
 msgstr ""
 
@@ -2549,8 +2566,8 @@ msgstr ""
 #: characters/templates/characters/home.html:8
 msgid ""
 "Characters are the features recorded when describing a fungus, such as Cap "
-"Width or Gill Attachment. For each one, this site gives its name and "
-"scientific name, definition, value type and, where there is a list to choose "
+"Width or Gill Attachment. For each one, this site gives its name and Latin "
+"name, definition, how it is recorded and, where there is a list to choose "
 "from, its value options. The goal is data that anyone can use and everyone "
 "can help maintain."
 msgstr ""
@@ -2786,8 +2803,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/languages.html:27
-msgid ""
-"Scientific (Latin) names are shared by every language and are not translated."
+msgid "Latin names are shared by every language and are not translated."
 msgstr ""
 
 #: characters/templates/characters/languages.html:32
@@ -2920,67 +2936,67 @@ msgid ""
 "to search it, or print it."
 msgstr ""
 
-#: characters/templates/characters/one_page.html:12
+#: characters/templates/characters/one_page.html:13
 #, python-format
 msgid "Showing %(n)s character of %(total)s"
 msgid_plural "Showing %(n)s characters of %(total)s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/templates/characters/one_page.html:12
+#: characters/templates/characters/one_page.html:13
 #, python-format
 msgid "matching “%(q)s”"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:12
+#: characters/templates/characters/one_page.html:13
 #, python-format
 msgid "part: %(part_name)s"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:12
+#: characters/templates/characters/one_page.html:13
 #, python-format
 msgid "applies to: %(fungus_name)s"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:12
+#: characters/templates/characters/one_page.html:13
 msgid "applies to all fungi"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:13
+#: characters/templates/characters/one_page.html:14
 msgid "Show every character"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:15
+#: characters/templates/characters/one_page.html:16
 #, python-format
 msgid "%(n)s character, %(options)s value options."
 msgid_plural "%(n)s characters, %(options)s value options."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/templates/characters/one_page.html:17
+#: characters/templates/characters/one_page.html:18
 msgid "The same data, free to use in any way (CC0):"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:18
+#: characters/templates/characters/one_page.html:19
 msgid "CSV (spreadsheets)"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:20
+#: characters/templates/characters/one_page.html:21
 msgid ""
 "Live data: changes with every edit; not a release. To cite, use a release "
 "from"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:23
+#: characters/templates/characters/one_page.html:24
 msgid "Jump to a letter"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:31
+#: characters/templates/characters/one_page.html:32
 #: characters/templates/characters/one_page.html:45
 msgid "after"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:32
+#: characters/templates/characters/one_page.html:33
 msgid "unit"
 msgstr ""
 
@@ -3510,7 +3526,7 @@ msgstr ""
 #: characters/templates/characters/translate.html:14
 msgid ""
 "Write the name and definition as they are used in this language. Leave a box "
-"empty if you are unsure. Scientific names are not translated."
+"empty if you are unsure. Latin names are not translated."
 msgstr ""
 
 #: characters/templates/characters/translate.html:34
@@ -3871,4 +3887,39 @@ msgstr ""
 msgid ""
 "You can <a href=\"%(list_url)s\">search all characters</a> or go to the <a "
 "href=\"%(home_url)s\">home page</a>."
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:7
+msgid "This link has been used"
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:7
+#: templates/account/password_reset_from_key.html:20
+msgid "Set your password"
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:10
+msgid "This link has already been used"
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:12
+#, python-format
+msgid ""
+"You are signed in as %(name)s, so your password is set. Nothing more to do."
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:13
+msgid "Go to the home page"
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:17
+#, python-format
+msgid ""
+"Each password link works only once, and only for a limited time. If you have "
+"already set your password, <a href=\"%(login_url)s\">sign in</a>. Otherwise, "
+"<a href=\"%(passwd_reset_url)s\">ask for a new link</a>."
+msgstr ""
+
+#: templates/account/password_reset_from_key.html:30
+msgid "Set password"
 msgstr ""

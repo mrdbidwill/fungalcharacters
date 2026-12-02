@@ -8,6 +8,7 @@
 <h1>{% translate "All characters on one page" %}</h1>
 <p class="muted">{% blocktranslate trimmed with when=built|date:"Y-m-d H:i T" %}Last updated: {{ when }}{% endblocktranslate %}</p>
 <p>{% translate "Every character with its definition, value type and every value option, all open on one page, for comparing with other sources. Use your browser's Find to search it, or print it." %}</p>
+{% include "characters/_terms_note.html" %}
 {% if filtered %}
 <p class="note">{% blocktranslate trimmed with total=total count n=characters|length %}Showing {{ n }} character of {{ total }}{% plural %}Showing {{ n }} characters of {{ total }}{% endblocktranslate %}{% if q %} · {% blocktranslate trimmed %}matching “{{ q }}”{% endblocktranslate %}{% endif %}{% if part_name %} · {% blocktranslate trimmed %}part: {{ part_name }}{% endblocktranslate %}{% endif %}{% if fungus_name %} · {% blocktranslate trimmed %}applies to: {{ fungus_name }}{% endblocktranslate %}{% elif fungus_all %} · {% translate "applies to all fungi" %}{% endif %}.
   <a href="{% url 'characters:one_page' %}">{% translate "Show every character" %}</a></p>
@@ -29,10 +30,9 @@
   <dl class="fields compact">
     {% for language, name in c.translations %}<dt>{% blocktranslate trimmed %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ name }}</dd>{% endfor %}
     <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.definition|default:"—" }}</span>{% if c.definition_source %} <span class="muted small">({% translate "after" %} {% if c.definition_source.url %}<a href="{{ c.definition_source.url }}" rel="nofollow noopener">{{ c.definition_source.title }}</a>{% else %}{{ c.definition_source.title }}{% endif %})</span>{% endif %}</dd>
-    <dt>{% translate "Value type" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.show_unit %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
-    <dt>{% translate "Part" %}</dt><dd>{{ c.part|default:"—" }}</dd>
-    <dt>{% translate "Observation method" %}</dt><dd>{{ c.observation_method|default:"—" }}</dd>
-    <dt>{% translate "Applies to" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
+    <dt>{% translate "Recorded as" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.show_unit %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
+    <dt>{% translate "Fungus type" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
+    <dt>{% translate "Listed under" %}</dt><dd>{{ c.part|default:"—" }} · {{ c.observation_method|default:"—" }}</dd>
     {% if c.source %}<dt>{% translate "Source" %}</dt><dd>{{ c.source }}</dd>{% endif %}
     {% if c.comments %}<dt>{% translate "Comments" %}</dt><dd lang="en">{{ c.comments }}</dd>{% endif %}
     {% if c.access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ c.access_label }}<br><span class="muted small" lang="en">{{ c.access.reason }}</span></dd>{% endif %}

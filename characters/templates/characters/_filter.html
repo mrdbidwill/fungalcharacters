@@ -1,7 +1,7 @@
 {% load i18n %}<form class="filter" method="get" action="{% url 'characters:list' %}">
   <input type="hidden" name="set" value="all">
   <label class="visually-hidden" for="f-q">{% translate "Search characters" %}</label>
-  <input id="f-q" type="search" name="q" value="{{ q }}" placeholder="{% translate "Search name, scientific name, definition or code" %}">
+  <input id="f-q" type="search" name="q" value="{{ q }}" placeholder="{% translate "Search name, Latin name, definition or code" %}">
   <label class="visually-hidden" for="f-part">{% translate "Part" %}</label>
   <select id="f-part" name="part">
     <option value="">{% translate "All parts" %}</option>
