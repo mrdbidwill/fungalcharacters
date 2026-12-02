@@ -930,7 +930,9 @@ class BasicSetTests(TestCase):
         r = self.client.get("/characters/basic/form/")
         body = r.content.decode()
         self.assertContains(r, "fieldform.js")
-        self.assertIn('<form id="field-form" autocomplete="off">', body)
+        tag = body[body.index('<form id="field-form"'):body.index(">", body.index('<form id="field-form"'))]
+        self.assertNotIn("action=", tag)                      # nothing is sent anywhere
+        self.assertNotIn("method=", tag)
         form = body[body.index('<form id="field-form"'):body.index("</form>", body.index('<form id="field-form"'))]
         for kind in ['type="radio"', 'type="checkbox"', 'inputmode="decimal"']:
             self.assertIn(kind, form)

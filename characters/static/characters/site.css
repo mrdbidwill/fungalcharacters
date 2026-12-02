@@ -384,3 +384,12 @@ main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=
   table.stack td::before { content: attr(data-label) ": "; font-weight: 700; }
   table.stack td:empty { display: none; }
 }
+
+/* Describe a mushroom: what is filled in, and the button, always in reach (2026-12-02) */
+.progress-bar { position: sticky; bottom: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px 8px 0 0;
+  padding: .5rem 1rem; margin: 1rem 0; box-shadow: 0 -2px 8px rgba(0,0,0,.12); }
+.progress-bar span { font-weight: 600; }
+.sum-chosen { font-weight: 700; }
+@media print { .progress-bar { display: none; } }
+html:has(#progress-bar) { scroll-padding-bottom: 8rem; }  /* a field reached by Tab is never hidden under the bar */

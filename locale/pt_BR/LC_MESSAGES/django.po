@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:41+0000\n"
+"POT-Creation-Date: 2026-12-02 15:47+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -858,7 +858,7 @@ msgid "Search"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:17
-#: characters/templates/characters/field_form.html:56
+#: characters/templates/characters/field_form.html:60
 msgid "Clear"
 msgstr ""
 
@@ -1984,7 +1984,7 @@ msgstr ""
 
 #: characters/templates/characters/describe_result.html:3
 #: characters/templates/characters/describe_result.html:7
-#: characters/templates/characters/field_form.html:60
+#: characters/templates/characters/field_form.html:64
 #: characters/templates/characters/inat_post.html:6
 msgid "Your description"
 msgstr ""
@@ -2637,6 +2637,17 @@ msgstr ""
 msgid "Collapse all option lists"
 msgstr ""
 
+#: characters/templates/characters/field_form.html:16
+msgid "Chosen:"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:16
+#: characters/templates/characters/field_form.html:49
+#: characters/templates/characters/field_form.html:50
+#: characters/templates/characters/field_form.html:51
+msgid "Notes"
+msgstr ""
+
 #: characters/templates/characters/field_form.html:22
 #, python-format
 msgid "About %(name)s (opens in a new tab)"
@@ -2677,37 +2688,45 @@ msgstr ""
 msgid "Anything else"
 msgstr ""
 
-#: characters/templates/characters/field_form.html:49
-#: characters/templates/characters/field_form.html:50
-#: characters/templates/characters/field_form.html:51
-msgid "Notes"
+#: characters/templates/characters/field_form.html:54
+msgid "Nothing filled in yet"
 msgstr ""
 
 #: characters/templates/characters/field_form.html:54
-msgid "Make the description"
+msgid "1 character filled in"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:54
+#, python-brace-format
+msgid "{n} characters filled in"
 msgstr ""
 
 #: characters/templates/characters/field_form.html:55
+#: characters/templates/characters/field_form.html:58
+msgid "Make the description"
+msgstr ""
+
+#: characters/templates/characters/field_form.html:59
 msgid "Print as a field sheet"
 msgstr ""
 
-#: characters/templates/characters/field_form.html:61
+#: characters/templates/characters/field_form.html:65
 msgid "You can edit it before copying."
 msgstr ""
 
-#: characters/templates/characters/field_form.html:63
+#: characters/templates/characters/field_form.html:67
 msgid "Copied."
 msgstr ""
 
-#: characters/templates/characters/field_form.html:63
+#: characters/templates/characters/field_form.html:67
 msgid "Could not copy. Select the text and copy it yourself."
 msgstr ""
 
-#: characters/templates/characters/field_form.html:63
+#: characters/templates/characters/field_form.html:67
 msgid "Copy"
 msgstr ""
 
-#: characters/templates/characters/field_form.html:65
+#: characters/templates/characters/field_form.html:69
 msgid "Nothing is filled in yet."
 msgstr ""
 

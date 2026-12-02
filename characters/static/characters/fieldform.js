@@ -39,7 +39,38 @@
     else if (document.execCommand("copy")) done(); else failed();
   });
 
-  form.addEventListener("reset", function () { result.hidden = true; nothing.textContent = ""; });
+  form.addEventListener("reset", function () {
+    result.hidden = true; nothing.textContent = "";
+    setTimeout(update, 0);
+  });
+
+  // 2026-12-02: a closed list shows what was chosen; a bar at the bottom counts what is filled in and makes the
+  // description from anywhere on the page.
+  var progress = document.getElementById("progress");
+  var bar = document.getElementById("progress-bar");
+  var chosenPrefix = form.dataset.chosen || "Chosen:";
+  function update() {
+    form.querySelectorAll("details.long-options").forEach(function (d) {
+      var picked = Array.prototype.filter.call(d.querySelectorAll("input"), function (el) { return el.checked && el.value; })
+        .map(function (el) { return el.value; });
+      var chosen = d.querySelector(".sum-chosen"), plain = d.querySelector(".sum-default");
+      chosen.hidden = !picked.length; plain.hidden = !!picked.length;
+      chosen.textContent = picked.length ? chosenPrefix + " " + picked.join(", ") : "";
+    });
+    var n = lines().filter(function (line) { return line.indexOf(form.dataset.notes || "\u0000") !== 0; }).length;
+    progress.textContent = n === 0 ? progress.dataset.none : n === 1 ? progress.dataset.one : progress.dataset.many.replace("{n}", n);
+  }
+  if (bar) {
+    bar.hidden = false;
+    form.addEventListener("input", update);
+    form.addEventListener("change", update);
+    update();
+    document.getElementById("make-text-2").addEventListener("click", function () {
+      document.getElementById("make-text").click();
+      if (!result.hidden) result.scrollIntoView({ behavior: "smooth", block: "start" });
+      else nothing.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
 
   // Open every list of options on paper, then put them back.
   var opened = [];
