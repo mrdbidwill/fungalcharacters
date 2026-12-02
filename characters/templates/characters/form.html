@@ -3,6 +3,7 @@
 {% block title %}{{ title }} · Fungal Characters{% endblock %}
 {% block content %}
 <h1>{{ title }}</h1>
+{% if form.intro and not form.instance.pk %}<p class="lead">{{ form.intro }} <a href="{% url 'characters:help' %}">{% translate "How to help" %}</a></p>{% endif %}
 <form class="form" method="post">
   {% csrf_token %}
   {{ form.non_field_errors }}
@@ -19,7 +20,7 @@
       {{ field.label_tag }}
       {{ field.errors }}
       {{ field }}
-      {% if field.help_text %}<span class="helptext">{{ field.help_text|safe }}</span>{% endif %}
+      {% if field.help_text %}<span class="helptext" id="{{ field.auto_id }}_helptext">{{ field.help_text|safe }}</span>{% endif %}
     </div>
     {% endif %}
   {% endfor %}

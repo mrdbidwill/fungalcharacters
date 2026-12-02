@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 01:16+0000\n"
+"POT-Creation-Date: 2026-12-02 01:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -71,53 +71,61 @@ msgstr ""
 msgid "Save anyway: this is not the same as the similar names listed above"
 msgstr ""
 
-#: characters/forms.py:122 characters/suggestions.py:63
+#: characters/forms.py:125 characters/suggestions.py:63
 msgid "Must contain at least one letter or number."
 msgstr ""
 
-#: characters/forms.py:140
+#: characters/forms.py:143
 #, python-format
 msgid "Already exists, ignoring case, spacing and punctuation: %(listed)s."
 msgstr ""
 
-#: characters/forms.py:142
+#: characters/forms.py:145
 msgid ""
 "Similar names already exist (listed below). Check they are not the same, "
 "then tick “Save anyway”."
 msgstr ""
 
-#: characters/forms.py:169 characters/suggestions.py:20 characters/views.py:32
-msgid "Scientific name"
+#: characters/forms.py:172 characters/suggestions.py:20
+#: characters/templates/characters/detail.html:28
+#: characters/templates/characters/list.html:18 characters/views.py:32
+msgid "Latin name"
 msgstr ""
 
-#: characters/forms.py:170
-msgid "e.g. Pileus Width for Cap Width."
+#: characters/forms.py:173
+msgid ""
+"The same name with only the mushroom term in Latin: cap = pileus, stem = "
+"stipe, gills = lamellae. For example Pileus Width for Cap Width."
 msgstr ""
 
-#: characters/forms.py:171 characters/templates/characters/detail.html:31
+#: characters/forms.py:175 characters/templates/characters/detail.html:31
 msgid "Unit"
 msgstr ""
 
-#: characters/forms.py:171
+#: characters/forms.py:175
 msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
-#: characters/forms.py:175 characters/views.py:745
-msgid "Applies to"
+#: characters/forms.py:179 characters/templates/characters/_filter.html:10
+#: characters/templates/characters/detail.html:33
+#: characters/templates/characters/one_page.html:34
+msgid "Fungus type"
 msgstr ""
 
-#: characters/forms.py:175
-msgid "Leave all unticked if the character applies to all fungi."
+#: characters/forms.py:179
+msgid ""
+"A rough grouping by common kind of mushroom, used to narrow the list. Leave "
+"all unticked if the character applies to all fungi."
 msgstr ""
 
-#: characters/forms.py:184 characters/suggestions.py:20
+#: characters/forms.py:189 characters/suggestions.py:20
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:26
 #: characters/templates/characters/list.html:18 characters/views.py:32
 msgid "Name"
 msgstr ""
 
-#: characters/forms.py:184 characters/forms.py:239 characters/suggestions.py:21
+#: characters/forms.py:189 characters/forms.py:259 characters/suggestions.py:21
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:29
 #: characters/templates/characters/one_page.html:32
@@ -125,88 +133,169 @@ msgstr ""
 msgid "Definition"
 msgstr ""
 
-#: characters/forms.py:184 characters/templates/characters/_filter.html:5
+#: characters/forms.py:189 characters/templates/characters/_filter.html:5
 #: characters/templates/characters/list.html:18
 msgid "Part"
 msgstr ""
 
-#: characters/forms.py:185
+#: characters/forms.py:190
 msgid "Observation method"
 msgstr ""
 
-#: characters/forms.py:185 characters/forms.py:256
-#: characters/templates/characters/value_type_list.html:9
-msgid "Value type"
+#: characters/forms.py:190 characters/templates/characters/detail.html:32
+#: characters/templates/characters/list.html:18
+#: characters/templates/characters/one_page.html:33
+msgid "Recorded as"
 msgstr ""
 
-#: characters/forms.py:186 characters/forms.py:239
+#: characters/forms.py:191 characters/forms.py:259
 #: characters/templates/characters/detail.html:35
 #: characters/templates/characters/one_page.html:36
 msgid "Source"
 msgstr ""
 
-#: characters/forms.py:186 characters/forms.py:239 characters/forms.py:262
-#: characters/forms.py:310 characters/templates/characters/detail.html:36
+#: characters/forms.py:191 characters/forms.py:259 characters/forms.py:296
+#: characters/forms.py:344 characters/templates/characters/detail.html:36
 #: characters/templates/characters/one_page.html:37
 #: characters/templates/characters/source_detail.html:25
 #: characters/templates/characters/value_type_detail.html:15
 msgid "Comments"
 msgstr ""
 
-#: characters/forms.py:188
+#: characters/forms.py:193
+msgid "A plain English name, for example Cap Width or Gill Attachment."
+msgstr ""
+
+#: characters/forms.py:194
 msgid ""
-"The kind of value: a number in mm, text, color, a list of value options, …"
+"One or two short sentences, in your own words, saying what is observed. Do "
+"not paste text from books or websites."
 msgstr ""
 
-#: characters/forms.py:189
-msgid "Notes kept with the character."
+#: characters/forms.py:196
+msgid ""
+"The part of the fungus it describes; used to group the list (shown as "
+"“Listed under”)."
 msgstr ""
 
-#: characters/forms.py:239 characters/templates/characters/one_page.html:44
+#: characters/forms.py:197
+msgid ""
+"How it is observed: by eye, with a hand lens, a microscope, a chemical test…"
+msgstr ""
+
+#: characters/forms.py:198
+msgid ""
+"How a value is written down when describing a mushroom: a number, text, a "
+"color, one or more choices from a list…"
+msgstr ""
+
+#: characters/forms.py:200 characters/forms.py:263
+msgid ""
+"Where the term or its definition comes from. Not in the list? Add it under "
+"Sources first."
+msgstr ""
+
+#: characters/forms.py:201
+msgid "Optional notes kept with the character."
+msgstr ""
+
+#: characters/forms.py:205
+msgid ""
+"Search the list first: if the character is already there, use “Suggest a "
+"change” on it instead. A new character needs a name, a short definition in "
+"your own words, and how it is recorded. After saving, add its value options "
+"from the character's page."
+msgstr ""
+
+#: characters/forms.py:212
+msgid "Choose a part"
+msgstr ""
+
+#: characters/forms.py:212
+msgid "Choose how it is observed"
+msgstr ""
+
+#: characters/forms.py:213
+msgid "Choose how it is recorded"
+msgstr ""
+
+#: characters/forms.py:213 characters/forms.py:273
+msgid "No source"
+msgstr ""
+
+#: characters/forms.py:259 characters/templates/characters/one_page.html:44
 msgid "Value option"
 msgstr ""
 
-#: characters/forms.py:257
-msgid "The name people see, for example “Number (mm)”."
+#: characters/forms.py:261
+msgid ""
+"One allowed choice for this character, for example Adnate under Gill "
+"Attachment."
 msgstr ""
 
 #: characters/forms.py:262
+msgid ""
+"One short sentence, in your own words, saying what this choice means for "
+"this character."
+msgstr ""
+
+#: characters/forms.py:264
+msgid "Optional notes kept with the value option."
+msgstr ""
+
+#: characters/forms.py:268
+msgid ""
+"Check the character's page first: if the choice is already listed, use "
+"“Suggest a change” on it instead. Give the choice a short name and say what "
+"it means."
+msgstr ""
+
+#: characters/forms.py:290
+#: characters/templates/characters/value_type_list.html:9
+msgid "Value type"
+msgstr ""
+
+#: characters/forms.py:291
+msgid "The name people see, for example “Number (mm)”."
+msgstr ""
+
+#: characters/forms.py:296
 #: characters/templates/characters/value_type_detail.html:15
 #: characters/templates/characters/value_type_list.html:9
 msgid "Description"
 msgstr ""
 
-#: characters/forms.py:269
+#: characters/forms.py:303
 #, python-format
 msgid ""
 "The name people see. Its permanent key, used by programs, stays “%(key)s”."
 msgstr ""
 
-#: characters/forms.py:301
+#: characters/forms.py:335
 msgid "Only recognized experts can add unpublished work as a source."
 msgstr ""
 
-#: characters/forms.py:309 characters/templates/characters/source_list.html:10
+#: characters/forms.py:343 characters/templates/characters/source_list.html:10
 msgid "Title"
 msgstr ""
 
-#: characters/forms.py:309
+#: characters/forms.py:343
 #: characters/templates/characters/source_detail.html:21
 #: characters/templates/characters/source_list.html:10
 msgid "Author"
 msgstr ""
 
-#: characters/forms.py:309
+#: characters/forms.py:343
 #: characters/templates/characters/source_detail.html:22
 msgid "Reference / URL"
 msgstr ""
 
-#: characters/forms.py:309
+#: characters/forms.py:343
 #: characters/templates/characters/source_detail.html:23
 msgid "Item code"
 msgstr ""
 
-#: characters/forms.py:310
+#: characters/forms.py:344
 #: characters/templates/characters/source_detail.html:24
 #: characters/templates/characters/source_list.html:10
 msgid "Type"
@@ -683,12 +772,6 @@ msgstr ""
 
 #: characters/templates/characters/_filter.html:7
 msgid "All parts"
-msgstr ""
-
-#: characters/templates/characters/_filter.html:10
-#: characters/templates/characters/detail.html:33
-#: characters/templates/characters/one_page.html:34
-msgid "Fungus type"
 msgstr ""
 
 #: characters/templates/characters/_filter.html:12
@@ -1206,7 +1289,7 @@ msgstr ""
 #: characters/templates/characters/agree.html:13
 #: characters/templates/characters/confirm_delete.html:15
 #: characters/templates/characters/delete_account.html:11
-#: characters/templates/characters/form.html:30
+#: characters/templates/characters/form.html:31
 #: characters/templates/characters/review_request.html:15
 #: characters/templates/characters/translate.html:42
 msgid "Cancel"
@@ -1393,6 +1476,7 @@ msgid "Recent changes"
 msgstr ""
 
 #: characters/templates/characters/base.html:53
+#: characters/templates/characters/form.html:6
 #: characters/templates/characters/help.html:3
 #: characters/templates/characters/help.html:7
 msgid "How to help"
@@ -1872,7 +1956,7 @@ msgstr ""
 
 #: characters/templates/characters/describe_result.html:44
 #: characters/templates/characters/example.html:48
-#: characters/templates/characters/form.html:29
+#: characters/templates/characters/form.html:30
 #: characters/templates/characters/translate.html:41
 msgid "Save"
 msgstr ""
@@ -2001,23 +2085,12 @@ msgid "Name in %(language)s"
 msgstr ""
 
 #: characters/templates/characters/detail.html:28
-#: characters/templates/characters/list.html:18
-msgid "Latin name"
-msgstr ""
-
-#: characters/templates/characters/detail.html:28
 msgid "the same as the name"
 msgstr ""
 
 #: characters/templates/characters/detail.html:30
 #, python-format
 msgid "Definition in %(language)s"
-msgstr ""
-
-#: characters/templates/characters/detail.html:32
-#: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:33
-msgid "Recorded as"
 msgstr ""
 
 #: characters/templates/characters/detail.html:33
@@ -2497,11 +2570,11 @@ msgstr ""
 msgid "Nothing is filled in yet."
 msgstr ""
 
-#: characters/templates/characters/form.html:11
+#: characters/templates/characters/form.html:12
 msgid "Similar names already exist:"
 msgstr ""
 
-#: characters/templates/characters/form.html:27
+#: characters/templates/characters/form.html:28
 #: characters/templates/characters/translate.html:38
 #, python-format
 msgid ""
@@ -3544,9 +3617,9 @@ msgstr ""
 #: characters/templates/characters/suggest.html:10
 msgid ""
 "Change what you think should be different and say why. Nothing changes until "
-"the administrator accepts it. Accepted wording is public, credited to you, "
-"and dedicated to the public domain (CC0). An accepted removal hides the "
-"entry from the public."
+"an admin accepts it. Accepted wording is public, credited to you, and "
+"dedicated to the public domain (CC0). An accepted removal hides the entry "
+"from the public."
 msgstr ""
 
 #: characters/templates/characters/suggest.html:14
@@ -3972,6 +4045,10 @@ msgstr ""
 
 #: characters/views.py:744 characters/views.py:750
 msgid "changed"
+msgstr ""
+
+#: characters/views.py:745
+msgid "Applies to"
 msgstr ""
 
 #: characters/views.py:924

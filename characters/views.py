@@ -29,7 +29,7 @@ from .permissions import can_edit, delete_blockers, is_admin
 KINDS = {"character": Character, "value": ValueOption, "value-type": DisplayOption, "source": Source}
 KIND_OF = {model: kind for kind, model in KINDS.items()}
 HISTORY_HIDDEN_FIELDS = ["updated_at"]
-LABEL_NAMES = {"name": gettext_lazy("Name"), "scientific_name": gettext_lazy("Scientific name"), "definition": gettext_lazy("Definition")}
+LABEL_NAMES = {"name": gettext_lazy("Name"), "scientific_name": gettext_lazy("Latin name"), "definition": gettext_lazy("Definition")}
 # What each kind of item is called on pages.
 KIND_LABELS = {"character": gettext_lazy("character"), "value option": gettext_lazy("value option"),
                "value type": gettext_lazy("value type"), "source": gettext_lazy("source")}

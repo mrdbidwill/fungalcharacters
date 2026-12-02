@@ -17,7 +17,7 @@ from .models import CHARACTER_TYPE, VALUE_TYPE, Character, ItemMeta, Suggestion,
 from .permissions import is_admin
 
 PER_DAY = 40
-FIELDS = {"name": gettext_lazy("Name"), "scientific_name": gettext_lazy("Scientific name"),
+FIELDS = {"name": gettext_lazy("Name"), "scientific_name": gettext_lazy("Latin name"),
           "definition": gettext_lazy("Definition")}
 
 

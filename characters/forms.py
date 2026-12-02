@@ -105,6 +105,9 @@ class TrackedForm(forms.ModelForm):
         self.user = user
         self.similar = []
         self.fields[self.dup_field].required = True
+        for name, field in self.fields.items():   # screen readers read each field's explanation with it
+            if field.help_text:
+                field.widget.attrs.setdefault("aria-describedby", f"id_{name}_helptext")
 
     def candidates(self):
         return self._meta.model.objects.all()
@@ -166,13 +169,15 @@ class TrackedForm(forms.ModelForm):
 
 
 class CharacterForm(TrackedForm):
-    name_scientific = forms.CharField(label=_("Scientific name"), max_length=255, required=False,
-                                      help_text=_("e.g. Pileus Width for Cap Width."))
+    name_scientific = forms.CharField(label=_("Latin name"), max_length=255, required=False,
+                                      help_text=_("The same name with only the mushroom term in Latin: cap = pileus, "
+                                                  "stem = stipe, gills = lamellae. For example Pileus Width for Cap Width."))
     unit = forms.CharField(label=_("Unit"), max_length=30, required=False, help_text=_("e.g. mm, µm. Leave blank if none."))
     applies_to = forms.ModelMultipleChoiceField(
         queryset=FungusType.objects.order_by("name"), required=False,
         widget=forms.CheckboxSelectMultiple,
-        label=_("Applies to"), help_text=_("Leave all unticked if the character applies to all fungi."),
+        label=_("Fungus type"), help_text=_("A rough grouping by common kind of mushroom, used to narrow the list. "
+                                            "Leave all unticked if the character applies to all fungi."),
     )
 
     class Meta:
@@ -182,16 +187,31 @@ class CharacterForm(TrackedForm):
             "display_option", "applies_to", "source", "comments",
         ]
         labels = {"name": _("Name"), "description": _("Definition"), "part": _("Part"),
-                  "observation_method": _("Observation method"), "display_option": _("Value type"),
+                  "observation_method": _("Observation method"), "display_option": _("Recorded as"),
                   "source": _("Source"), "comments": _("Comments")}
         help_texts = {
-            "display_option": _("The kind of value: a number in mm, text, color, a list of value options, …"),
-            "comments": _("Notes kept with the character."),
+            "name": _("A plain English name, for example Cap Width or Gill Attachment."),
+            "description": _("One or two short sentences, in your own words, saying what is observed. Do not paste "
+                             "text from books or websites."),
+            "part": _("The part of the fungus it describes; used to group the list (shown as “Listed under”)."),
+            "observation_method": _("How it is observed: by eye, with a hand lens, a microscope, a chemical test…"),
+            "display_option": _("How a value is written down when describing a mushroom: a number, text, a color, "
+                                "one or more choices from a list…"),
+            "source": _("Where the term or its definition comes from. Not in the list? Add it under Sources first."),
+            "comments": _("Optional notes kept with the character."),
         }
+        widgets = {"description": forms.Textarea(attrs={"rows": 4}), "comments": forms.Textarea(attrs={"rows": 3})}
+
+    intro = _("Search the list first: if the character is already there, use “Suggest a change” on it instead. "
+              "A new character needs a name, a short definition in your own words, and how it is recorded. "
+              "After saving, add its value options from the character's page.")
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.order_fields(self.Meta.fields)
+        for name, empty in (("part", _("Choose a part")), ("observation_method", _("Choose how it is observed")),
+                            ("display_option", _("Choose how it is recorded")), ("source", _("No source"))):
+            self.fields[name].empty_label = empty
         if self.instance.pk:
             props = self.instance.props
             self.initial.setdefault("name_scientific", props.get("name_scientific", ""))
@@ -237,6 +257,20 @@ class ValueOptionForm(TrackedForm):
         model = ValueOption
         fields = ["name", "description", "source", "comments"]
         labels = {"name": _("Value option"), "description": _("Definition"), "source": _("Source"), "comments": _("Comments")}
+        help_texts = {
+            "name": _("One allowed choice for this character, for example Adnate under Gill Attachment."),
+            "description": _("One short sentence, in your own words, saying what this choice means for this character."),
+            "source": _("Where the term or its definition comes from. Not in the list? Add it under Sources first."),
+            "comments": _("Optional notes kept with the value option."),
+        }
+        widgets = {"description": forms.Textarea(attrs={"rows": 3}), "comments": forms.Textarea(attrs={"rows": 3})}
+
+    intro = _("Check the character's page first: if the choice is already listed, use “Suggest a change” on it "
+              "instead. Give the choice a short name and say what it means.")
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields["source"].empty_label = _("No source")
 
     def candidates(self):
         return ValueOption.objects.filter(character=self.instance.character)

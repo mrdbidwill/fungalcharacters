@@ -52,6 +52,8 @@ password link: **0 violations**, light and dark.
 2026-12-02 (value options as a list): two character pages, the characters list: **0 violations**, light and dark.
 2026-12-02 (How to help, new menu): How to help, Home, Describe: **0 violations**, light and dark; phone menu still 124 px
 closed with all links when open.
+2026-12-02 (contributor forms, signed in as an ordinary contributor): Add a character, Add a value option, Suggest a
+change, Your account: **0 violations**, light and dark.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

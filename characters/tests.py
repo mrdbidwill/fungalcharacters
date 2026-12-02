@@ -1922,3 +1922,23 @@ class NavigationTests(TestCase):
         help_page = self.client.get("/help/")
         self.assertContains(help_page, "Suggest a change")
         self.assertContains(help_page, "No advice about consumption.")
+
+
+class ContributorFormTests(TestCase):
+    """The contributor forms explain themselves (2026-12-02)."""
+
+    def test_add_forms_have_instructions_and_linked_help(self):
+        self.client.force_login(contributor("helper"))
+        r = self.client.get("/characters/new/")
+        self.assertContains(r, "Search the list first")
+        self.assertContains(r, "Latin name")
+        self.assertContains(r, "Recorded as")
+        self.assertContains(r, 'aria-describedby="id_name_helptext"')
+        self.assertContains(r, 'id="id_name_helptext"')
+        self.assertContains(r, "Choose a part")
+        r = self.client.get("/id/FCC00082/values/new/")
+        self.assertContains(r, "Check the character")
+        self.assertContains(r, "No source")
+        r = self.client.get("/id/FCC00082/suggest/")
+        self.assertContains(r, "Latin name")
+        self.assertContains(r, "an admin accepts it")
