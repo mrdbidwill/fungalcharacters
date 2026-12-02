@@ -331,3 +331,8 @@ details.about-upload > summary { font-weight: 700; color: var(--link); }
 .options-list .actions { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .3rem; }
 .options-list .option:target { background: var(--warn-bg); }
 .filter input[type=search] { flex: 2 1 18rem; }
+table.changes details summary { cursor: pointer; color: var(--link); text-decoration: underline; }
+ul.compact { margin: .3rem 0 0; padding-inline-start: 1.1rem; }
+ul.compact li { margin: .1rem 0; }
+/* On a phone the characters list keeps code, name, part and how it is recorded (2026-12-02). */
+@media (max-width: 40rem) { .char-table .wide-only { display: none; } }

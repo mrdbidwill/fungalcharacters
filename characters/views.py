@@ -604,7 +604,8 @@ def value_type_delete(request, pk):
 def source_list(request):
     items = list(
         visible(Source, request.user).select_related("source_type")
-        .annotate(n=Count("characters", distinct=True)).order_by("title")
+        .annotate(n=Count("characters", distinct=True), n_options=Count("value_options", distinct=True),
+                  n_definitions=Count("definitions", distinct=True)).order_by("title")
     )
     by = creators(Source, [o.pk for o in items])
     for o in items:
@@ -786,17 +787,47 @@ def history_by_code(request, code):
 
 
 def recent_changes(request):
+    """The latest changes, with runs of the same change (same person, reason, kind of change and day) grouped into one
+    row that opens to list its items (2026-12-02: one maintenance run no longer fills the page)."""
     rows = []
     for kind, model in KINDS.items():
         qs = model.history.select_related("history_user").order_by("-history_date")
         if not is_admin(request.user):
             qs = qs.exclude(id__in=model.objects.exclude(pk__in=visible(model, request.user)).values("pk"))
-        for rec in qs[:100]:
+        for rec in qs[:1500]:
             rows.append({"rec": rec, "kind": kind, "label": model._meta.verbose_name,
                          "name": getattr(rec, "name", None) or getattr(rec, "title", "") or "",
                          "code": getattr(rec, "code", None)})
-    rows = sorted(rows, key=lambda r: r["rec"].history_date, reverse=True)[:100]
-    return render(request, "characters/recent_changes.html", {"rows": rows})
+    rows.sort(key=lambda r: r["rec"].history_date, reverse=True)
+    groups = []
+    for r in rows:
+        rec = r["rec"]
+        reason = rec.history_change_reason or ""
+        # Reasons that start alike (e.g. "Definition in our own words after <each source>") belong to one run.
+        key = (rec.history_user_id, " ".join(reason.split()[:5]), rec.history_type, rec.history_date.date())
+        if groups and groups[-1]["key"] == key:
+            groups[-1]["items"].append(r)
+            groups[-1]["reasons"].add(reason)
+            continue
+        if len(groups) == 50:
+            break
+        groups.append({"key": key, "rec": rec, "items": [r], "reasons": {reason}})
+    for g in groups:
+        g["reason"] = shared_start(g["reasons"])
+    return render(request, "characters/recent_changes.html", {"groups": groups})
+
+
+def shared_start(reasons):
+    """One reason, or the words several reasons share followed by "…"."""
+    if len(reasons) == 1:
+        return next(iter(reasons))
+    words = [r.split() for r in reasons]
+    common = []
+    for parts in zip(*words):
+        if len(set(parts)) != 1:
+            break
+        common.append(parts[0])
+    return " ".join(common) + " …"
 
 
 # ---------- names toggle and accounts ----------

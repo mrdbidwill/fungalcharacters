@@ -3,12 +3,13 @@
 {% block title %}{% translate "Sources" %} · Fungal Characters{% endblock %}
 {% block content %}
 <h1>{% translate "Sources" %}</h1>
-<p class="muted">{% translate "Published sources anyone can cite or add to." %}</p>
+<p class="muted">{% translate "The books, papers and websites that characters, value options and definitions come from. Anyone signed in can cite them or add to the list." %}</p>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:source_create' %}">+ {% translate "Add a source" %}</a></p>{% endif %}
 <div class="table-wrap">
 <table>
-  <thead><tr><th>ID</th><th>{% translate "Title" %}</th><th>{% translate "Author" %}</th><th>{% translate "Type" %}</th><th>{% translate "Characters" %}</th><th>{% translate "By" %}</th></tr></thead>
-  <tbody>{% for o in items %}<tr><td>{{ o.id }}</td><td><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a></td><td>{{ o.author }}</td><td>{{ o.source_type|default:"" }}</td><td>{{ o.n }}</td><td>{% if o.created_by_name %}{{ o.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td></tr>{% endfor %}</tbody>
+  <thead><tr><th scope="col">{% translate "Title" %}</th><th scope="col">{% translate "Author" %}</th><th scope="col">{% translate "Type" %}</th><th scope="col">{% translate "Used for" %}</th></tr></thead>
+  <tbody>{% for o in items %}<tr><td><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a></td><td>{{ o.author }}</td><td>{{ o.source_type|default:"" }}</td>
+    <td class="small">{% if o.n %}{% blocktranslate trimmed count n=o.n %}{{ n }} character{% plural %}{{ n }} characters{% endblocktranslate %}<br>{% endif %}{% if o.n_options %}{% blocktranslate trimmed count n=o.n_options %}{{ n }} value option{% plural %}{{ n }} value options{% endblocktranslate %}<br>{% endif %}{% if o.n_definitions %}{% blocktranslate trimmed count n=o.n_definitions %}{{ n }} definition{% plural %}{{ n }} definitions{% endblocktranslate %}{% endif %}{% if not o.n and not o.n_options and not o.n_definitions %}<span class="muted">{% translate "Listed for reference" %}</span>{% endif %}</td></tr>{% endfor %}</tbody>
 </table>
 </div>
 {% endblock %}

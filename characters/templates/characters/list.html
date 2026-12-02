@@ -14,19 +14,19 @@
 <p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}
   <a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a></p>
 <div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Recorded as" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>
+<table class="char-table">
+  <thead><tr><th class="wide-only">{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th class="wide-only">{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th class="wide-only">{% translate "Observation" %}</th><th class="wide-only">{% translate "Recorded as" %}</th><th class="wide-only">{% translate "Value options" %}</th><th class="wide-only">{% translate "By" %}</th></tr></thead>
   <tbody>
   {% for c in page %}
     <tr>
-      <td><code>{{ c.code }}</code></td>
+      <td class="wide-only"><code>{{ c.code }}</code></td>
       <td><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></td>
-      <td class="muted">{% if c.scientific == c.name or not c.scientific %}{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
+      <td class="muted wide-only">{% if c.scientific == c.name or not c.scientific %}{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
       <td>{{ c.part|default:"" }}</td>
-      <td>{{ c.observation_method|default:"" }}</td>
-      <td>{{ c.display_option|default:"" }}</td>
-      <td>{{ c.n_values|default:"" }}</td>
-      <td class="muted">{% if c.created_by_name %}{{ c.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td>
+      <td class="wide-only">{{ c.observation_method|default:"" }}</td>
+      <td class="wide-only">{{ c.display_option|default:"" }}</td>
+      <td class="wide-only">{{ c.n_values|default:"" }}</td>
+      <td class="muted wide-only">{% if c.created_by_name %}{{ c.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td>
     </tr>
   {% empty %}
     <tr><td colspan="8">{% translate "No characters found." %}</td></tr>

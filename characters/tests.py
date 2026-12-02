@@ -1942,3 +1942,15 @@ class ContributorFormTests(TestCase):
         r = self.client.get("/id/FCC00082/suggest/")
         self.assertContains(r, "Latin name")
         self.assertContains(r, "an admin accepts it")
+
+
+class RecentChangesGroupingTests(TestCase):
+    def test_same_change_to_many_items_is_one_row(self):
+        will = make_admin()
+        for c in Character.objects.order_by("pk")[:5]:
+            c.description = "Bulk test edit"
+            c._change_reason, c._history_user = "One reason for all", will
+            c.save()
+        r = self.client.get("/changes/").content.decode()
+        self.assertEqual(r.count("One reason for all"), 1)
+        self.assertIn("5 items", r)

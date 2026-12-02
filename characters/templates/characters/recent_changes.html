@@ -3,18 +3,21 @@
 {% block title %}{% translate "Recent changes" %} · Fungal Characters{% endblock %}
 {% block content %}
 <h1>{% translate "Recent changes" %}</h1>
-<p class="muted">{% translate "The latest 100 changes across the site." %}</p>
+<p class="muted">{% translate "The latest changes across the site, newest first. The same change made to many items at once is shown as one row; open it to see the items." %}</p>
 <div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "When (UTC)" %}</th><th>{% translate "Who" %}</th><th>{% translate "Change" %}</th><th>{% translate "Item" %}</th><th>{% translate "Reason" %}</th></tr></thead>
+<table class="changes">
+  <thead><tr><th scope="col">{% translate "When (UTC)" %}</th><th scope="col">{% translate "Who" %}</th><th scope="col">{% translate "Change" %}</th><th scope="col">{% translate "Item" %}</th><th scope="col">{% translate "Reason" %}</th></tr></thead>
   <tbody>
-  {% for r in rows %}
+  {% for g in groups %}
     <tr>
-      <td>{{ r.rec.history_date|date:"Y-m-d H:i" }}</td>
-      <td>{% if r.rec.history_user %}{{ r.rec.history_user.username }}{% elif r.rec.history_change_reason == "As released" %}{% translate "release" %}{% else %}—{% endif %}</td>
-      <td>{{ r.rec.get_history_type_display }}</td>
-      <td>{{ r.label|capfirst }}: {% if r.code %}<a href="{% url 'characters:history_by_code' r.code %}">{{ r.name }}</a> <code>{{ r.code }}</code>{% else %}<a href="{% url 'characters:history' r.kind r.rec.id %}">{{ r.name }}</a>{% endif %}</td>
-      <td>{{ r.rec.history_change_reason|default:"" }}</td>
+      <td>{{ g.rec.history_date|date:"Y-m-d H:i" }}</td>
+      <td>{% if g.rec.history_user %}{{ g.rec.history_user.username }}{% elif g.rec.history_change_reason == "As released" %}{% translate "release" %}{% else %}—{% endif %}</td>
+      <td>{{ g.rec.get_history_type_display }}</td>
+      <td>{% if g.items|length == 1 %}{% with r=g.items.0 %}{{ r.label|capfirst }}: {% if r.code %}<a href="{% url 'characters:history_by_code' r.code %}">{{ r.name }}</a> <code>{{ r.code }}</code>{% else %}<a href="{% url 'characters:history' r.kind r.rec.id %}">{{ r.name }}</a>{% endif %}{% endwith %}
+        {% else %}<details><summary>{% blocktranslate trimmed count n=g.items|length %}{{ n }} item{% plural %}{{ n }} items{% endblocktranslate %}</summary>
+          <ul class="compact">{% for r in g.items %}<li>{% if r.code %}<a href="{% url 'characters:history_by_code' r.code %}">{{ r.name }}</a> <code>{{ r.code }}</code>{% else %}<a href="{% url 'characters:history' r.kind r.rec.id %}">{{ r.name }}</a>{% endif %}</li>{% endfor %}</ul>
+        </details>{% endif %}</td>
+      <td>{{ g.reason }}</td>
     </tr>
   {% endfor %}
   </tbody>
