@@ -2,7 +2,7 @@ from django.conf import settings
 from .models import Release, SiteNotice, Suggestion
 
 NOTICE_COOKIE = "notice_hidden"
-FORM_PAGES = ("/characters/basic/form/", "/accounts/", "/account/", "/feedback/", "/review/", "/notice/", "/suggestions/", "/admin/")
+FORM_PAGES = ("/describe/", "/characters/basic/form/", "/accounts/", "/account/", "/feedback/", "/review/", "/notice/", "/suggestions/", "/admin/")
 FORM_PARTS = ("/suggest/", "/edit/", "/new/", "/delete/", "/translate/")
 
 

@@ -393,3 +393,10 @@ main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=
 .sum-chosen { font-weight: 700; }
 @media print { .progress-bar { display: none; } }
 html:has(#progress-bar) { scroll-padding-bottom: 8rem; }  /* a field reached by Tab is never hidden under the bar */
+
+/* Photos two to a row on phones, so six photos take half the scrolling; each still opens full size (2026-12-02) */
+@media (max-width: 40rem) {
+  .photo-grid:not(.chosen) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+  .photo-grid:not(.chosen) img { height: 11rem; }
+}
+h2.step { font-size: 1.15rem; border: 0; padding: 0; margin-top: 1.25rem; }
