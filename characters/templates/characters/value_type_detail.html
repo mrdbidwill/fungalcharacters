@@ -5,14 +5,14 @@
 {% block content %}
 <p><a href="{% url 'characters:value_type_list' %}">← {% translate "All value types" %}</a></p>
 <h1>{% blocktranslate trimmed with name=obj %}Value type: {{ name }}{% endblocktranslate %}</h1>
-<p class="muted">{% translate "Key (for programs; never changes):" %} <code>{{ obj.name }}</code> · ID {{ obj.id }} · {% if created_by_name %}{% blocktranslate trimmed %}added by {{ created_by_name }}{% endblocktranslate %}{% else %}{% blocktranslate trimmed with version=data_release.version %}from release {{ version }}{% endblocktranslate %}{% endif %}{% if hidden %} · <strong>{% translate "HIDDEN" %}</strong>{% endif %}</p>
+<p class="muted">{% translate "Key (for programs; never changes):" %} <code>{{ obj.name }}</code> · {% if created_by_name %}{% blocktranslate trimmed %}added by {{ created_by_name }}{% endblocktranslate %}{% else %}{% blocktranslate trimmed with version=data_release.version %}from release {{ version }}{% endblocktranslate %}{% endif %}{% if hidden %} · <strong>{% translate "HIDDEN" %}</strong>{% endif %}</p>
 <p class="actions">
   {% if obj|editable_by:user %}<a href="{% url 'characters:value_type_edit' obj.pk %}">{% translate "Edit" %}</a> <a href="{% url 'characters:value_type_delete' obj.pk %}">{% translate "Delete" %}</a>{% endif %}
   {% include "characters/_admin_hide.html" with kind="value-type" obj_pk=obj.pk %}
   <a href="{% url 'characters:history' 'value-type' obj.pk %}">{% translate "Edit history" %}</a>
   <a rel="nofollow" href="{% url 'characters:review_request' 'value-type' obj.pk %}">{% translate "Needs review" %}</a>
 </p>
-<dl class="fields"><dt>{% translate "Description" %}</dt><dd>{{ obj.description|default:"—" }}</dd><dt>{% translate "Comments" %}</dt><dd>{{ obj.comments|default:"—" }}</dd></dl>
+<dl class="fields"><dt>{% translate "Description" %}</dt><dd>{{ obj.description|default:"—" }}</dd>{% if obj.comments %}<dt>{% translate "Comments" %}</dt><dd>{{ obj.comments }}</dd>{% endif %}</dl>
 <h2>{% blocktranslate trimmed with count=characters|length %}Characters with this value type ({{ count }}){% endblocktranslate %}</h2>
-<ul>{% for c in characters %}<li><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></li>{% empty %}<li class="muted">{% translate "None." %}</li>{% endfor %}</ul>
+<ul class="related">{% for c in characters %}<li><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></li>{% empty %}<li class="muted">{% translate "None." %}</li>{% endfor %}</ul>
 {% endblock %}

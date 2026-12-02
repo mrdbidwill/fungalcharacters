@@ -343,3 +343,6 @@ ul.compact li { margin: .1rem 0; }
 .suggest-link.block { display: table; margin-top: .35em; }
 .suggest-link .bulb { display: inline-block; margin-right: .25em; text-decoration: none; }
 .suggestion textarea { width: 100%; }
+
+/* Long web addresses wrap instead of pushing the page sideways on phones (2026-12-02) */
+.fields dd { overflow-wrap: anywhere; min-width: 0; }

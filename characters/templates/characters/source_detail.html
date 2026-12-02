@@ -1,15 +1,12 @@
 {% extends "characters/base.html" %}
 {% load i18n charperms %}
-{% block title %}{{ obj.title }} · Fungal Characters{% if definitions %}
-<h2>{% blocktranslate trimmed with count=definitions|length %}Definitions written after this source ({{ count }}){% endblocktranslate %}</h2>
-<ul>{% for c, o in definitions %}<li><a href="{{ c.get_absolute_url }}{% if o %}#{{ o.code }}{% endif %}">{{ c.name }}</a>{% if o %}: {{ o.name }}{% endif %}</li>{% endfor %}</ul>
-{% endif %}
-{% endblock %}
+{% block title %}{{ obj.title }} · Fungal Characters{% endblock %}
 {% block meta_description %}{% blocktranslate trimmed with title=obj.title count=characters|length %}“{{ title }}”, a published source cited by {{ count }} fungal characters.{% endblocktranslate %}{% if obj.author %} {{ obj.author }}.{% endif %}{% endblock %}
 {% block content %}
 <p><a href="{% url 'characters:source_list' %}">← {% translate "All sources" %}</a></p>
 <h1>{{ obj.title }}</h1>
-<p class="muted">ID {{ obj.id }} · {% if created_by_name %}{% blocktranslate trimmed %}added by {{ created_by_name }}{% endblocktranslate %}{% else %}{% blocktranslate trimmed with version=data_release.version %}from release {{ version }}{% endblocktranslate %}{% endif %}{% if hidden %} · <strong>{% translate "HIDDEN" %}</strong>{% endif %}</p>
+{% if obj.author %}<p class="tagline">{{ obj.author }}</p>{% endif %}
+<p class="muted">{% if created_by_name %}{% blocktranslate trimmed %}added by {{ created_by_name }}{% endblocktranslate %}{% else %}{% blocktranslate trimmed with version=data_release.version %}from release {{ version }}{% endblocktranslate %}{% endif %}{% if hidden %} · <strong>{% translate "HIDDEN" %}</strong>{% endif %}</p>
 <p class="actions">
   {% if obj|editable_by:user %}<a href="{% url 'characters:source_edit' obj.pk %}">{% translate "Edit" %}</a> <a href="{% url 'characters:source_delete' obj.pk %}">{% translate "Delete" %}</a>{% endif %}
   {% include "characters/_admin_hide.html" with kind="source" obj_pk=obj.pk %}
@@ -18,12 +15,26 @@
 </p>
 {% if unpublished %}<p class="note">{% if by_expert %}{% blocktranslate trimmed with name=created_by_name %}Unpublished work by {{ name }}, recognized expert.{% endblocktranslate %}{% else %}{% translate "Unpublished work." %}{% endif %}</p>{% endif %}
 <dl class="fields">
-  <dt>{% translate "Author" %}</dt><dd>{{ obj.author|default:"—" }}</dd>
-  <dt>{% translate "Reference / URL" %}</dt><dd>{{ obj.ref|default:"—" }}</dd>
-  <dt>{% translate "Item code" %}</dt><dd>{{ obj.item_code|default:"—" }}</dd>
-  <dt>{% translate "Type" %}</dt><dd>{{ obj.source_type|default:"—" }}</dd>
-  <dt>{% translate "Comments" %}</dt><dd>{{ obj.comments|default:"—" }}</dd>
+  {% if obj.source_type %}<dt>{% translate "Type" %}</dt><dd>{{ obj.source_type }}</dd>{% endif %}
+  {% if obj.ref %}<dt>{% translate "Reference / URL" %}</dt><dd>{% include "characters/_maybe_link.html" with text=obj.ref %}</dd>{% endif %}
+  {% if obj.item_code %}<dt>{% translate "Item code" %}</dt><dd>{% include "characters/_maybe_link.html" with text=obj.item_code %}</dd>{% endif %}
+  {% if obj.comments %}<dt>{% translate "Comments" %}</dt><dd>{{ obj.comments }}</dd>{% endif %}
 </dl>
-<h2>{% blocktranslate trimmed with count=characters|length %}Characters citing this source ({{ count }}){% endblocktranslate %}</h2>
-<ul>{% for c in characters %}<li><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></li>{% empty %}<li class="muted">{% translate "None." %}</li>{% endfor %}</ul>
+
+<h2>{% translate "Used for" %}</h2>
+{% if not characters and not options and not definitions %}
+<p class="muted">{% translate "Listed for reference: no character, value option or definition cites it yet." %}</p>
+{% endif %}
+{% if characters %}
+<h3>{% blocktranslate trimmed with count=characters|length %}Characters citing this source ({{ count }}){% endblocktranslate %}</h3>
+<ul class="related">{% for c in characters %}<li><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></li>{% endfor %}</ul>
+{% endif %}
+{% if options %}
+<h3>{% blocktranslate trimmed with count=options|length %}Value options citing this source ({{ count }}){% endblocktranslate %}</h3>
+<ul class="related">{% for o in options %}<li><a href="{{ o.character.get_absolute_url }}#{{ o.code }}">{{ o.character.name }}: {{ o.name }}</a></li>{% endfor %}</ul>
+{% endif %}
+{% if definitions %}
+<h3>{% blocktranslate trimmed with count=definitions|length %}Definitions written after this source ({{ count }}){% endblocktranslate %}</h3>
+<ul class="related">{% for c, o in definitions %}<li><a href="{{ c.get_absolute_url }}{% if o %}#{{ o.code }}{% endif %}">{{ c.name }}{% if o %}: {{ o.name }}{% endif %}</a></li>{% endfor %}</ul>
+{% endif %}
 {% endblock %}

@@ -3,10 +3,12 @@
 {% block title %}{% translate "Value types" %} · Fungal Characters{% endblock %}
 {% block content %}
 <h1>{% translate "Value types" %}</h1>
-<p class="muted">{% translate "The kind of value a character takes: a number in mm, text, color, a list of value options, …" %}</p>
+<p class="lead">{% translate "How the value of a character is written down when describing a fungus: a number in mm, a color, one or several choices from its value options, text, and so on. Each character page says which one it uses." %}</p>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:value_type_create' %}">+ {% translate "Add a value type" %}</a></p>{% endif %}
-<table>
-  <thead><tr><th>ID</th><th>{% translate "Value type" %}</th><th>{% translate "Description" %}</th><th>{% translate "Characters" %}</th><th>{% translate "By" %}</th></tr></thead>
-  <tbody>{% for o in items %}<tr><td>{{ o.id }}</td><td><a href="{% url 'characters:value_type_detail' o.pk %}">{{ o }}</a><br><code class="small">{{ o.name }}</code></td><td>{{ o.description }}</td><td>{{ o.n }}{% if not o.n %} <span class="muted small">({% translate "not used yet" %})</span>{% endif %}</td><td>{% if o.created_by_name %}{{ o.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td></tr>{% endfor %}</tbody>
+<div class="table-wrap">
+<table class="char-table">
+  <thead><tr><th>{% translate "Value type" %}</th><th>{% translate "Description" %}</th><th class="wide-only">{% translate "Key (for programs)" %}</th><th class="wide-only">{% translate "By" %}</th></tr></thead>
+  <tbody>{% for o in items %}<tr><td><a href="{% url 'characters:value_type_detail' o.pk %}">{{ o }}</a><br><span class="muted small">{% if o.n %}{% blocktranslate trimmed count n=o.n %}{{ n }} character{% plural %}{{ n }} characters{% endblocktranslate %}{% else %}{% translate "not used yet" %}{% endif %}</span></td><td>{{ o.description }}</td><td class="wide-only"><code class="small">{{ o.name }}</code></td><td class="muted wide-only">{% if o.created_by_name %}{{ o.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td></tr>{% endfor %}</tbody>
 </table>
+</div>
 {% endblock %}

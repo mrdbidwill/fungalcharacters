@@ -28,15 +28,15 @@
 </div>
 
 <div class="table-wrap">
-<table>
-  <thead><tr><th scope="col">{% translate "Language" %}</th><th scope="col">{% translate "Website words" %}</th><th scope="col">{% translate "Characters with a name" %}</th><th scope="col">{% translate "Status" %}</th><th scope="col"><span class="visually-hidden">{% translate "Actions" %}</span></th></tr></thead>
+<table class="char-table">
+  <thead><tr><th scope="col">{% translate "Language" %}</th><th scope="col" class="wide-only">{% translate "Website words" %}</th><th scope="col">{% translate "Characters with a name" %}</th><th scope="col" class="wide-only">{% translate "Status" %}</th><th scope="col"><span class="visually-hidden">{% translate "Actions" %}</span></th></tr></thead>
   <tbody>
   {% for r in rows %}
     <tr>
       <td><strong lang="{{ r.code }}">{{ r.name }}</strong></td>
-      <td>{{ r.words_pct }}% <span class="muted small">({{ r.words_done }}/{{ r.words_total }})</span></td>
+      <td class="wide-only">{{ r.words_pct }}% <span class="muted small">({{ r.words_done }}/{{ r.words_total }})</span></td>
       <td>{{ r.chars_pct }}% <span class="muted small">({{ r.chars_done }}/{{ total_characters }})</span></td>
-      <td>{% if r.published %}{% translate "Published" %}{% elif r.words_done or r.chars_done %}{% translate "In progress" %}{% else %}{% translate "Not started" %}{% endif %}</td>
+      <td class="wide-only">{% if r.published %}{% translate "Published" %}{% elif r.words_done or r.chars_done %}{% translate "In progress" %}{% else %}{% translate "Not started" %}{% endif %}</td>
       <td><div class="actions">
         <form class="inline" action="{% url 'set_language' %}" method="post">{% csrf_token %}<input type="hidden" name="language" value="{{ r.code }}"><input type="hidden" name="next" value="{% url 'characters:languages' %}"><button class="link" type="submit">{% if r.published %}{% translate "Use" %}{% else %}{% translate "Preview" %}{% endif %}</button></form>
         {% if user.is_authenticated %}<a href="{% url 'characters:translate_next' r.code %}">{% translate "Translate characters" %}</a>{% else %}<a href="{% url 'account_login' %}?next={% url 'characters:translate_next' r.code %}">{% translate "Sign in to translate" %}</a>{% endif %}

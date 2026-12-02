@@ -1,0 +1,1 @@
+{% if text|slice:":8" == "https://" or text|slice:":7" == "http://" %}<a href="{{ text }}" rel="nofollow noopener">{{ text }}</a>{% else %}{{ text }}{% endif %}
