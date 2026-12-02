@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:14+0000\n"
+"POT-Creation-Date: 2026-12-02 15:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -566,6 +566,14 @@ msgstr ""
 msgid ""
 "Shown publicly on everything you add. You can sign in with it or with your "
 "email address."
+msgstr ""
+
+#: characters/signup_form.py:25
+msgid "Username or email"
+msgstr ""
+
+#: characters/signup_form.py:27
+msgid "Keep me signed in on this device"
 msgstr ""
 
 #: characters/suggestions.py:50
@@ -1429,7 +1437,7 @@ msgstr ""
 #: characters/templates/characters/confirm_delete.html:15
 #: characters/templates/characters/delete_account.html:11
 #: characters/templates/characters/form.html:31
-#: characters/templates/characters/review_request.html:15
+#: characters/templates/characters/review_request.html:16
 #: characters/templates/characters/translate.html:42
 msgid "Cancel"
 msgstr ""
@@ -3702,17 +3710,25 @@ msgid ""
 "site's administrator works through. No account is needed."
 msgstr ""
 
-#: characters/templates/characters/review_request.html:11
+#: characters/templates/characters/review_request.html:8
+#, python-format
+msgid ""
+"Know the better wording? <a href=\"%(suggest_url)s\">💡 Suggest an "
+"improvement</a> instead: you can write it in, and an admin can accept it as "
+"it is."
+msgstr ""
+
+#: characters/templates/characters/review_request.html:12
 msgid "What needs review? (optional)"
 msgstr ""
 
-#: characters/templates/characters/review_request.html:13
+#: characters/templates/characters/review_request.html:14
 msgid ""
 "Please say what is wrong and, if you can, what is right and where it comes "
 "from."
 msgstr ""
 
-#: characters/templates/characters/review_request.html:15
+#: characters/templates/characters/review_request.html:16
 msgid "Send report"
 msgstr ""
 

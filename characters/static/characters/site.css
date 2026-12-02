@@ -367,3 +367,10 @@ ul.compact li { margin: .1rem 0; }
 .char-table .narrow-only { display: none; }
 @media (max-width: 40rem) { .char-table .narrow-only { display: inline; } }
 .after-table { margin-top: 1.25rem; }
+
+/* Checkboxes sit beside their label, not under it (2026-12-02) */
+main form p:has(> input[type=checkbox]), main form div:has(> input[type=checkbox]) { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .25rem .6rem; }
+main form p:has(> input[type=checkbox]) > input[type=checkbox], main form div:has(> input[type=checkbox]) > input[type=checkbox] { order: -1; margin-top: .3rem; flex: none; }
+main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=checkbox]) > label { flex: 1; min-width: 0; }
+main form p:has(> input[type=checkbox]) > :not(label):not(input), main form div:has(> input[type=checkbox]) > :not(label):not(input) { flex-basis: 100%; padding-inline-start: 2rem; }
+main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=checkbox]) > label { font-weight: 600; }

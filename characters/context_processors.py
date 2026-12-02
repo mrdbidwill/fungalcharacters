@@ -2,11 +2,17 @@ from django.conf import settings
 from .models import Release, SiteNotice, Suggestion
 
 NOTICE_COOKIE = "notice_hidden"
+FORM_PAGES = ("/accounts/", "/account/", "/feedback/", "/review/", "/notice/", "/suggestions/", "/admin/")
+FORM_PARTS = ("/suggest/", "/edit/", "/new/", "/delete/", "/translate/")
 
 
 def site_notice(request):
     """The notice to visitors, unless switched off, or hidden by this visitor (cookie holds the version they hid;
     a changed notice shows again). Always shown on the home page."""
+    path = request.path
+    # Not on pages that are forms: there it pushes the form down (and on Feedback it would link to itself).
+    if path.startswith(FORM_PAGES) or any(part in path for part in FORM_PARTS):
+        return None
     notice = SiteNotice.current()
     if notice is None or not notice.enabled:
         return None

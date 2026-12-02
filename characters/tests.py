@@ -2042,3 +2042,17 @@ class SiteNoticeTests(TestCase):
         notice.enabled = False
         notice.save()
         self.assertNotContains(self.client.get("/"), "plea-heading")
+
+
+class FormPageTests(TestCase):
+    """Form pages (2026-12-02): no visitor notice there; plain sign-in labels; Needs review points to suggestions."""
+
+    def test_forms(self):
+        for url in ["/feedback/", "/accounts/login/", "/accounts/signup/", "/id/FCC00034/suggest/"]:
+            self.assertNotContains(self.client.get(url), "plea-heading", msg_prefix=url)
+        self.assertContains(self.client.get("/help/"), "plea-heading")
+        login = self.client.get("/accounts/login/")
+        self.assertContains(login, "Username or email")
+        self.assertContains(login, "Keep me signed in on this device")
+        c = Character.objects.get(code="FCC00034")
+        self.assertContains(self.client.get(f"/review/character/{c.pk}/"), "/id/FCC00034/suggest/")
