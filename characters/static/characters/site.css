@@ -61,6 +61,7 @@ body {
 .wrap { max-width: 76rem; margin: 0 auto; padding: 0 1rem; }
 main { padding-top: 1.5rem; padding-bottom: 2rem; }
 .prose { max-width: 42rem; }  /* about 70 characters per line */
+.prose.prose-wide { max-width: 64rem; }  /* Thanks page: fills more of a wide screen (Will, 2026-12-02) */
 
 h1, h2, h3 { line-height: 1.25; margin: 1.5rem 0 .75rem; }
 h1 { font-size: 2rem; margin-top: .5rem; }
