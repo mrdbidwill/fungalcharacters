@@ -8,11 +8,12 @@
 {% block content %}
 <h1>{% translate "Characters" %}</h1>
 {% if has_basic %}{% include "characters/_views.html" with current="all" %}{% endif %}
-<p class="muted">{% translate "Characters are listed in alphabetical order, with names that begin with numbers first. Don't be alarmed by the chemical names: the list is meant to include everything, on the understanding that no one will use every character." %}</p>
+{% if q %}<p class="muted">{% translate "Best matches first: names that begin with your words, then names that contain them, Latin names, and last characters that only mention them in their definition (shown under each name)." %}</p>
+{% else %}<p class="muted">{% translate "Characters are listed in alphabetical order, with names that begin with numbers first. Don't be alarmed by the chemical names: the list is meant to include everything, on the understanding that no one will use every character." %}</p>{% endif %}
 {% if user.is_authenticated %}<p><a href="{% url 'characters:create' %}">+ {% translate "Add a character" %}</a></p>{% endif %}
 {% include "characters/_filter.html" %}
 <p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}
-  <a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a></p>
+  {% if page.paginator.count %}<a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a>{% endif %}</p>
 <div class="table-wrap">
 <table class="char-table">
   <thead><tr><th class="wide-only">{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th class="wide-only">{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th class="wide-only">{% translate "Observation" %}</th><th class="wide-only">{% translate "Recorded as" %}</th><th class="wide-only">{% translate "Value options" %}</th><th class="wide-only">{% translate "By" %}</th></tr></thead>
@@ -20,7 +21,7 @@
   {% for c in page %}
     <tr>
       <td class="wide-only"><code>{{ c.code }}</code></td>
-      <td><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></td>
+      <td><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a>{% if q and c.description %}<br><span class="muted small" lang="en">{{ c.description|truncatechars:140 }}</span>{% endif %}</td>
       <td class="muted wide-only">{% if c.scientific == c.name or not c.scientific %}{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
       <td>{{ c.part|default:"" }}</td>
       <td class="wide-only">{{ c.observation_method|default:"" }}</td>
@@ -29,7 +30,12 @@
       <td class="muted wide-only">{% if c.created_by_name %}{{ c.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td>
     </tr>
   {% empty %}
-    <tr><td colspan="8">{% translate "No characters found." %}</td></tr>
+    <tr><td colspan="8">{% if q %}{% blocktranslate trimmed %}No character matches “{{ q }}”.{% endblocktranslate %}{% else %}{% translate "No characters found." %}{% endif %}
+      <ul class="compact">
+        <li>{% translate "Try part of a word, or the Latin word (pileus for cap, lamellae for gills, stipe for stem)." %}</li>
+        {% if part or fungus %}<li><a href="{% url 'characters:list' %}?set=all&amp;q={{ q|urlencode }}">{% translate "Search every part and fungus type" %}</a></li>{% endif %}
+        <li>{% url 'characters:feedback' as feedback_url %}{% blocktranslate trimmed %}Think a character is missing? <a href="{{ feedback_url }}">Tell us</a>{% endblocktranslate %}{% if user.is_authenticated %} {% translate "or" %} <a href="{% url 'characters:create' %}">{% translate "add it" %}</a>{% endif %}.</li>
+      </ul></td></tr>
   {% endfor %}
   </tbody>
 </table>

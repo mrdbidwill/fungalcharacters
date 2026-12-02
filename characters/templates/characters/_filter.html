@@ -13,5 +13,6 @@
     <option value="all"{% if fungus == "all" %} selected{% endif %}>{% translate "Applies to all fungi" %}</option>
     {% for f in fungus_types %}<option value="{{ f.id }}"{% if fungus == f.id|stringformat:"s" %} selected{% endif %}>{{ f.name }}</option>{% endfor %}
   </select>
-  <button type="submit">{% translate "Filter" %}</button>
+  <button type="submit">{% translate "Search" %}</button>
+  {% if q or part or fungus %}<a href="{% url 'characters:list' %}?set=all">{% translate "Clear" %}</a>{% endif %}
 </form>

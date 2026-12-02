@@ -382,6 +382,13 @@ def character_list(request):
     if q:
         sci_matches = Label.objects.filter(labelable_type=CHARACTER_TYPE, text__icontains=q).values("labelable_id")
         qs = qs.filter(Q(name__icontains=q) | Q(description__icontains=q) | Q(code__iexact=q) | Q(pk__in=sci_matches))
+        # Best matches first (2026-12-02): the code, then names that start with the words, names that contain them,
+        # Latin names, and last those that only mention them in the definition.
+        from django.db.models import Case, IntegerField, Value, When
+        qs = qs.annotate(rank=Case(
+            When(code__iexact=q, then=Value(0)), When(name__istartswith=q, then=Value(1)),
+            When(name__icontains=q, then=Value(2)), When(pk__in=sci_matches, then=Value(3)),
+            default=Value(4), output_field=IntegerField())).order_by("rank", "name", "id")
     if part.isdigit():
         qs = qs.filter(part_id=int(part))
     if fungus == "all":

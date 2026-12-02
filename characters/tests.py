@@ -2056,3 +2056,20 @@ class FormPageTests(TestCase):
         self.assertContains(login, "Keep me signed in on this device")
         c = Character.objects.get(code="FCC00034")
         self.assertContains(self.client.get(f"/review/character/{c.pk}/"), "/id/FCC00034/suggest/")
+
+
+class SearchTests(TestCase):
+    """Characters search (2026-12-02): best matches first, a definition snippet, help when nothing matches."""
+
+    def test_order_snippet_and_empty(self):
+        page = self.client.get("/characters/?q=gill")
+        names = [c.name for c in page.context["page"]]
+        ranks = [c.rank for c in page.context["page"]]
+        self.assertEqual(ranks, sorted(ranks))
+        self.assertTrue(names[0].lower().startswith("gill"))
+        self.assertContains(page, "Clear")
+        code = self.client.get("/characters/?q=FCC00019")
+        self.assertEqual(code.context["page"][0].code, "FCC00019")
+        empty = self.client.get("/characters/?q=zzzzqq")
+        self.assertContains(empty, "No character matches")
+        self.assertContains(empty, "lamellae for gills")
