@@ -1905,3 +1905,20 @@ class PasswordResetTests(TestCase):
         r = self.client.get(path, follow=True)
         self.assertContains(r, "ask for a new link")
         self.assertContains(r, "No advice about consumption.")
+
+
+class NavigationTests(TestCase):
+    """Menu reaches Describe and How to help; reference lists move to the footer (Will, 2026-12-02)."""
+
+    def test_menu_and_help_page(self):
+        r = self.client.get("/")
+        nav = r.content.decode().split('class="site-nav"')[1].split("</nav>")[0]
+        self.assertIn('href="/describe/"', nav)
+        self.assertIn('href="/help/"', nav)
+        self.assertNotIn('href="/value-types/"', nav)
+        footer = r.content.decode().split('class="site-footer"')[1]
+        self.assertIn('href="/value-types/"', footer)
+        self.assertIn('href="/thanks/"', footer)
+        help_page = self.client.get("/help/")
+        self.assertContains(help_page, "Suggest a change")
+        self.assertContains(help_page, "No advice about consumption.")

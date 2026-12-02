@@ -46,11 +46,11 @@
         <li><a href="{% url 'characters:home' %}"{% if here == 'home' %} aria-current="page"{% endif %}>{% translate "Home" %}</a></li>
         <li><a href="{% url 'characters:list' %}"{% if here == 'list' or here == 'field_form' or here == 'by_code' or here == 'create' %} aria-current="page"{% endif %}>{% translate "Characters" %}</a></li>
         <li><a href="{% url 'characters:one_page' %}"{% if here == 'one_page' %} aria-current="page"{% endif %}>{% translate "All on one page" %}</a></li>
-        <li><a href="{% url 'characters:value_type_list' %}"{% if here == 'value_type_list' or here == 'value_type_detail' %} aria-current="page"{% endif %}>{% translate "Value types" %}</a></li>
+        <li><a href="{% url 'characters:describe' %}"{% if here == 'describe' or here == 'describe_result' or here == 'example' %} aria-current="page"{% endif %}>{% translate "Describe from photos" %}</a></li>
         <li><a href="{% url 'characters:source_list' %}"{% if here == 'source_list' or here == 'source_detail' %} aria-current="page"{% endif %}>{% translate "Sources" %}</a></li>
         <li><a href="{% url 'characters:downloads' %}"{% if here == 'downloads' %} aria-current="page"{% endif %}>{% translate "Downloads" %}</a></li>
         <li><a href="{% url 'characters:recent_changes' %}"{% if here == 'recent_changes' %} aria-current="page"{% endif %}>{% translate "Recent changes" %}</a></li>
-        <li><a href="{% url 'characters:thanks' %}"{% if here == 'thanks' %} aria-current="page"{% endif %}>{% translate "Thanks" %}</a></li>
+        <li><a href="{% url 'characters:help' %}"{% if here == 'help' %} aria-current="page"{% endif %}>{% translate "How to help" %}</a></li>
       </ul>
     </nav>
     <div class="tools">
@@ -84,7 +84,7 @@
     <p>{% if data_release %}{% blocktranslate trimmed with version=data_release.version date=data_release.released_at|date:"Y-m-d" %}Character data: Fungal Characters release {{ version }} ({{ date }}).{% endblocktranslate %}{% else %}{% translate "Character data." %}{% endif %}
     {% blocktranslate trimmed %}Dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: free to use in any way. Code: MIT.{% endblocktranslate %}</p>
     <p>{% if data_release %}{% blocktranslate trimmed with version=data_release.version %}Please cite as: Fungal Characters, release {{ version }}, https://fungalcharacters.org/{% endblocktranslate %}{% else %}{% translate "Please cite as: Fungal Characters, https://fungalcharacters.org/" %}{% endif %}</p>
-    <p><a href="{% url 'characters:accessibility' %}?from={{ request.get_full_path|urlencode }}">{% translate "Accessibility" %}</a> · <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a> · <a href="{% url 'characters:api_docs' %}">{% translate "API" %}</a> · <a href="{% url 'characters:feedback' %}?from={{ request.get_full_path|urlencode }}">{% translate "Feedback" %}</a> · <a href="{% url 'characters:languages' %}">{% translate "Help translate this site" %}</a></p>
+    <p><a href="{% url 'characters:accessibility' %}?from={{ request.get_full_path|urlencode }}">{% translate "Accessibility" %}</a> · <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a> · <a href="{% url 'characters:value_type_list' %}">{% translate "Value types" %}</a> · <a href="{% url 'characters:api_docs' %}">{% translate "API" %}</a> · <a href="{% url 'characters:thanks' %}">{% translate "Thanks" %}</a> · <a href="{% url 'characters:feedback' %}?from={{ request.get_full_path|urlencode }}">{% translate "Feedback" %}</a> · <a href="{% url 'characters:languages' %}">{% translate "Help translate this site" %}</a></p>
   </div>
 </footer>
 {% block extra_body %}{% endblock %}

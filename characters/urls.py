@@ -43,6 +43,7 @@ urlpatterns = [
     path("describe/<int:pk>/photo/<int:number>.jpg", uploads.photo, name="describe_photo"),
     path("examples/<int:observation>/photo/<int:number>.jpg", examples.photo, name="example_photo"),
     path("thanks/", views.thanks, name="thanks"),
+    path("help/", views.help_page, name="help"),
     path("downloads/", views.downloads, name="downloads"),
     path("documents/", hosted.index, name="documents"),
     path("documents/<slug:slug>/", hosted.page, name="hosted"),

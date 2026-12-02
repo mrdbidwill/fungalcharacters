@@ -50,6 +50,8 @@ aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
 2026-12-01 (clearer character pages, reset page): a character page, All on one page, the characters list, Home, a used
 password link: **0 violations**, light and dark.
 2026-12-02 (value options as a list): two character pages, the characters list: **0 violations**, light and dark.
+2026-12-02 (How to help, new menu): How to help, Home, Describe: **0 violations**, light and dark; phone menu still 124 px
+closed with all links when open.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

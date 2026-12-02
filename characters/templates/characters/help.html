@@ -1,0 +1,49 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% translate "How to help" %} · Fungal Characters{% endblock %}
+{% block meta_description %}{% translate "How to correct and add to the list of fungal characters: suggest a change, add characters and value options, write definitions with sources, translate." %}{% endblock %}
+{% block content %}
+<div class="prose">
+<h1>{% translate "How to help" %}</h1>
+<p class="lead">{% translate "This list is maintained by the people who use it. Anyone can read it; anyone with an account can correct it and add to it. Every change is public and shows who made it and why." %}</p>
+
+<h2>{% translate "1. Make an account" %}</h2>
+<ol>
+  <li>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}Choose <a href="{{ signup }}">Sign up</a> at the top of any page.{% endblocktranslate %}</li>
+  <li>{% translate "Give a username (it is shown on everything you add), your email address and a password." %}</li>
+  <li>{% translate "Open the confirmation email and click its link." %}</li>
+</ol>
+
+<h2>{% translate "2. Correct something" %}</h2>
+<ol>
+  <li>{% url 'characters:list' as list_url %}{% blocktranslate trimmed %}Find the character in <a href="{{ list_url }}">Characters</a> (search by name, Latin name, definition or code) and open it.{% endblocktranslate %}</li>
+  <li>{% translate "Choose “Suggest a change” beside the character or beside one of its value options." %}</li>
+  <li>{% translate "Write the better name, Latin name or definition, and a short reason (for example the book or page it comes from). You can also propose that an entry be removed." %}</li>
+  <li>{% translate "An admin accepts or declines it. Once accepted, the change shows on the site with your name in its history." %}</li>
+</ol>
+<p class="muted">{% translate "Not sure what is wrong, only that something is? Choose “Needs review” instead and say what you noticed; no account is needed for that." %}</p>
+
+<h2>{% translate "3. Add a character or value option" %}</h2>
+<ol>
+  <li>{% translate "Search first: the site shows similar names before you save, so the list stays free of duplicates." %}</li>
+  <li>{% url 'characters:create' as create_url %}{% blocktranslate trimmed %}To add a character, choose <a href="{{ create_url }}">Add a character</a>. To add a value option, open its character and choose “Add a value option”.{% endblocktranslate %}</li>
+  <li>{% translate "Give a definition and, where you can, the source it comes from." %}</li>
+  <li>{% translate "You can edit what you added. Once others have added to it, only an admin can delete it." %}</li>
+</ol>
+
+<h2>{% translate "Writing a definition" %}</h2>
+<ul>
+  <li>{% translate "Write it in your own words, short and plain. Do not paste text from books or websites: everything here is public domain (CC0)." %}</li>
+  <li>{% translate "Name your source, so others can check it." %}</li>
+  <li>{% translate "Say what is observed, not what it means for identifying a species." %}</li>
+</ul>
+
+<h2>{% translate "Other ways to help" %}</h2>
+<ul>
+  <li>{% url 'characters:languages' as lang_url %}{% blocktranslate trimmed %}<a href="{{ lang_url }}">Translate</a> character names and definitions into your language.{% endblocktranslate %}</li>
+  <li>{% url 'characters:describe' as describe_url %}{% blocktranslate trimmed %}<a href="{{ describe_url }}">Describe a mushroom from your photos</a> and check every value: your corrections show where definitions need work.{% endblocktranslate %}</li>
+  <li>{% url 'characters:feedback' as feedback_url %}{% blocktranslate trimmed %}<a href="{{ feedback_url }}">Tell us</a> what is hard to use or missing.{% endblocktranslate %}</li>
+</ul>
+<p class="muted">{% url 'characters:privacy' as privacy_url %}{% blocktranslate trimmed %}What you add is public and dedicated to the public domain: see <a href="{{ privacy_url }}">Contributions and privacy</a>.{% endblocktranslate %}</p>
+</div>
+{% endblock %}

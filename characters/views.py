@@ -226,6 +226,11 @@ def home(request):
     })
 
 
+def help_page(request):
+    """How to help: numbered steps for correcting and adding to the list (Will, 2026-12-02)."""
+    return render(request, "characters/help.html")
+
+
 def thanks(request):
     return render(request, "characters/thanks.html")
 
