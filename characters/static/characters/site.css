@@ -358,3 +358,12 @@ ul.compact li { margin: .1rem 0; }
 .button.secondary, .button.secondary:link, .button.secondary:visited { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
 @media (forced-colors: active) { .plea { border: 2px solid CanvasText; } }
 .plea .plea-thanks { margin: .9rem 0 0; }
+
+/* Home: find a character straight away (2026-12-02) */
+.home-search { margin: 1rem 0 1.25rem; }
+.home-search label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.home-search-row { display: flex; gap: .5rem; max-width: 36rem; }
+.home-search-row input { flex: 1; min-width: 0; }
+.char-table .narrow-only { display: none; }
+@media (max-width: 40rem) { .char-table .narrow-only { display: inline; } }
+.after-table { margin-top: 1.25rem; }

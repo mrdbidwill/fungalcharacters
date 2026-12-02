@@ -9,31 +9,34 @@
 <h1>{% translate "Downloads" %}</h1>
 {% if release %}
 <p class="lead">{% blocktranslate trimmed with version=release.version date=release.released_at|date:"j F Y" %}Release {{ version }}, {{ date }}. The complete data set in several formats.{% endblocktranslate %}</p>
-<p>{% translate "A release is a dated snapshot. The pages on this site may already include newer additions and edits, which will appear in the next release." %} {% url 'characters:api_docs' as api_url %}{% blocktranslate trimmed %}Programs can read the current data through the <a href="{{ api_url }}">read-only API</a>. Every release is also on <a href="https://github.com/mrdbidwill/fungalcharacters/releases">GitHub</a>.{% endblocktranslate %}</p>
-<p>{% blocktranslate trimmed with version=release.version %}Free to use in any way: dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Please cite as: Fungal Characters, release {{ version }}, https://fungalcharacters.org/{% endblocktranslate %}</p>
-{% if doi %}<p>{% translate "Permanent DOI for this release:" %} <a href="https://doi.org/{{ doi }}">https://doi.org/{{ doi }}</a>{% if concept_doi %}<br>{% translate "DOI for all releases (always the newest):" %} <a href="https://doi.org/{{ concept_doi }}">https://doi.org/{{ concept_doi }}</a>{% endif %}</p>{% endif %}
 {% else %}
 <p>{% translate "No release is available yet." %}</p>
 {% endif %}
 </div>
+{% if main %}
+<div class="table-wrap">
+<table class="char-table">
+  <caption class="visually-hidden">{% translate "Files in this release. Choose a format to download it." %}</caption>
+  <thead><tr><th scope="col">{% translate "Format (choose to download)" %}</th><th scope="col">{% translate "For" %}</th><th scope="col" class="wide-only">{% translate "File" %}</th><th scope="col" class="num wide-only">{% translate "Size" %}</th></tr></thead>
+  <tbody>
+  {% for f in main %}
+    <tr><td><a href="{% url 'characters:download_file' release.version f.name %}" download><strong>{{ f.title }}</strong></a><span class="narrow-only muted small"><br>{{ f.size|filesizeformat }}</span></td><td>{{ f.note }}</td>
+      <td class="wide-only"><code class="small">{{ f.name }}</code></td>
+      <td class="num wide-only">{{ f.size|filesizeformat }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% if release %}<div class="prose after-table">
+<p>{% translate "A release is a dated snapshot. The pages on this site may already include newer additions and edits, which will appear in the next release." %} {% url 'characters:api_docs' as api_url %}{% blocktranslate trimmed %}Programs can read the current data through the <a href="{{ api_url }}">read-only API</a>. Every release is also on <a href="https://github.com/mrdbidwill/fungalcharacters/releases">GitHub</a>.{% endblocktranslate %}</p>
+<p>{% blocktranslate trimmed with version=release.version %}Free to use in any way: dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Please cite as: Fungal Characters, release {{ version }}, https://fungalcharacters.org/{% endblocktranslate %}</p>
+{% if doi %}<p>{% translate "Permanent DOI for this release:" %} <a href="https://doi.org/{{ doi }}">https://doi.org/{{ doi }}</a>{% if concept_doi %}<br>{% translate "DOI for all releases (always the newest):" %} <a href="https://doi.org/{{ concept_doi }}">https://doi.org/{{ concept_doi }}</a>{% endif %}</p>{% endif %}
+</div>{% endif %}
 {% if ai_files %}
 <div class="prose">
 <h2>{% translate "For AI tools and developers" %}</h2>
 <p>{% url 'characters:download_file' release.version ai_files.schema as schema_url %}{% url 'characters:download_file' release.version ai_files.tool as tool_url %}{% url 'characters:api_docs' as api_url %}{% blocktranslate trimmed with schema=ai_files.schema tool=ai_files.tool %}Two files in this release describe the characters for software. <a href="{{ schema_url }}" download>{{ schema }}</a> is a JSON Schema of one fungus description: every character under its permanent code (FCC#####), its value options under theirs (FCV#####), units, and what it takes to observe each character. <a href="{{ tool_url }}" download>{{ tool }}</a> is a tool definition holding only the characters a photo can show, so an AI model given photos fills in only those and answers in permanent codes. How to use them: <a href="{{ api_url }}">API</a>.{% endblocktranslate %}</p>
-</div>
-{% endif %}
-{% if main %}
-<div class="table-wrap">
-<table>
-  <thead><tr><th scope="col">{% translate "Format" %}</th><th scope="col">{% translate "For" %}</th><th scope="col">{% translate "File" %}</th><th scope="col" class="num">{% translate "Size" %}</th></tr></thead>
-  <tbody>
-  {% for f in main %}
-    <tr><td><strong>{{ f.title }}</strong></td><td>{{ f.note }}</td>
-      <td><a href="{% url 'characters:download_file' release.version f.name %}" download>{{ f.name }}</a></td>
-      <td class="num">{{ f.size|filesizeformat }}</td></tr>
-  {% endfor %}
-  </tbody>
-</table>
 </div>
 {% endif %}
 <div class="prose">

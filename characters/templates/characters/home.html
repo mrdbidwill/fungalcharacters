@@ -5,31 +5,36 @@
 <div class="prose">
 <h1>Fungal Characters</h1>
 <p class="tagline">{% translate "A free, publicly maintained list of the characters used to describe and identify fungi." %}</p>
-<p class="lead">{% translate "Characters are the features recorded when describing a fungus, such as Cap Width or Gill Attachment. For each one, this site gives its name and Latin name, definition, how it is recorded and, where there is a list to choose from, its value options. The goal is data that anyone can use and everyone can help maintain." %}</p>
+<form class="home-search" role="search" action="{% url 'characters:list' %}" method="get">
+  <input type="hidden" name="set" value="all">
+  <label for="home-q">{% translate "Find a character" %}</label>
+  <div class="home-search-row"><input id="home-q" type="search" name="q" placeholder="{% translate "For example: gill attachment, pileus, FCC00019" %}"> <button type="submit">{% translate "Search" %}</button></div>
+</form>
+<p>{% translate "Characters are the features recorded when describing a fungus, such as Cap Width or Gill Attachment. For each one, this site gives its name and Latin name, definition, how it is recorded and, where there is a list to choose from, its value options. The goal is data that anyone can use and everyone can help maintain." %}</p>
 </div>
 
 <div class="card-grid">
-  <section class="card">
-    <h2>{% translate "Describe from photos" %}</h2>
-    <p>{% translate "Try it with your own mushroom photos: an AI proposes character values and you check them. Complimentary while we test." %}</p>
-    <p><a class="button" href="{% url 'characters:describe' %}">{% translate "Try it" %}</a></p>
-  </section>
   <section class="card">
     <h2>{% translate "View it here" %}</h2>
     <p>{% blocktranslate trimmed %}Browse and search all {{ n_characters }} characters and {{ n_values }} value options, with their sources and the public history of every change.{% endblocktranslate %}</p>
     <p><a class="button" href="{% url 'characters:list' %}">{% translate "Browse characters" %}</a></p>
   </section>
   <section class="card">
-    <h2>{% translate "Get the data" %}</h2>
-    <p>{% translate "Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS and SDD. Free to use in any way (CC0)." %}</p>
-    <p>{% translate "The list is built so that AI tools can describe fungi from good photos using these characters: releases from 1.4.0 on include a schema and a tool definition for them." %}</p>
-    <p><a class="button" href="{% url 'characters:downloads' %}">{% translate "Downloads" %}</a></p>
-  </section>
-  <section class="card">
     <h2>{% translate "Add and edit" %}</h2>
     <p>{% translate "Anyone can suggest a clearer name or definition: choose “💡 Suggest an improvement” on any character, no account needed. Sign up to add characters, value options, value types and sources, and to edit. Every change is public, showing who made it and why." %}</p>
     <p><a href="{% url 'characters:help' %}">{% translate "How to help, step by step" %}</a></p>
     <p>{% if user.is_authenticated %}<a class="button" href="{% url 'characters:create' %}">{% translate "Add a character" %}</a>{% else %}<a class="button" href="{% url 'account_signup' %}">{% translate "Sign up" %}</a> <a href="{% url 'account_login' %}">{% translate "Sign in" %}</a>{% endif %}</p>
+  </section>
+  <section class="card">
+    <h2>{% translate "Describe from photos" %}</h2>
+    <p>{% translate "Try it with your own mushroom photos: an AI proposes character values and you check them. Complimentary while we test." %}</p>
+    <p><a class="button" href="{% url 'characters:describe' %}">{% translate "Try it" %}</a></p>
+  </section>
+  <section class="card">
+    <h2>{% translate "Get the data" %}</h2>
+    <p>{% translate "Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS and SDD. Free to use in any way (CC0)." %}</p>
+    <p>{% translate "The list is built so that AI tools can describe fungi from good photos using these characters: releases from 1.4.0 on include a schema and a tool definition for them." %}</p>
+    <p><a class="button" href="{% url 'characters:downloads' %}">{% translate "Downloads" %}</a></p>
   </section>
   <section class="card">
     <h2>{% translate "Translate" %}</h2>

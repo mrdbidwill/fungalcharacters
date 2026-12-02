@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 11:58+0000\n"
+"POT-Creation-Date: 2026-12-02 15:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1374,7 +1374,7 @@ msgid "None yet."
 msgstr ""
 
 #: characters/templates/characters/account.html:26
-#: characters/templates/characters/home.html:32
+#: characters/templates/characters/home.html:26
 #: characters/templates/characters/list.html:12 characters/views.py:535
 msgid "Add a character"
 msgstr ""
@@ -1405,7 +1405,7 @@ msgid "Names and definitions you wrote in other languages."
 msgstr ""
 
 #: characters/templates/characters/account.html:34
-#: characters/templates/characters/home.html:37
+#: characters/templates/characters/home.html:42
 #: characters/templates/characters/languages.html:20
 msgid "Help translate"
 msgstr ""
@@ -1592,7 +1592,7 @@ msgid "Characters"
 msgstr ""
 
 #: characters/templates/characters/base.html:49
-#: characters/templates/characters/home.html:13
+#: characters/templates/characters/home.html:29
 msgid "Describe from photos"
 msgstr ""
 
@@ -1606,7 +1606,7 @@ msgstr ""
 #: characters/templates/characters/downloads.html:3
 #: characters/templates/characters/downloads.html:5
 #: characters/templates/characters/downloads.html:9
-#: characters/templates/characters/home.html:26
+#: characters/templates/characters/home.html:37
 #: characters/templates/characters/one_page.html:21
 msgid "Downloads"
 msgstr ""
@@ -1646,12 +1646,12 @@ msgstr ""
 #: characters/templates/characters/base.html:68
 #: characters/templates/characters/describe.html:17
 #: characters/templates/characters/describe.html:54
-#: characters/templates/characters/home.html:32
+#: characters/templates/characters/home.html:26
 msgid "Sign in"
 msgstr ""
 
 #: characters/templates/characters/base.html:69
-#: characters/templates/characters/home.html:32
+#: characters/templates/characters/home.html:26
 msgid "Sign up"
 msgstr ""
 
@@ -2200,7 +2200,7 @@ msgid "Needs review"
 msgstr ""
 
 #: characters/templates/characters/detail.html:21
-#: characters/templates/characters/home.html:35
+#: characters/templates/characters/home.html:40
 msgid "Translate"
 msgstr ""
 
@@ -2297,13 +2297,37 @@ msgid ""
 "Release %(version)s, %(date)s. The complete data set in several formats."
 msgstr ""
 
-#: characters/templates/characters/downloads.html:12
+#: characters/templates/characters/downloads.html:13
+msgid "No release is available yet."
+msgstr ""
+
+#: characters/templates/characters/downloads.html:19
+msgid "Files in this release. Choose a format to download it."
+msgstr ""
+
+#: characters/templates/characters/downloads.html:20
+msgid "Format (choose to download)"
+msgstr ""
+
+#: characters/templates/characters/downloads.html:20
+msgid "For"
+msgstr ""
+
+#: characters/templates/characters/downloads.html:20
+msgid "File"
+msgstr ""
+
+#: characters/templates/characters/downloads.html:20
+msgid "Size"
+msgstr ""
+
+#: characters/templates/characters/downloads.html:32
 msgid ""
 "A release is a dated snapshot. The pages on this site may already include "
 "newer additions and edits, which will appear in the next release."
 msgstr ""
 
-#: characters/templates/characters/downloads.html:12
+#: characters/templates/characters/downloads.html:32
 #, python-format
 msgid ""
 "Programs can read the current data through the <a href=\"%(api_url)s\">read-"
@@ -2311,7 +2335,7 @@ msgid ""
 "mrdbidwill/fungalcharacters/releases\">GitHub</a>."
 msgstr ""
 
-#: characters/templates/characters/downloads.html:13
+#: characters/templates/characters/downloads.html:33
 #, python-format
 msgid ""
 "Free to use in any way: dedicated to the public domain under <a "
@@ -2320,23 +2344,19 @@ msgid ""
 "fungalcharacters.org/"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:14
+#: characters/templates/characters/downloads.html:34
 msgid "Permanent DOI for this release:"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:14
+#: characters/templates/characters/downloads.html:34
 msgid "DOI for all releases (always the newest):"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:16
-msgid "No release is available yet."
-msgstr ""
-
-#: characters/templates/characters/downloads.html:21
+#: characters/templates/characters/downloads.html:38
 msgid "For AI tools and developers"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:22
+#: characters/templates/characters/downloads.html:39
 #, python-format
 msgid ""
 "Two files in this release describe the characters for software. <a "
@@ -2349,51 +2369,35 @@ msgid ""
 "them: <a href=\"%(api_url)s\">API</a>."
 msgstr ""
 
-#: characters/templates/characters/downloads.html:28
-msgid "Format"
-msgstr ""
-
-#: characters/templates/characters/downloads.html:28
-msgid "For"
-msgstr ""
-
-#: characters/templates/characters/downloads.html:28
-msgid "File"
-msgstr ""
-
-#: characters/templates/characters/downloads.html:28
-msgid "Size"
-msgstr ""
-
-#: characters/templates/characters/downloads.html:40
+#: characters/templates/characters/downloads.html:43
 msgid "Live data"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:41
+#: characters/templates/characters/downloads.html:44
 msgid ""
 "Everything on the site as it is now, free to use in any way (CC0 1.0). It "
 "changes with every edit and is not a release: to cite, use a release above."
 msgstr ""
 
-#: characters/templates/characters/downloads.html:43
+#: characters/templates/characters/downloads.html:46
 #: characters/templates/characters/one_page.html:3
 #: characters/templates/characters/one_page.html:8
 msgid "All characters on one page"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:43
+#: characters/templates/characters/downloads.html:46
 msgid "(to read, compare or print)"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:44
+#: characters/templates/characters/downloads.html:47
 msgid "(one row per value option; opens in Excel and Numbers)"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:45
+#: characters/templates/characters/downloads.html:48
 msgid "(the same layout as a release's JSON file)"
 msgstr ""
 
-#: characters/templates/characters/downloads.html:49
+#: characters/templates/characters/downloads.html:52
 msgid "One CSV file per database table"
 msgstr ""
 
@@ -2910,23 +2914,25 @@ msgstr ""
 msgid "No visible field changed"
 msgstr ""
 
-#: characters/templates/characters/home.html:8
+#: characters/templates/characters/home.html:10
+msgid "Find a character"
+msgstr ""
+
+#: characters/templates/characters/home.html:11
+msgid "For example: gill attachment, pileus, FCC00019"
+msgstr ""
+
+#: characters/templates/characters/home.html:11
+msgid "Search"
+msgstr ""
+
+#: characters/templates/characters/home.html:13
 msgid ""
 "Characters are the features recorded when describing a fungus, such as Cap "
 "Width or Gill Attachment. For each one, this site gives its name and Latin "
 "name, definition, how it is recorded and, where there is a list to choose "
 "from, its value options. The goal is data that anyone can use and everyone "
 "can help maintain."
-msgstr ""
-
-#: characters/templates/characters/home.html:14
-msgid ""
-"Try it with your own mushroom photos: an AI proposes character values and "
-"you check them. Complimentary while we test."
-msgstr ""
-
-#: characters/templates/characters/home.html:15
-msgid "Try it"
 msgstr ""
 
 #: characters/templates/characters/home.html:18
@@ -2945,27 +2951,10 @@ msgid "Browse characters"
 msgstr ""
 
 #: characters/templates/characters/home.html:23
-msgid "Get the data"
-msgstr ""
-
-#: characters/templates/characters/home.html:24
-msgid ""
-"Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS "
-"and SDD. Free to use in any way (CC0)."
-msgstr ""
-
-#: characters/templates/characters/home.html:25
-msgid ""
-"The list is built so that AI tools can describe fungi from good photos using "
-"these characters: releases from 1.4.0 on include a schema and a tool "
-"definition for them."
-msgstr ""
-
-#: characters/templates/characters/home.html:29
 msgid "Add and edit"
 msgstr ""
 
-#: characters/templates/characters/home.html:30
+#: characters/templates/characters/home.html:24
 msgid ""
 "Anyone can suggest a clearer name or definition: choose “💡 Suggest an "
 "improvement” on any character, no account needed. Sign up to add characters, "
@@ -2973,19 +2962,46 @@ msgid ""
 "showing who made it and why."
 msgstr ""
 
-#: characters/templates/characters/home.html:31
+#: characters/templates/characters/home.html:25
 msgid "How to help, step by step"
 msgstr ""
 
+#: characters/templates/characters/home.html:30
+msgid ""
+"Try it with your own mushroom photos: an AI proposes character values and "
+"you check them. Complimentary while we test."
+msgstr ""
+
+#: characters/templates/characters/home.html:31
+msgid "Try it"
+msgstr ""
+
+#: characters/templates/characters/home.html:34
+msgid "Get the data"
+msgstr ""
+
+#: characters/templates/characters/home.html:35
+msgid ""
+"Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS "
+"and SDD. Free to use in any way (CC0)."
+msgstr ""
+
 #: characters/templates/characters/home.html:36
+msgid ""
+"The list is built so that AI tools can describe fungi from good photos using "
+"these characters: releases from 1.4.0 on include a schema and a tool "
+"definition for them."
+msgstr ""
+
+#: characters/templates/characters/home.html:41
 msgid "Help bring the site and its characters into your language."
 msgstr ""
 
-#: characters/templates/characters/home.html:42
+#: characters/templates/characters/home.html:47
 msgid "Where people disagree"
 msgstr ""
 
-#: characters/templates/characters/home.html:43
+#: characters/templates/characters/home.html:48
 #, python-format
 msgid ""
 "Mycologists and collectors do not always agree on terms or on values. On "
@@ -2997,7 +3013,7 @@ msgid ""
 "endorses any value on the site."
 msgstr ""
 
-#: characters/templates/characters/home.html:44
+#: characters/templates/characters/home.html:49
 msgid "Open tools and public data to improve the accuracy of fungal data."
 msgstr ""
 
