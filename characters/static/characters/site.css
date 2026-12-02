@@ -356,3 +356,4 @@ ul.compact li { margin: .1rem 0; }
 .plea-actions form { margin: 0; margin-inline-start: auto; }
 .button.secondary, .button.secondary:link, .button.secondary:visited { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
 @media (forced-colors: active) { .plea { border: 2px solid CanvasText; } }
+.plea .plea-thanks { margin: .9rem 0 0; }

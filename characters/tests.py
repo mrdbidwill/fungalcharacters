@@ -2024,6 +2024,7 @@ class SiteNoticeTests(TestCase):
     def test_shows_hides_and_comes_back_when_changed(self):
         from .models import SiteNotice
         self.assertContains(self.client.get("/"), "We need your eyes on this")
+        self.assertContains(self.client.get("/"), "Thanks to the people who have gotten us this far.")
         page = self.client.get("/help/")
         self.assertContains(page, "We need your eyes on this")
         version = page.context["site_notice"].version

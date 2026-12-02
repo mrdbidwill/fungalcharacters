@@ -8,4 +8,5 @@
     <a class="button secondary" href="{% url 'characters:help' %}">{% translate "How to help" %}</a>
     {% if request.path != "/" %}<form method="post" action="{% url 'characters:hide_notice' %}">{% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}"><input type="hidden" name="version" value="{{ site_notice.version }}"><button type="submit" class="link">{% translate "Hide for now" %}<span class="visually-hidden"> {% translate "(30 days)" %}</span></button></form>{% endif %}
   </div>
+  <p class="plea-thanks">{% url 'characters:thanks' as thanks_url %}{% blocktranslate trimmed %}<a href="{{ thanks_url }}">Thanks to the people who have gotten us this far.</a>{% endblocktranslate %}</p>
 </section>{% endif %}
