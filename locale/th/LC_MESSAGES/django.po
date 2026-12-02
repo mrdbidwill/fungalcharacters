@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:27+0000\n"
+"POT-Creation-Date: 2026-12-02 15:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2889,32 +2889,54 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/history.html:10
+#: characters/templates/characters/history.html:14
 #: characters/templates/characters/recent_changes.html:9
+#: characters/templates/characters/recent_changes.html:13
 msgid "When (UTC)"
 msgstr ""
 
 #: characters/templates/characters/history.html:10
+#: characters/templates/characters/history.html:15
 #: characters/templates/characters/recent_changes.html:9
+#: characters/templates/characters/recent_changes.html:14
 msgid "Who"
 msgstr ""
 
 #: characters/templates/characters/history.html:10
+#: characters/templates/characters/history.html:16
 #: characters/templates/characters/languages.html:16
 #: characters/templates/characters/recent_changes.html:9
+#: characters/templates/characters/recent_changes.html:15
 msgid "Change"
 msgstr ""
 
 #: characters/templates/characters/history.html:10
+#: characters/templates/characters/history.html:17
 msgid "Details"
 msgstr ""
 
 #: characters/templates/characters/history.html:10
+#: characters/templates/characters/history.html:18
 #: characters/templates/characters/recent_changes.html:9
+#: characters/templates/characters/recent_changes.html:20
 msgid "Reason"
 msgstr ""
 
+#: characters/templates/characters/history.html:15
+#: characters/templates/characters/list.html:29
+#: characters/templates/characters/one_page.html:40
+#: characters/templates/characters/recent_changes.html:14
+#: characters/templates/characters/value_type_list.html:11
+msgid "release"
+msgstr ""
+
 #: characters/templates/characters/history.html:17
-msgid "No visible field changed"
+#: characters/templates/characters/report.html:11
+msgid "Added"
+msgstr ""
+
+#: characters/templates/characters/history.html:17
+msgid "Record-keeping change only"
 msgstr ""
 
 #: characters/templates/characters/home.html:10
@@ -3275,13 +3297,6 @@ msgstr ""
 msgid "By"
 msgstr ""
 
-#: characters/templates/characters/list.html:29
-#: characters/templates/characters/one_page.html:40
-#: characters/templates/characters/recent_changes.html:14
-#: characters/templates/characters/value_type_list.html:11
-msgid "release"
-msgstr ""
-
 #: characters/templates/characters/list.html:32
 msgid "No characters found."
 msgstr ""
@@ -3627,6 +3642,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/recent_changes.html:9
+#: characters/templates/characters/recent_changes.html:16
 msgid "Item"
 msgstr ""
 
@@ -3663,12 +3679,8 @@ msgstr ""
 msgid "Agreed"
 msgstr ""
 
-#: characters/templates/characters/report.html:11
+#: characters/templates/characters/report.html:11 characters/views.py:786
 msgid "Changed"
-msgstr ""
-
-#: characters/templates/characters/report.html:11
-msgid "Added"
 msgstr ""
 
 #: characters/templates/characters/report.html:11
@@ -4280,68 +4292,76 @@ msgstr ""
 msgid "Applies to"
 msgstr ""
 
-#: characters/views.py:957
+#: characters/views.py:786
+msgid "Created"
+msgstr ""
+
+#: characters/views.py:786
+msgid "Deleted"
+msgstr ""
+
+#: characters/views.py:980
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:957
+#: characters/views.py:980
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:977
+#: characters/views.py:1000
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:1028
+#: characters/views.py:1051
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:1038
+#: characters/views.py:1061
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1081
+#: characters/views.py:1104
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1129
+#: characters/views.py:1152
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1130
+#: characters/views.py:1153
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1131
+#: characters/views.py:1154
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1132
+#: characters/views.py:1155
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1133
+#: characters/views.py:1156
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1134
+#: characters/views.py:1157
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1135
+#: characters/views.py:1158
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1158
+#: characters/views.py:1181
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1160
+#: characters/views.py:1183
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

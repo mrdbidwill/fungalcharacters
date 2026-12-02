@@ -374,3 +374,13 @@ main form p:has(> input[type=checkbox]) > input[type=checkbox], main form div:ha
 main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=checkbox]) > label { flex: 1; min-width: 0; }
 main form p:has(> input[type=checkbox]) > :not(label):not(input), main form div:has(> input[type=checkbox]) > :not(label):not(input) { flex-basis: 100%; padding-inline-start: 2rem; }
 main form p:has(> input[type=checkbox]) > label, main form div:has(> input[type=checkbox]) > label { font-weight: 600; }
+
+/* History tables on phones: each row becomes a small card, every value labelled (2026-12-02) */
+@media (max-width: 40rem) {
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: auto; }
+  table.stack tr { border-bottom: 1px solid var(--line); padding: .5rem .75rem; }
+  table.stack td { border: 0; padding: .15rem 0; }
+  table.stack td::before { content: attr(data-label) ": "; font-weight: 700; }
+  table.stack td:empty { display: none; }
+}

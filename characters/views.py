@@ -758,12 +758,35 @@ def _history_page(request, model, pk, current):
     for row in rows:
         row["changes"] = [(label, withheld.shown(old), withheld.shown(new)) for label, old, new in row["changes"]]
     rows.sort(key=lambda r: (r["rec"].history_date, r["rec"].history_id), reverse=True)
+    rows = _merge_rows(rows)
     title = str(current) if current else str(records[-1].instance) if records else ""
     return render(request, "characters/history.html", {
         "rows": rows, "current": current, "title": title,
         "kind_label": model._meta.verbose_name, "current_url": item_url(current) if current else None,
         "from_release": current is not None and not creators(model, [pk]),
     })
+
+
+def _merge_rows(rows):
+    """One save writes several records (the item, its name, its Latin name, …). Records by the same person, with the
+    same reason, within a minute, are one change for readers (2026-12-02): shown as one row listing every field, with
+    no empty "no visible field changed" rows."""
+    merged = []
+    for row in rows:
+        rec = row["rec"]
+        last = merged[-1] if merged else None
+        if (last and last["rec"].history_user_id == rec.history_user_id
+                and (last["rec"].history_change_reason or "") == (rec.history_change_reason or "")
+                and abs((last["rec"].history_date - rec.history_date).total_seconds()) < 60):
+            last["changes"] = last["changes"] + [c for c in row["changes"] if c not in last["changes"]]
+            types = {last["type"], rec.history_type}
+            last["type"] = "+" if "+" in types else "-" if "-" in types else "~"
+            continue
+        merged.append({"rec": rec, "changes": list(row["changes"]), "type": rec.history_type})
+    names = {"+": _("Created"), "-": _("Deleted"), "~": _("Changed")}
+    for row in merged:
+        row["type_label"] = names[row["type"]]
+    return merged
 
 
 def history(request, kind, pk):
