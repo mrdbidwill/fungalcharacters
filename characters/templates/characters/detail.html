@@ -17,7 +17,6 @@
   {% if c|editable_by:user %}<a href="{% url 'characters:edit' c.code %}">{% translate "Edit" %}</a> <a href="{% url 'characters:delete' c.code %}">{% translate "Delete" %}</a>{% endif %}
   {% include "characters/_admin_hide.html" with kind="character" obj_pk=c.pk %}
   <a href="{% url 'characters:history_by_code' c.code %}">{% translate "Edit history" %}</a>
-  <a rel="nofollow" href="{% url 'characters:suggest' c.code %}">{% translate "Suggest a change" %}</a>
   <a rel="nofollow" href="{% url 'characters:review_request' 'character' c.pk %}">{% translate "Needs review" %}</a>
   {% if user.is_authenticated %}<a href="{% url 'characters:translate' c.code %}">{% translate "Translate" %}</a>{% endif %}
 </p>
@@ -26,7 +25,8 @@
   <dt>{% translate "Name" %}</dt><dd lang="en">{{ c.name|default:"—" }}</dd>
   {% if translated_name %}<dt>{% blocktranslate trimmed with language=current_language_name %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_name }}</dd>{% endif %}
   <dt>{% translate "Latin name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
-  <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}</dd>
+  <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}
+    {% include "characters/_suggest_link.html" with code=c.code block=1 %}</dd>
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}
   <dt>{% translate "Recorded as" %}</dt><dd>{% if c.display_option %}<a href="{% url 'characters:value_type_detail' c.display_option.pk %}">{{ c.display_option }}</a>{% else %}—{% endif %}</dd>
@@ -54,7 +54,7 @@
     <p class="actions small">
       {% if v|editable_by:user %}<a href="{% url 'characters:edit' v.code %}">{% translate "Edit" %}<span class="visually-hidden">: {{ v.name }}</span></a> <a href="{% url 'characters:delete' v.code %}">{% translate "Delete" %}<span class="visually-hidden">: {{ v.name }}</span></a>{% endif %}
       {% include "characters/_admin_hide.html" with kind="value" obj_pk=v.pk hidden=v.hidden %}
-      <a rel="nofollow" href="{% url 'characters:suggest' v.code %}">{% translate "Suggest a change" %}<span class="visually-hidden">: {{ v.name }}</span></a>
+      {% include "characters/_suggest_link.html" with code=v.code about=v.name %}
       <a href="{% url 'characters:history_by_code' v.code %}">{% translate "History" %}<span class="visually-hidden">: {{ v.name }}</span></a>
     </p>
   </li>

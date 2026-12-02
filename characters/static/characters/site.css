@@ -336,3 +336,10 @@ ul.compact { margin: .3rem 0 0; padding-inline-start: 1.1rem; }
 ul.compact li { margin: .1rem 0; }
 /* On a phone the characters list keeps code, name, part and how it is recorded (2026-12-02). */
 @media (max-width: 40rem) { .char-table .wide-only { display: none; } }
+
+/* Suggest a change (2026-12-02): the robot trap is off screen; the bulb links stand out a little */
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.suggest-link { white-space: nowrap; }
+.suggest-link.block { display: table; margin-top: .35em; }
+.suggest-link .bulb { display: inline-block; margin-right: .25em; text-decoration: none; }
+.suggestion textarea { width: 100%; }

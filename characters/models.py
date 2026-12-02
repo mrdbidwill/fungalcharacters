@@ -481,7 +481,10 @@ class Suggestion(models.Model):
 
     PENDING, ACCEPTED, DECLINED = "pending", "accepted", "declined"
 
-    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.PROTECT, related_name="suggestions")
+    # Empty for a visitor without an account (Will, 2026-12-02: open to anyone, no sign-in).
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.PROTECT, related_name="suggestions",
+                             null=True, blank=True)
+    visitor_name = models.CharField(max_length=60, blank=True)   # optional name a visitor gives for the credit
     item_type = models.CharField(max_length=50)   # CHARACTER_TYPE or VALUE_TYPE
     item_id = models.BigIntegerField()
     code = models.CharField(max_length=16)
@@ -491,6 +494,8 @@ class Suggestion(models.Model):
     why = models.TextField(max_length=1000)
     status = models.CharField(max_length=10, default=PENDING)
     answer = models.TextField(blank=True, max_length=1000)
+    as_sent = models.JSONField(null=True, blank=True)   # the suggested wording, when an admin tidied it on accepting
+    look_again_at = models.DateTimeField(null=True, blank=True)   # "Look again in 7 days": out of the queue until then
     created_at = models.DateTimeField(default=timezone.now)
     decided_at = models.DateTimeField(null=True, blank=True)
 
@@ -499,6 +504,19 @@ class Suggestion(models.Model):
 
     def __str__(self):
         return f"Suggestion {self.pk} for {self.code} ({self.status})"
+
+    @property
+    def by(self):
+        """Who suggested it, as shown: the username, the name a visitor gave, or "a visitor"."""
+        if self.user_id:
+            return self.user.username
+        return self.visitor_name or str(_("a visitor"))
+
+    @classmethod
+    def due(cls):
+        """Waiting and not set aside: what the admins should look at now."""
+        return cls.objects.filter(status=cls.PENDING).filter(
+            models.Q(look_again_at__isnull=True) | models.Q(look_again_at__lte=timezone.now()))
 
 
 @receiver(pre_create_historical_record)

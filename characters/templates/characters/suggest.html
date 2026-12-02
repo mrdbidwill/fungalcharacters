@@ -1,16 +1,22 @@
 {% extends "characters/base.html" %}
 {% load i18n %}
-{% block title %}{% blocktranslate %}Suggest a change: {{ name }}{% endblocktranslate %} · Fungal Characters{% endblock %}
+{% block title %}{% blocktranslate %}Suggest an improvement: {{ name }}{% endblocktranslate %} · Fungal Characters{% endblock %}
 {% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
 {% block content %}
 <p><a href="{{ back }}">← {% translate "Back" %}</a></p>
 <div class="prose">
-<h1>{% blocktranslate %}Suggest a change: {{ name }}{% endblocktranslate %}</h1>
+<h1>{% blocktranslate %}Suggest an improvement: {{ name }}{% endblocktranslate %}</h1>
 <p><code>{{ obj.code }}</code></p>
-<p>{% translate "Change what you think should be different and say why. Nothing changes until an admin accepts it. Accepted wording is public, credited to you, and dedicated to the public domain (CC0). An accepted removal hides the entry from the public." %}</p>
+<p>{% translate "Change the wording below to what you think it should be. A clearer definition, a missing distinction, a better name: every improvement helps. Nothing changes until an admin accepts it." %}</p>
+{% if visitor %}<p>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}No account is needed. Accepted wording is public, credited to the name you give (or “a visitor”), and dedicated to the public domain (CC0), so please write it in your own words. With an <a href="{{ signup }}">account</a> you can also edit and add characters yourself.{% endblocktranslate %}</p>
+{% else %}<p>{% translate "Accepted wording is public, credited to you, and dedicated to the public domain (CC0). An accepted removal hides the entry from the public." %}</p>{% endif %}
 </div>
 <form class="form" method="post">{% csrf_token %}
-  {{ form.as_div }}
+  {{ form.non_field_errors }}
+  {% for field in form %}
+    {% if field.name == "website" %}<div class="trap" aria-hidden="true">{{ field.label_tag }} {{ field }}</div>
+    {% else %}<div>{{ field.as_field_group }}</div>{% endif %}
+  {% endfor %}
   <div class="actions"><button type="submit">{% translate "Send suggestion" %}</button></div>
 </form>
 {% endblock %}

@@ -29,7 +29,8 @@
   <h3><a href="{% url 'characters:by_code' c.code %}"><span lang="en">{{ c.name }}</span></a>{% if c.scientific_name and c.scientific_name != c.name %} <span class="sci">({{ c.scientific_name }})</span>{% endif %} <code>{{ c.code }}</code></h3>
   <dl class="fields compact">
     {% for language, name in c.translations %}<dt>{% blocktranslate trimmed %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ name }}</dd>{% endfor %}
-    <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.definition|default:"—" }}</span>{% if c.definition_source %} <span class="muted small">({% translate "after" %} {% if c.definition_source.url %}<a href="{{ c.definition_source.url }}" rel="nofollow noopener">{{ c.definition_source.title }}</a>{% else %}{{ c.definition_source.title }}{% endif %})</span>{% endif %}</dd>
+    <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.definition|default:"—" }}</span>{% if c.definition_source %} <span class="muted small">({% translate "after" %} {% if c.definition_source.url %}<a href="{{ c.definition_source.url }}" rel="nofollow noopener">{{ c.definition_source.title }}</a>{% else %}{{ c.definition_source.title }}{% endif %})</span>{% endif %}
+      {% include "characters/_suggest_link.html" with code=c.code about=c.name block=1 %}</dd>
     <dt>{% translate "Recorded as" %}</dt><dd>{% if c.value_type_id %}<a href="{% url 'characters:value_type_detail' c.value_type_id %}">{{ c.value_type_label|default:c.value_type }}</a>{% else %}—{% endif %}{% if c.show_unit %} · {% translate "unit" %} {{ c.unit }}{% endif %}</dd>
     <dt>{% translate "Fungus type" %}</dt><dd>{% for f in c.applies_to_fungus_types %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
     <dt>{% translate "Listed under" %}</dt><dd>{{ c.part|default:"—" }} · {{ c.observation_method|default:"—" }}</dd>

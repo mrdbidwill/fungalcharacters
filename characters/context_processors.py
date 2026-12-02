@@ -6,7 +6,7 @@ def data_release(request):
     release = Release.objects.order_by("-released_at", "-id").first()
     waiting = 0
     if getattr(request, "user", None) is not None and request.user.is_superuser:
-        waiting = Suggestion.objects.filter(status=Suggestion.PENDING).count()
+        waiting = Suggestion.due().count()
     return {
         "suggestions_waiting": waiting,
         "data_release": release,

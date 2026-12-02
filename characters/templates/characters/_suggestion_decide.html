@@ -1,0 +1,10 @@
+{% load i18n %}<form method="post" action="{% url 'characters:suggestion_decide' s.pk %}">{% csrf_token %}
+  {% for c in s.changes %}
+  <p><label for="e{{ s.pk }}{{ c.field }}">{% blocktranslate trimmed with field=c.label %}{{ field }} to accept (tidy it if needed){% endblocktranslate %}</label>
+  {% if c.field == "definition" %}<textarea id="e{{ s.pk }}{{ c.field }}" name="edit_{{ c.field }}" rows="4" maxlength="4000">{{ c.after }}</textarea>
+  {% else %}<input id="e{{ s.pk }}{{ c.field }}" type="text" name="edit_{{ c.field }}" maxlength="255" class="wide" value="{{ c.after }}">{% endif %}</p>
+  {% endfor %}
+  <p><label for="a{{ s.pk }}">{% blocktranslate with n=s.pk %}Note on suggestion {{ n }} (optional){% endblocktranslate %}</label>
+  <input id="a{{ s.pk }}" type="text" name="answer" maxlength="1000" class="wide" value="{{ s.answer }}"></p>
+  <div class="actions"><button type="submit" name="decision" value="accept">{% translate "Approve" %}</button> <button type="submit" name="decision" value="decline">{% translate "Decline" %}</button> <button type="submit" name="decision" value="later">{% blocktranslate trimmed with n=look_again_days %}Look again in {{ n }} days{% endblocktranslate %}</button></div>
+</form>

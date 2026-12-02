@@ -5,23 +5,23 @@
 {% block content %}
 <div class="prose">
 <h1>{% translate "How to help" %}</h1>
-<p class="lead">{% translate "This list is maintained by the people who use it. Anyone can read it; anyone with an account can correct it and add to it. Every change is public and shows who made it and why." %}</p>
+<p class="lead">{% translate "This list is maintained by the people who use it. Anyone can read it and suggest improvements, no account needed; anyone with an account can also edit it and add to it. Every change is public and shows who made it and why." %}</p>
 
-<h2>{% translate "1. Make an account" %}</h2>
+<h2>{% translate "1. Suggest an improvement (no account needed)" %}</h2>
+<ol>
+  <li>{% url 'characters:list' as list_url %}{% blocktranslate trimmed %}Find the character in <a href="{{ list_url }}">Characters</a> (search by name, Latin name, definition or code) and open it.{% endblocktranslate %}</li>
+  <li>{% translate "Choose “💡 Suggest an improvement” under its definition, or beside one of its value options." %}</li>
+  <li>{% translate "Write the better name, Latin name or definition and, if you can, a short reason: what was unclear or missing, and where your wording comes from. You can also propose that an entry be removed." %}</li>
+  <li>{% translate "An admin approves it, declines it, or sets it aside to look at again. Once approved, the change shows on the site, credited to you in its history." %}</li>
+</ol>
+<p class="muted">{% translate "Not sure what is wrong, only that something is? Choose “Needs review” instead and say what you noticed." %}</p>
+
+<h2>{% translate "2. Make an account to edit and add" %}</h2>
 <ol>
   <li>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}Choose <a href="{{ signup }}">Sign up</a> at the top of any page.{% endblocktranslate %}</li>
   <li>{% translate "Give a username (it is shown on everything you add), your email address and a password." %}</li>
   <li>{% translate "Open the confirmation email and click its link." %}</li>
 </ol>
-
-<h2>{% translate "2. Correct something" %}</h2>
-<ol>
-  <li>{% url 'characters:list' as list_url %}{% blocktranslate trimmed %}Find the character in <a href="{{ list_url }}">Characters</a> (search by name, Latin name, definition or code) and open it.{% endblocktranslate %}</li>
-  <li>{% translate "Choose “Suggest a change” beside the character or beside one of its value options." %}</li>
-  <li>{% translate "Write the better name, Latin name or definition, and a short reason (for example the book or page it comes from). You can also propose that an entry be removed." %}</li>
-  <li>{% translate "An admin accepts or declines it. Once accepted, the change shows on the site with your name in its history." %}</li>
-</ol>
-<p class="muted">{% translate "Not sure what is wrong, only that something is? Choose “Needs review” instead and say what you noticed; no account is needed for that." %}</p>
 
 <h2>{% translate "3. Add a character or value option" %}</h2>
 <ol>

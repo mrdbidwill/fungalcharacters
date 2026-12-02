@@ -1,0 +1,14 @@
+{% extends "account/email/base_message.txt" %}
+{% load i18n tz %}
+{% comment %}Overrides allauth's: the time says its time zone (UTC), since the email itself is shown in the reader's own
+time zone (Will, 2026-12-02).{% endcomment %}
+{% block content %}{% autoescape off %}{% blocktrans %}You are receiving this mail because the following change was made to your account:{% endblocktrans %}
+
+{% block notification_message %}
+{% endblock notification_message%}
+
+{% timezone "UTC" %}{% blocktrans with when=timestamp|date:"j F Y, H:i" %}If you do not recognize this change then please take proper security precautions immediately. The change to your account originates from:
+
+- IP address: {{ip}}
+- Browser: {{user_agent}}
+- Time: {{ when }} UTC (Coordinated Universal Time), the moment this email was sent{% endblocktrans %}{% endtimezone %}{% endautoescape %}{% endblock %}

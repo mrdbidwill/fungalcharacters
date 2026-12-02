@@ -4,21 +4,26 @@
 {% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
 {% block content %}
 <h1>{% translate "Suggested changes" %}</h1>
-<p>{% if admin %}{% translate "Everyone’s suggestions. Accepting makes the change live at once, credited to the person who suggested it." %}{% else %}{% translate "Your suggestions. To make one, open a character and choose “Suggest a change”." %}{% endif %}</p>
+<p>{% if admin %}{% blocktranslate trimmed with n=look_again_days %}Suggestions from everyone, with or without an account, oldest first. Approve makes the change live at once (tidy the wording first if needed; what was sent is kept), credited to the person who suggested it. Decline changes nothing. Look again sets it aside for {{ n }} days, then it comes back here.{% endblocktranslate %}{% else %}{% translate "Your suggestions. To make one, open a character and choose “Suggest an improvement”." %}{% endif %}</p>
 <h2>{% blocktranslate with n=waiting|length %}Waiting ({{ n }}){% endblocktranslate %}</h2>
 {% for s in waiting %}
   <section class="suggestion" aria-labelledby="s{{ s.pk }}">
-    <h3 id="s{{ s.pk }}">{% if s.obj %}<a href="{% url 'characters:by_code' s.code %}">{{ s.title }}</a>{% else %}{% translate "not shown" %}{% endif %} <code>{{ s.code }}</code></h3>
+    <h3 id="s{{ s.pk }}">{% if s.obj %}<a href="{% url 'characters:by_code' s.code %}">{{ s.title }}</a>{% else %}{% translate "not shown" %}{% endif %} <code>{{ s.code }}</code> <span class="muted small">{% blocktranslate trimmed with n=s.pk %}suggestion {{ n }}{% endblocktranslate %}</span></h3>
     {% include "characters/_suggestion_body.html" %}
-    {% if admin %}
-    <form method="post" action="{% url 'characters:suggestion_decide' s.pk %}">{% csrf_token %}
-      <label for="a{{ s.pk }}">{% blocktranslate with n=s.pk %}Answer to suggestion {{ n }} (optional){% endblocktranslate %}</label>
-      <input id="a{{ s.pk }}" type="text" name="answer" maxlength="1000" class="wide">
-      <div class="actions"><button type="submit" name="decision" value="accept">{% translate "Accept" %}</button> <button type="submit" name="decision" value="decline">{% translate "Decline" %}</button></div>
-    </form>
-    {% endif %}
+    {% if admin %}{% include "characters/_suggestion_decide.html" %}{% endif %}
   </section>
 {% empty %}<p>{% translate "None." %}</p>{% endfor %}
+{% if later %}
+<h2>{% blocktranslate with n=later|length %}Set aside to look at again ({{ n }}){% endblocktranslate %}</h2>
+{% for s in later %}
+  <section class="suggestion" aria-labelledby="s{{ s.pk }}">
+    <h3 id="s{{ s.pk }}">{% if s.obj %}<a href="{% url 'characters:by_code' s.code %}">{{ s.title }}</a>{% else %}{% translate "not shown" %}{% endif %} <code>{{ s.code }}</code> <span class="muted small">{% blocktranslate trimmed with n=s.pk %}suggestion {{ n }}{% endblocktranslate %}</span></h3>
+    {% include "characters/_suggestion_body.html" %}
+    {% if s.answer %}<p><strong>{% translate "Note" %}:</strong> {{ s.answer }}</p>{% endif %}
+    {% if admin %}<details><summary>{% translate "Decide now" %}</summary>{% include "characters/_suggestion_decide.html" %}</details>{% endif %}
+  </section>
+{% endfor %}
+{% endif %}
 <h2>{% translate "Decided" %}</h2>
 {% for s in decided %}
   <section class="suggestion">

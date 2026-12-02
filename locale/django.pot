@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 01:54+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -70,7 +70,7 @@ msgstr ""
 msgid "Save anyway: this is not the same as the similar names listed above"
 msgstr ""
 
-#: characters/forms.py:125 characters/suggestions.py:63
+#: characters/forms.py:125 characters/suggestions.py:90
 msgid "Must contain at least one letter or number."
 msgstr ""
 
@@ -85,8 +85,8 @@ msgid ""
 "then tick “Save anyway”."
 msgstr ""
 
-#: characters/forms.py:172 characters/suggestions.py:20
-#: characters/templates/characters/detail.html:28
+#: characters/forms.py:172 characters/suggestions.py:30
+#: characters/templates/characters/detail.html:27
 #: characters/templates/characters/list.html:18 characters/views.py:32
 msgid "Latin name"
 msgstr ""
@@ -107,7 +107,7 @@ msgstr ""
 
 #: characters/forms.py:179 characters/templates/characters/_filter.html:10
 #: characters/templates/characters/detail.html:33
-#: characters/templates/characters/one_page.html:34
+#: characters/templates/characters/one_page.html:35
 msgid "Fungus type"
 msgstr ""
 
@@ -117,18 +117,18 @@ msgid ""
 "all unticked if the character applies to all fungi."
 msgstr ""
 
-#: characters/forms.py:189 characters/suggestions.py:20
+#: characters/forms.py:189 characters/suggestions.py:30
 #: characters/templates/characters/_translate_field.html:2
-#: characters/templates/characters/detail.html:26
+#: characters/templates/characters/detail.html:25
 #: characters/templates/characters/list.html:18 characters/views.py:32
 msgid "Name"
 msgstr ""
 
-#: characters/forms.py:189 characters/forms.py:259 characters/suggestions.py:21
+#: characters/forms.py:189 characters/forms.py:259 characters/suggestions.py:31
 #: characters/templates/characters/_translate_field.html:2
-#: characters/templates/characters/detail.html:29
+#: characters/templates/characters/detail.html:28
 #: characters/templates/characters/one_page.html:32
-#: characters/templates/characters/one_page.html:44 characters/views.py:32
+#: characters/templates/characters/one_page.html:45 characters/views.py:32
 msgid "Definition"
 msgstr ""
 
@@ -143,19 +143,19 @@ msgstr ""
 
 #: characters/forms.py:190 characters/templates/characters/detail.html:32
 #: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:33
+#: characters/templates/characters/one_page.html:34
 msgid "Recorded as"
 msgstr ""
 
 #: characters/forms.py:191 characters/forms.py:259
 #: characters/templates/characters/detail.html:35
-#: characters/templates/characters/one_page.html:36
+#: characters/templates/characters/one_page.html:37
 msgid "Source"
 msgstr ""
 
 #: characters/forms.py:191 characters/forms.py:259 characters/forms.py:296
 #: characters/forms.py:344 characters/templates/characters/detail.html:36
-#: characters/templates/characters/one_page.html:37
+#: characters/templates/characters/one_page.html:38
 #: characters/templates/characters/source_detail.html:25
 #: characters/templates/characters/value_type_detail.html:15
 msgid "Comments"
@@ -222,7 +222,7 @@ msgstr ""
 msgid "No source"
 msgstr ""
 
-#: characters/forms.py:259 characters/templates/characters/one_page.html:44
+#: characters/forms.py:259 characters/templates/characters/one_page.html:45
 msgid "Value option"
 msgstr ""
 
@@ -442,27 +442,31 @@ msgstr ""
 msgid "Spores"
 msgstr ""
 
-#: characters/models.py:519
+#: characters/models.py:513
+msgid "a visitor"
+msgstr ""
+
+#: characters/models.py:537
 msgid "what it takes to observe"
 msgstr ""
 
-#: characters/models.py:520
+#: characters/models.py:538
 msgid "reason"
 msgstr ""
 
-#: characters/models.py:521
+#: characters/models.py:539
 msgid "doubtful (needs a person's decision)"
 msgstr ""
 
-#: characters/models.py:522
+#: characters/models.py:540
 msgid "checked by a person"
 msgstr ""
 
-#: characters/models.py:545
+#: characters/models.py:563
 msgid "recognized expert"
 msgstr ""
 
-#: characters/models.py:565
+#: characters/models.py:583
 msgid "page or entry"
 msgstr ""
 
@@ -539,52 +543,80 @@ msgid ""
 "email address."
 msgstr ""
 
-#: characters/suggestions.py:40
+#: characters/suggestions.py:50
 msgid "This entry should be removed (for example, it repeats another)"
 msgstr ""
 
-#: characters/suggestions.py:42
-msgid "Why, and where your wording comes from"
+#: characters/suggestions.py:52
+msgid "Why (optional)"
 msgstr ""
 
-#: characters/suggestions.py:44
+#: characters/suggestions.py:54
 msgid ""
-"Your own words, or a source we may use. Please do not paste text from books "
-"or websites. If accepted, the beginning is shown in the public edit history."
+"What is wrong or missing, and where your wording comes from (a book, a page, "
+"your own experience). If accepted, the beginning is shown in the public edit "
+"history."
 msgstr ""
 
-#: characters/suggestions.py:61
+#: characters/suggestions.py:57
+msgid "Your name (optional)"
+msgstr ""
+
+#: characters/suggestions.py:58
+msgid ""
+"Shown with the change if it is accepted. Leave it empty to be credited as “a "
+"visitor”."
+msgstr ""
+
+#: characters/suggestions.py:83
+msgid "Please leave out web addresses. Name the book or website instead."
+msgstr ""
+
+#: characters/suggestions.py:88
 msgid "Please do not begin with “=”."
 msgstr ""
 
-#: characters/suggestions.py:65
+#: characters/suggestions.py:92
 msgid "Nothing is different yet. Change the wording, or tick the box."
 msgstr ""
 
-#: characters/suggestions.py:78
+#: characters/suggestions.py:122
+msgid ""
+"Thank you. Your suggestion is waiting for an admin, who will accept it, "
+"decline it or look at it again soon."
+msgstr ""
+
+#: characters/suggestions.py:134
 msgid "That is the most suggestions for one day. Please continue tomorrow."
 msgstr ""
 
-#: characters/suggestions.py:84
-msgid "Thank you. Your suggestion is waiting for the administrator."
+#: characters/suggestions.py:238
+#, python-format
+msgid "Set aside. It comes back to the list in %(n)d days."
 msgstr ""
 
-#: characters/suggestions.py:168
+#: characters/suggestions.py:246
+msgid ""
+"Not accepted: a name needs a letter or number, and no text may begin with "
+"“=”."
+msgstr ""
+
+#: characters/suggestions.py:252
 msgid "That entry no longer exists."
 msgstr ""
 
-#: characters/suggestions.py:171
+#: characters/suggestions.py:255
 #, python-format
 msgid ""
 "Not accepted: %(code)s already has that name. Decline it, or edit the entry "
 "yourself."
 msgstr ""
 
-#: characters/suggestions.py:180
+#: characters/suggestions.py:264
 msgid "Accepted: the change is live."
 msgstr ""
 
-#: characters/suggestions.py:180
+#: characters/suggestions.py:264
 msgid "Declined."
 msgstr ""
 
@@ -829,6 +861,15 @@ msgstr ""
 msgid "Photo %(n)s"
 msgstr ""
 
+#: characters/templates/characters/_suggest_link.html:1
+msgid "Suggest an improvement"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_body.html:1
+#, python-format
+msgid "set aside until %(date)s"
+msgstr ""
+
 #: characters/templates/characters/_suggestion_body.html:4
 msgid "was"
 msgstr ""
@@ -838,23 +879,50 @@ msgid "suggested"
 msgstr ""
 
 #: characters/templates/characters/_suggestion_body.html:6
+msgid "accepted as"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_body.html:7
 msgid "now"
 msgstr ""
 
-#: characters/templates/characters/_suggestion_body.html:6
+#: characters/templates/characters/_suggestion_body.html:7
 msgid "changed since this was suggested"
 msgstr ""
 
-#: characters/templates/characters/_suggestion_body.html:9
+#: characters/templates/characters/_suggestion_body.html:10
 msgid "Suggests removing this entry."
 msgstr ""
 
-#: characters/templates/characters/_suggestion_body.html:9
+#: characters/templates/characters/_suggestion_body.html:10
 msgid "Accepting hides it; you can show it again."
 msgstr ""
 
-#: characters/templates/characters/_suggestion_body.html:10
+#: characters/templates/characters/_suggestion_body.html:11
 msgid "Why"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_decide.html:3
+#, python-format
+msgid "%(field)s to accept (tidy it if needed)"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_decide.html:7
+#, python-format
+msgid "Note on suggestion %(n)s (optional)"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_decide.html:9
+msgid "Approve"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_decide.html:9
+msgid "Decline"
+msgstr ""
+
+#: characters/templates/characters/_suggestion_decide.html:9
+#, python-format
+msgid "Look again in %(n)s days"
 msgstr ""
 
 #: characters/templates/characters/_suggestions.html:1
@@ -866,8 +934,8 @@ msgstr ""
 #: characters/templates/characters/report.html:20
 #: characters/templates/characters/report.html:25
 #: characters/templates/characters/source_detail.html:28
-#: characters/templates/characters/suggestions.html:21
-#: characters/templates/characters/suggestions.html:29
+#: characters/templates/characters/suggestions.html:15
+#: characters/templates/characters/suggestions.html:34
 #: characters/templates/characters/value_type_detail.html:17
 msgid "None."
 msgstr ""
@@ -1596,8 +1664,8 @@ msgstr ""
 
 #: characters/templates/characters/basic.html:11
 msgid ""
-"Think a name or definition should be different? Open the character and "
-"choose “Suggest a change”."
+"Think a name or definition should be clearer? Open the character and choose "
+"“💡 Suggest an improvement”. No account is needed."
 msgstr ""
 
 #: characters/templates/characters/basic.html:13
@@ -2059,11 +2127,6 @@ msgid "Edit history"
 msgstr ""
 
 #: characters/templates/characters/detail.html:20
-#: characters/templates/characters/detail.html:57
-msgid "Suggest a change"
-msgstr ""
-
-#: characters/templates/characters/detail.html:21
 #: characters/templates/characters/review_request.html:3
 #: characters/templates/characters/review_request.html:6
 #: characters/templates/characters/source_detail.html:17
@@ -2071,22 +2134,22 @@ msgstr ""
 msgid "Needs review"
 msgstr ""
 
-#: characters/templates/characters/detail.html:22
+#: characters/templates/characters/detail.html:21
 #: characters/templates/characters/home.html:35
 msgid "Translate"
 msgstr ""
 
-#: characters/templates/characters/detail.html:24
+#: characters/templates/characters/detail.html:23
 msgid "Marked as needing review."
 msgstr ""
 
-#: characters/templates/characters/detail.html:27
+#: characters/templates/characters/detail.html:26
 #: characters/templates/characters/one_page.html:31
 #, python-format
 msgid "Name in %(language)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:28
+#: characters/templates/characters/detail.html:27
 msgid "the same as the name"
 msgstr ""
 
@@ -2096,12 +2159,12 @@ msgid "Definition in %(language)s"
 msgstr ""
 
 #: characters/templates/characters/detail.html:33
-#: characters/templates/characters/one_page.html:34
+#: characters/templates/characters/one_page.html:35
 msgid "All fungi"
 msgstr ""
 
 #: characters/templates/characters/detail.html:34
-#: characters/templates/characters/one_page.html:35
+#: characters/templates/characters/one_page.html:36
 msgid "Listed under"
 msgstr ""
 
@@ -2592,64 +2655,64 @@ msgstr ""
 
 #: characters/templates/characters/help.html:8
 msgid ""
-"This list is maintained by the people who use it. Anyone can read it; anyone "
-"with an account can correct it and add to it. Every change is public and "
-"shows who made it and why."
+"This list is maintained by the people who use it. Anyone can read it and "
+"suggest improvements, no account needed; anyone with an account can also "
+"edit it and add to it. Every change is public and shows who made it and why."
 msgstr ""
 
 #: characters/templates/characters/help.html:10
-msgid "1. Make an account"
+msgid "1. Suggest an improvement (no account needed)"
 msgstr ""
 
 #: characters/templates/characters/help.html:12
-#, python-format
-msgid "Choose <a href=\"%(signup)s\">Sign up</a> at the top of any page."
-msgstr ""
-
-#: characters/templates/characters/help.html:13
-msgid ""
-"Give a username (it is shown on everything you add), your email address and "
-"a password."
-msgstr ""
-
-#: characters/templates/characters/help.html:14
-msgid "Open the confirmation email and click its link."
-msgstr ""
-
-#: characters/templates/characters/help.html:17
-msgid "2. Correct something"
-msgstr ""
-
-#: characters/templates/characters/help.html:19
 #, python-format
 msgid ""
 "Find the character in <a href=\"%(list_url)s\">Characters</a> (search by "
 "name, Latin name, definition or code) and open it."
 msgstr ""
 
-#: characters/templates/characters/help.html:20
+#: characters/templates/characters/help.html:13
 msgid ""
-"Choose “Suggest a change” beside the character or beside one of its value "
-"options."
+"Choose “💡 Suggest an improvement” under its definition, or beside one of "
+"its value options."
+msgstr ""
+
+#: characters/templates/characters/help.html:14
+msgid ""
+"Write the better name, Latin name or definition and, if you can, a short "
+"reason: what was unclear or missing, and where your wording comes from. You "
+"can also propose that an entry be removed."
+msgstr ""
+
+#: characters/templates/characters/help.html:15
+msgid ""
+"An admin approves it, declines it, or sets it aside to look at again. Once "
+"approved, the change shows on the site, credited to you in its history."
+msgstr ""
+
+#: characters/templates/characters/help.html:17
+msgid ""
+"Not sure what is wrong, only that something is? Choose “Needs review” "
+"instead and say what you noticed."
+msgstr ""
+
+#: characters/templates/characters/help.html:19
+msgid "2. Make an account to edit and add"
 msgstr ""
 
 #: characters/templates/characters/help.html:21
-msgid ""
-"Write the better name, Latin name or definition, and a short reason (for "
-"example the book or page it comes from). You can also propose that an entry "
-"be removed."
+#, python-format
+msgid "Choose <a href=\"%(signup)s\">Sign up</a> at the top of any page."
 msgstr ""
 
 #: characters/templates/characters/help.html:22
 msgid ""
-"An admin accepts or declines it. Once accepted, the change shows on the site "
-"with your name in its history."
+"Give a username (it is shown on everything you add), your email address and "
+"a password."
 msgstr ""
 
-#: characters/templates/characters/help.html:24
-msgid ""
-"Not sure what is wrong, only that something is? Choose “Needs review” "
-"instead and say what you noticed; no account is needed for that."
+#: characters/templates/characters/help.html:23
+msgid "Open the confirmation email and click its link."
 msgstr ""
 
 #: characters/templates/characters/help.html:26
@@ -2839,9 +2902,10 @@ msgstr ""
 
 #: characters/templates/characters/home.html:30
 msgid ""
-"Sign up and sign in to add characters, value options, value types and "
-"sources, and to edit what you added. Every change is public, showing who "
-"made it and why."
+"Anyone can suggest a clearer name or definition: choose “💡 Suggest an "
+"improvement” on any character, no account needed. Sign up to add characters, "
+"value options, value types and sources, and to edit. Every change is public, "
+"showing who made it and why."
 msgstr ""
 
 #: characters/templates/characters/home.html:31
@@ -3110,7 +3174,7 @@ msgid "View all on one page"
 msgstr ""
 
 #: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:44
+#: characters/templates/characters/one_page.html:45
 msgid "Code"
 msgstr ""
 
@@ -3129,7 +3193,7 @@ msgid "By"
 msgstr ""
 
 #: characters/templates/characters/list.html:29
-#: characters/templates/characters/one_page.html:39
+#: characters/templates/characters/one_page.html:40
 #: characters/templates/characters/recent_changes.html:14
 #: characters/templates/characters/value_type_list.html:10
 msgid "release"
@@ -3140,7 +3204,7 @@ msgid "No characters found."
 msgstr ""
 
 #: characters/templates/characters/list.html:39
-#: characters/templates/characters/suggestions.html:30
+#: characters/templates/characters/suggestions.html:35
 msgid "Previous"
 msgstr ""
 
@@ -3150,7 +3214,7 @@ msgid "Page %(number)s of %(pages)s"
 msgstr ""
 
 #: characters/templates/characters/list.html:41
-#: characters/templates/characters/suggestions.html:30
+#: characters/templates/characters/suggestions.html:35
 msgid "Next"
 msgstr ""
 
@@ -3228,35 +3292,35 @@ msgid "Jump to a letter"
 msgstr ""
 
 #: characters/templates/characters/one_page.html:32
-#: characters/templates/characters/one_page.html:45
+#: characters/templates/characters/one_page.html:46
 msgid "after"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:33
+#: characters/templates/characters/one_page.html:34
 msgid "unit"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:38
+#: characters/templates/characters/one_page.html:39
 msgid "What it takes to observe"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:39
+#: characters/templates/characters/one_page.html:40
 msgid "Added by"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:39
+#: characters/templates/characters/one_page.html:40
 #, python-format
 msgid "created %(created)s, updated %(updated)s"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:43
+#: characters/templates/characters/one_page.html:44
 #, python-format
 msgid "%(name)s: %(n)s value option"
 msgid_plural "%(name)s: %(n)s value options"
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/templates/characters/one_page.html:50
+#: characters/templates/characters/one_page.html:51
 msgid "No characters match."
 msgstr ""
 
@@ -3344,11 +3408,14 @@ msgstr ""
 
 #: characters/templates/characters/privacy.html:26
 msgid ""
-"If you suggest a change: your wording and reason, shown to you and the "
-"administrator. Accepted wording becomes part of the public data and history, "
-"credited to your username, with the beginning of your reason; an accepted "
-"removal hides the entry. Deleting your account removes suggestions not yet "
-"decided."
+"If you suggest an improvement: your wording, your reason and the time, shown "
+"to the admins (and to you, if you are signed in). Without an account, also "
+"the name you give, if any; your IP address is not stored with it (it is used "
+"only, scrambled, to count suggestions per day). Approved wording becomes "
+"part of the public data and history, credited to your username or the name "
+"you gave (or “a visitor”), with the beginning of your reason; an approved "
+"removal hides the entry. Deleting your account removes your suggestions not "
+"yet decided."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:27
@@ -3647,18 +3714,32 @@ msgstr ""
 #: characters/templates/characters/suggest.html:3
 #: characters/templates/characters/suggest.html:8
 #, python-format
-msgid "Suggest a change: %(name)s"
+msgid "Suggest an improvement: %(name)s"
 msgstr ""
 
 #: characters/templates/characters/suggest.html:10
 msgid ""
-"Change what you think should be different and say why. Nothing changes until "
-"an admin accepts it. Accepted wording is public, credited to you, and "
-"dedicated to the public domain (CC0). An accepted removal hides the entry "
-"from the public."
+"Change the wording below to what you think it should be. A clearer "
+"definition, a missing distinction, a better name: every improvement helps. "
+"Nothing changes until an admin accepts it."
 msgstr ""
 
-#: characters/templates/characters/suggest.html:14
+#: characters/templates/characters/suggest.html:11
+#, python-format
+msgid ""
+"No account is needed. Accepted wording is public, credited to the name you "
+"give (or “a visitor”), and dedicated to the public domain (CC0), so please "
+"write it in your own words. With an <a href=\"%(signup)s\">account</a> you "
+"can also edit and add characters yourself."
+msgstr ""
+
+#: characters/templates/characters/suggest.html:12
+msgid ""
+"Accepted wording is public, credited to you, and dedicated to the public "
+"domain (CC0). An accepted removal hides the entry from the public."
+msgstr ""
+
+#: characters/templates/characters/suggest.html:20
 msgid "Send suggestion"
 msgstr ""
 
@@ -3668,15 +3749,18 @@ msgid "Suggested changes"
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:7
+#, python-format
 msgid ""
-"Everyone’s suggestions. Accepting makes the change live at once, credited to "
-"the person who suggested it."
+"Suggestions from everyone, with or without an account, oldest first. Approve "
+"makes the change live at once (tidy the wording first if needed; what was "
+"sent is kept), credited to the person who suggested it. Decline changes "
+"nothing. Look again sets it aside for %(n)s days, then it comes back here."
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:7
 msgid ""
-"Your suggestions. To make one, open a character and choose “Suggest a "
-"change”."
+"Your suggestions. To make one, open a character and choose “Suggest an "
+"improvement”."
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:8
@@ -3685,36 +3769,43 @@ msgid "Waiting (%(n)s)"
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:11
-#: characters/templates/characters/suggestions.html:25
+#: characters/templates/characters/suggestions.html:20
+#: characters/templates/characters/suggestions.html:30
 msgid "not shown"
 msgstr ""
 
-#: characters/templates/characters/suggestions.html:15
+#: characters/templates/characters/suggestions.html:11
+#: characters/templates/characters/suggestions.html:20
 #, python-format
-msgid "Answer to suggestion %(n)s (optional)"
+msgid "suggestion %(n)s"
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:17
-msgid "Accept"
-msgstr ""
-
-#: characters/templates/characters/suggestions.html:17
-msgid "Decline"
+#, python-format
+msgid "Set aside to look at again (%(n)s)"
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:22
-msgid "Decided"
+msgid "Note"
 msgstr ""
 
-#: characters/templates/characters/suggestions.html:25
-msgid "Accepted"
-msgstr ""
-
-#: characters/templates/characters/suggestions.html:25
-msgid "Declined"
+#: characters/templates/characters/suggestions.html:23
+msgid "Decide now"
 msgstr ""
 
 #: characters/templates/characters/suggestions.html:27
+msgid "Decided"
+msgstr ""
+
+#: characters/templates/characters/suggestions.html:30
+msgid "Accepted"
+msgstr ""
+
+#: characters/templates/characters/suggestions.html:30
+msgid "Declined"
+msgstr ""
+
+#: characters/templates/characters/suggestions.html:32
 msgid "Answer"
 msgstr ""
 
@@ -4167,6 +4258,34 @@ msgstr ""
 msgid ""
 "You can <a href=\"%(list_url)s\">search all characters</a> or go to the <a "
 "href=\"%(home_url)s\">home page</a>."
+msgstr ""
+
+#: templates/account/email/base_message.txt:1
+#, python-format
+msgid "Hello from %(site_name)s!"
+msgstr ""
+
+#: templates/account/email/base_message.txt:5
+#, python-format
+msgid "Thank you for using %(site_name)s!"
+msgstr ""
+
+#: templates/account/email/base_notification.txt:6
+msgid ""
+"You are receiving this mail because the following change was made to your "
+"account:"
+msgstr ""
+
+#: templates/account/email/base_notification.txt:11
+#, python-format
+msgid ""
+"If you do not recognize this change then please take proper security "
+"precautions immediately. The change to your account originates from:\n"
+"\n"
+"- IP address: %(ip)s\n"
+"- Browser: %(user_agent)s\n"
+"- Time: %(when)s UTC (Coordinated Universal Time), the moment this email was "
+"sent"
 msgstr ""
 
 #: templates/account/password_reset_from_key.html:7

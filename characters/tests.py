@@ -1164,7 +1164,7 @@ class SuggestionTests(TestCase):
         from .models import Suggestion
         c = Character.objects.get(code="FCC00019")
         url = "/id/FCC00019/suggest/"
-        self.assertEqual(self.client.get(url).status_code, 302)                       # sign in first
+        self.assertContains(self.client.get(url), "No account is needed")             # open to visitors (2026-12-02)
         ann = contributor("ann")
         self.client.force_login(ann)
         current = {"name": c.name, "scientific_name": label(c, "scientific_name"), "definition": c.description}
@@ -1207,6 +1207,65 @@ class SuggestionTests(TestCase):
         v.refresh_from_db()
         self.assertEqual(v.name, "Arched")
         self.assertTrue(ItemMeta.objects.get(item_type="LookupItem", item_id=v.pk).is_hidden)
+
+
+class VisitorSuggestionTests(TestCase):
+    """Suggestions without an account; Approve (with tidying), Decline, Look again in 7 days (Will, 2026-12-02)."""
+
+    def post(self, code="FCC00019", **data):
+        c = Character.objects.filter(code=code).first()
+        base = {"name": c.name, "scientific_name": c.props.get("name_scientific", ""), "definition": c.description or ""}
+        return self.client.post(f"/id/{code}/suggest/", dict(base, **data), REMOTE_ADDR="198.51.100.20")
+
+    def test_visitor_suggests_and_admin_tidies_and_approves(self):
+        from .models import Suggestion
+        self.assertContains(self.client.get("/id/FCC00019", follow=True), "Suggest an improvement")
+        self.post(definition="Aborts are dead primordia, not pins.", why="Pins are healthy.", visitor_name="Pat")
+        s = Suggestion.objects.get()
+        self.assertIsNone(s.user)
+        self.assertEqual((s.visitor_name, s.by), ("Pat", "Pat"))
+        admin = make_admin("boss")
+        self.client.force_login(admin)
+        page = self.client.get("/suggestions/")
+        self.assertContains(page, "Look again in 7 days")
+        self.assertContains(page, "Suggestions (1)")
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept", "edit_definition": "Aborted primordia: dead."})
+        s.refresh_from_db()
+        self.assertEqual(s.status, "accepted")
+        self.assertEqual(s.as_sent, {"definition": "Aborts are dead primordia, not pins."})
+        c = Character.objects.get(code="FCC00019")
+        self.assertEqual(c.description, "Aborted primordia: dead.")
+        latest = c.history.order_by("-history_date", "-history_id").first()
+        self.assertIsNone(latest.history_user)
+        self.assertIn("from Pat", latest.history_change_reason)
+        self.assertContains(self.client.get("/suggestions/"), "accepted as")
+
+    def test_look_again_sets_aside_for_seven_days(self):
+        from .models import Suggestion
+        self.post(definition="Clearer.")
+        s = Suggestion.objects.get()
+        self.assertEqual(s.by, "a visitor")
+        self.client.force_login(make_admin("boss"))
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "later"})
+        s.refresh_from_db()
+        self.assertEqual(s.status, "pending")
+        self.assertFalse(Suggestion.due().exists())
+        self.assertContains(self.client.get("/suggestions/"), "Set aside to look at again (1)")
+        from django.utils import timezone
+        Suggestion.objects.filter(pk=s.pk).update(look_again_at=timezone.now() - timezone.timedelta(minutes=1))
+        self.assertTrue(Suggestion.due().exists())
+
+    def test_spam_guards(self):
+        from .models import Suggestion
+        self.post(definition="Robot text.", website="http://spam.example")          # trap filled: nothing saved
+        self.assertFalse(Suggestion.objects.exists())
+        self.assertContains(self.post(definition="See https://spam.example"), "leave out web addresses")
+        self.assertFalse(Suggestion.objects.exists())
+        from django.core.cache import cache
+        cache.clear()
+        for i in range(25):
+            self.post(definition=f"Version {i}.")
+        self.assertEqual(Suggestion.objects.count(), 20)
 
 
 class SuggestionSafetyTests(TestCase):
@@ -1920,7 +1979,7 @@ class NavigationTests(TestCase):
         self.assertIn('href="/value-types/"', footer)
         self.assertIn('href="/thanks/"', footer)
         help_page = self.client.get("/help/")
-        self.assertContains(help_page, "Suggest a change")
+        self.assertContains(help_page, "Suggest an improvement")
         self.assertContains(help_page, "No advice about consumption.")
 
 

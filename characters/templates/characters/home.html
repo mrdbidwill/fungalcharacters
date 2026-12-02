@@ -27,7 +27,7 @@
   </section>
   <section class="card">
     <h2>{% translate "Add and edit" %}</h2>
-    <p>{% translate "Sign up and sign in to add characters, value options, value types and sources, and to edit what you added. Every change is public, showing who made it and why." %}</p>
+    <p>{% translate "Anyone can suggest a clearer name or definition: choose “💡 Suggest an improvement” on any character, no account needed. Sign up to add characters, value options, value types and sources, and to edit. Every change is public, showing who made it and why." %}</p>
     <p><a href="{% url 'characters:help' %}">{% translate "How to help, step by step" %}</a></p>
     <p>{% if user.is_authenticated %}<a class="button" href="{% url 'characters:create' %}">{% translate "Add a character" %}</a>{% else %}<a class="button" href="{% url 'account_signup' %}">{% translate "Sign up" %}</a> <a href="{% url 'account_login' %}">{% translate "Sign in" %}</a>{% endif %}</p>
   </section>

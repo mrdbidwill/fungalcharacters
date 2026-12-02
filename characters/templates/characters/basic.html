@@ -8,7 +8,7 @@
 {% include "characters/_views.html" with current="basic" %}
 <p class="lead">{% blocktranslate trimmed %}Start here: {{ n_basic }} characters that most descriptions of a mushroom can use. This is a first draft of the list; tell us what to add or remove.{% endblocktranslate %}</p>
 <p class="actions"><a class="button" href="{% url 'characters:field_form' %}">{% translate "Describe a mushroom with these" %}</a> <a class="button" href="{% url 'characters:describe' %}">{% translate "Describe from your photos" %}</a></p>
-<p>{% translate "Think a name or definition should be different? Open the character and choose “Suggest a change”." %}</p>
+<p>{% translate "Think a name or definition should be clearer? Open the character and choose “💡 Suggest an improvement”. No account is needed." %}</p>
 {% include "characters/_hard.html" %}
 <h2>{% translate "Search every character" %}</h2>
 {% include "characters/_filter.html" %}
