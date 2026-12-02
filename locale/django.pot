@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 00:50+0000\n"
+"POT-Creation-Date: 2026-12-02 01:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -119,7 +119,6 @@ msgstr ""
 #: characters/forms.py:184 characters/forms.py:239 characters/suggestions.py:21
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:29
-#: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:32
 #: characters/templates/characters/one_page.html:44 characters/views.py:32
 msgid "Definition"
@@ -135,21 +134,18 @@ msgid "Observation method"
 msgstr ""
 
 #: characters/forms.py:185 characters/forms.py:256
-#: characters/templates/characters/list.html:18
 #: characters/templates/characters/value_type_list.html:9
 msgid "Value type"
 msgstr ""
 
 #: characters/forms.py:186 characters/forms.py:239
 #: characters/templates/characters/detail.html:35
-#: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:36
 msgid "Source"
 msgstr ""
 
 #: characters/forms.py:186 characters/forms.py:239 characters/forms.py:262
 #: characters/forms.py:310 characters/templates/characters/detail.html:36
-#: characters/templates/characters/detail.html:47
 #: characters/templates/characters/one_page.html:37
 #: characters/templates/characters/source_detail.html:25
 #: characters/templates/characters/value_type_detail.html:15
@@ -165,8 +161,7 @@ msgstr ""
 msgid "Notes kept with the character."
 msgstr ""
 
-#: characters/forms.py:239 characters/templates/characters/detail.html:47
-#: characters/templates/characters/one_page.html:44
+#: characters/forms.py:239 characters/templates/characters/one_page.html:44
 msgid "Value option"
 msgstr ""
 
@@ -778,7 +773,7 @@ msgid "Suggestions only. A person decides whether to add them."
 msgstr ""
 
 #: characters/templates/characters/_suggestions.html:2
-#: characters/templates/characters/detail.html:67
+#: characters/templates/characters/detail.html:64
 #: characters/templates/characters/report.html:20
 #: characters/templates/characters/report.html:25
 #: characters/templates/characters/source_detail.html:28
@@ -1145,7 +1140,6 @@ msgstr ""
 #: characters/templates/characters/account.html:30
 #: characters/templates/characters/account.html:32
 #: characters/templates/characters/account.html:34
-#: characters/templates/characters/detail.html:38
 msgid "None yet."
 msgstr ""
 
@@ -1541,7 +1535,7 @@ msgstr[1] ""
 #: characters/templates/characters/confirm_delete.html:15
 #: characters/templates/characters/describe_result.html:67
 #: characters/templates/characters/detail.html:17
-#: characters/templates/characters/detail.html:56
+#: characters/templates/characters/detail.html:55
 #: characters/templates/characters/source_detail.html:14
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Delete"
@@ -1922,7 +1916,7 @@ msgid "All characters"
 msgstr ""
 
 #: characters/templates/characters/detail.html:13
-msgid "permanent address"
+msgid "permanent link"
 msgstr ""
 
 #: characters/templates/characters/detail.html:14
@@ -1951,7 +1945,7 @@ msgid "HIDDEN"
 msgstr ""
 
 #: characters/templates/characters/detail.html:17
-#: characters/templates/characters/detail.html:56
+#: characters/templates/characters/detail.html:55
 #: characters/templates/characters/source_detail.html:14
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Edit"
@@ -1965,7 +1959,7 @@ msgid "Edit history"
 msgstr ""
 
 #: characters/templates/characters/detail.html:20
-#: characters/templates/characters/detail.html:58
+#: characters/templates/characters/detail.html:57
 msgid "Suggest a change"
 msgstr ""
 
@@ -2007,6 +2001,7 @@ msgid "Definition in %(language)s"
 msgstr ""
 
 #: characters/templates/characters/detail.html:32
+#: characters/templates/characters/list.html:18
 #: characters/templates/characters/one_page.html:33
 msgid "Recorded as"
 msgstr ""
@@ -2025,6 +2020,11 @@ msgstr ""
 msgid "Core order"
 msgstr ""
 
+#: characters/templates/characters/detail.html:37
+#, python-format
+msgid "number %(n)s in the core list for %(type)s"
+msgstr ""
+
 #: characters/templates/characters/detail.html:38
 msgid "Translations"
 msgstr ""
@@ -2033,47 +2033,33 @@ msgstr ""
 msgid "Add a value option"
 msgstr ""
 
-#: characters/templates/characters/detail.html:47
-#: characters/templates/characters/list.html:18
-#: characters/templates/characters/one_page.html:44
-msgid "Code"
-msgstr ""
-
-#: characters/templates/characters/detail.html:47
-#: characters/templates/characters/list.html:18
-#: characters/templates/characters/source_list.html:10
-#: characters/templates/characters/value_type_list.html:9
-msgid "By"
-msgstr ""
-
-#: characters/templates/characters/detail.html:47
-#: characters/templates/characters/languages.html:32
-msgid "Actions"
-msgstr ""
-
-#: characters/templates/characters/detail.html:52
+#: characters/templates/characters/detail.html:49
 msgid "hidden"
 msgstr ""
 
-#: characters/templates/characters/detail.html:54
-#: characters/templates/characters/list.html:29
-#: characters/templates/characters/one_page.html:39
-#: characters/templates/characters/recent_changes.html:14
-#: characters/templates/characters/source_list.html:11
-#: characters/templates/characters/value_type_list.html:10
-msgid "release"
+#: characters/templates/characters/detail.html:51
+msgid "No definition yet."
 msgstr ""
 
-#: characters/templates/characters/detail.html:59
+#: characters/templates/characters/detail.html:53
+msgid "Source:"
+msgstr ""
+
+#: characters/templates/characters/detail.html:53
+#, python-format
+msgid "added by %(name)s"
+msgstr ""
+
+#: characters/templates/characters/detail.html:58
 msgid "History"
 msgstr ""
 
-#: characters/templates/characters/detail.html:71
+#: characters/templates/characters/detail.html:68
 #, python-format
 msgid "More characters for %(part)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:73
+#: characters/templates/characters/detail.html:70
 #, python-format
 msgid "All %(n)s other characters for %(part)s"
 msgstr ""
@@ -2818,6 +2804,10 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
+#: characters/templates/characters/languages.html:32
+msgid "Actions"
+msgstr ""
+
 #: characters/templates/characters/languages.html:39
 msgid "Published"
 msgstr ""
@@ -2887,6 +2877,11 @@ msgid "View all on one page"
 msgstr ""
 
 #: characters/templates/characters/list.html:18
+#: characters/templates/characters/one_page.html:44
+msgid "Code"
+msgstr ""
+
+#: characters/templates/characters/list.html:18
 msgid "Observation"
 msgstr ""
 
@@ -2895,8 +2890,18 @@ msgstr ""
 msgid "Value options"
 msgstr ""
 
-#: characters/templates/characters/list.html:24
-msgid "(same)"
+#: characters/templates/characters/list.html:18
+#: characters/templates/characters/source_list.html:10
+#: characters/templates/characters/value_type_list.html:9
+msgid "By"
+msgstr ""
+
+#: characters/templates/characters/list.html:29
+#: characters/templates/characters/one_page.html:39
+#: characters/templates/characters/recent_changes.html:14
+#: characters/templates/characters/source_list.html:11
+#: characters/templates/characters/value_type_list.html:10
+msgid "release"
 msgstr ""
 
 #: characters/templates/characters/list.html:32

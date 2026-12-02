@@ -321,3 +321,13 @@ details.about-upload > summary { font-weight: 700; color: var(--link); }
   .one-page table.options tr { break-inside: avoid; }
   .expand-all { display: none; }
 }
+
+/* ---------- value options on a character page: a readable list, not a wide table (2026-12-02) ---------- */
+.options-list { list-style: none; padding: 0; margin: 0; max-width: 50rem; }
+.options-list .option { border-top: 1px solid var(--border); padding: .6rem 0 .5rem; }
+.options-list .option:last-child { border-bottom: 1px solid var(--border); }
+.options-list p { margin: .15rem 0; }
+.options-list .option-name code { margin-inline-start: .4rem; }
+.options-list .actions { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .3rem; }
+.options-list .option:target { background: var(--warn-bg); }
+.filter input[type=search] { flex: 2 1 18rem; }

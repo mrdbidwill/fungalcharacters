@@ -15,13 +15,13 @@
   <a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a></p>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Value type" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>
+  <thead><tr><th>{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th>{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th>{% translate "Observation" %}</th><th>{% translate "Recorded as" %}</th><th>{% translate "Value options" %}</th><th>{% translate "By" %}</th></tr></thead>
   <tbody>
   {% for c in page %}
     <tr>
       <td><code>{{ c.code }}</code></td>
       <td><a href="{{ c.get_absolute_url }}"{% if not scientific and c.name_lang %} lang="{{ c.name_lang }}"{% endif %}>{% if scientific %}{{ c.scientific|default:c.name }}{% else %}{{ c.display_name }}{% endif %}</a></td>
-      <td class="muted">{% if c.scientific == c.name or not c.scientific %}<span class="small">{% if c.scientific %}{% translate "(same)" %}{% endif %}</span>{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
+      <td class="muted">{% if c.scientific == c.name or not c.scientific %}{% elif scientific %}{{ c.display_name }}{% else %}{{ c.scientific }}{% endif %}</td>
       <td>{{ c.part|default:"" }}</td>
       <td>{{ c.observation_method|default:"" }}</td>
       <td>{{ c.display_option|default:"" }}</td>

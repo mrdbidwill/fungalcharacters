@@ -10,7 +10,7 @@
 <p><a href="{% url 'characters:list' %}?set=all">← {% translate "All characters" %}</a></p>
 <h1{% if heading_lang %} lang="{{ heading_lang }}"{% endif %}>{{ heading }}</h1>
 {% if heading != c.name %}<p class="tagline" lang="en">{{ c.name }}</p>{% endif %}
-<p class="muted"><code>{{ c.code }}</code> · {% translate "permanent address" %} https://fungalcharacters.org/id/{{ c.code }}
+<p class="muted"><code>{{ c.code }}</code> · <a href="https://fungalcharacters.org/id/{{ c.code }}">{% translate "permanent link" %}</a>
   · {% if created_by_name %}{% blocktranslate trimmed %}added by {{ created_by_name }}{% endblocktranslate %}{% else %}{% blocktranslate trimmed with version=data_release.version %}from release {{ version }}{% endblocktranslate %}{% endif %}
   · {% blocktranslate trimmed with date=c.updated_at|date:"Y-m-d" %}updated {{ date }}{% endblocktranslate %}{% if hidden %} · <strong>{% translate "HIDDEN" %}</strong>{% endif %}</p>
 <p class="actions">
@@ -33,36 +33,33 @@
   <dt>{% translate "Fungus type" %}</dt><dd>{% for f in applies_to %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
   <dt>{% translate "Listed under" %}</dt><dd>{{ c.part|default:"—" }} · {{ c.observation_method|default:"—" }}</dd>
   <dt>{% translate "Source" %}</dt><dd>{% if c.source %}<a href="{% url 'characters:source_detail' c.source.pk %}">{{ c.source.title }}</a>{% if c.source.author %} — {{ c.source.author }}{% endif %}{% else %}—{% endif %}</dd>
-  <dt>{% translate "Comments" %}</dt><dd>{{ c.comments|default:"—" }}</dd>
-  {% for s in core_sequences %}<dt>{% translate "Core order" %}</dt><dd>{{ s.fungus_type }}: #{{ s.sequence }}</dd>{% endfor %}
-  <dt>{% translate "Translations" %}</dt><dd>{% for code, name in translations %}{{ name }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "None yet." %}{% endfor %}</dd>
+  {% if c.comments %}<dt>{% translate "Comments" %}</dt><dd>{{ c.comments }}</dd>{% endif %}
+  {% for s in core_sequences %}<dt>{% translate "Core order" %}</dt><dd>{% blocktranslate trimmed with n=s.sequence type=s.fungus_type %}number {{ n }} in the core list for {{ type }}{% endblocktranslate %}</dd>{% endfor %}
+  {% if translations %}<dt>{% translate "Translations" %}</dt><dd>{% for code, name in translations %}{{ name }}{% if not forloop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
 </dl>
 {% include "characters/_terms_note.html" %}
 
 <h2>{% blocktranslate trimmed with count=values|length %}Value options ({{ count }}){% endblocktranslate %}</h2>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:value_create' c.code %}">+ {% translate "Add a value option" %}</a></p>{% endif %}
 {% if values %}
-<div class="table-wrap">
-<table>
-  <thead><tr><th>{% translate "Code" %}</th><th>{% translate "Value option" %}</th><th>{% translate "Definition" %}</th><th>{% translate "Comments" %}</th><th>{% translate "Source" %}</th><th>{% translate "By" %}</th><th><span class="visually-hidden">{% translate "Actions" %}</span></th></tr></thead>
-  <tbody>
+<ul class="options-list">
   {% for v in values %}
-    <tr id="{{ v.code }}">
-      <td><code>{{ v.code }}</code></td>
-      <td>{% if v.translated %}<span>{{ v.translated }}</span><br><span class="muted small" lang="en">{{ v.name }}</span>{% else %}<span{% if not_english %} lang="en"{% endif %}>{{ v.name }}</span>{% endif %}{% if v.hidden %} <strong>({% translate "hidden" %})</strong>{% endif %}</td>
-      <td><span{% if not_english and not v.translated_definition %} lang="en"{% endif %}>{{ v.translated_definition|default:v.description|default:"" }}</span>{% if v.def_source %}<br>{% include "characters/_def_source.html" with d=v.def_source %}{% endif %}</td><td>{{ v.comments|default:"" }}</td><td>{{ v.source|default:"" }}</td>
-      <td class="muted">{% if v.created_by_name %}{{ v.created_by_name }}{% else %}{% translate "release" %}{% endif %}</td>
-      <td><div class="actions">
-        {% if v|editable_by:user %}<a href="{% url 'characters:edit' v.code %}">{% translate "Edit" %}</a> <a href="{% url 'characters:delete' v.code %}">{% translate "Delete" %}</a>{% endif %}
-        {% include "characters/_admin_hide.html" with kind="value" obj_pk=v.pk hidden=v.hidden %}
-        <a rel="nofollow" href="{% url 'characters:suggest' v.code %}">{% translate "Suggest a change" %}<span class="visually-hidden">: {{ v.name }}</span></a>
-        <a href="{% url 'characters:history_by_code' v.code %}">{% translate "History" %}</a>
-      </div></td>
-    </tr>
+  <li class="option" id="{{ v.code }}">
+    <p class="option-name"><strong>{% if v.translated %}<span>{{ v.translated }}</span> <span class="muted" lang="en">({{ v.name }})</span>{% else %}<span{% if not_english %} lang="en"{% endif %}>{{ v.name }}</span>{% endif %}</strong>
+      <code class="small muted">{{ v.code }}</code>{% if v.hidden %} <strong>({% translate "hidden" %})</strong>{% endif %}</p>
+    {% if v.translated_definition or v.description %}<p class="option-def"><span{% if not_english and not v.translated_definition %} lang="en"{% endif %}>{{ v.translated_definition|default:v.description }}</span>{% if v.def_source %} {% include "characters/_def_source.html" with d=v.def_source %}{% endif %}</p>
+    {% else %}<p class="option-def muted small">{% translate "No definition yet." %}</p>{% endif %}
+    {% if v.comments %}<p class="small">{{ v.comments }}</p>{% endif %}
+    {% if v.source and v.source_id != c.source_id or v.created_by_name %}<p class="muted small">{% if v.source and v.source_id != c.source_id %}{% translate "Source:" %} {{ v.source }}{% endif %}{% if v.created_by_name %}{% if v.source and v.source_id != c.source_id %} · {% endif %}{% blocktranslate trimmed with name=v.created_by_name %}added by {{ name }}{% endblocktranslate %}{% endif %}</p>{% endif %}
+    <p class="actions small">
+      {% if v|editable_by:user %}<a href="{% url 'characters:edit' v.code %}">{% translate "Edit" %}<span class="visually-hidden">: {{ v.name }}</span></a> <a href="{% url 'characters:delete' v.code %}">{% translate "Delete" %}<span class="visually-hidden">: {{ v.name }}</span></a>{% endif %}
+      {% include "characters/_admin_hide.html" with kind="value" obj_pk=v.pk hidden=v.hidden %}
+      <a rel="nofollow" href="{% url 'characters:suggest' v.code %}">{% translate "Suggest a change" %}<span class="visually-hidden">: {{ v.name }}</span></a>
+      <a href="{% url 'characters:history_by_code' v.code %}">{% translate "History" %}<span class="visually-hidden">: {{ v.name }}</span></a>
+    </p>
+  </li>
   {% endfor %}
-  </tbody>
-</table>
-</div>
+</ul>
 {% else %}
 <p class="muted">{% translate "None." %}</p>
 {% endif %}
