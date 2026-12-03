@@ -18,6 +18,7 @@ from datetime import timezone as dt_timezone
 from pathlib import Path
 
 from django.conf import settings
+from django.contrib.auth.signals import user_logged_in
 from django.db import models, transaction
 from django.db.models.signals import post_delete, pre_save
 from django.dispatch import receiver
@@ -447,10 +448,14 @@ class PhotoJob(models.Model):
 
     UPLOADING, QUEUED, RUNNING, DONE, FAILED = "uploading", "queued", "running", "done", "failed"
     MAX_PHOTOS = 20
-    PER_PERSON = 2
+    PER_PERSON = 5   # Will, 2026-12-03 (was 2); per account, or per visitor without one
     KEEP_DAYS = 30
 
-    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="photo_jobs")
+    # Empty for a visitor without an account (Will, 2026-12-03: open to anyone for now); their browser's session
+    # holds the job, and visitor_key (the address, hashed with the site's secret; never the address) counts their five.
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="photo_jobs",
+                             null=True, blank=True)
+    visitor_key = models.CharField(max_length=64, blank=True, db_index=True)
     status = models.CharField(max_length=10, default=UPLOADING)
     n_photos = models.PositiveIntegerField(default=0)
     data = models.JSONField(default=dict)    # {"draft": ..., "meta": ...}
@@ -467,6 +472,14 @@ class PhotoJob(models.Model):
 
     def __str__(self):
         return f"Photo description {self.pk} ({self.status})"
+
+
+@receiver(user_logged_in)
+def _claim_visitor_jobs(sender, request, user, **kwargs):
+    """Descriptions made in this browser before signing in move to the account (the session keeps their numbers)."""
+    ids = request.session.get("photo_jobs", []) if request is not None else []
+    if ids:
+        PhotoJob.objects.filter(pk__in=ids, user__isnull=True).update(user=user)
 
 
 @receiver(post_delete, sender=PhotoJob)

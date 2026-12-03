@@ -1,21 +1,18 @@
 {% extends "characters/base.html" %}
 {% load i18n static %}
 {% block title %}{% translate "Describe from your photos" %} · Fungal Characters{% endblock %}
-{% block meta_description %}{% translate "Try a complimentary AI description of your mushroom from your own photos, using the characters on this site. You check every value." %}{% endblock %}
+{% block meta_description %}{% translate "Try a complimentary AI description of your mushroom from your own photos, using the characters on this site. No account needed for now. You check every value." %}{% endblock %}
 {% block content %}
 <div class="prose">
 <h1>{% translate "Describe from your photos" %}</h1>
 <p class="lead">{% translate "An AI proposes values for the characters on this site from your photos of one mushroom, and lists what the photos cannot show. You check every value. It describes; it does not identify." %}</p>
 </div>
+<p class="note"><strong>{% translate "For now, no account is needed." %}</strong> {% blocktranslate trimmed with n=per_person day=credit_day %}Anyone can describe up to {{ n }} mushrooms, free, while we test it. When this month’s free descriptions for the whole site are used up, it stops until they renew on the {{ day }}th of the month.{% endblocktranslate %}{% if not user.is_authenticated %} {% translate "Without an account, your descriptions open only in this browser, for two weeks; sign in on this browser and they move to your account." %}{% endif %}</p>
 {% if jobs %}
   <h2>{% translate "Your descriptions" %}</h2>
   <ul>{% for j in jobs %}<li><a href="{% url 'characters:describe_result' j.pk %}">{{ j.created_at|date:"Y-m-d H:i" }} UTC</a> ({{ j.n_photos }})</li>{% endfor %}</ul>
 {% endif %}
-{% if user.is_authenticated and not why_not %}
-<p>{% translate "Complimentary while we test it: please try it with a couple of mushrooms." %}</p>
-{% if not user.is_authenticated %}
-  <p><a class="button" href="{% url 'account_signup' %}">{% translate "Sign up to try it" %}</a> <a href="{% url 'account_login' %}?next={% url 'characters:describe' %}">{% translate "Sign in" %}</a></p>
-{% elif why_not %}
+{% if why_not %}
   <p class="note" role="status">{{ why_not }}</p>
 {% else %}
   <noscript><p class="warn">{% translate "Sending photos needs JavaScript." %}</p></noscript>
@@ -46,43 +43,7 @@
     <p id="d-status" role="status"></p>
   </form>
 {% endif %}
-<details class="about-upload"><summary>{% translate "The example, and how to take good photos" %}</summary>
-{% include "characters/_describe_intro.html" %}</details>
-{% else %}
-{% include "characters/_describe_intro.html" %}
-{% if not user.is_authenticated %}
-  <p><a class="button" href="{% url 'account_signup' %}">{% translate "Sign up to try it" %}</a> <a href="{% url 'account_login' %}?next={% url 'characters:describe' %}">{% translate "Sign in" %}</a></p>
-{% elif why_not %}
-  <p class="note" role="status">{{ why_not }}</p>
-{% else %}
-  <noscript><p class="warn">{% translate "Sending photos needs JavaScript." %}</p></noscript>
-  <form id="describe-form" class="form" data-new="{% url 'characters:describe_new' %}" data-max="{{ max_photos }}"
-        data-sending="{% translate "Sending photo" %}" data-starting="{% translate "Starting…" %}" data-reading="{% translate "Reading photos…" %}"
-        data-none="{% translate "Choose at least one photo." %}" data-many="{% blocktranslate trimmed %}Only {{ max_photos }} photos can be sent.{% endblocktranslate %}" data-left="{% translate "Not added yet:" %}" data-add="{% translate "Add photos from" %}" data-main="{% translate "the folder itself" %}" data-full="{% translate "You already have the most that can be sent. Remove some photos first." %}"
-        data-count="{% translate "Photos selected:" %}" data-empty="{% translate "No photos selected yet." %}" data-photo="{% translate "Photo" %}" data-remove="{% translate "Remove" %}"
-        data-unreadable="{% translate "This browser cannot read one of the files. Try JPEG photos." %}" data-failed="{% translate "Something went wrong. Please try again." %}">
-    {% csrf_token %}
-    <h2 class="step">{% blocktranslate trimmed %}Step 1: Add photos of one mushroom (up to {{ max_photos }}){% endblocktranslate %}</h2>
-    <p class="actions"><button type="button" id="d-pick">{% translate "Select photos" %}</button> <span class="helptext">{% translate "You can select several at once." %}</span></p>
-    <p id="d-folder-line">{% translate "On a computer you can also:" %} <button type="button" class="link" id="d-pick-folder">{% translate "select a whole folder" %}</button> <span class="helptext">{% translate "Photos directly in the folder are added; you choose whether to add those in subfolders." %}</span></p>
-    <input id="d-files" type="file" accept="image/*" multiple hidden>
-    <input id="d-folder" type="file" webkitdirectory hidden>
-    <p id="d-count" role="status">{% translate "No photos selected yet." %}</p>
-    <p id="d-pick-status" role="status"></p>
-    <div id="d-left"></div>
-    <ul id="d-list" class="photo-grid chosen"></ul>
-    <h2 class="step">{% translate "Step 2: Agree" %}</h2>
-    <div><label><input type="checkbox" name="agree" required> {% translate "These are my own photos. Send them to Anthropic’s AI to describe them." %}</label></div>
-    <ul class="helptext">
-      <li>{% translate "Location and other hidden data are removed." %}</li>
-      <li>{% translate "Do not include people or anything private." %}</li>
-      <li>{% blocktranslate trimmed %}Photos are deleted after {{ keep_days }} days; you can delete them sooner.{% endblocktranslate %} <a href="{% url 'characters:privacy' %}">{% translate "Contributions and privacy" %}</a></li>
-    </ul>
-    <h2 class="step">{% translate "Step 3: Describe" %}</h2>
-    <div class="actions"><button type="submit">{% translate "Describe my mushroom" %}</button></div>
-    <p id="d-status" role="status"></p>
-  </form>
-{% endif %}
-{% endif %}
+{% if example %}<details class="about-upload"><summary>{% translate "The example" %}</summary>
+{% include "characters/_describe_intro.html" %}</details>{% endif %}
 {% endblock %}
 {% block extra_body %}<script src="{% static 'characters/describe.js' %}" defer></script>{% endblock %}

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 15:47+0000\n"
+"POT-Creation-Date: 2026-12-03 12:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: characters/examples.py:75 characters/models.py:417
+#: characters/examples.py:75 characters/models.py:418
 #: characters/photo_access.py:24
 msgid "Other"
 msgstr ""
@@ -324,7 +324,7 @@ msgstr ""
 msgid "iNaturalist answered %(code)s."
 msgstr ""
 
-#: characters/inat.py:161 characters/uploads.py:308
+#: characters/inat.py:161 characters/uploads.py:337
 msgid "iNaturalist could not be reached."
 msgstr ""
 
@@ -344,155 +344,155 @@ msgstr ""
 msgid "You can add characters only to your own observations."
 msgstr ""
 
-#: characters/models.py:76 characters/models.py:183 characters/models.py:404
+#: characters/models.py:77 characters/models.py:184 characters/models.py:405
 msgid "name"
 msgstr ""
 
-#: characters/models.py:77
+#: characters/models.py:78
 msgid "description"
 msgstr ""
 
-#: characters/models.py:78 characters/models.py:168 characters/models.py:185
+#: characters/models.py:79 characters/models.py:169 characters/models.py:186
 msgid "comments"
 msgstr ""
 
-#: characters/models.py:144 characters/models.py:194 characters/views.py:35
+#: characters/models.py:145 characters/models.py:195 characters/views.py:35
 msgid "value type"
 msgstr ""
 
-#: characters/models.py:160
+#: characters/models.py:161
 msgid "title"
 msgstr ""
 
-#: characters/models.py:161
+#: characters/models.py:162
 msgid "author"
 msgstr ""
 
-#: characters/models.py:162
+#: characters/models.py:163
 msgid "reference / URL"
 msgstr ""
 
-#: characters/models.py:163
+#: characters/models.py:164
 msgid "item code"
 msgstr ""
 
-#: characters/models.py:166
+#: characters/models.py:167
 msgid "type"
 msgstr ""
 
-#: characters/models.py:175 characters/models.py:198 characters/views.py:35
+#: characters/models.py:176 characters/models.py:199 characters/views.py:35
 msgid "source"
 msgstr ""
 
-#: characters/models.py:182
+#: characters/models.py:183
 msgid "code"
 msgstr ""
 
-#: characters/models.py:184
+#: characters/models.py:185
 msgid "definition"
 msgstr ""
 
-#: characters/models.py:187
+#: characters/models.py:188
 msgid "part"
 msgstr ""
 
-#: characters/models.py:190
+#: characters/models.py:191
 msgid "observation method"
 msgstr ""
 
-#: characters/models.py:211 characters/views.py:34
+#: characters/models.py:212 characters/views.py:34
 msgid "character"
 msgstr ""
 
-#: characters/models.py:245 characters/views.py:34
+#: characters/models.py:246 characters/views.py:34
 msgid "value option"
 msgstr ""
 
-#: characters/models.py:415
+#: characters/models.py:416
 msgid "Where and how it grows"
 msgstr ""
 
-#: characters/models.py:415
+#: characters/models.py:416
 msgid "Cap"
 msgstr ""
 
-#: characters/models.py:415
+#: characters/models.py:416
 msgid "Under the cap"
 msgstr ""
 
-#: characters/models.py:416
+#: characters/models.py:417
 msgid "Stem"
 msgstr ""
 
-#: characters/models.py:416
+#: characters/models.py:417
 msgid "Veils and ring"
 msgstr ""
 
-#: characters/models.py:416
+#: characters/models.py:417
 msgid "Latex (milk)"
 msgstr ""
 
-#: characters/models.py:417
+#: characters/models.py:418
 msgid "Smell and taste"
 msgstr ""
 
-#: characters/models.py:417
+#: characters/models.py:418
 msgid "Spores"
 msgstr ""
 
-#: characters/models.py:513
+#: characters/models.py:526
 msgid "a visitor"
 msgstr ""
 
-#: characters/models.py:537
+#: characters/models.py:550
 msgid "what it takes to observe"
 msgstr ""
 
-#: characters/models.py:538
+#: characters/models.py:551
 msgid "reason"
 msgstr ""
 
-#: characters/models.py:539
+#: characters/models.py:552
 msgid "doubtful (needs a person's decision)"
 msgstr ""
 
-#: characters/models.py:540
+#: characters/models.py:553
 msgid "checked by a person"
 msgstr ""
 
-#: characters/models.py:563
+#: characters/models.py:576
 msgid "recognized expert"
 msgstr ""
 
-#: characters/models.py:583
+#: characters/models.py:596
 msgid "page or entry"
 msgstr ""
 
-#: characters/models.py:624
+#: characters/models.py:637
 msgid "show it"
 msgstr ""
 
-#: characters/models.py:625
+#: characters/models.py:638
 msgid "heading"
 msgstr ""
 
-#: characters/models.py:626
+#: characters/models.py:639
 msgid "Leave empty for the site's own, translated wording."
 msgstr ""
 
-#: characters/models.py:627
+#: characters/models.py:640
 msgid "text"
 msgstr ""
 
-#: characters/models.py:628
+#: characters/models.py:641
 msgid "Leave empty for the site's own, translated wording. Plain text."
 msgstr ""
 
-#: characters/models.py:632 characters/models.py:633
+#: characters/models.py:645 characters/models.py:646
 msgid "notice to visitors"
 msgstr ""
 
-#: characters/models.py:636
+#: characters/models.py:649
 msgid "Notice to visitors"
 msgstr ""
 
@@ -730,40 +730,6 @@ msgstr ""
 
 #: characters/templates/characters/_describe_intro.html:7
 msgid "See the example"
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:11
-#: characters/templates/characters/example.html:11
-#: characters/templates/characters/example.html:65
-msgid "Try it with your own photos"
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:12
-#, python-format
-msgid ""
-"This is complimentary while we test it: please try it with a couple of "
-"mushrooms (%(per_person)s descriptions for each account). When the month’s "
-"complimentary descriptions run out, it pauses until the next month."
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:13
-msgid "Good photos"
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:15
-msgid "One kind of mushroom, from one place."
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:16
-msgid "The top, the underside, the side, and the base dug out."
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:17
-msgid "A lengthwise cut."
-msgstr ""
-
-#: characters/templates/characters/_describe_intro.html:18
-msgid "A ruler in at least one photo, or no sizes can be given."
 msgstr ""
 
 #: characters/templates/characters/_editor.html:2
@@ -1345,8 +1311,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:20
 #: characters/templates/characters/base.html:88
-#: characters/templates/characters/describe.html:42
-#: characters/templates/characters/describe.html:79
+#: characters/templates/characters/describe.html:39
 #: characters/templates/characters/privacy.html:3
 #: characters/templates/characters/privacy.html:6
 msgid "Contributions and privacy"
@@ -1655,8 +1620,6 @@ msgid "Admin"
 msgstr ""
 
 #: characters/templates/characters/base.html:68
-#: characters/templates/characters/describe.html:17
-#: characters/templates/characters/describe.html:54
 #: characters/templates/characters/home.html:26
 msgid "Sign in"
 msgstr ""
@@ -1801,7 +1764,8 @@ msgstr ""
 #: characters/templates/characters/describe.html:4
 msgid ""
 "Try a complimentary AI description of your mushroom from your own photos, "
-"using the characters on this site. You check every value."
+"using the characters on this site. No account needed for now. You check "
+"every value."
 msgstr ""
 
 #: characters/templates/characters/describe.html:8
@@ -1811,175 +1775,153 @@ msgid ""
 "It describes; it does not identify."
 msgstr ""
 
-#: characters/templates/characters/describe.html:11
+#: characters/templates/characters/describe.html:10
+msgid "For now, no account is needed."
+msgstr ""
+
+#: characters/templates/characters/describe.html:10
+#, python-format
+msgid ""
+"Anyone can describe up to %(n)s mushrooms, free, while we test it. When this "
+"month’s free descriptions for the whole site are used up, it stops until "
+"they renew on the %(day)sth of the month."
+msgstr ""
+
+#: characters/templates/characters/describe.html:10
+msgid ""
+"Without an account, your descriptions open only in this browser, for two "
+"weeks; sign in on this browser and they move to your account."
+msgstr ""
+
+#: characters/templates/characters/describe.html:12
 msgid "Your descriptions"
 msgstr ""
 
-#: characters/templates/characters/describe.html:15
-msgid ""
-"Complimentary while we test it: please try it with a couple of mushrooms."
-msgstr ""
-
-#: characters/templates/characters/describe.html:17
-#: characters/templates/characters/describe.html:54
-msgid "Sign up to try it"
-msgstr ""
-
-#: characters/templates/characters/describe.html:21
-#: characters/templates/characters/describe.html:58
+#: characters/templates/characters/describe.html:18
 msgid "Sending photos needs JavaScript."
 msgstr ""
 
-#: characters/templates/characters/describe.html:23
-#: characters/templates/characters/describe.html:60
+#: characters/templates/characters/describe.html:20
 msgid "Sending photo"
 msgstr ""
 
-#: characters/templates/characters/describe.html:23
-#: characters/templates/characters/describe.html:60
+#: characters/templates/characters/describe.html:20
 msgid "Starting…"
 msgstr ""
 
-#: characters/templates/characters/describe.html:23
-#: characters/templates/characters/describe.html:60
+#: characters/templates/characters/describe.html:20
 msgid "Reading photos…"
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61 characters/uploads.py:170
+#: characters/templates/characters/describe.html:21 characters/uploads.py:202
 msgid "Choose at least one photo."
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61
+#: characters/templates/characters/describe.html:21
 #, python-format
 msgid "Only %(max_photos)s photos can be sent."
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61
+#: characters/templates/characters/describe.html:21
 msgid "Not added yet:"
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61
+#: characters/templates/characters/describe.html:21
 msgid "Add photos from"
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61
+#: characters/templates/characters/describe.html:21
 msgid "the folder itself"
 msgstr ""
 
-#: characters/templates/characters/describe.html:24
-#: characters/templates/characters/describe.html:61
+#: characters/templates/characters/describe.html:21
 msgid "You already have the most that can be sent. Remove some photos first."
 msgstr ""
 
-#: characters/templates/characters/describe.html:25
-#: characters/templates/characters/describe.html:62
+#: characters/templates/characters/describe.html:22
 msgid "Photos selected:"
 msgstr ""
 
-#: characters/templates/characters/describe.html:25
-#: characters/templates/characters/describe.html:33
-#: characters/templates/characters/describe.html:62
-#: characters/templates/characters/describe.html:70
+#: characters/templates/characters/describe.html:22
+#: characters/templates/characters/describe.html:30
 msgid "No photos selected yet."
 msgstr ""
 
-#: characters/templates/characters/describe.html:25
-#: characters/templates/characters/describe.html:62
+#: characters/templates/characters/describe.html:22
 msgid "Photo"
 msgstr ""
 
-#: characters/templates/characters/describe.html:25
-#: characters/templates/characters/describe.html:62
+#: characters/templates/characters/describe.html:22
 msgid "Remove"
 msgstr ""
 
-#: characters/templates/characters/describe.html:26
-#: characters/templates/characters/describe.html:63
+#: characters/templates/characters/describe.html:23
 msgid "This browser cannot read one of the files. Try JPEG photos."
 msgstr ""
 
-#: characters/templates/characters/describe.html:26
-#: characters/templates/characters/describe.html:63
+#: characters/templates/characters/describe.html:23
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: characters/templates/characters/describe.html:28
-#: characters/templates/characters/describe.html:65
+#: characters/templates/characters/describe.html:25
 #, python-format
 msgid "Step 1: Add photos of one mushroom (up to %(max_photos)s)"
 msgstr ""
 
-#: characters/templates/characters/describe.html:29
-#: characters/templates/characters/describe.html:66
+#: characters/templates/characters/describe.html:26
 msgid "Select photos"
 msgstr ""
 
-#: characters/templates/characters/describe.html:29
-#: characters/templates/characters/describe.html:66
+#: characters/templates/characters/describe.html:26
 msgid "You can select several at once."
 msgstr ""
 
-#: characters/templates/characters/describe.html:30
-#: characters/templates/characters/describe.html:67
+#: characters/templates/characters/describe.html:27
 msgid "On a computer you can also:"
 msgstr ""
 
-#: characters/templates/characters/describe.html:30
-#: characters/templates/characters/describe.html:67
+#: characters/templates/characters/describe.html:27
 msgid "select a whole folder"
 msgstr ""
 
-#: characters/templates/characters/describe.html:30
-#: characters/templates/characters/describe.html:67
+#: characters/templates/characters/describe.html:27
 msgid ""
 "Photos directly in the folder are added; you choose whether to add those in "
 "subfolders."
 msgstr ""
 
-#: characters/templates/characters/describe.html:37
-#: characters/templates/characters/describe.html:74
+#: characters/templates/characters/describe.html:34
 msgid "Step 2: Agree"
 msgstr ""
 
-#: characters/templates/characters/describe.html:38
-#: characters/templates/characters/describe.html:75
+#: characters/templates/characters/describe.html:35
 msgid "These are my own photos. Send them to Anthropic’s AI to describe them."
 msgstr ""
 
-#: characters/templates/characters/describe.html:40
-#: characters/templates/characters/describe.html:77
+#: characters/templates/characters/describe.html:37
 msgid "Location and other hidden data are removed."
 msgstr ""
 
-#: characters/templates/characters/describe.html:41
-#: characters/templates/characters/describe.html:78
+#: characters/templates/characters/describe.html:38
 msgid "Do not include people or anything private."
 msgstr ""
 
-#: characters/templates/characters/describe.html:42
-#: characters/templates/characters/describe.html:79
+#: characters/templates/characters/describe.html:39
 #, python-format
 msgid ""
 "Photos are deleted after %(keep_days)s days; you can delete them sooner."
 msgstr ""
 
-#: characters/templates/characters/describe.html:44
-#: characters/templates/characters/describe.html:81
+#: characters/templates/characters/describe.html:41
 msgid "Step 3: Describe"
 msgstr ""
 
-#: characters/templates/characters/describe.html:45
-#: characters/templates/characters/describe.html:82
+#: characters/templates/characters/describe.html:42
 msgid "Describe my mushroom"
 msgstr ""
 
-#: characters/templates/characters/describe.html:49
-msgid "The example, and how to take good photos"
+#: characters/templates/characters/describe.html:46
+msgid "The example"
 msgstr ""
 
 #: characters/templates/characters/describe_result.html:3
@@ -2431,6 +2373,11 @@ msgid ""
 "This is a finished example on one mushroom, not your own. An AI proposed "
 "values for the characters on this site; the person who collected it then "
 "checked them. It describes; it does not identify."
+msgstr ""
+
+#: characters/templates/characters/example.html:11
+#: characters/templates/characters/example.html:65
+msgid "Try it with your own photos"
 msgstr ""
 
 #: characters/templates/characters/example.html:13
@@ -3013,7 +2960,7 @@ msgstr ""
 #: characters/templates/characters/home.html:30
 msgid ""
 "Try it with your own mushroom photos: an AI proposes character values and "
-"you check them. Complimentary while we test."
+"you check them. Free while we test, and for now no account is needed."
 msgstr ""
 
 #: characters/templates/characters/home.html:31
@@ -3585,7 +3532,10 @@ msgid ""
 "you add. All of this is private to you, except the decisions you choose to "
 "share (below); the site’s administrator, who runs the server, can access it. "
 "The photos are sent to Anthropic, whose AI describes them under Anthropic’s "
-"terms."
+"terms. Without an account (allowed for now), your descriptions are tied to "
+"this browser by a sign-in-style cookie for two weeks, and each description "
+"keeps a scrambled form of your IP address (not the address itself), only to "
+"count the five each visitor may make."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:28
@@ -3622,8 +3572,9 @@ msgid ""
 "Cookies: for signing in and security, for one-time notices on the next page, "
 "and to remember your choice of language and of common or scientific names, "
 "and that you chose “Hide for now” on the notice at the top of the page (30 "
-"days). No advertising, analytics or tracking cookies; no scripts or fonts "
-"from other companies."
+"days), and, if you describe photos without an account, which descriptions "
+"are yours. No advertising, analytics or tracking cookies; no scripts or "
+"fonts from other companies."
 msgstr ""
 
 #: characters/templates/characters/privacy.html:35
@@ -4124,59 +4075,61 @@ msgstr ""
 msgid "not used yet"
 msgstr ""
 
-#: characters/uploads.py:65
+#: characters/uploads.py:92
 msgid "Photo descriptions are not switched on."
 msgstr ""
 
-#: characters/uploads.py:68
+#: characters/uploads.py:96
+#, python-format
 msgid ""
-"You have had your complimentary descriptions. Thank you for testing; please "
-"tell us what you think."
+"You have had your %(n)d complimentary descriptions. Thank you for testing; "
+"please tell us what you think."
 msgstr ""
 
-#: characters/uploads.py:70
+#: characters/uploads.py:100
+#, python-format
 msgid ""
-"This month’s complimentary descriptions are used up. They return each month; "
-"please try again later."
+"This month’s complimentary descriptions are used up. They start again on "
+"%(date)s."
 msgstr ""
 
-#: characters/uploads.py:106
+#: characters/uploads.py:137
 msgid "Please tick the box first."
 msgstr ""
 
-#: characters/uploads.py:146
+#: characters/uploads.py:179
 msgid "Too many photos in the last hour. Please try again later."
 msgstr ""
 
-#: characters/uploads.py:151
+#: characters/uploads.py:184
 msgid "That photo could not be accepted."
 msgstr ""
 
-#: characters/uploads.py:155
+#: characters/uploads.py:188
 msgid "That file is not a photo we can read."
 msgstr ""
 
-#: characters/uploads.py:206
+#: characters/uploads.py:235
 msgid "Deleted: the photos and the description are gone."
 msgstr ""
 
-#: characters/uploads.py:214
+#: characters/uploads.py:243
 msgid "Saved. You can change it again at any time."
 msgstr ""
 
-#: characters/uploads.py:261
+#: characters/uploads.py:290
 msgid "Signing in to iNaturalist did not work. Please try again."
 msgstr ""
 
-#: characters/uploads.py:296
+#: characters/uploads.py:325
 msgid "Give the number or address of one of your iNaturalist observations."
 msgstr ""
 
-#: characters/uploads.py:298
+#: characters/uploads.py:327
 msgid "Tick each value you have checked and want to add. Nothing was posted."
 msgstr ""
 
-#: characters/uploads.py:300
+#: characters/uploads.py:329
 msgid "Please wait a minute before posting again."
 msgstr ""
 

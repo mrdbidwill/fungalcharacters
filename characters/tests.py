@@ -1035,8 +1035,7 @@ class PhotoJobTests(TestCase):
         from PIL import Image
         from .models import PhotoJob
         from .uploads import folder
-        self.assertContains(self.client.get("/describe/"), "Sign up to try it")
-        self.assertEqual(self.client.post("/describe/new/", {"agree": "on"}).status_code, 302)
+        self.assertContains(self.client.get("/describe/"), "For now, no account is needed.")
         self.client.force_login(contributor("ann"))
         self.assertEqual(self.client.post("/describe/new/").status_code, 400)       # box not ticked
         result = self.send().json()["result"]
@@ -1054,8 +1053,9 @@ class PhotoJobTests(TestCase):
             self.assertEqual(self.client.get(url).status_code, 404, url)
         self.assertEqual(self.client.post(result, {"action": "delete"}).status_code, 404)
         self.client.force_login(job.user)
-        self.send()
-        self.assertEqual(self.send().status_code, 400)                              # a third is refused
+        for _n in range(4):
+            self.send()
+        self.assertEqual(self.send().status_code, 400)                              # a sixth is refused
         self.client.post(result, {"action": "delete"})
         self.assertFalse(folder(job).exists())
         self.assertEqual(self.send().status_code, 400)                              # deleting does not reset the count
@@ -1064,11 +1064,35 @@ class PhotoJobTests(TestCase):
         from .describe import DescribeFailed
         from .models import PhotoJob
         self.client.force_login(contributor("fay"))
-        for _try in range(4):
+        for _try in range(PhotoJob.PER_PERSON + 2):
             self.assertEqual(self.send().status_code, 200)
             self.run_worker(side_effect=DescribeFailed("refusal", 0.2))
         self.assertEqual(self.send().status_code, 400)
-        self.assertEqual(sum(float(j.cost_usd) for j in PhotoJob.objects.all()), 0.8)
+        self.assertAlmostEqual(sum(float(j.cost_usd) for j in PhotoJob.objects.all()), 0.2 * (PhotoJob.PER_PERSON + 2))
+
+    def test_visitor_without_an_account(self):
+        """Will, 2026-12-03: anyone may describe, five per visitor; the browser holds the descriptions; signing in on
+        that browser moves them to the account."""
+        from django.test import Client
+        from .models import PhotoJob
+        result = self.send().json()["result"]
+        job = PhotoJob.objects.get()
+        self.assertIsNone(job.user)
+        self.assertEqual(len(job.visitor_key), 64)
+        self.run_worker()
+        self.assertContains(self.client.get(result), "Proposed by AI")
+        self.assertContains(self.client.get("/describe/"), result)                   # listed in this browser
+        other = Client()                                                             # another browser
+        for url in [result, result + "status/", result + "photo/1.jpg"]:
+            self.assertEqual(other.get(url).status_code, 404, url)
+        for _n in range(4):
+            self.send()
+        self.assertEqual(self.send().status_code, 400)                               # five per visitor
+        other.post("/describe/new/", {"agree": "on"})                                # same address, other browser:
+        self.assertEqual(other.post("/describe/new/", {"agree": "on"}).status_code, 400)   # still counted
+        ann = contributor("ann")
+        self.client.force_login(ann)
+        self.assertEqual(PhotoJob.objects.filter(user=ann).count(), PhotoJob.objects.exclude(status="uploading").count())
 
     def test_oversized_picture_refused(self):
         from django.core.files.uploadedfile import SimpleUploadedFile

@@ -1,6 +1,8 @@
-"""Visitors' own photo descriptions (Will, 2026-11-29): two complimentary descriptions per account, paused when the
-month's API credit is used up. The website only stores photos and queues; the worker (manage.py describe_worker),
+"""Visitors' own photo descriptions (Will, 2026-11-29): complimentary, PhotoJob.PER_PERSON each (5 since 2026-12-03),
+stopped when the month's API credit is used up until it renews. Open to visitors without an account for now
+(Will, 2026-12-03): their browser's session holds their descriptions, and a hash of their address counts them. The website only stores photos and queues; the worker (manage.py describe_worker),
 which alone holds the API key, does the describing."""
+import hashlib
 import io
 import shutil
 from datetime import timedelta
@@ -54,20 +56,49 @@ def credit_left(now=None):
     return spent + (pending + 1) * RESERVE_USD <= settings.DESCRIBE_MONTH_LIMIT_USD
 
 
-def used(user):
-    """Descriptions that count against the person's two: everything sent, except ones that failed on our side."""
-    return PhotoJob.objects.filter(user=user, status__in=[PhotoJob.QUEUED, PhotoJob.RUNNING, PhotoJob.DONE]).count()
+def visitor_key(request):
+    """The visitor's address hashed with the site's secret: counts a visitor's descriptions; the address is not kept."""
+    from allauth.core.internal.httpkit import get_client_ip
+    return hashlib.sha256((settings.SECRET_KEY + "describe:" + (get_client_ip(request) or "")).encode()).hexdigest()
 
 
-def unavailable(user):
+def counted(request):
+    """The descriptions that count against this person: their account's, or, without an account, their address's."""
+    if request.user.is_authenticated:
+        return PhotoJob.objects.filter(user=request.user)
+    return PhotoJob.objects.filter(visitor_key=visitor_key(request))
+
+
+def owned(request):
+    """What this person may open: their account's, or the ones made in this browser."""
+    if request.user.is_authenticated:
+        return PhotoJob.objects.filter(user=request.user)
+    return PhotoJob.objects.filter(user__isnull=True, pk__in=request.session.get("photo_jobs", []))
+
+
+def used(request):
+    """Descriptions that count: everything sent, except ones that failed on our side."""
+    return counted(request).filter(status__in=[PhotoJob.QUEUED, PhotoJob.RUNNING, PhotoJob.DONE]).count()
+
+
+def next_cycle(now=None):
+    start = cycle_start(now or timezone.now())
+    return (start.replace(day=1) + timedelta(days=32)).replace(day=settings.DESCRIBE_CREDIT_DAY)
+
+
+def unavailable(request):
     """Why this person cannot send photos now, in words for them; "" if they can."""
     if not settings.DESCRIBE_ENABLED:
         return _("Photo descriptions are not switched on.")
-    attempts = PhotoJob.objects.filter(user=user).exclude(status=PhotoJob.UPLOADING).exclude(problem="deleted").count()
-    if not user.is_superuser and (used(user) >= PhotoJob.PER_PERSON or attempts >= PhotoJob.PER_PERSON + EXTRA_ATTEMPTS):
-        return _("You have had your complimentary descriptions. Thank you for testing; please tell us what you think.")
+    attempts = counted(request).exclude(status=PhotoJob.UPLOADING).exclude(problem="deleted").count()
+    if not request.user.is_superuser and (used(request) >= PhotoJob.PER_PERSON
+                                          or attempts >= PhotoJob.PER_PERSON + EXTRA_ATTEMPTS):
+        return _("You have had your %(n)d complimentary descriptions. Thank you for testing; please tell us what you "
+                 "think.") % {"n": PhotoJob.PER_PERSON}
     if not credit_left():
-        return _("This month’s complimentary descriptions are used up. They return each month; please try again later.")
+        from django.utils.formats import date_format
+        return _("This month’s complimentary descriptions are used up. They start again on %(date)s.") % {
+            "date": date_format(next_cycle(), "j F")}
     return ""
 
 
@@ -91,25 +122,28 @@ def home(request):
         hidden = example.review.get("hidden_photos", [])
         thumb = next((p["number"] for p in example.data["photos"] if p["number"] not in hidden), None)
     return render(request, "characters/describe.html", {
-        "why_not": unavailable(user) if user.is_authenticated else "",
-        "jobs": PhotoJob.objects.filter(user=user, deleted=False).exclude(status=PhotoJob.UPLOADING) if user.is_authenticated else [],
+        "why_not": unavailable(request),
+        "jobs": owned(request).filter(deleted=False).exclude(status=PhotoJob.UPLOADING),
         "max_photos": PhotoJob.MAX_PHOTOS, "per_person": PhotoJob.PER_PERSON, "keep_days": PhotoJob.KEEP_DAYS,
+        "credit_day": settings.DESCRIBE_CREDIT_DAY,
         "example": example, "thumb": thumb,
     })
 
 
-@login_required
 @require_POST
 def new(request):
-    why = unavailable(request.user)
+    why = unavailable(request)
     if not why and not request.POST.get("agree"):
         why = _("Please tick the box first.")
     if why:
         return JsonResponse({"error": why}, status=400)
     with transaction.atomic():
-        for old in PhotoJob.objects.select_for_update().filter(user=request.user, status=PhotoJob.UPLOADING):
+        for old in owned(request).select_for_update().filter(status=PhotoJob.UPLOADING):
             old.delete()  # its files go with it (see models)
-    job = PhotoJob.objects.create(user=request.user)
+    signed_in = request.user.is_authenticated
+    job = PhotoJob.objects.create(user=request.user if signed_in else None, visitor_key=visitor_key(request))
+    if not signed_in:
+        request.session["photo_jobs"] = request.session.get("photo_jobs", []) + [job.pk]
     return JsonResponse({"upload": reverse("characters:describe_upload", args=[job.pk]),
                          "start": reverse("characters:describe_start", args=[job.pk])})
 
@@ -129,8 +163,8 @@ def clean_jpeg(upload):
     return out.getvalue()
 
 
-def _uploads_allowed(user):
-    key = f"uploads:{user.pk}"
+def _uploads_allowed(request):
+    key = f"uploads:{request.user.pk}" if request.user.is_authenticated else f"uploads:v:{visitor_key(request)[:32]}"
     cache.add(key, 0, timeout=3600)
     try:
         return cache.incr(key) <= UPLOADS_PER_HOUR
@@ -139,13 +173,12 @@ def _uploads_allowed(user):
         return True
 
 
-@login_required
 @require_POST
 def upload(request, pk):
-    if not _uploads_allowed(request.user):
+    if not _uploads_allowed(request):
         return JsonResponse({"error": _("Too many photos in the last hour. Please try again later.")}, status=429)
     with transaction.atomic():
-        job = get_object_or_404(PhotoJob.objects.select_for_update(), pk=pk, user=request.user, status=PhotoJob.UPLOADING)
+        job = get_object_or_404(owned(request).select_for_update(), pk=pk, status=PhotoJob.UPLOADING)
         photo = request.FILES.get("photo")
         if photo is None or photo.size > MAX_FILE_BYTES or job.n_photos >= PhotoJob.MAX_PHOTOS:
             return JsonResponse({"error": _("That photo could not be accepted.")}, status=400)
@@ -160,14 +193,13 @@ def upload(request, pk):
     return JsonResponse({"photos": job.n_photos})
 
 
-@login_required
 @require_POST
 def start(request, pk):
     with transaction.atomic():
         with connection.cursor() as cursor:  # released when the transaction ends
             cursor.execute("SELECT pg_advisory_xact_lock(%s)", [BUDGET_LOCK])
-        job = get_object_or_404(PhotoJob, pk=pk, user=request.user, status=PhotoJob.UPLOADING)
-        why = unavailable(request.user) or ("" if job.n_photos else _("Choose at least one photo."))
+        job = get_object_or_404(owned(request), pk=pk, status=PhotoJob.UPLOADING)
+        why = unavailable(request) or ("" if job.n_photos else _("Choose at least one photo."))
         if why:
             return JsonResponse({"error": why}, status=400)
         job.status = PhotoJob.QUEUED
@@ -176,15 +208,13 @@ def start(request, pk):
 
 
 def _own(request, pk):
-    return get_object_or_404(PhotoJob, pk=pk, user=request.user, deleted=False)
+    return get_object_or_404(owned(request), pk=pk, deleted=False)
 
 
-@login_required
 def status(request, pk):
     return JsonResponse({"status": _own(request, pk).status})
 
 
-@login_required
 def photo(request, pk, number):
     path = folder(_own(request, pk)) / f"{number}.jpg"
     if not path.is_file():
@@ -194,7 +224,6 @@ def photo(request, pk, number):
     return response
 
 
-@login_required
 def result(request, pk):
     from .examples import result_context
 
