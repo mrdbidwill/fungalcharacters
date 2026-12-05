@@ -10,3 +10,5 @@ polib==1.2.0
 psycopg[binary]==3.3.9
 rdflib==7.6.0
 whitenoise==6.12.0
+jsonschema==4.26.0
+openapi-spec-validator==0.9.0

@@ -4,10 +4,10 @@ from . import api, examples, hosted, report, suggestions, uploads, views
 
 
 class CodeConverter:
-    regex = r"FC[CV]\d{5,}"
+    regex = r"[Ff][Cc][CcVv]\d{5,}"   # any case (2026-12-05); the views get it in capitals
 
     def to_python(self, value):
-        return value
+        return value.upper()
 
     def to_url(self, value):
         return value
@@ -20,6 +20,7 @@ urlpatterns = [
     path("", views.home, name="home"),
     path("notice/hide/", views.hide_notice, name="hide_notice"),
     path("robots.txt", views.robots_txt, name="robots_txt"),
+    path("llms.txt", api.llms_txt, name="llms_txt"),
     path("BingSiteAuth.xml", views.bing_site_auth, name="bing_site_auth"),
     path("characters/", views.character_list, name="list"),
     path("characters/basic/form/", views.field_form, name="field_form"),
@@ -78,6 +79,8 @@ urlpatterns = [
     path("api/v1/characters/<code:code>", api.character, name="api_character"),
     path("api/v1/value-options/<code:code>", api.value_option, name="api_value_option"),
     path("api/v1/releases/", api.releases, name="api_releases"),
+    path("api/openapi.json", api.openapi, name="api_openapi"),
+    path("api/<path:rest>", api.not_found),               # every other /api/ address answers in JSON
     path("names/<slug:mode>/", views.set_name_mode, name="set_name_mode"),
     path("account/", views.account, name="account"),
     path("account/agree/", views.agree, name="agree"),

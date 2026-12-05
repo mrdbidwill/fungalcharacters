@@ -1,0 +1,9 @@
+{% load i18n %}{% if ai_files.openai %}{% url 'characters:download_file' release.version ai_files.tool as tool_url %}{% url 'characters:download_file' release.version ai_files.openai as openai_url %}
+<h3>{% translate "Using the tool" %}</h3>
+<ul>
+  <li>{% blocktranslate trimmed with tool=ai_files.tool %}Claude: <a href="{{ tool_url }}" download>{{ tool }}</a> as it is (name, description, <code>input_schema</code>).{% endblocktranslate %}</li>
+  <li>{% blocktranslate trimmed with openai=ai_files.openai %}OpenAI: <a href="{{ openai_url }}" download>{{ openai }}</a>, the same tool in OpenAI's function form (<code>parameters</code>).{% endblocktranslate %}</li>
+  <li>{% blocktranslate trimmed %}Gemini: pass the tool's <code>input_schema</code> as <code>parametersJsonSchema</code>.{% endblocktranslate %}</li>
+  <li>{% blocktranslate trimmed %}Sizes in mm are to be filled in only when a ruler or scale is visible in the photos. The optional <code>evidence</code> and <code>gaps</code> lists let the model say which photos show each value, how sure it is, and what the photos cannot show.{% endblocktranslate %}</li>
+</ul>
+{% endif %}

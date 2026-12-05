@@ -725,9 +725,9 @@ class RobotsTests(TestCase):
         r = self.client.get("/robots.txt")
         self.assertEqual(r["Content-Type"], "text/plain; charset=utf-8")
         body = r.content.decode()
-        for path in ["/accounts/", "/names/", "/review/", "/api/v1/", "/*/edit/"]:
+        for path in ["/accounts/", "/names/", "/review/", "/*/edit/"]:
             self.assertIn(f"Disallow: {path}", body)
-        for open_path in ["/characters/\n", "/id/", "/downloads/", "/api/\n"]:
+        for open_path in ["/characters/\n", "/id/", "/downloads/", "/api/\n", "/api/v1/"]:   # API open to AI tools (2026-12-05)
             self.assertNotIn(f"Disallow: {open_path}", body)
 
 

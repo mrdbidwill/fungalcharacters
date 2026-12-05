@@ -42,6 +42,9 @@ SDD 1.1 (XML), README.md and CHANGELOG.md (with what changed since the previous 
 - The flag is loaded on the server and `RELEASE_PHOTO_FLAG_AND_SCHEMA=1` is set (2026-12-01), so `make_release` writes
   `<stem>_schema.json` and `<stem>_photo_tool.json` with the release and adds the flag to the JSON and flat CSV.
   Admins correct the flag in the Django admin ("Photo access"); releases use the table.
+- From 1.6.0 (AI access fixes, 2026-12-05) also `<stem>_photo_tool_openai.json` (OpenAI's function form); value options
+  use `anyOf`; the tool holds the mm sizes (ruler only) and optional `evidence` and `gaps`. Before each release, the
+  tests in `characters/test_ai_access.py` must pass (they run with the others); add the three files to the GitHub release.
 
 ## Why the release file in migration 0001 stays 1.0.0
 Migration `characters/0001_initial` loads `data/releases/1.0.0/` into an empty database (a reset or a fresh server).

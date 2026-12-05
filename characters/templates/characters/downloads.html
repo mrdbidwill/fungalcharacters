@@ -37,6 +37,7 @@
 <div class="prose">
 <h2>{% translate "For AI tools and developers" %}</h2>
 <p>{% url 'characters:download_file' release.version ai_files.schema as schema_url %}{% url 'characters:download_file' release.version ai_files.tool as tool_url %}{% url 'characters:api_docs' as api_url %}{% blocktranslate trimmed with schema=ai_files.schema tool=ai_files.tool %}Two files in this release describe the characters for software. <a href="{{ schema_url }}" download>{{ schema }}</a> is a JSON Schema of one fungus description: every character under its permanent code (FCC#####), its value options under theirs (FCV#####), units, and what it takes to observe each character. <a href="{{ tool_url }}" download>{{ tool }}</a> is a tool definition holding only the characters a photo can show, so an AI model given photos fills in only those and answers in permanent codes. How to use them: <a href="{{ api_url }}">API</a>.{% endblocktranslate %}</p>
+{% include "characters/_using_the_tool.html" %}
 </div>
 {% endif %}
 <div class="prose">

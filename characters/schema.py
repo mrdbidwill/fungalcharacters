@@ -9,7 +9,13 @@ Built by script from a release's JSON file, never by hand, so every release can 
 
 Approved with the photo flag (Will, 2026-12-01); first published in release 1.4.0. `make_release` writes both files
 while settings.RELEASE_PHOTO_FLAG_AND_SCHEMA is on; `manage.py make_schema --release <version> --out <folder>` rebuilds
-them from a release's JSON file (a test checks that they match)."""
+them from a release's JSON file (a test checks that they match).
+
+From release 1.6.0 (AI access fixes, 2026-12-05; files of earlier releases are rebuilt exactly as they were):
+- value-option lists use anyOf, not oneOf (same meaning: the codes are unique, asserted here), which OpenAI accepts;
+- the tool also holds the lengths and widths in mm, to be filled in only when a ruler or scale is in the photos;
+- the tool takes optional `evidence` and `gaps`, with the field names of the site's own Describe feature;
+- <stem>_photo_tool_openai.json: the same tool in OpenAI's function shape."""
 import json
 from pathlib import Path
 
@@ -23,6 +29,16 @@ NO_NEGATIVE = {"mm", "µm", "g", "count", "per mm", "days", "%", "mg/g dry weigh
 SEVERAL = {"checkbox"}             # value types that take any number of value options
 ONLY_OPTIONS = {"radio", "checkbox", "drop_down"}  # value types whose value must be one of the options
 TOOL_NAME = "record_fungus_characters_from_photos"
+MM = "text_box_number_mm"
+RULER = "Only if a ruler or scale is visible in the photos; otherwise leave out."
+
+
+def _from_160(doc):
+    """Release 1.6.0 or later: the AI access fixes apply (see above)."""
+    try:
+        return tuple(int(x) for x in doc["version"].split(".")[:3]) >= (1, 6, 0)
+    except ValueError:      # e.g. a test's made-up version: the current shape
+        return True
 
 
 def _number(unit, minimum=True):
@@ -32,18 +48,21 @@ def _number(unit, minimum=True):
     return out
 
 
-def value_schema(c):
-    """The JSON Schema for one character's value."""
+def value_schema(c, any_of=True):
+    """The JSON Schema for one character's value. any_of=False: the shape of releases before 1.6.0 (oneOf)."""
     kind, unit = c["value_type"] or "", c["unit"]   # a character may have no value type (or a hidden one)
     options = [{"const": o["code"], "title": o["name"], **({"description": o["definition"]} if o["definition"] else {})}
                for o in c["value_options"]]
     if options:
-        one = {"oneOf": options}
+        codes = [o["const"] for o in options]
+        assert len(set(codes)) == len(codes), f"{c.get('code')}: a value option code twice"   # so anyOf == oneOf
+        one = {"anyOf" if any_of else "oneOf": options}
         if kind in SEVERAL:
             return {"type": "array", "items": one, "uniqueItems": True, "minItems": 1}
         if kind in ONLY_OPTIONS:
             return one
-        return {"anyOf": [one, {"type": "string", "description": "Free text, when none of the value options fits."}]}
+        free = {"type": "string", "description": "Free text, when none of the value options fits."}
+        return {"anyOf": options + [free]} if any_of else {"anyOf": [one, free]}
     if kind in BOOLEANS:
         return {"type": "string", "enum": BOOLEANS[kind]}
     if kind == "boolean_true_false":
@@ -59,11 +78,11 @@ def value_schema(c):
     return {"type": "string"}
 
 
-def character_schema(c, access):
+def character_schema(c, access, any_of=True, ruler=False):
     schema = {"title": c["name"]}
-    if c["definition"]:
-        schema["description"] = c["definition"]
-    schema.update(value_schema(c))
+    if c["definition"] or ruler:
+        schema["description"] = " ".join(x for x in (c["definition"], RULER if ruler else "") if x)
+    schema.update(value_schema(c, any_of))
     schema["x-code"] = c["code"]
     schema["x-id"] = f"{SITE}/id/{c['code']}"
     if c["scientific_name"] and c["scientific_name"] != c["name"]:
@@ -94,34 +113,79 @@ def build_schema(doc, access, proposal=False):
         "title": f"A description of one fungus, using Fungal Characters release {doc['version']}",
         "description": _about(doc, proposal),
         "type": "object",
-        "properties": {c["code"]: character_schema(c, access) for c in doc["characters"]},
+        "properties": {c["code"]: character_schema(c, access, _from_160(doc)) for c in doc["characters"]},
         "additionalProperties": False,
         "x-release": doc["version"],
         "x-observed-by-values": LABELS_EN,
     }
 
 
+def _measured_in_photos(c, access):
+    """A length or width in mm (not µm, not a weight) taken in the field: a ruler in the photo can show it."""
+    return c["value_type"] == MM and access.get(c["code"], {}).get("access") == "measurement"
+
+
+_ITEM = {"type": "object", "additionalProperties": False}
+EVIDENCE = {
+    "description": "Optional. For any value given: the photo numbers (1 = first photo) that show it, a short cue "
+                   "(what in the photo shows it), and confidence.",
+    "type": "array",
+    "items": {**_ITEM, "required": ["code"], "properties": {
+        "code": {"type": "string", "pattern": "^FCC[0-9]{5}$"},
+        "photos": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+        "cue": {"type": "string"},
+        "confidence": {"type": "string", "enum": ["clear", "uncertain"]}}}}
+GAPS = {
+    "description": "Optional. Characters these photos cannot show: the code, why, and what photo or observation "
+                   "would settle it.",
+    "type": "array",
+    "items": {**_ITEM, "required": ["code"], "properties": {
+        "code": {"type": "string", "pattern": "^FCC[0-9]{5}$"},
+        "why": {"type": "string"},
+        "photo_needed": {"type": "string"}}}}
+
+
 def build_photo_tool(doc, access, proposal=False):
-    """A tool definition (the shape used by Anthropic's and OpenAI's APIs: name, description, input schema) holding
-    only the characters a photo can show."""
-    properties = {c["code"]: character_schema(c, access) for c in doc["characters"]
-                  if access.get(c["code"], {}).get("access") == PHOTO}
+    """A tool definition (Anthropic's shape: name, description, input_schema) holding only the characters a photo
+    can show (from 1.6.0 also the mm sizes, for when a ruler is in the photos, and optional evidence and gaps)."""
+    new = _from_160(doc)
+    properties = {c["code"]: character_schema(c, access, new, ruler=new and _measured_in_photos(c, access))
+                  for c in doc["characters"]
+                  if access.get(c["code"], {}).get("access") == PHOTO or (new and _measured_in_photos(c, access))}
+    description = ("Record the characters of one fungus that its photos show. Fill in a character only if the "
+                   "photos clearly show it; leave it out otherwise. Never guess from what a species usually looks "
+                   "like. Use the value option codes given. ")
+    if new:
+        properties["evidence"] = EVIDENCE
+        properties["gaps"] = GAPS
+        description += ("Sizes in mm (x-unit mm) only if a ruler or scale is visible in the photos; otherwise leave "
+                        "them out. Optionally, list in evidence the photos, cue and confidence (clear or uncertain) "
+                        "behind each value, and in gaps the characters the photos cannot show and what would settle "
+                        "them. ")
     return {
         "name": TOOL_NAME,
-        "description": ("Record the characters of one fungus that its photos show. Fill in a character only if the "
-                        "photos clearly show it; leave it out otherwise. Never guess from what a species usually looks "
-                        "like. Use the value option codes given. " + _about(doc, proposal)),
+        "description": description + _about(doc, proposal),
         "input_schema": {"type": "object", "properties": properties, "additionalProperties": False},
     }
 
 
+def build_openai_tool(doc, access, proposal=False):
+    """The same tool in OpenAI's function shape (from 1.6.0). No "strict": strict needs every property required."""
+    tool = build_photo_tool(doc, access, proposal)
+    return {"type": "function", "function": {"name": tool["name"], "description": tool["description"],
+                                             "parameters": tool["input_schema"]}}
+
+
 def write(doc, access, out_dir, proposal=False):
-    """Write both files; returns their paths."""
+    """Write the files (two, or three from 1.6.0); returns their paths."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = f"fungal_characters_v{doc['version']}"
-    paths = (out_dir / f"{stem}_schema.json", out_dir / f"{stem}_photo_tool.json")
-    for path, content in zip(paths, (build_schema(doc, access, proposal), build_photo_tool(doc, access, proposal))):
+    files = [(f"{stem}_schema.json", build_schema), (f"{stem}_photo_tool.json", build_photo_tool)]
+    if _from_160(doc):
+        files.append((f"{stem}_photo_tool_openai.json", build_openai_tool))
+    paths = [out_dir / name for name, _ in files]
+    for path, content in zip(paths, (build(doc, access, proposal) for _, build in files)):
         path.write_text(json.dumps(content, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return paths
 

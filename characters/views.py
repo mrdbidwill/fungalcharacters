@@ -244,6 +244,7 @@ DOWNLOAD_KINDS = [
     ("csv/values_flat.csv", gettext_lazy("CSV: value options"), gettext_lazy("One row per value option (called “values” in this release).")),
     ("_schema.json", gettext_lazy("JSON Schema for AI tools"), gettext_lazy("Every character with its permanent code, value options, unit, and what it takes to observe it.")),
     ("_photo_tool.json", gettext_lazy("Tool definition for AI vision"), gettext_lazy("Only the characters a photo can show, ready to give to an AI model as a tool.")),
+    ("_photo_tool_openai.json", gettext_lazy("Tool definition for AI vision (OpenAI form)"), gettext_lazy("The same tool in the form OpenAI's models accept.")),
     (".json", "JSON", gettext_lazy("For programmers.")),
     ("_postgresql.sql", gettext_lazy("SQL for PostgreSQL 16/17"), gettext_lazy("Creates the tables and loads all data.")),
     (".sql", gettext_lazy("SQL for MySQL 8"), gettext_lazy("Creates the tables and loads all data.")),
@@ -314,7 +315,10 @@ def ai_files(release, main=None):
     names = [f["name"] for f in main] if main is not None else list(release_files(release.version))
     found = {"schema": next((n for n in names if n.endswith("_schema.json")), None),
              "tool": next((n for n in names if n.endswith("_photo_tool.json")), None)}
-    return found if found["schema"] and found["tool"] else {}
+    if not (found["schema"] and found["tool"]):
+        return {}
+    found["openai"] = next((n for n in names if n.endswith("_photo_tool_openai.json")), None)   # from 1.6.0
+    return found
 
 
 def download_file(request, version, name):
@@ -462,6 +466,8 @@ def feedback(request):
 
 
 def by_code(request, code):
+    if request.path != f"/id/{code}":            # fcc00082 → FCC00082: one address per item (2026-12-05)
+        return redirect(f"/id/{code}", permanent=True)
     model, obj = find_code(code)
     if obj is None:
         retired = model.history.filter(code=code).order_by("-history_date").first()
@@ -1121,8 +1127,9 @@ def api_docs(request):
 
 
 ROBOTS_TXT = """# fungalcharacters.org — everything people read is open to crawlers.
-# Please skip sign-in and account pages, edit forms and switches, report forms and the raw API
-# (programs: see https://fungalcharacters.org/api/ ; complete copies: https://fungalcharacters.org/downloads/).
+# Please skip sign-in and account pages, edit forms and switches, and report forms.
+# Programs and AI tools are welcome to the API: https://fungalcharacters.org/api/ (fair use: 120 requests a minute);
+# complete copies: https://fungalcharacters.org/downloads/ ; summary for AI tools: https://fungalcharacters.org/llms.txt
 User-agent: *
 Disallow: /accounts/
 Disallow: /account/
@@ -1132,7 +1139,6 @@ Disallow: /names/
 Disallow: /review/
 Disallow: /feedback/
 Disallow: /hide/
-Disallow: /api/v1/
 Disallow: /characters/new/
 Disallow: /value-types/new/
 Disallow: /sources/new/

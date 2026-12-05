@@ -417,7 +417,8 @@ def compare(prev_json, doc):
 
 
 SCHEMA_ROWS = """| fungal_characters_v{version}_schema.json | AI tools and developers: JSON Schema of one description (codes, value options, units, what each character needs to be observed) |
-| fungal_characters_v{version}_photo_tool.json | AI vision tools: a tool definition with only the characters visible in photos |
+| fungal_characters_v{version}_photo_tool.json | AI vision tools: a tool definition with only the characters visible in photos (Claude's form, input_schema) |
+| fungal_characters_v{version}_photo_tool_openai.json | The same tool in OpenAI's function form (parameters); for Gemini, pass the schema as parametersJsonSchema |
 """
 
 
