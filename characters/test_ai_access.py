@@ -315,10 +315,12 @@ class LiveTests(TestCase):
         with open(settings.ANTHROPIC_KEY_FILE, encoding="utf-8") as f:
             client = anthropic.Anthropic(api_key=f.read().strip())
         content = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": d}}
-                   for d in _photo_blocks()] + [{"type": "text", "text": "Record what these photos of one fungus show."}]
-        msg = client.messages.create(model=MODEL, max_tokens=8000, tools=[tool],
-                                     tool_choice={"type": "tool", "name": tool["name"]},
+                   for d in _photo_blocks()] + [{"type": "text", "text": f"Use the {tool['name']} tool to record what "
+                                                                          "these photos of one fungus show."}]
+        # Current Claude models refuse a forced tool_choice ("tool"/"any"): ask for the tool instead (2026-12-05).
+        msg = client.messages.create(model=MODEL, max_tokens=16000, tools=[tool], tool_choice={"type": "auto"},
                                      messages=[{"role": "user", "content": content}])
+        self.assertEqual(msg.stop_reason, "tool_use")
         answer = next(b.input for b in msg.content if b.type == "tool_use")
         v = Draft202012Validator(tool["input_schema"])
         self.assertTrue(v.is_valid(answer), [e.message for e in v.iter_errors(answer)][:5])

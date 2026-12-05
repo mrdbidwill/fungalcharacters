@@ -305,7 +305,8 @@ def llms_txt(request):
     if files:
         base = f"https://fungalcharacters.org/downloads/{release.version}/"
         lines += ["", f"## Tool files for describing a fungus from photos (release {release.version})",
-                  f"- [Claude tool definition (input_schema)]({base}{files['tool']})"]
+                  f"- [Claude tool definition (input_schema)]({base}{files['tool']}): use tool_choice auto and ask "
+                  "for the tool by name; current Claude models refuse a forced tool_choice"]
         if files.get("openai"):
             lines.append(f"- [OpenAI function definition (parameters)]({base}{files['openai']})")
         lines += [f"- [JSON Schema of a full description]({base}{files['schema']})",
