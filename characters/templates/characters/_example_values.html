@@ -3,9 +3,9 @@
   <thead role="rowgroup"><tr role="row"><th role="columnheader">{% translate "Character" %}</th><th role="columnheader">{{ h_ai }}</th><th role="columnheader">{{ h_photos }}</th><th role="columnheader">{{ h_cue }}</th><th role="columnheader">{{ h_mine }}</th></tr></thead>
   <tbody role="rowgroup">
   {% for v in rows %}
-    <tr role="row">
+    <tr role="row"{% if v.confidence == "uncertain" %} class="is-uncertain"{% endif %}>
       <td role="cell" class="name"><a href="{{ v.character.get_absolute_url }}">{{ v.character.name }}</a></td>
-      <td role="cell" data-label="{{ h_ai }}">{% if v.decision %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="muted">({% translate "uncertain" %})</span>{% endif %}</td>
+      <td role="cell" data-label="{{ h_ai }}">{% if v.decision %}<del lang="en">{{ v.text }}</del>{% else %}<span lang="en">{{ v.text }}</span>{% endif %}{% if v.confidence == "uncertain" %} <span class="uncertain">{% translate "uncertain" %}</span>{% endif %}</td>
       <td role="cell" data-label="{{ h_photos }}" class="photos">{% include "characters/_photo_links.html" with numbers=v.photos %}</td>
       <td role="cell" data-label="{{ h_cue }}" lang="en">{{ v.cue }}</td>
       <td role="cell" data-label="{{ h_mine }}">

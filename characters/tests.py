@@ -2099,3 +2099,21 @@ class SearchTests(TestCase):
         empty = self.client.get("/characters/?q=zzzzqq")
         self.assertContains(empty, "No character matches")
         self.assertContains(empty, "lamellae for gills")
+
+
+class UncertainValuesTests(TestCase):
+    """Values the AI was unsure of are counted and marked, to be checked first (2026-12-05)."""
+
+    def test_counted_per_part_and_marked(self):
+        from django.contrib.auth.models import AnonymousUser
+        from .examples import result_context
+        draft = {"photos": [], "suggestions": [], "gaps": [],
+                 "values": [{"code": "FCC00082", "values": ["Adnate"], "photos": [1], "cue": "", "confidence": "uncertain"},
+                            {"code": "FCC00023", "values": ["brown"], "photos": [1], "cue": "", "confidence": "clear"}]}
+        ctx = result_context(AnonymousUser(), draft, {})
+        self.assertEqual(ctx["n_uncertain"], 1)
+        self.assertEqual(sum(p["uncertain"] for p in ctx["parts"]), 1)
+        from django.template.loader import render_to_string
+        html = render_to_string("characters/_example_values.html", {"rows": ctx["parts"][0]["rows"] + ctx["parts"][-1]["rows"]})
+        self.assertIn('class="is-uncertain"', html)
+        self.assertIn('<span class="uncertain">uncertain</span>', html)

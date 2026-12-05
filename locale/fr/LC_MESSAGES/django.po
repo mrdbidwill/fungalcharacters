@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 21:51+0000\n"
+"POT-Creation-Date: 2026-12-05 23:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,24 +23,24 @@ msgstr ""
 msgid "Other"
 msgstr ""
 
-#: characters/examples.py:112
+#: characters/examples.py:114
 msgid "Unpublished. Only you can see it."
 msgstr ""
 
-#: characters/examples.py:119
+#: characters/examples.py:121
 msgid "Saved. The page is public, so the change shows at once."
 msgstr ""
 
-#: characters/examples.py:121
+#: characters/examples.py:123
 msgid "Saved, not published: first tick that you checked every value."
 msgstr ""
 
-#: characters/examples.py:124
+#: characters/examples.py:126
 msgid "Published."
 msgstr ""
 
-#: characters/examples.py:126
-#: characters/templates/characters/describe_result.html:44
+#: characters/examples.py:128
+#: characters/templates/characters/describe_result.html:45
 #: characters/templates/characters/example.html:48 characters/views.py:141
 msgid "Saved."
 msgstr ""
@@ -782,6 +782,7 @@ msgid "Character"
 msgstr ""
 
 #: characters/templates/characters/_example_values.html:8
+#: characters/templates/characters/describe_result.html:27
 msgid "uncertain"
 msgstr ""
 
@@ -856,7 +857,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/_hard.html:2
-#: characters/templates/characters/describe_result.html:71
+#: characters/templates/characters/describe_result.html:72
 msgid "Tell us what would help"
 msgstr ""
 
@@ -1799,7 +1800,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: characters/templates/characters/confirm_delete.html:15
-#: characters/templates/characters/describe_result.html:67
+#: characters/templates/characters/describe_result.html:68
 #: characters/templates/characters/detail.html:17
 #: characters/templates/characters/detail.html:55
 #: characters/templates/characters/source_detail.html:11
@@ -2052,99 +2053,111 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/describe_result.html:27
+#, python-format
+msgid "The AI was unsure of %(n)s value; check it first."
+msgid_plural "The AI was unsure of %(n)s values; check those first."
+msgstr[0] ""
+msgstr[1] ""
+
+#: characters/templates/characters/describe_result.html:28
 msgid ""
 "Grouped by part of the mushroom. Close a part when you are done with it; it "
 "stays closed when you come back."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:28
+#: characters/templates/characters/describe_result.html:29
 msgid "Expand all parts"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:28
+#: characters/templates/characters/describe_result.html:29
 msgid "Collapse all parts"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:31
+#: characters/templates/characters/describe_result.html:32
 #, python-format
 msgid "values: %(n)s; your changes: %(changed)s"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:35
+#: characters/templates/characters/describe_result.html:32
+#, python-format
+msgid "uncertain: %(u)s"
+msgstr ""
+
+#: characters/templates/characters/describe_result.html:36
 msgid "What the photos could not show"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:37
+#: characters/templates/characters/describe_result.html:38
 msgid "Characters the list may be missing"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:39
+#: characters/templates/characters/describe_result.html:40
 msgid "Your review"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:40
+#: characters/templates/characters/describe_result.html:41
 msgid "A careful review takes time. You can save now and return later."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:41
+#: characters/templates/characters/describe_result.html:42
 msgid "I have reviewed every value carefully"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:42
+#: characters/templates/characters/describe_result.html:43
 msgid "Share my decisions to help improve the characters"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:43
+#: characters/templates/characters/describe_result.html:44
 msgid ""
 "Shared: what the AI proposed, what you changed, removed or added (including "
 "your own words), and the suggested characters. Not your photos or your name. "
 "To stop sharing, untick and save."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:44
+#: characters/templates/characters/describe_result.html:45
 #: characters/templates/characters/example.html:48
 #: characters/templates/characters/form.html:30
 #: characters/templates/characters/translate.html:41
 msgid "Save"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:46
+#: characters/templates/characters/describe_result.html:47
 msgid "Your finished description"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:47
+#: characters/templates/characters/describe_result.html:48
 msgid "Text to copy. It shows what was last saved."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:50
+#: characters/templates/characters/describe_result.html:51
 msgid "Add it to iNaturalist or Mushroom Observer"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:52
+#: characters/templates/characters/describe_result.html:53
 msgid ""
 "First check every value, tick “I have reviewed every value carefully” and "
 "save. The notes appear here after that."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:55
+#: characters/templates/characters/describe_result.html:56
 msgid ""
 "Copy these into the notes of your own observation. Only the values as you "
 "have checked them are included."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:56
+#: characters/templates/characters/describe_result.html:57
 msgid "Notes for iNaturalist"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:58
+#: characters/templates/characters/describe_result.html:59
 msgid "Notes for Mushroom Observer (character names link to their definitions)"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:62
+#: characters/templates/characters/describe_result.html:63
 msgid "Add the checked values to one of your iNaturalist observations"
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:68
+#: characters/templates/characters/describe_result.html:69
 #, python-format
 msgid ""
 "Photos are deleted after %(keep_days)s days. Deleting now removes the photos "
@@ -2152,7 +2165,7 @@ msgid ""
 "to 30 days, and it does not recall what was already sent to Anthropic."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:69
+#: characters/templates/characters/describe_result.html:70
 msgid "Delete these photos and this description"
 msgstr ""
 

@@ -270,6 +270,10 @@ details.editor label, details.editor fieldset.plain label { display: block; font
 
 /* ---------- reviewing a description (phones first, Will 2026-11-29) ---------- */
 td.photos a, td.photos span { display: inline-block; white-space: nowrap; margin-inline-end: .5rem; }
+/* Values the AI was unsure of stand out, in words as well as colour (2026-12-05). */
+.uncertain { display: inline-block; background: var(--warn-bg); color: var(--text); border: 1px solid var(--focus);
+  border-radius: 6px; padding: 0 .4rem; font-size: .85em; font-weight: 700; white-space: nowrap; }
+table.cards tr.is-uncertain td:first-child { box-shadow: inset 4px 0 0 var(--focus); }
 .savebar { position: sticky; bottom: 0; z-index: 5; display: flex; gap: 1rem; align-items: center; background: var(--surface);
   border-top: 2px solid var(--primary); padding: .5rem .75rem; margin: 1rem 0; }
 html:has(.savebar) { scroll-padding-bottom: 5rem; }  /* the bar never covers what has focus */
@@ -284,6 +288,10 @@ html:has(.savebar) { scroll-padding-bottom: 5rem; }  /* the bar never covers wha
   table.cards td { border: 0; padding: .25rem .75rem; }
   table.cards td.name { font-size: 1.15rem; font-weight: 700; }
   table.cards td[data-label]::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 700; color: var(--muted); }
+  /* Shorter cards: the label sits beside a short value instead of above it (2026-12-05). */
+  table.cards td[data-label]:not(.photos)::before { display: inline; margin-inline-end: .4rem; }
+  table.cards tr.is-uncertain { border-inline-start: 6px solid var(--focus); }
+  table.cards tr.is-uncertain td:first-child { box-shadow: none; }
   td.photos a { padding: .5rem .75rem; border: 2px solid var(--primary); border-radius: 6px; margin-bottom: .25rem; }
   .editor summary { padding: .6rem 0; }
   details.editor label { min-height: 2.75rem; }

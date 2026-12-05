@@ -24,11 +24,12 @@
   <div class="reviewing" data-close="{% translate "Close" %}">
   <h2>{% blocktranslate trimmed with n=n_values %}Proposed values ({{ n }}){% endblocktranslate %}</h2>
   <p>{% translate "Open “Change” beside any value to correct or remove it, and add what you observed yourself further down. Save. You can come back and change it again at any time; the AI’s proposal stays visible." %}</p>
+  {% if n_uncertain %}<p><span class="uncertain">{% translate "uncertain" %}</span> {% blocktranslate trimmed count n=n_uncertain %}The AI was unsure of {{ n }} value; check it first.{% plural %}The AI was unsure of {{ n }} values; check those first.{% endblocktranslate %}</p>{% endif %}
   <p>{% translate "Grouped by part of the mushroom. Close a part when you are done with it; it stays closed when you come back." %}</p>
   <div class="expand-all no-print" data-target="details.part" data-open="{% translate "Expand all parts" %}" data-close="{% translate "Collapse all parts" %}"></div>
   {% for part in parts %}
   <details class="part" open data-part="{{ part.name }}">
-    <summary><h3>{{ part.name }}</h3> <span class="muted">{% blocktranslate trimmed with n=part.n changed=part.changed %}values: {{ n }}; your changes: {{ changed }}{% endblocktranslate %}</span></summary>
+    <summary><h3>{{ part.name }}</h3> <span class="muted">{% blocktranslate trimmed with n=part.n changed=part.changed %}values: {{ n }}; your changes: {{ changed }}{% endblocktranslate %}{% if part.uncertain %}; {% blocktranslate trimmed with u=part.uncertain %}uncertain: {{ u }}{% endblocktranslate %}{% endif %}</span></summary>
     {% include "characters/_example_values.html" with rows=part.rows admin=True mine=True %}
   </details>
   {% endfor %}

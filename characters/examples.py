@@ -74,8 +74,10 @@ def result_context(user, draft, review, status="NOT yet reviewed by the collecto
     for v in values:
         parts.setdefault(v["character"].part.name if v["character"].part else _("Other"), []).append(v)
     return {
-        "parts": [{"name": name, "rows": rows, "n": len(rows), "changed": sum(bool(r["decision"]) for r in rows)}
+        "parts": [{"name": name, "rows": rows, "n": len(rows), "changed": sum(bool(r["decision"]) for r in rows),
+                   "uncertain": sum(r.get("confidence") == "uncertain" for r in rows)}
                   for name, rows in parts.items()],
+        "n_uncertain": sum(v.get("confidence") == "uncertain" for v in values),   # to check first (2026-12-05)
         "basic_values": [v for v in values if v["basic"]], "other_values": [v for v in values if not v["basic"]],
         "gaps": gaps, "suggestions": draft["suggestions"], "n_values": len(values), "n_changed": counts["change"],
         "n_removed": counts["remove"], "n_added": counts["added"], "description_text": text,
