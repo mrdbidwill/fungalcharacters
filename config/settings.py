@@ -100,7 +100,8 @@ SITE_URL = "https://fungalcharacters.org"
 BING_SITE_VERIFICATION = "0C05660B5F5CD5F88D6752F9599D14B0"
 # Zenodo DOIs of the data releases (docs/RELEASING.md, step 6): version -> DOI.
 RELEASE_DOIS = {"1.1.0": "10.5281/zenodo.24591614", "1.2.0": "10.5281/zenodo.24655972", "1.3.0": "10.5281/zenodo.24657256",
-                "1.4.0": "10.5281/zenodo.24723877", "1.5.0": "10.5281/zenodo.24732736"}
+                "1.4.0": "10.5281/zenodo.24723877", "1.5.0": "10.5281/zenodo.24732736",
+                "1.6.0": "10.5281/zenodo.24876542"}
 # Zenodo concept DOI: always resolves to the newest release (cite this for "the dataset").
 DATA_CONCEPT_DOI = "10.5281/zenodo.24591613"
 LOCALE_PATHS = [BASE_DIR / "locale"]

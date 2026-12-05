@@ -241,3 +241,4 @@ Will chose to do both tasks that reverse earlier decisions ("Yes, do both").
 - Seven tool characters without a definition are listed in data/definitions/QUEUE.md for the verified definitions workflow; no definitions written.
 - Tests: characters/test_ai_access.py repeats the outside test's checks and each fix's "done when". Its live tests send the tool and the CC0 example photos (396922066) to Claude (when settings.ANTHROPIC_KEY_FILE exists) or OpenAI (when OPENAI_API_KEY is set) and validate the answer; otherwise skipped. jsonschema and openapi-spec-validator added to requirements.
 - Phones: long code (the API example address) wraps instead of widening the API page (an older bug found in the check).
+- Release 1.6.0 (2026-12-05, "AI access fixes"): GitHub data-v1.6.0, DOI 10.5281/zenodo.24876542.
