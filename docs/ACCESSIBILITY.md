@@ -43,6 +43,8 @@ light and dark.
 2026-12-01 (review fixes): Home, characters list, a character page, Value types, Languages, Recent changes, Sources:
 **0 violations**, light and dark. Phone menu checked at 390 px: header 124 px closed, "Menu" opens all links with
 aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
+2026-12-05 (AI access fixes, release 1.6.0): API and Downloads with "Using the tool", Help, Home: **0 violations**,
+light and dark (local and live); the API page no longer scrolls sideways at 390 px (long code now wraps).
 2026-12-01 (recognized experts): Sources, a source page with the "Unpublished work" note, Add a source (signed in):
 **0 violations**, light and dark.
 2026-12-01 (definition sources): two character pages, a source page with its definitions list, All on one page:
