@@ -16,7 +16,7 @@ from django.core.cache import cache
 from django.test import TestCase
 from jsonschema import Draft202012Validator
 
-from .schema import build_openai_tool, build_photo_tool, build_schema, release_access, release_doc
+from .schema import RULER, build_openai_tool, build_photo_tool, build_schema, release_access, release_doc
 
 RELEASES = settings.BASE_DIR / "data" / "releases"
 PHOTOS = settings.BASE_DIR / "data" / "examples" / "396922066"
@@ -156,6 +156,19 @@ class ToolFileTests(TestCase):
         self.assertIn("ruler", self.new_tool["description"])
         self.assertTrue(Draft202012Validator(self.new_tool["input_schema"]).is_valid({"FCC00019": 62}))
         self.assertFalse(Draft202012Validator(self.new_tool["input_schema"]).is_valid({"FCC00019": -1}))
+
+    def test_ruler_sentence_follows_a_full_stop(self):
+        """From 1.7.0 the ruler sentence never runs on from a definition without a full stop (Will, 2026-12-05);
+        release 1.6.0's files stay as published."""
+        doc = copy.deepcopy(self.doc)
+        doc["version"] = "1.7.0"
+        props = build_photo_tool(doc, self.access)["input_schema"]["properties"]
+        self.assertTrue(props["FCC00019"]["description"].endswith("pileus/pilei. " + RULER))
+        self.assertTrue(props["FCC00145"]["description"].endswith("disc). " + RULER))
+        self.assertTrue(props["FCC00021"]["description"].endswith("cap. " + RULER))      # no second full stop
+        for code, p in props.items():
+            if RULER in p.get("description", ""):
+                self.assertNotRegex(p["description"], r"[^.!?] Only if a ruler", code)
 
     # Task 4: evidence and gaps
     def test_evidence_and_gaps(self):

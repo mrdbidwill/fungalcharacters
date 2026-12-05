@@ -33,12 +33,23 @@ MM = "text_box_number_mm"
 RULER = "Only if a ruler or scale is visible in the photos; otherwise leave out."
 
 
+def _from(doc, version):
+    """The release is this version or later. A made-up version (e.g. in a test) counts as the newest."""
+    try:
+        return tuple(int(x) for x in doc["version"].split(".")[:3]) >= version
+    except ValueError:
+        return True
+
+
 def _from_160(doc):
     """Release 1.6.0 or later: the AI access fixes apply (see above)."""
-    try:
-        return tuple(int(x) for x in doc["version"].split(".")[:3]) >= (1, 6, 0)
-    except ValueError:      # e.g. a test's made-up version: the current shape
-        return True
+    return _from(doc, (1, 6, 0))
+
+
+def _sentence(text):
+    """Text ending in a full stop, so a following sentence does not run on (from 1.7.0; Will, 2026-12-05)."""
+    text = text.rstrip()
+    return text if text.endswith((".", "!", "?")) else text + "."
 
 
 def _number(unit, minimum=True):
@@ -78,10 +89,11 @@ def value_schema(c, any_of=True):
     return {"type": "string"}
 
 
-def character_schema(c, access, any_of=True, ruler=False):
+def character_schema(c, access, any_of=True, ruler=False, stop=False):
     schema = {"title": c["name"]}
     if c["definition"] or ruler:
-        schema["description"] = " ".join(x for x in (c["definition"], RULER if ruler else "") if x)
+        definition = _sentence(c["definition"]) if stop and ruler and c["definition"] else c["definition"]
+        schema["description"] = " ".join(x for x in (definition, RULER if ruler else "") if x)
     schema.update(value_schema(c, any_of))
     schema["x-code"] = c["code"]
     schema["x-id"] = f"{SITE}/id/{c['code']}"
@@ -149,7 +161,8 @@ def build_photo_tool(doc, access, proposal=False):
     """A tool definition (Anthropic's shape: name, description, input_schema) holding only the characters a photo
     can show (from 1.6.0 also the mm sizes, for when a ruler is in the photos, and optional evidence and gaps)."""
     new = _from_160(doc)
-    properties = {c["code"]: character_schema(c, access, new, ruler=new and _measured_in_photos(c, access))
+    properties = {c["code"]: character_schema(c, access, new, ruler=new and _measured_in_photos(c, access),
+                                              stop=_from(doc, (1, 7, 0)))
                   for c in doc["characters"]
                   if access.get(c["code"], {}).get("access") == PHOTO or (new and _measured_in_photos(c, access))}
     description = ("Record the characters of one fungus that its photos show. Fill in a character only if the "
