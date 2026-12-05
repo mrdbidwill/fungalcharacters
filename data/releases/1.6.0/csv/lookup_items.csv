@@ -1,0 +1,565 @@
+﻿id,code,mr_character_id,name,description,comments,source_data_id,created_at,updated_at
+27,FCV00027,12,None,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+28,FCV00028,12,Low,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+29,FCV00029,12,Moderate,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+30,FCV00030,12,High,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+31,FCV00031,13,Button,"The earliest stage, while still very young.",,1,2026-11-25T00:00:00,2026-11-29T16:42:08.281106
+32,FCV00032,13,Young,Past the button stage but not yet fully expanded or mature.,,1,2026-11-25T00:00:00,2026-12-01T21:05:02.654542
+33,FCV00033,13,Mature,"Fully developed, with the cap expanded and spores being produced.",,1,2026-11-25T00:00:00,2026-12-01T21:05:02.672953
+34,FCV00034,13,Past Prime,"Older than mature: fading, decaying or losing features, and no longer producing spores.",,1,2026-11-25T00:00:00,2026-12-01T21:05:02.700545
+35,FCV00035,14,Not Toxic,,,2,2026-11-25T00:00:00,2026-11-25T00:00:00
+36,FCV00036,14,Toxic,,,2,2026-11-25T00:00:00,2026-11-25T00:00:00
+37,FCV00037,15,Gregarious,growing in a group,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+38,FCV00038,15,Solitary,"A growth habit: fruit bodies appear one at a time, apart from one another.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.529634
+39,FCV00039,15,Caespitose,"clustered, not joined",,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+40,FCV00040,15,Connate,fused at base,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+41,FCV00041,15,Imbricate,overlapping,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+42,FCV00042,15,Troops,"Several fruit bodies growing loosely near one another, not packed into clusters.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.550468
+43,FCV00043,15,Rings,Growing in a circle or arc (a fairy ring).,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.573426
+44,FCV00044,15,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+45,FCV00045,15,"Single, solitary",Only a single fruit body was found at the site.,,5,2026-11-25T00:00:00,2026-12-01T21:05:02.591901
+46,FCV00046,15,Scattered (1-2 feet apart),"Growing singly but spread over an area, about 30 to 60 cm (1 to 2 feet) apart.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.606998
+47,FCV00047,15,In troops or rings,Growing either in a loose group (troop) or in a circle or arc (ring).,,5,2026-11-25T00:00:00,2026-12-01T21:05:02.620740
+48,FCV00048,16,Convex,evenly rounded,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+49,FCV00049,16,Hemispherical,From XDE,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+50,FCV00050,16,Spherical,Round like a ball.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.730961
+51,FCV00051,16,Ovoid,egg,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+52,FCV00052,16,Conical,"Shaped like a cone, often taller than wide and pointed.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.744508
+53,FCV00053,16,Cylindric,bullet,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+54,FCV00054,16,Flat,"Level across the top, with no rise or dip.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.758440
+55,FCV00055,16,Depressed,The central part of the cap is broadly sunken below the surface around it.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.345553
+56,FCV00056,16,Funnel-Shaped,"Shaped like a funnel: deeply sunken in the center, rising to the edge.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.769759
+57,FCV00057,16,Campanulate,bell-shaped.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+58,FCV00058,16,Cuspidate,"Rising to a sharp, pointed peak at the center.",,56,2026-11-25T00:00:00,2026-11-29T15:57:54.367638
+59,FCV00059,16,Umbonate,w/bump,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+60,FCV00060,16,Papillate,w/nipple,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+61,FCV00061,16,Umbilicate,"Having a small pit at the center, shaped like a navel.",,56,2026-11-25T00:00:00,2026-11-29T15:57:54.381112
+62,FCV00062,16,Uplifted,From XDE,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+63,FCV00063,16,Parabolic,half-egg,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+64,FCV00064,16,Pulvinate,cushion,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+65,FCV00065,16,Plane,flat,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+66,FCV00066,16,Infundibuliform,funnel-shaped,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+67,FCV00067,16,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+68,FCV00068,16,Conic,Shaped like a cone.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.299344
+69,FCV00069,16,Conchate,Shaped like a sea shell.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.325242
+70,FCV00070,17,Petaloid,Shaped like a petal.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.352462
+71,FCV00071,17,Spathulate,"Shaped like a spatula: broad and rounded at the end, narrowing toward the attachment.",,5,2026-11-25T00:00:00,2026-11-29T16:42:08.371579
+72,FCV00072,17,Dimidiate,Semicircular in outline.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.391915
+73,FCV00073,17,Flabelliform,Shaped like an open fan.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.407979
+74,FCV00074,31,Dry,"Not sticky, slimy or wet to the touch.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.177079
+75,FCV00075,31,Moist,Slightly damp to the touch but not sticky.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.188513
+76,FCV00076,31,Glutinous,slimy,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+77,FCV00077,31,Gelatinous,"Covered with a clear, jelly-like layer.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.198248
+78,FCV00078,31,Viscid,"Sticky or tacky to the touch, especially when moist.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.209435
+79,FCV00079,31,Subviscid,Slightly sticky; only faintly tacky when moist.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.220933
+80,FCV00080,31,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+81,FCV00081,31,Lubricous (greasy),"Slippery or greasy to the touch, with little or no slime.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.230837
+82,FCV00082,34,None,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+83,FCV00083,34,Indented,"The cap center is pressed in, forming a hollow.",,56,2026-11-25T00:00:00,2026-12-01T22:10:02.309731
+84,FCV00084,34,Nearly perforated,The central hollow is so deep that the cap is almost pierced through.,,56,2026-11-25T00:00:00,2026-12-01T22:10:02.326120
+85,FCV00085,34,Perforated,"The cap center is pierced right through, leaving an opening.",,56,2026-11-25T00:00:00,2026-12-01T22:10:02.342879
+86,FCV00086,36,Darker,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+87,FCV00087,36,Lighter,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+88,FCV00088,40,Downy-Wooly,"Covered with soft, fine, cottony down.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.785014
+89,FCV00089,40,Matted-Fibrillose,Covered with fine fibers that are tangled and pressed down into a mat.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.799514
+90,FCV00090,40,Furfuraceous,Scurfy: sprinkled with small flakes like bran.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.393612
+91,FCV00091,40,Granulose,Roughened by a covering of tiny grains.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.406943
+92,FCV00092,40,Pruinose,"Having a very fine, frost-like bloom, usually whitish.",,56,2026-11-25T00:00:00,2026-11-29T15:57:54.420393
+93,FCV00093,40,Squamose,A surface covered with scales.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+94,FCV00094,40,Squamulose,Bearing very small scales.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.813536
+95,FCV00095,40,Scaly,Covered with scales.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.828250
+96,FCV00096,40,Hairy,Covered with hairs of any kind.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.849580
+97,FCV00097,40,Shaggy,"Rough and ragged, with coarse, uneven tufts or scales like untidy hair.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.877264
+98,FCV00098,40,Bristled/Bristly,"Covered with short, stiff bristles.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.908949
+99,FCV00099,40,Strigose,"Bearing coarse, stiff hairs.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.947343
+100,FCV00100,40,Warted,"Bearing warts: small, raised, rounded bumps or patches.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.982275
+101,FCV00101,40,Appressed,"With scales, fibers or hairs pressed down onto the surface.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.008025
+102,FCV00102,40,Appressed-Fibrillose,Covered with fine fibers lying flat against the surface.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.027222
+103,FCV00103,40,Tomentose,"Thickly coated with soft, matted, wool-like hairs.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.040024
+104,FCV00104,40,Virgate,A streaked surface.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+105,FCV00105,40,Scrobiculate,A pitted or furrowed surface.,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+106,FCV00106,40,Alveolate,Marked with honeycomb-like pits.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.058902
+107,FCV00107,40,Lacunose,Marked with irregular pits or deep hollows.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.078674
+108,FCV00108,40,Lacinate,"Torn or cut into narrow, ragged strips.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.108083
+109,FCV00109,40,Areolate,Divided by cracks into a pattern of small blocks.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.435775
+110,FCV00110,40,Atomate,"Dotted with tiny shining points, as if finely powdered.",,56,2026-11-25T00:00:00,2026-12-01T15:51:56.186717
+111,FCV00111,40,Micaceous,"Bearing small glistening particles, like flakes of mica.",,56,2026-11-25T00:00:00,2026-12-01T15:51:56.202722
+112,FCV00112,40,Superficial,With fibers or scales lying on top of the surface rather than grown into it.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.127662
+113,FCV00113,40,Innate,"With fibers or scales grown into the surface, part of it and not standing free.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.142646
+114,FCV00114,40,Venose,"Marked with raised veins, lines or ridges.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.163318
+115,FCV00115,40,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+116,FCV00116,40,Smooth,"Even and plain, with no relief or noticeable texture.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.444839
+117,FCV00117,40,Uneven,"Irregular in level, with bumps or hollows.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.477784
+118,FCV00118,40,Rugose,Distinctly wrinkled.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.491245
+119,FCV00119,40,Rugulose,Finely or faintly wrinkled.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.504854
+120,FCV00120,40,Rivulose,"Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.517118
+121,FCV00121,40,Warty,Bearing small raised warts or patches; in some fungi these are left by the universal veil.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.529024
+122,FCV00122,40,Hygrophanous,"Changing color with water content: darker and water-soaked when moist, paler and opaque on drying.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.540375
+123,FCV00123,40,Sericeous,"Silky, often with a soft sheen from fine flattened fibers.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.553778
+124,FCV00124,40,Fibrillose,"Covered with, or made up of, visible fine fibers.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.567529
+125,FCV00125,40,Squarrose,Rough with scales whose tips stand out or curve back.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.579777
+126,FCV00126,40,Pulverulent,Looking dusted with fine powder.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.592087
+127,FCV00127,40,Zonate,Marked with concentric bands that differ in color or texture.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.604045
+128,FCV00128,40,Rimose,"Split by cracks, often running outward toward the edge.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.615561
+129,FCV00129,40,Laccate,Looking varnished or polished.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.626592
+130,FCV00130,40,Viscid,"Tacky or sticky to the touch, especially when moist.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.637696
+131,FCV00131,40,Glutinous,Coated with a thick layer of slime.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.657000
+132,FCV00132,40,Glabrous - Hairy,"Lacking hairs, whether or not otherwise textured.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.672948
+133,FCV00133,40,Velvety - Hairy,Like velvet: a dense pile of very short soft hairs.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.688007
+134,FCV00134,40,Pubescent - Hairy,"Downy, with short, fine, soft hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.700766
+135,FCV00135,40,Canescent - Hairy,Hoary: a fine pale down gives a whitish or grayish cast.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.713842
+136,FCV00136,40,Floccose - Hairy,"Bearing loose, cottony or woolly tufts.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.726466
+137,FCV00137,40,Tomentose - Hairy,"Covered with a dense, matted, woolly layer of hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.739095
+138,FCV00138,40,Hispid - Hairy,"Rough with stiff, bristly hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.752313
+139,FCV00139,40,Hirsute - Hairy,"Shaggy with long, rather stiff hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.763906
+140,FCV00140,40,Villose - Hairy,"Bearing long, soft hairs that are not matted.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.775811
+141,FCV00141,40,Strigose - Hairy,"Bearing long, coarse, sharp bristles, often lying in one direction.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.788385
+142,FCV00142,41,Straight,"Seen in section, the edge continues the line of the cap without turning up or down.",edited 3-8-2023,7,2026-11-25T00:00:00,2026-11-29T15:54:06.215200
+143,FCV00143,41,Decurved,The edge bends gently downward.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.224301
+144,FCV00144,41,Incurved,The edge bends down and in toward the stem.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.234403
+145,FCV00145,41,Involute,"The edge is rolled under, toward the gills; also called inrolled.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.247333
+147,FCV00147,41,Uplifted,The edge is raised above its earlier level; also called elevated.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.275001
+148,FCV00148,41,Revolute,"The edge is rolled back and upward, away from the gills.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.287384
+149,FCV00149,41,Exceeding,The edge reaches out beyond the ends of the gills.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.298913
+150,FCV00150,42,Straight,"Seen from the side, the edge is not bent: neither curved down, rolled in nor turned up.",,56,2026-11-25T00:00:00,2026-12-01T22:10:02.360149
+151,FCV00151,42,Undulating,Also called: Wavy,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+152,FCV00152,42,Appendiculate,Shreds of veil stay attached and hang from the cap edge.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.454675
+153,FCV00153,42,Incurved,Also called: Encurved,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+154,FCV00154,42,Decurved,The cap edge bends downward.,,56,2026-11-25T00:00:00,2026-12-01T22:10:02.401206
+155,FCV00155,42,Involute,Also called: Inrolled,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+156,FCV00156,42,Ciliate,Also called: Fringed,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+157,FCV00157,42,Arched,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+158,FCV00158,42,Uplifted,"The cap edge is turned markedly upward, relative to the center.",,56,2026-11-25T00:00:00,2026-12-01T22:10:02.441098
+159,FCV00159,42,Revolute,Also called: Rolled Back,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+160,FCV00160,42,Split,The edge has deep cracks or clefts.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.472380
+161,FCV00161,42,Exceeding Gills,The cap edge projects past the outer ends of the gills.,,56,2026-11-25T00:00:00,2026-12-01T22:10:02.476144
+162,FCV00162,42,Serrate,"The cap edge is cut into sharp, saw-like teeth.",,56,2026-11-25T00:00:00,2026-12-01T22:10:02.503089
+163,FCV00163,42,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+164,FCV00164,42,Entire,"The edge runs evenly, without waves, scallops, teeth, splits or grooves.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.309181
+165,FCV00165,42,Striate,"Marked near the edge with fine radial lines, often following the gills; some show only when moist.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.324172
+166,FCV00166,42,Sulcate,"Grooved near the edge, more deeply than striate but not folded like plicate.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.338082
+167,FCV00167,42,Plicate,"Folded into radial pleats, like a fan.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.351416
+168,FCV00168,42,Eroded,"Irregularly worn or nibbled, as from age or insects.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.365877
+169,FCV00169,42,Lacerate,Torn into many small ragged splits.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.380883
+170,FCV00170,42,Undulating - Hairy,"Wavy, rising and falling around the edge.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.396766
+171,FCV00171,42,Crenate - Hairy,"Scalloped, with small rounded teeth.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.412076
+172,FCV00172,42,Serrate - Hairy,"Toothed like a saw, with sharp points.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.427183
+173,FCV00173,44,Tight,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+174,FCV00174,44,Broadly opened,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+175,FCV00175,61,Soft,The flesh yields readily when pressed.,,5,2026-11-25T00:00:00,2026-12-01T22:10:02.528601
+176,FCV00176,61,Spongy,"The flesh is springy and porous, like a sponge.",,5,2026-11-25T00:00:00,2026-12-01T22:10:02.570036
+177,FCV00177,61,Firm,The flesh is solid and holds its shape when pressed.,,5,2026-11-25T00:00:00,2026-12-01T22:10:02.697248
+178,FCV00178,61,Compact,"The flesh is dense and close-textured, with no loose or hollow areas.",,5,2026-11-25T00:00:00,2026-12-01T22:10:02.744958
+179,FCV00179,61,Rigid,The flesh is stiff and does not bend.,,5,2026-11-25T00:00:00,2026-12-01T22:10:02.794802
+180,FCV00180,61,Brittle,The flesh snaps or crumbles easily instead of bending.,,5,2026-11-25T00:00:00,2026-12-01T22:10:02.841711
+181,FCV00181,61,Corky,"The flesh is dry and tough, with the texture of cork.",,5,2026-11-25T00:00:00,2026-12-01T22:10:02.912673
+182,FCV00182,61,Other,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+183,FCV00183,78,Close,"Gills packed fairly tightly, with little room between them.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.457016
+184,FCV00184,78,Crowded,Gills packed very tightly together.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.470568
+185,FCV00185,78,Distant,"Gills spaced widely, with clear gaps between them.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.485032
+186,FCV00186,78,Sub-Distant,"Gills fairly well apart, but less widely than distant.",,56,2026-11-25T00:00:00,2026-12-01T21:05:03.499733
+187,FCV00187,78,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+188,FCV00188,79,Average,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+189,FCV00189,79,Thick,Gills are noticeably thick from one face to the other.,,56,2026-11-25T00:00:00,2026-12-01T22:10:02.963609
+190,FCV00190,79,Tapering,Gills thin out gradually from where they join the cap toward the edge.,,56,2026-11-25T00:00:00,2026-12-01T22:10:02.986862
+191,FCV00191,79,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+192,FCV00192,80,Narrow,"Gills are shallow: short from the cap flesh to the edge, relative to the cap.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.004711
+193,FCV00193,80,Broad,"Gills are deep: wide from the cap flesh to the edge, relative to the cap.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.038846
+194,FCV00194,80,Ventricose,"Gills are deepest in the middle, swelling downward and narrowing toward both ends.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.067819
+195,FCV00195,80,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+196,FCV00196,82,Adnate,Gills joined to the stem across all or most of their depth.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.256856
+197,FCV00197,82,Adnexed,almost free,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+198,FCV00198,82,Sinuate,Gills curving up in a smooth notch just before they join the stem.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.268508
+199,FCV00199,82,Decurrent,Gills that extend down the stem from where they meet it.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.284367
+200,FCV00200,82,Collared,The gills join a small ring of tissue around the stem and do not reach the stem itself.,,56,2026-11-25T00:00:00,2026-11-29T15:57:54.488015
+201,FCV00201,82,Free,Gills not joined to the stem.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.298088
+202,FCV00202,82,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+203,FCV00203,82,Free - remote,"Free, ending well short of the stem and leaving a clear gap around it.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.310809
+204,FCV00204,82,Free - close,"Free, but ending just short of the stem with only a narrow gap.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.326659
+205,FCV00205,82,Adnate - horizontal,"Joined to the stem straight across, neither rising toward the cap nor running down the stem.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.351733
+206,FCV00206,82,Adnate - ascending,"Joined to the stem, but the gills rise toward the cap where they meet it.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.368217
+207,FCV00207,82,Emarginate (notched),Gills abruptly notched just before they join the stem.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.386873
+208,FCV00208,82,Decurrent - long,Gills running a long way down the stem.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.399450
+209,FCV00209,82,Decurrent - short,Gills that extend down the stem only a little way.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.414433
+210,FCV00210,82,Seceding (breaking away),"Attached to the stem when young, then separating from it as the cap expands.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.429811
+211,FCV00211,82,Uncinate (w/decurrent tooth),Gills joined to the stem by a small tooth that runs down it.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.444126
+212,FCV00212,84,Light,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+213,FCV00213,84,Moderate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+214,FCV00214,84,Heavy,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+215,FCV00215,91,Random,"Short gills are scattered irregularly between the full-length gills, with no set pattern.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.094592
+216,FCV00216,91,In tiers,"Short gills come in two or more set lengths, arranged in regular ranks between the full-length gills.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.126887
+217,FCV00217,91,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+218,FCV00218,97,Serrated,Gill edges notched with saw-like teeth; same meaning as Serrate.,,56,2026-11-25T00:00:00,2026-12-01T22:10:03.232059
+219,FCV00219,97,Eroded,"""gnawed""",,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+220,FCV00220,97,Sinuate,"Gill edges wavy, curving in and out along their length.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.258399
+221,FCV00221,97,Wrinkled,Gill edges with small creases or folds.,,56,2026-11-25T00:00:00,2026-12-01T22:10:03.280583
+222,FCV00222,97,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+223,FCV00223,97,Even - entire,"Gill edges smooth and unbroken, with no teeth, notches or fringe.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.318186
+224,FCV00224,97,Serrate,Gill edges cut into sharp teeth like a saw blade.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.359800
+225,FCV00225,97,Serrulate,"Gill edges lined with very small, fine saw-like teeth.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.381600
+226,FCV00226,97,Fimbriate (fringed),Gill edges finely torn into a ragged fringe.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.399796
+227,FCV00227,97,Marginate (diff. color),Gill edges a different color from the gill faces.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.416634
+228,FCV00228,97,Crenate (scalloped),"Gill edges cut into a row of shallow, rounded scallops.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.435388
+229,FCV00229,97,Acute,Gill edges thin and sharp in cross-section.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.452451
+230,FCV00230,97,Obtuse (blunt),"Gill edges thick and rounded in cross-section, not sharp.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.469292
+231,FCV00231,97,Crisped (crinkled),"Gill edges finely curled, like a frizzy fringe.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.486329
+232,FCV00232,101,None,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+233,FCV00233,101,Partially,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+234,FCV00234,101,Completely,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+235,FCV00235,110,Annulus,"A ring of tissue on the stem, left from the partial veil.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.238717
+236,FCV00236,110,Annular zone,Only a faint band or traces where a ring was; no distinct ring.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.250984
+237,FCV00237,110,Absent,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+238,FCV00238,115,Persistent,The ring lasts and is still present on mature specimens.,,56,2026-11-25T00:00:00,2026-12-01T22:10:03.502775
+239,FCV00239,115,Disappearing with age,"The ring is lost as the mushroom matures, falling away or fading into the stem.",,56,2026-11-25T00:00:00,2026-12-01T22:10:03.514426
+240,FCV00240,117,Superior,"Near the top of the stem (Wikipedia, “Annulus (mycology)”). Another glossary, drawing on Courtecuisse & Duhem (1994), instead uses “superior” of a ring to mean a descending ring.",Sources: https://en.wikipedia.org/wiki/Annulus_(mycology) ; https://gume.dbio.uevora.pt/Glossary.html,59,2026-11-25T00:00:00,2026-11-29T16:28:56.857557
+241,FCV00241,117,Apical,"Above the middle of the stem (Wikipedia, “Annulus (mycology)”). In general use, “apical” means at or close to the top (glossary drawing on Courtecuisse & Duhem 1994 and Moser 1978).",Sources: https://en.wikipedia.org/wiki/Annulus_(mycology) ; https://gume.dbio.uevora.pt/Glossary.html,59,2026-11-25T00:00:00,2026-11-29T16:28:56.869676
+242,FCV00242,117,Median,About halfway up the stem.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.475404
+243,FCV00243,117,Inferior,On the lower part of the stem.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.491222
+244,FCV00244,117,Basal,At or very near the foot of the stem.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.505238
+245,FCV00245,117,None,The stem has no ring.,,5,2026-11-25T00:00:00,2026-11-29T16:42:08.423962
+246,FCV00246,119,Membranous (skin-like),"The partial veil is a thin, flexible sheet of tissue, like skin.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.527554
+247,FCV00247,119,Cortinate (cobwebby),"The partial veil is a cortina: a web of fine, silky threads.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.542631
+248,FCV00248,119,Fibrillose (thready),The partial veil is made of loose fibers or threads rather than a sheet.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.558346
+249,FCV00249,119,Gelatinous (slimy),The partial veil is slimy or jelly-like.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.574207
+250,FCV00250,120,Disappearing - Evanescent,"Seen only at the button stage, then gone.",,4,2026-11-25T00:00:00,2026-11-29T16:42:08.441261
+251,FCV00251,120,Persistent,"Remains, leaving pieces attached to the cap.",,4,2026-11-25T00:00:00,2026-11-29T16:42:08.461256
+252,FCV00252,121,Two Rings (from 2 veils),"Two separate rings on the stem, one left by each veil (partial and universal).",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.589808
+253,FCV00253,121,Doubly-flared Ring,A double ring whose layers both flare outward away from the stem.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.604897
+254,FCV00254,121,Cogwheel Stellate,"The underside of the ring is split into tooth-like points, so it looks like a cogwheel or star.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.622235
+255,FCV00255,121,Floccose (downy tufts),"The veil is woolly, breaking into soft cottony tufts.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.638947
+256,FCV00256,121,Cortinate PV & Fibrillose Annular Zone,A cobwebby partial veil (cortina) that leaves only a fibrous ring zone on the stem.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.654666
+257,FCV00257,121,Single Ring thick on edge,"One ring only, with its free edge noticeably thickened.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.675519
+258,FCV00258,121,Pendant (hanging),"The ring hangs down from where it is attached, like a skirt.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.695194
+259,FCV00259,121,Subperonate,Partly peronate: the veil sheathes the lower stem only in part or only weakly.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.710762
+260,FCV00260,121,"Peronate (w/""boot"")","The veil forms a sheath around the lower stem, like a boot or stocking.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.725860
+261,FCV00261,122,Flaring,"The ring spreads upward and outward from the stem, like a funnel.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.519831
+262,FCV00262,122,Pendant,The ring hangs down like a skirt.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.534089
+263,FCV00263,122,Double Rings,"Two separate rings, or one ring with two distinct layers.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.547644
+264,FCV00264,122,Ring Zone,"No membrane remains, only a band of fibers or a mark where the veil was attached.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.561679
+265,FCV00265,122,Cortinate,"Having a cortina, a veil of fine cobweb-like threads.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.574799
+266,FCV00266,122,Stellate,The underside of the ring breaks into patches in a star or cogwheel pattern.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.588854
+267,FCV00267,122,Floccose,The veil is soft and cottony.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.602666
+268,FCV00268,122,Peronate,The veil sheathes the lower stem like a boot or stocking.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.616503
+269,FCV00269,124,Weak,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+270,FCV00270,124,Moderate,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+271,FCV00271,124,Strong,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+272,FCV00272,129,Two Rings (from 2 veils),"Two separate rings on the stem, one left by each veil (universal and partial).",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.741580
+273,FCV00273,129,Doubly-flared Ring,Universal veil remains form a double ring whose layers both flare outward from the stem.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.757524
+274,FCV00274,129,Cogwheel Stellate,"Universal veil remains on the stem are split into tooth-like points, like a cogwheel or star.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.772941
+275,FCV00275,129,Floccose (downy tufts),"The universal veil is woolly, breaking into soft cottony tufts.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.793504
+276,FCV00276,129,Cortinate PV & Fibrillose Annular Zone,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+277,FCV00277,129,Single Ring thick on edge,"Universal veil remains form one ring only, with its free edge noticeably thickened.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.810329
+278,FCV00278,129,Pendant (hanging),"Universal veil remains hang down from where they are attached, like a skirt.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.831031
+279,FCV00279,129,Subperonate,Partly peronate: universal veil remains sheathe the lower stem only in part or only weakly.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.848072
+280,FCV00280,129,"Peronate (w/""boot"")","Universal veil remains form a sheath around the lower stem, like a boot or stocking.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.893185
+281,FCV00281,130,Disappearing,The universal veil leaves no lasting remains on the mature mushroom.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.911538
+282,FCV00282,130,Leaving fragments on cap,Pieces of the universal veil stay on the cap as patches or warts.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.927282
+283,FCV00283,131,Membranous (skin-like),"The universal veil holds together as a thin, skin-like sheet.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.942366
+284,FCV00284,131,Cortinate (cobwebby),"The universal veil is cobwebby, made of fine silky threads.",,5,2026-11-25T00:00:00,2026-12-01T22:10:03.961112
+285,FCV00285,131,Fibrillose (thready),The universal veil is made of loose fibers or threads rather than a sheet.,,5,2026-11-25T00:00:00,2026-12-01T22:10:03.980042
+286,FCV00286,131,Gelatinous (slimy),The universal veil is a layer of slime.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.000228
+287,FCV00287,135,Evanescent,The volva is short-lived and soon breaks down or disappears.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.014927
+288,FCV00288,135,Persistent,The volva lasts and is still present at the stem base on mature specimens.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.029367
+289,FCV00289,138,Central,The stem joins the cap at its center.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.043610
+290,FCV00290,138,Eccentric - off-center,The stem joins the cap away from the center but not at the edge.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.059033
+291,FCV00291,138,Lateral - attached at margin,The stem joins the cap at its edge or side.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.075793
+292,FCV00292,138,Sessile - missing,There is no stem; the cap sits directly on what it grows from.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.091021
+293,FCV00293,146,Terete (round),Circular in cross-section and smooth all round.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.582990
+294,FCV00294,146,Compressed (flattened),"Flattened, so the stem is oval or flat in cross-section.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.595749
+295,FCV00295,146,Equal,The same width from top to bottom.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.608430
+296,FCV00296,146,Clavate (club),"Club-shaped: widening gradually toward one end, usually the base.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.619337
+297,FCV00297,146,"Radicating (w/""root"")","Extending into the ground in a long, root-like base.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.635014
+298,FCV00298,146,Flexuous,"Wavy or bent, not straight.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.658520
+299,FCV00299,146,Ventricose Fusiform,"Swollen in the middle and tapering toward both ends, like a spindle.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.672894
+300,FCV00300,146,Tapering,Narrowing gradually toward one end.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.686941
+301,FCV00301,146,Abruptly bulbous,Ending in a bulb that swells out sharply from the stem.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.707488
+303,FCV00303,146,Oblique (angle),Set at a slant rather than upright.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.723897
+304,FCV00304,146,Marginate,Ending in an abrupt bulb with a distinct rim around its upper edge.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.740111
+305,FCV00305,155,Smooth,"Even and plain, with no relief or noticeable texture.",,56,2026-11-25T00:00:00,2026-11-29T15:57:54.501745
+306,FCV00306,155,Banded,Marked with bands of different color or texture around the stem.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.964115
+307,FCV00307,155,Peronate,Wrapped from the base upward in a stocking-like layer of veil tissue.,,56,2026-11-25T00:00:00,2026-12-01T21:05:03.976854
+308,FCV00308,155,Fibrose,"Same meaning as Fibrous: tough and stringy, made of lengthwise fibers.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.003283
+309,FCV00309,155,Lacunose,w/dp.grooves,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+310,FCV00310,155,Longitudinally Striate,Marked with fine lines or grooves running along the length of the stem.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.015757
+311,FCV00311,155,Ribbed,Also called: Costate; Costate,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+312,FCV00312,155,Scabrous,scabby,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+313,FCV00313,155,Pruinose,Also called: Powdery; Powdery,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+314,FCV00314,155,Speckled,Marked with small spots or dots.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.029620
+315,FCV00315,155,Punctate,w/small dots,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+316,FCV00316,155,Glandular-Dotted,w/dark sticky dots,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+317,FCV00317,155,Reticulate,fishnet,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+318,FCV00318,155,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+319,FCV00319,155,Uneven,"Irregular in level, with bumps or hollows.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.800672
+320,FCV00320,155,Rugose,Distinctly wrinkled.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.814700
+321,FCV00321,155,Rugulose,Finely or faintly wrinkled.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.826721
+322,FCV00322,155,Rivulose,"Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.839022
+323,FCV00323,155,Scrobiculate,Marked with shallow pits or small depressions.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.852297
+324,FCV00324,155,Warty,Bearing small raised warts or patches; in some fungi these are left by the universal veil.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.867732
+325,FCV00325,155,Virgate,"Streaked, typically with fine lines of a different color.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.887093
+326,FCV00326,155,Hygrophanous,"Changing color with water content: darker and water-soaked when moist, paler and opaque on drying.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.900048
+327,FCV00327,155,Sericeous,"Silky, often with a soft sheen from fine flattened fibers.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.913660
+328,FCV00328,155,Fibrillose,"Covered with, or made up of, visible fine fibers.",,7,2026-11-25T00:00:00,2026-11-29T15:54:05.926133
+329,FCV00329,155,Squamose,Bearing scales.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.938711
+330,FCV00330,155,Squarrose,Rough with scales whose tips stand out or curve back.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.953877
+331,FCV00331,155,Pulverulent,Looking dusted with fine powder.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.967568
+332,FCV00332,155,Granulose,Covered with small grains.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.981127
+333,FCV00333,155,Furfuraceous,Covered with small flakes like bran.,,7,2026-11-25T00:00:00,2026-11-29T15:54:05.993081
+334,FCV00334,155,Zonate,Marked with concentric bands that differ in color or texture.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.004656
+335,FCV00335,155,Areolate,"Broken by cracks into small patches, like dried mud.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.016632
+336,FCV00336,155,Rimose,"Split by cracks, often running outward toward the edge.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.029953
+337,FCV00337,155,Laccate,Looking varnished or polished.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.055680
+338,FCV00338,155,Viscid,"Tacky or sticky to the touch, especially when moist.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.073444
+339,FCV00339,155,Glutinous,Coated with a thick layer of slime.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.092434
+340,FCV00340,155,Glabrous - Hairy,"Lacking hairs, whether or not otherwise textured.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.105842
+341,FCV00341,155,Velvety - Hairy,Like velvet: a dense pile of very short soft hairs.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.116225
+342,FCV00342,155,Pubescent - Hairy,"Downy, with short, fine, soft hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.130023
+343,FCV00343,155,Canescent - Hairy,Hoary: a fine pale down gives a whitish or grayish cast.,,7,2026-11-25T00:00:00,2026-11-29T15:54:06.141383
+344,FCV00344,155,Floccose - Hairy,"Bearing loose, cottony or woolly tufts.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.154782
+345,FCV00345,155,Tomentose - Hairy,"Covered with a dense, matted, woolly layer of hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.167942
+346,FCV00346,155,Hispid - Hairy,"Rough with stiff, bristly hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.179632
+347,FCV00347,155,Hirsute - Hairy,"Shaggy with long, rather stiff hairs.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.188550
+348,FCV00348,155,Villose - Hairy,"Bearing long, soft hairs that are not matted.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.197381
+349,FCV00349,155,Strigose - Hairy,"Bearing long, coarse, sharp bristles, often lying in one direction.",,7,2026-11-25T00:00:00,2026-11-29T15:54:06.206196
+350,FCV00350,155,Fibrous,"Tough and stringy, made of lengthwise fibers.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.056219
+351,FCV00351,155,Ribbed/Costate,Bearing raised ribs.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.087853
+352,FCV00352,156,Fragile,The stem breaks very easily.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.106042
+353,FCV00353,156,Pliable,The stem bends easily without breaking.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.121618
+354,FCV00354,156,Chalky,"The stem crumbles when broken, like a stick of chalk.",,5,2026-11-25T00:00:00,2026-12-01T22:10:04.137441
+355,FCV00355,156,Rigid,The stem is stiff and does not bend.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.153907
+356,FCV00356,156,Fibrous (Fleshy-Fibrous),"Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break.",,5,2026-11-25T00:00:00,2026-11-29T16:42:08.476124
+357,FCV00357,156,Cartilaginous,"Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage.",,13,2026-11-25T00:00:00,2026-11-29T16:42:08.498986
+358,FCV00358,156,Firm,The stem is solid and holds its shape when squeezed.,,5,2026-11-25T00:00:00,2026-12-01T22:10:04.207343
+359,FCV00359,156,Woody,The stem is hard and tough like wood.,,13,2026-11-25T00:00:00,2026-12-01T22:10:04.231533
+360,FCV00360,156,Corky,"The stem is dry and tough, with the texture of cork.",,13,2026-11-25T00:00:00,2026-12-01T22:10:04.246890
+361,FCV00361,156,Leathery (coriaceous),The stem is tough and flexible like leather.,,13,2026-11-25T00:00:00,2026-12-01T22:10:04.263389
+362,FCV00362,156,Breaking with a snap,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+363,FCV00363,159,Centrally solid,"Firm all the way through the center, with no hollow.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.116358
+364,FCV00364,159,Stuffed (with hyphae),"The center of the stem is filled with soft, cotton-like tissue.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.136928
+365,FCV00365,159,Hollow,Empty in the center.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.154676
+366,FCV00366,159,Fistulose,"Hollow with a narrow, pipe-like central tube.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.166423
+367,FCV00367,159,Broadly fistulose,Hollow with a wide central tube.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.178962
+368,FCV00368,159,Partially stuffed/partially hollow,Stuffed with soft tissue in part of the stem and hollow elsewhere.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.191179
+369,FCV00369,159,Chambered,Divided inside into separate hollow chambers.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.202582
+370,FCV00370,159,Stuffed (w/hyphae),"Same as Stuffed (with hyphae): the center of the stem is filled with soft, cotton-like tissue.",,44,2026-11-25T00:00:00,2026-12-01T21:05:04.216619
+371,FCV00371,163,Napiform (turnip),Swollen like a turnip: a rounded bulb narrowing sharply below.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.762613
+372,FCV00372,163,Saccate,"With a loose, sack-like volva around the base.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.786365
+373,FCV00373,163,Sheathing,"A volva that fits closely around the stem base, with no free cup edge.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.823749
+374,FCV00374,163,Collar,A rolled rim of volva left around the top of the basal bulb.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.847613
+375,FCV00375,163,Granular,"Covered with fine granules, often left from the veil.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.862705
+376,FCV00376,163,Concentric rings or scales,With volva remnants left as rings or rows of scales around the bulb.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.876853
+377,FCV00377,163,"Friable, disappearing",With a fragile volva that crumbles easily and may soon disappear.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.906582
+378,FCV00378,163,Fusiform,"Spindle-shaped at the base, swollen then tapering to a point below.",,5,2026-11-25T00:00:00,2026-12-01T21:05:03.927610
+379,FCV00379,163,Marginate-depressed,A bulb with a distinct rim and a flattened or sunken top around the stem.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.940072
+380,FCV00380,163,Cleft,With a bulb split by vertical clefts.,,5,2026-11-25T00:00:00,2026-12-01T21:05:03.951368
+381,FCV00381,175,Amyloid,Hyphae of the basal mycelium turn blue to blue-black in Melzer's reagent.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.282410
+382,FCV00382,175,Inamyloid,Also called: Nonamyloid,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+383,FCV00383,175,Dextrinoid,Hyphae of the basal mycelium turn reddish brown in Melzer's reagent.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.301888
+384,FCV00384,178,Flexuose,"The stem is wavy, bending one way and then another.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.316086
+385,FCV00385,178,Straight,"The stem runs straight, without bends.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.330808
+386,FCV00386,178,Multiple forms,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+387,FCV00387,178,Extremely flexuose,"The stem is strongly wavy, with many pronounced bends.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.345679
+388,FCV00388,178,Somewhat flexuose,"The stem is slightly wavy, with only gentle bends.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.359626
+389,FCV00389,178,Consistently straight,"Every stem in the collection is straight, without bends.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.374698
+390,FCV00390,178,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+391,FCV00391,185,Strict,The lengthwise lines on the stem run straight and evenly parallel.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.389877
+392,FCV00392,185,Relaxed,"The lengthwise lines on the stem run loosely, wavering rather than perfectly straight.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.404182
+393,FCV00393,185,Absent,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+394,FCV00394,189,Peeling up,"Strips of the stem's surface tissue lift away and curl upward, toward the cap.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.418425
+395,FCV00395,189,Peeling down,"Strips of the stem's surface tissue lift away and curl downward, toward the base.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.432385
+396,FCV00396,189,None,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+397,FCV00397,196,Tapered upward,The stem narrows toward the top and is widest at the base.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.446678
+398,FCV00398,196,Tapered downward,The stem narrows toward the base and is widest at the top.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.461501
+399,FCV00399,196,Equal,The stem is the same width from top to bottom.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.475684
+400,FCV00400,206,Terrestrial (on soil - bare),"Growing on the ground, on bare soil with little or no plant litter.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.184314
+401,FCV00401,206,Terrestrial (on soil - burned),"Growing on the ground where the soil has been burned, as after a fire.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.214813
+402,FCV00402,206,Terrestrial (on soil - disturbed),"Growing on the ground where the soil has been disturbed, as along roads, paths or waste ground.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.232429
+403,FCV00403,206,Lignicolous (on wood) - what kind of tree?,Growing on wood; note the kind of tree if known.,,5,2026-11-25T00:00:00,2026-12-01T21:05:02.251487
+404,FCV00404,206,"Humicolous (on humus, duff) - conifer, other?",Growing in humus or duff; note whether under conifers or other trees.,,5,2026-11-25T00:00:00,2026-12-01T21:05:02.270043
+405,FCV00405,206,Coprophilous (on dung) what kind?,Growing on dung; note the kind of animal if known.,,5,2026-11-25T00:00:00,2026-12-01T21:05:02.284315
+406,FCV00406,206,"In grassy area - lawn, pasture, etc?","Growing in grass, such as a lawn, meadow or pasture.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.303398
+407,FCV00407,206,"In forest - conifer, hardwood, mixed?","Growing in woodland; note whether conifer, hardwood or mixed.",,5,2026-11-25T00:00:00,2026-12-01T21:05:02.325572
+408,FCV00408,206,Fungicolous,Living on or in other fungi.,"p 7, How to Identify Mushrooms to Genus I: Macroscopic Features - David L. Largent",13,2026-11-25T00:00:00,2026-11-29T16:42:08.516317
+409,FCV00409,208,On Soil,Growing directly on soil.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.341709
+410,FCV00410,208,Decaying Wood,"Growing on dead, rotting wood.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.354834
+411,FCV00411,208,Humus,"Growing in humus, the dark decomposed organic layer of the soil.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.369104
+412,FCV00412,208,Duff,"Growing in duff, the layer of decaying leaves, needles and other litter on the forest floor.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.385357
+413,FCV00413,208,Bryophytes,Growing on or among mosses or liverworts.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.402250
+414,FCV00414,208,Dung,Growing on animal dung.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.423293
+415,FCV00415,208,Grass,Growing on or among grass.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.443660
+416,FCV00416,208,Tree Cones,Growing on fallen tree cones.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.462684
+417,FCV00417,208,Tree Needles,Growing on fallen conifer needles.,,56,2026-11-25T00:00:00,2026-12-01T21:05:02.487603
+418,FCV00418,208,Leaves,"Growing on leaves, living or fallen.",,56,2026-11-25T00:00:00,2026-12-01T21:05:02.507981
+419,FCV00419,208,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+420,FCV00420,211,Saprophytic,"Feeding on dead organic matter such as wood, leaves or dung.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.490996
+421,FCV00421,211,Parasitic,Feeding on a living host and harming it.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.507135
+422,FCV00422,211,Endophytic,Living inside plant tissues without visibly harming the plant.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.522185
+423,FCV00423,211,Ectomycorrhizal,"Living in partnership with tree or shrub roots, forming a sheath around the root tips.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.536795
+424,FCV00424,211,Symbiotic,"Living in close association with another organism, often to the benefit of both.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.553011
+425,FCV00425,211,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+426,FCV00426,220,Unknown,,,1,2026-11-25T00:00:00,2026-11-25T00:00:00
+427,FCV00427,220,Loam,Soil with a mix of sand and silt and a smaller amount of clay.,,1,2026-11-25T00:00:00,2026-12-01T22:10:04.567841
+428,FCV00428,225,January,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+429,FCV00429,225,February,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+430,FCV00430,225,March,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+431,FCV00431,225,April,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+432,FCV00432,225,May,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+433,FCV00433,225,June,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+434,FCV00434,225,July,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+435,FCV00435,225,August,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+436,FCV00436,225,September,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+437,FCV00437,225,October,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+438,FCV00438,225,November,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+439,FCV00439,225,December,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+440,FCV00440,233,Fragile,The fruitbody breaks very easily.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.582954
+441,FCV00441,233,Normal,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+442,FCV00442,233,Tough,"The fruitbody is strong and resilient, hard to tear or break.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.595376
+443,FCV00443,234,None,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+444,FCV00444,234,Subtle,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+445,FCV00445,234,Drastic,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+446,FCV00446,260,Common,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+447,FCV00447,260,Occasional,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+448,FCV00448,260,Rare,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+449,FCV00449,261,Thin,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+450,FCV00450,261,Moderately fleshy,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+451,FCV00451,261,Very fleshy,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+452,FCV00452,281,"Ammonia (NH4OH, Ammonium Hydroxide)",A drop or two of ammonia solution is put on the tissue to watch for a color change.,,8,2026-11-25T00:00:00,2026-12-01T22:10:04.607661
+453,FCV00453,281,KOH (Potassium Hydroxide) - 3%,A 3% potassium hydroxide solution is put on the tissue to watch for a color change.,,8,2026-11-25T00:00:00,2026-12-01T22:10:04.621177
+454,FCV00454,282,Almond-like,Smelling of almonds or marzipan.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.314583
+455,FCV00455,282,Bakery-like,"Smelling like a bakery, of fresh bread or dough; close to Farinaceous.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.336304
+457,FCV00457,282,Apricot-like,"Smelling fruity, like apricots.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.355677
+459,FCV00459,282,Normal/common,"An ordinary mushroom smell, with nothing distinctive.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.373116
+460,FCV00460,282,Cucumber-like,Smelling like fresh cucumber.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.387621
+461,FCV00461,282,Anise-like,"Smelling of anise, sweet like licorice.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.397603
+462,FCV00462,282,Garlic-like,Smelling of garlic.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.409325
+463,FCV00463,282,Coal-tar-like,Smelling of coal tar or coal gas.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.422098
+464,FCV00464,282,Radish-like,Smelling of radish.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.432838
+466,FCV00466,282,Bleach-like,Smelling of chlorine bleach.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.445612
+467,FCV00467,282,Spermatic,Smelling like semen; common in fibercaps (Inocybe).,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.456926
+468,FCV00468,282,Shrimp-like,"Smelling of shrimp or crab, sometimes fishy.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.469379
+469,FCV00469,282,Maraschino-cherry-like,"Smelling sweet, like maraschino cherries.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.490532
+470,FCV00470,282,Acrid,"A sharp, harsh smell that stings the nose.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.506678
+471,FCV00471,282,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+472,FCV00472,282,None,,,5,2026-11-25T00:00:00,2026-11-25T00:00:00
+473,FCV00473,282,Fruity,Smelling sweetly of fruit.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.519907
+474,FCV00474,282,Lemony,Smelling of lemon.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.529969
+475,FCV00475,282,Anise (licorice),"Smelling of anise, sweet like licorice.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.540137
+476,FCV00476,282,Farinaceous (like fresh meal),"Smelling mealy, like fresh flour or meal.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.552827
+477,FCV00477,282,Pungent,"A strong, penetrating smell.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.564837
+478,FCV00478,282,Nauseous,"An unpleasant, sickening smell.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.575554
+479,FCV00479,282,Nitrous,"A sharp chemical smell like bleach, as in some small Mycena species.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.586917
+480,FCV00480,282,Earthy,Smelling of damp soil.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.597131
+481,FCV00481,282,Garlic,Smelling of garlic.,,4,2026-11-25T00:00:00,2026-12-01T21:05:04.607276
+482,FCV00482,282,Maraschino cherries,"Smelling sweet, like maraschino cherries.",,4,2026-11-25T00:00:00,2026-12-01T21:05:04.617091
+484,FCV00484,282,Spicy - red hots - dirty socks,"A spicy, cinnamon-candy smell mixed with a note of dirty socks, as in matsutake.",,4,2026-11-25T00:00:00,2026-12-01T21:05:04.631322
+485,FCV00485,285,Mildly bitter,Slightly bitter.,,56,2026-11-25T00:00:00,2026-12-01T21:05:04.642694
+486,FCV00486,285,Acrid,"A hot, burning or peppery sensation on the tongue.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.660553
+488,FCV00488,285,Spicy,"A hot, spicy taste with a burning feel on the tongue.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.683083
+489,FCV00489,285,None,"I tasted it, but no noticeable taste",,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+490,FCV00490,285,Common,"An ordinary taste, with nothing distinctive.",,56,2026-11-25T00:00:00,2026-12-01T21:05:04.693798
+491,FCV00491,285,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+492,FCV00492,285,Mild,"Without sharpness, heat or bitterness.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.708459
+493,FCV00493,285,Bitter,Distinctly bitter.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.718833
+494,FCV00494,285,Acrid (= puckery? astringent)/Peppery,"Acrid: hot, burning or peppery. The name also mentions an astringent, puckering feel, which is a different sensation.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.729809
+495,FCV00495,285,Agreeable,A pleasant taste.,,5,2026-11-25T00:00:00,2026-12-01T21:05:04.739722
+496,FCV00496,285,Farinaceous (like fresh meal),"Tasting mealy, like fresh flour or meal.",,5,2026-11-25T00:00:00,2026-12-01T21:05:04.748445
+497,FCV00497,285,Mushroom,"Tastes the way many mushrooms do: a general, ordinary mushroom taste with nothing distinctive.",,44,2026-11-25T00:00:00,2026-12-01T21:05:04.758454
+498,FCV00498,285,I did not taste,Not the same as 'None'.,,23,2026-11-25T00:00:00,2026-11-25T00:00:00
+499,FCV00499,287,Cutis,"Cap skin made of hyphae lying flat, parallel to the cap surface.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.635103
+500,FCV00500,287,Dry Cutis,"A cutis whose hyphae are not gelatinized, so the cap surface is dry.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.650572
+501,FCV00501,287,Ixocutis,"A cutis whose flat-lying hyphae are embedded in gelatin, making the cap sticky or slimy.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.665898
+502,FCV00502,287,Hymeniderm,Cap skin built like a hymenium: a palisade of upright cells all arising at the same level.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.681387
+503,FCV00503,287,Pluristratous Hymeniderm,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+504,FCV00504,287,Hymeniform,"Cap skin of upright cells, swollen at the tip or rounded, set side by side in one even layer as in a hymenium; close to Hymeniderm.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.695880
+505,FCV00505,287,Trichoderm,Cap skin of hyphae that stand up from the surface like hairs.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.709862
+506,FCV00506,287,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+507,FCV00507,313,Manual,,,23,2026-11-25T00:00:00,2026-11-25T00:00:00
+508,FCV00508,313,"Software-assisted (e.g. Piximètre, ImageJ)",,,23,2026-11-25T00:00:00,2026-11-25T00:00:00
+509,FCV00509,313,Other,,,23,2026-11-25T00:00:00,2026-11-25T00:00:00
+510,FCV00510,358,Parallel,"Trama hyphae run side by side down the gill, roughly parallel.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.723838
+511,FCV00511,358,Subregular,"Trama hyphae nearly parallel, but less strictly so than in a Parallel trama.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.737670
+512,FCV00512,358,Interwoven,Trama hyphae tangled together with no clear direction.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.753541
+513,FCV00513,358,Divergent,Also called: Bilateral; Bilateral,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+514,FCV00514,358,Divergent (Bilateral) & Multi-Sized,A divergent (bilateral) trama whose hyphae vary noticeably in width.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.781912
+515,FCV00515,358,Convergent,Trama hyphae slant inward from the gill faces toward the center (also called inverse).,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.802662
+516,FCV00516,358,Subcellular,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+517,FCV00517,358,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+518,FCV00518,397,Amyloid,Cells turn blue to blue-black in Melzer's reagent.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.823841
+519,FCV00519,397,Inamyloid,Also called: Nonamyloid,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+520,FCV00520,397,Dextrinoid,Cells turn reddish brown in Melzer's reagent.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.846837
+521,FCV00521,407,Amyloid,"Spores, or their ornaments, turn blue to blue-black in Melzer's reagent.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.875519
+522,FCV00522,407,Inamyloid,Also called: Nonamyloid,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+523,FCV00523,407,Dextrinoid,Spores turn reddish brown in Melzer's reagent.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.902901
+524,FCV00524,408,LC-MS,"Liquid chromatography–mass spectrometry: compounds are separated by liquid chromatography, then identified by their mass.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.928339
+525,FCV00525,408,GC,Gas chromatography: separates and measures compounds that can be turned into vapor.,,56,2026-11-25T00:00:00,2026-12-01T22:10:04.957187
+526,FCV00526,408,HPLC,"High-performance liquid chromatography: liquid chromatography run at high pressure to separate, identify and measure compounds.",,56,2026-11-25T00:00:00,2026-12-01T22:10:04.988677
+527,FCV00527,408,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+528,FCV00528,409,Cap,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+529,FCV00529,409,Stem,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+530,FCV00530,409,Gill Tissue,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+531,FCV00531,409,Mycelium,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+532,FCV00532,419,Compatible,The two strains mate: their hyphae fuse and form a dikaryotic mycelium.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.032469
+533,FCV00533,419,Incompatible,"The two strains fail to mate, so no dikaryotic mycelium forms where they meet.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.070353
+534,FCV00534,426,Thin-walled,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+535,FCV00535,426,Thick-walled,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+536,FCV00536,426,Both,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+537,FCV00537,437,Circular,The colony grows outward evenly into a round shape.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.098568
+538,FCV00538,437,Filamentous,The colony spreads out as thread-like strands.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.114777
+539,FCV00539,437,Rhizomorphic,The colony grows out in root-like cords of massed hyphae.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.128655
+540,FCV00540,437,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+541,FCV00541,447,Gravitropism,Growth that turns in response to gravity.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.321099
+542,FCV00542,447,Phototropism,Growth that bends toward or away from light.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.335570
+543,FCV00543,447,Thigmotropism,Growth that changes direction in response to touch or contact.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.353503
+544,FCV00544,447,Aerotropism,Growth that turns toward or away from air or oxygen.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.370839
+545,FCV00545,447,Galvanotropism,Growth that turns in response to an electric field.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.384560
+546,FCV00546,447,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+547,FCV00547,452,RPB1,"Gene for RNA polymerase II's largest subunit, the enzyme that copies genes into messenger RNA.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.398480
+548,FCV00548,452,RPB2,Gene for RNA polymerase II's second-largest subunit.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.416101
+549,FCV00549,452,LSU,"Large-subunit nuclear ribosomal RNA gene (also called 28S or 25S), lying beside the ITS region.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.432125
+550,FCV00550,452,SSU,"Small-subunit nuclear ribosomal RNA gene (also called 18S), lying beside the ITS region.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.452930
+551,FCV00551,452,tef1-α,"Gene for translation elongation factor 1-alpha, which helps lengthen protein chains as they are made.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.469799
+552,FCV00552,452,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+553,FCV00553,720,Perennial,"The fruitbody lives for several years, adding new growth each year.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.602795
+554,FCV00554,720,Annual,The fruitbody lasts a single season and is replaced by new ones.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.615463
+555,FCV00555,732,Uniform,"The flesh is alike throughout, without separate layers.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.629641
+556,FCV00556,732,Duplex,"The flesh has two clearly different layers, often with a dark line between them.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.644969
+557,FCV00557,736,Single,"One layer of tubes only, with no older layers stacked above it.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.659563
+558,FCV00558,736,Stratified,"Tubes in several stacked layers, a new one added each growing season.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.672643
+559,FCV00559,738,Smooth,"The upper surface is even and plain, without ornament.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.685560
+560,FCV00560,738,Wrinkled,The upper surface is creased with many small furrows.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.698308
+561,FCV00561,738,Concentrically Zoned,The upper surface shows bands of color or texture set one inside another.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.710232
+562,FCV00562,738,Sulcate,The upper surface is marked with distinct grooves.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.723308
+563,FCV00563,738,Soft,The upper surface gives when pressed.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.736207
+564,FCV00564,738,Hard,The upper surface is firm and does not give when pressed.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.749321
+565,FCV00565,738,Encrusted,The upper surface is covered by a hard crust.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.762119
+566,FCV00566,739,Tufted,The upper surface bears small tufts of hairs or fibers.,,48,2026-11-25T00:00:00,2026-12-01T22:10:05.774963
+567,FCV00567,739,Glabrous,"The upper surface is bald, with no hairs or fibers.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.787953
+568,FCV00568,739,Tomentose,"The upper surface is covered with a soft, woolly mat of long, tangled hairs.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.800891
+569,FCV00569,739,Hirsute,"The upper surface is covered with fairly long, coarse hairs.",,48,2026-11-25T00:00:00,2026-12-01T22:10:05.813574
+570,FCV00570,91,Only near the cap margin,Short gills occur only close to the cap edge and stay very short.,,56,2026-11-25T00:00:00,2026-12-01T22:10:03.172917
+571,FCV00571,437,Aerial,Much of the mycelium rises up off the agar surface.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.143751
+572,FCV00572,437,Appressed,The mycelium lies flat and close against the agar.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.159394
+573,FCV00573,437,Cottony,"The mycelium is loose and fluffy, like cotton wool.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.174373
+574,FCV00574,441,Smooth,"The colony surface is even, without bumps or folds.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.189278
+575,FCV00575,441,Glistening,"The colony surface is shiny, as if wet.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.203752
+576,FCV00576,441,Rough,The colony surface is uneven and coarse.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.219029
+577,FCV00577,441,Wrinkled,The colony surface is creased into folds or ridges.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.234458
+578,FCV00578,441,Dull,"The colony surface is matte, without shine.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.253064
+579,FCV00579,441,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+580,FCV00580,442,Transparent,Light passes straight through the colony; it is clear.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.274946
+581,FCV00581,442,Translucent,"Some light passes through the colony, but it is not clear.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.292007
+582,FCV00582,442,Opaque,No light passes through the colony.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.307605
+583,FCV00583,442,Other,,,56,2026-11-25T00:00:00,2026-11-25T00:00:00
+584,FCV00584,452,CO1,"Mitochondrial gene for cytochrome c oxidase subunit I; the same gene as COX1, under another abbreviation.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.487342
+585,FCV00585,452,COX1,Mitochondrial gene for subunit I of cytochrome c oxidase; the same gene as CO1.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.504794
+586,FCV00586,452,RPB1-intron 2,"The stretch of the RPB1 gene around its second intron, between conserved domains A and B.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.525706
+587,FCV00587,452,18S,Gene for the 18S ribosomal RNA of the small ribosomal subunit; the same region as SSU.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.540566
+588,FCV00588,452,25S,Gene for the 25S ribosomal RNA of the large ribosomal subunit; the same region as LSU.,,56,2026-11-25T00:00:00,2026-12-01T22:10:05.555511
+589,FCV00589,452,β-tubulin II (TUB2),"Gene for beta-tubulin, a protein that builds microtubules.",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.571331
+590,FCV00590,452,γ-actin (ACT),"Gene for actin, the protein that forms the cell's microfilaments (listed here as γ-actin).",,56,2026-11-25T00:00:00,2026-12-01T22:10:05.587667
+591,FCV00591,748,Gills,Thin blades (lamellae).,,57,2026-11-29T12:32:09.372623,2026-11-29T12:32:09.372623
+592,FCV00592,748,Pores,Openings of tubes.,,57,2026-11-29T12:32:09.397018,2026-11-29T12:32:09.397018
+593,FCV00593,748,Teeth,Hanging spines or teeth.,,57,2026-11-29T12:32:09.416060,2026-11-29T12:32:09.416060
+594,FCV00594,748,Folds or ridges,Blunt folds or veins rather than separate blades.,,57,2026-11-29T12:32:09.438435,2026-11-29T12:32:09.438435
+595,FCV00595,748,Smooth,"No gills, pores, teeth or folds.",,57,2026-11-29T12:32:09.462563,2026-11-29T12:32:09.462563
+596,FCV00596,748,Spores develop inside,"Spores form inside the fruit body rather than on an outer surface, as in puffballs.",,58,2026-11-29T12:32:09.486103,2026-11-29T12:32:09.486103
+597,FCV00597,748,Other,,,57,2026-11-29T12:32:09.505501,2026-11-29T12:32:09.505501

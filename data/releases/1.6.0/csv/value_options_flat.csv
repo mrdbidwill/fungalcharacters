@@ -1,0 +1,565 @@
+﻿value_option_code,character_code,character,value_option,definition,definition_source
+FCV00027,FCC00012,Abundance,None,,
+FCV00028,FCC00012,Abundance,Low,,
+FCV00029,FCC00012,Abundance,Moderate,,
+FCV00030,FCC00012,Abundance,High,,
+FCV00031,FCC00013,Mushroom Age,Button,"The earliest stage, while still very young.",
+FCV00032,FCC00013,Mushroom Age,Young,Past the button stage but not yet fully expanded or mature.,Wikipedia
+FCV00033,FCC00013,Mushroom Age,Mature,"Fully developed, with the cap expanded and spores being produced.",Wikipedia
+FCV00034,FCC00013,Mushroom Age,Past Prime,"Older than mature: fading, decaying or losing features, and no longer producing spores.",Wikipedia
+FCV00035,FCC00014,Toxic,Not Toxic,,
+FCV00036,FCC00014,Toxic,Toxic,,
+FCV00037,FCC00015,Growth Pattern,Gregarious,growing in a group,
+FCV00038,FCC00015,Growth Pattern,Solitary,"A growth habit: fruit bodies appear one at a time, apart from one another.",Glossary of terminology (Boletineae project)
+FCV00039,FCC00015,Growth Pattern,Caespitose,"clustered, not joined",
+FCV00040,FCC00015,Growth Pattern,Connate,fused at base,
+FCV00041,FCC00015,Growth Pattern,Imbricate,overlapping,
+FCV00042,FCC00015,Growth Pattern,Troops,"Several fruit bodies growing loosely near one another, not packed into clusters.",Wiktionary
+FCV00043,FCC00015,Growth Pattern,Rings,Growing in a circle or arc (a fairy ring).,Wikipedia
+FCV00044,FCC00015,Growth Pattern,Other,,
+FCV00045,FCC00015,Growth Pattern,"Single, solitary",Only a single fruit body was found at the site.,Glossary of terminology (Boletineae project)
+FCV00046,FCC00015,Growth Pattern,Scattered (1-2 feet apart),"Growing singly but spread over an area, about 30 to 60 cm (1 to 2 feet) apart.",Glossary of terminology (Boletineae project)
+FCV00047,FCC00015,Growth Pattern,In troops or rings,Growing either in a loose group (troop) or in a circle or arc (ring).,Wikipedia
+FCV00048,FCC00016,Cap Shape,Convex,evenly rounded,
+FCV00049,FCC00016,Cap Shape,Hemispherical,From XDE,
+FCV00050,FCC00016,Cap Shape,Spherical,Round like a ball.,Fungi of Saskatchewan: Glossary
+FCV00051,FCC00016,Cap Shape,Ovoid,egg,
+FCV00052,FCC00016,Cap Shape,Conical,"Shaped like a cone, often taller than wide and pointed.",Glossary of terminology (Boletineae project)
+FCV00053,FCC00016,Cap Shape,Cylindric,bullet,
+FCV00054,FCC00016,Cap Shape,Flat,"Level across the top, with no rise or dip.",Glossary of terminology (Boletineae project)
+FCV00055,FCC00016,Cap Shape,Depressed,The central part of the cap is broadly sunken below the surface around it.,
+FCV00056,FCC00016,Cap Shape,Funnel-Shaped,"Shaped like a funnel: deeply sunken in the center, rising to the edge.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00057,FCC00016,Cap Shape,Campanulate,bell-shaped.,
+FCV00058,FCC00016,Cap Shape,Cuspidate,"Rising to a sharp, pointed peak at the center.",
+FCV00059,FCC00016,Cap Shape,Umbonate,w/bump,
+FCV00060,FCC00016,Cap Shape,Papillate,w/nipple,
+FCV00061,FCC00016,Cap Shape,Umbilicate,"Having a small pit at the center, shaped like a navel.",
+FCV00062,FCC00016,Cap Shape,Uplifted,From XDE,
+FCV00063,FCC00016,Cap Shape,Parabolic,half-egg,
+FCV00064,FCC00016,Cap Shape,Pulvinate,cushion,
+FCV00065,FCC00016,Cap Shape,Plane,flat,
+FCV00066,FCC00016,Cap Shape,Infundibuliform,funnel-shaped,
+FCV00067,FCC00016,Cap Shape,Other,,
+FCV00068,FCC00016,Cap Shape,Conic,Shaped like a cone.,
+FCV00069,FCC00016,Cap Shape,Conchate,Shaped like a sea shell.,
+FCV00070,FCC00017,Cap Shape Top View,Petaloid,Shaped like a petal.,
+FCV00071,FCC00017,Cap Shape Top View,Spathulate,"Shaped like a spatula: broad and rounded at the end, narrowing toward the attachment.",
+FCV00072,FCC00017,Cap Shape Top View,Dimidiate,Semicircular in outline.,
+FCV00073,FCC00017,Cap Shape Top View,Flabelliform,Shaped like an open fan.,
+FCV00074,FCC00031,Cap Surface Wetness,Dry,"Not sticky, slimy or wet to the touch.",Fungi: Examples of macroscopic features
+FCV00075,FCC00031,Cap Surface Wetness,Moist,Slightly damp to the touch but not sticky.,Wiktionary
+FCV00076,FCC00031,Cap Surface Wetness,Glutinous,slimy,
+FCV00077,FCC00031,Cap Surface Wetness,Gelatinous,"Covered with a clear, jelly-like layer.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00078,FCC00031,Cap Surface Wetness,Viscid,"Sticky or tacky to the touch, especially when moist.",Glossary of terminology (Boletineae project)
+FCV00079,FCC00031,Cap Surface Wetness,Subviscid,Slightly sticky; only faintly tacky when moist.,Glossary of terminology (Boletineae project)
+FCV00080,FCC00031,Cap Surface Wetness,Other,,
+FCV00081,FCC00031,Cap Surface Wetness,Lubricous (greasy),"Slippery or greasy to the touch, with little or no slime.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00082,FCC00034,Cap Center Indentation,None,,
+FCV00083,FCC00034,Cap Center Indentation,Indented,"The cap center is pressed in, forming a hollow.",Wiktionary
+FCV00084,FCC00034,Cap Center Indentation,Nearly perforated,The central hollow is so deep that the cap is almost pierced through.,Wiktionary
+FCV00085,FCC00034,Cap Center Indentation,Perforated,"The cap center is pierced right through, leaving an opening.",Wiktionary
+FCV00086,FCC00036,Cap Central Disc Tone,Darker,,
+FCV00087,FCC00036,Cap Central Disc Tone,Lighter,,
+FCV00088,FCC00040,Cap Surface Texture,Downy-Wooly,"Covered with soft, fine, cottony down.",Glossary of terminology (Boletineae project)
+FCV00089,FCC00040,Cap Surface Texture,Matted-Fibrillose,Covered with fine fibers that are tangled and pressed down into a mat.,Glossary of terminology (Boletineae project)
+FCV00090,FCC00040,Cap Surface Texture,Furfuraceous,Scurfy: sprinkled with small flakes like bran.,
+FCV00091,FCC00040,Cap Surface Texture,Granulose,Roughened by a covering of tiny grains.,
+FCV00092,FCC00040,Cap Surface Texture,Pruinose,"Having a very fine, frost-like bloom, usually whitish.",
+FCV00093,FCC00040,Cap Surface Texture,Squamose,A surface covered with scales.,
+FCV00094,FCC00040,Cap Surface Texture,Squamulose,Bearing very small scales.,Glossary of Mycological Terminology
+FCV00095,FCC00040,Cap Surface Texture,Scaly,Covered with scales.,Glossary of terminology (Boletineae project)
+FCV00096,FCC00040,Cap Surface Texture,Hairy,Covered with hairs of any kind.,Wiktionary
+FCV00097,FCC00040,Cap Surface Texture,Shaggy,"Rough and ragged, with coarse, uneven tufts or scales like untidy hair.",Wiktionary
+FCV00098,FCC00040,Cap Surface Texture,Bristled/Bristly,"Covered with short, stiff bristles.",Wiktionary
+FCV00099,FCC00040,Cap Surface Texture,Strigose,"Bearing coarse, stiff hairs.",Wikipedia
+FCV00100,FCC00040,Cap Surface Texture,Warted,"Bearing warts: small, raised, rounded bumps or patches.",Glossary of terminology (Boletineae project)
+FCV00101,FCC00040,Cap Surface Texture,Appressed,"With scales, fibers or hairs pressed down onto the surface.",Glossary of terminology (Boletineae project)
+FCV00102,FCC00040,Cap Surface Texture,Appressed-Fibrillose,Covered with fine fibers lying flat against the surface.,Glossary of terminology (Boletineae project)
+FCV00103,FCC00040,Cap Surface Texture,Tomentose,"Thickly coated with soft, matted, wool-like hairs.",Glossary of Mycological Terminology
+FCV00104,FCC00040,Cap Surface Texture,Virgate,A streaked surface.,
+FCV00105,FCC00040,Cap Surface Texture,Scrobiculate,A pitted or furrowed surface.,
+FCV00106,FCC00040,Cap Surface Texture,Alveolate,Marked with honeycomb-like pits.,Glossary of terminology (Boletineae project)
+FCV00107,FCC00040,Cap Surface Texture,Lacunose,Marked with irregular pits or deep hollows.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00108,FCC00040,Cap Surface Texture,Lacinate,"Torn or cut into narrow, ragged strips.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00109,FCC00040,Cap Surface Texture,Areolate,Divided by cracks into a pattern of small blocks.,
+FCV00110,FCC00040,Cap Surface Texture,Atomate,"Dotted with tiny shining points, as if finely powdered.",
+FCV00111,FCC00040,Cap Surface Texture,Micaceous,"Bearing small glistening particles, like flakes of mica.",
+FCV00112,FCC00040,Cap Surface Texture,Superficial,With fibers or scales lying on top of the surface rather than grown into it.,Wiktionary
+FCV00113,FCC00040,Cap Surface Texture,Innate,"With fibers or scales grown into the surface, part of it and not standing free.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00114,FCC00040,Cap Surface Texture,Venose,"Marked with raised veins, lines or ridges.",Glossary of terminology (Boletineae project)
+FCV00115,FCC00040,Cap Surface Texture,Other,,
+FCV00116,FCC00040,Cap Surface Texture,Smooth,"Even and plain, with no relief or noticeable texture.",
+FCV00117,FCC00040,Cap Surface Texture,Uneven,"Irregular in level, with bumps or hollows.",
+FCV00118,FCC00040,Cap Surface Texture,Rugose,Distinctly wrinkled.,
+FCV00119,FCC00040,Cap Surface Texture,Rugulose,Finely or faintly wrinkled.,
+FCV00120,FCC00040,Cap Surface Texture,Rivulose,"Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge.",
+FCV00121,FCC00040,Cap Surface Texture,Warty,Bearing small raised warts or patches; in some fungi these are left by the universal veil.,
+FCV00122,FCC00040,Cap Surface Texture,Hygrophanous,"Changing color with water content: darker and water-soaked when moist, paler and opaque on drying.",
+FCV00123,FCC00040,Cap Surface Texture,Sericeous,"Silky, often with a soft sheen from fine flattened fibers.",
+FCV00124,FCC00040,Cap Surface Texture,Fibrillose,"Covered with, or made up of, visible fine fibers.",
+FCV00125,FCC00040,Cap Surface Texture,Squarrose,Rough with scales whose tips stand out or curve back.,
+FCV00126,FCC00040,Cap Surface Texture,Pulverulent,Looking dusted with fine powder.,
+FCV00127,FCC00040,Cap Surface Texture,Zonate,Marked with concentric bands that differ in color or texture.,
+FCV00128,FCC00040,Cap Surface Texture,Rimose,"Split by cracks, often running outward toward the edge.",
+FCV00129,FCC00040,Cap Surface Texture,Laccate,Looking varnished or polished.,
+FCV00130,FCC00040,Cap Surface Texture,Viscid,"Tacky or sticky to the touch, especially when moist.",
+FCV00131,FCC00040,Cap Surface Texture,Glutinous,Coated with a thick layer of slime.,
+FCV00132,FCC00040,Cap Surface Texture,Glabrous - Hairy,"Lacking hairs, whether or not otherwise textured.",
+FCV00133,FCC00040,Cap Surface Texture,Velvety - Hairy,Like velvet: a dense pile of very short soft hairs.,
+FCV00134,FCC00040,Cap Surface Texture,Pubescent - Hairy,"Downy, with short, fine, soft hairs.",
+FCV00135,FCC00040,Cap Surface Texture,Canescent - Hairy,Hoary: a fine pale down gives a whitish or grayish cast.,
+FCV00136,FCC00040,Cap Surface Texture,Floccose - Hairy,"Bearing loose, cottony or woolly tufts.",
+FCV00137,FCC00040,Cap Surface Texture,Tomentose - Hairy,"Covered with a dense, matted, woolly layer of hairs.",
+FCV00138,FCC00040,Cap Surface Texture,Hispid - Hairy,"Rough with stiff, bristly hairs.",
+FCV00139,FCC00040,Cap Surface Texture,Hirsute - Hairy,"Shaggy with long, rather stiff hairs.",
+FCV00140,FCC00040,Cap Surface Texture,Villose - Hairy,"Bearing long, soft hairs that are not matted.",
+FCV00141,FCC00040,Cap Surface Texture,Strigose - Hairy,"Bearing long, coarse, sharp bristles, often lying in one direction.",
+FCV00142,FCC00041,Cap Margin Shape,Straight,"Seen in section, the edge continues the line of the cap without turning up or down.",
+FCV00143,FCC00041,Cap Margin Shape,Decurved,The edge bends gently downward.,
+FCV00144,FCC00041,Cap Margin Shape,Incurved,The edge bends down and in toward the stem.,
+FCV00145,FCC00041,Cap Margin Shape,Involute,"The edge is rolled under, toward the gills; also called inrolled.",
+FCV00147,FCC00041,Cap Margin Shape,Uplifted,The edge is raised above its earlier level; also called elevated.,
+FCV00148,FCC00041,Cap Margin Shape,Revolute,"The edge is rolled back and upward, away from the gills.",
+FCV00149,FCC00041,Cap Margin Shape,Exceeding,The edge reaches out beyond the ends of the gills.,
+FCV00150,FCC00042,Cap Margin Form,Straight,"Seen from the side, the edge is not bent: neither curved down, rolled in nor turned up.",Wiktionary
+FCV00151,FCC00042,Cap Margin Form,Undulating,Also called: Wavy,
+FCV00152,FCC00042,Cap Margin Form,Appendiculate,Shreds of veil stay attached and hang from the cap edge.,
+FCV00153,FCC00042,Cap Margin Form,Incurved,Also called: Encurved,
+FCV00154,FCC00042,Cap Margin Form,Decurved,The cap edge bends downward.,Glossary of terminology (Boletineae project)
+FCV00155,FCC00042,Cap Margin Form,Involute,Also called: Inrolled,
+FCV00156,FCC00042,Cap Margin Form,Ciliate,Also called: Fringed,
+FCV00157,FCC00042,Cap Margin Form,Arched,,
+FCV00158,FCC00042,Cap Margin Form,Uplifted,"The cap edge is turned markedly upward, relative to the center.",Glossary of terminology (Boletineae project)
+FCV00159,FCC00042,Cap Margin Form,Revolute,Also called: Rolled Back,
+FCV00160,FCC00042,Cap Margin Form,Split,The edge has deep cracks or clefts.,
+FCV00161,FCC00042,Cap Margin Form,Exceeding Gills,The cap edge projects past the outer ends of the gills.,Wiktionary
+FCV00162,FCC00042,Cap Margin Form,Serrate,"The cap edge is cut into sharp, saw-like teeth.",Fungi of Saskatchewan: Glossary
+FCV00163,FCC00042,Cap Margin Form,Other,,
+FCV00164,FCC00042,Cap Margin Form,Entire,"The edge runs evenly, without waves, scallops, teeth, splits or grooves.",
+FCV00165,FCC00042,Cap Margin Form,Striate,"Marked near the edge with fine radial lines, often following the gills; some show only when moist.",
+FCV00166,FCC00042,Cap Margin Form,Sulcate,"Grooved near the edge, more deeply than striate but not folded like plicate.",
+FCV00167,FCC00042,Cap Margin Form,Plicate,"Folded into radial pleats, like a fan.",
+FCV00168,FCC00042,Cap Margin Form,Eroded,"Irregularly worn or nibbled, as from age or insects.",
+FCV00169,FCC00042,Cap Margin Form,Lacerate,Torn into many small ragged splits.,
+FCV00170,FCC00042,Cap Margin Form,Undulating - Hairy,"Wavy, rising and falling around the edge.",
+FCV00171,FCC00042,Cap Margin Form,Crenate - Hairy,"Scalloped, with small rounded teeth.",
+FCV00172,FCC00042,Cap Margin Form,Serrate - Hairy,"Toothed like a saw, with sharp points.",
+FCV00173,FCC00044,Cap Margin Cleft Fold Width,Tight,,
+FCV00174,FCC00044,Cap Margin Cleft Fold Width,Broadly opened,,
+FCV00175,FCC00061,Cap Flesh Texture,Soft,The flesh yields readily when pressed.,Wiktionary
+FCV00176,FCC00061,Cap Flesh Texture,Spongy,"The flesh is springy and porous, like a sponge.",Wiktionary
+FCV00177,FCC00061,Cap Flesh Texture,Firm,The flesh is solid and holds its shape when pressed.,Wiktionary
+FCV00178,FCC00061,Cap Flesh Texture,Compact,"The flesh is dense and close-textured, with no loose or hollow areas.",Wiktionary
+FCV00179,FCC00061,Cap Flesh Texture,Rigid,The flesh is stiff and does not bend.,Wiktionary
+FCV00180,FCC00061,Cap Flesh Texture,Brittle,The flesh snaps or crumbles easily instead of bending.,Wiktionary
+FCV00181,FCC00061,Cap Flesh Texture,Corky,"The flesh is dry and tough, with the texture of cork.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00182,FCC00061,Cap Flesh Texture,Other,,
+FCV00183,FCC00078,Gill Spacing,Close,"Gills packed fairly tightly, with little room between them.",Glossary of terminology (Boletineae project)
+FCV00184,FCC00078,Gill Spacing,Crowded,Gills packed very tightly together.,Glossary of terminology (Boletineae project)
+FCV00185,FCC00078,Gill Spacing,Distant,"Gills spaced widely, with clear gaps between them.",Glossary of terminology (Boletineae project)
+FCV00186,FCC00078,Gill Spacing,Sub-Distant,"Gills fairly well apart, but less widely than distant.",Glossary of terminology (Boletineae project)
+FCV00187,FCC00078,Gill Spacing,Other,,
+FCV00188,FCC00079,Gill Thickness,Average,,
+FCV00189,FCC00079,Gill Thickness,Thick,Gills are noticeably thick from one face to the other.,Wiktionary
+FCV00190,FCC00079,Gill Thickness,Tapering,Gills thin out gradually from where they join the cap toward the edge.,Wiktionary
+FCV00191,FCC00079,Gill Thickness,Other,,
+FCV00192,FCC00080,Gill Breadth,Narrow,"Gills are shallow: short from the cap flesh to the edge, relative to the cap.","Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00193,FCC00080,Gill Breadth,Broad,"Gills are deep: wide from the cap flesh to the edge, relative to the cap.","Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00194,FCC00080,Gill Breadth,Ventricose,"Gills are deepest in the middle, swelling downward and narrowing toward both ends.",Glossary of terminology (Boletineae project)
+FCV00195,FCC00080,Gill Breadth,Other,,
+FCV00196,FCC00082,Gill Attachment,Adnate,Gills joined to the stem across all or most of their depth.,Glossary of terminology (Boletineae project)
+FCV00197,FCC00082,Gill Attachment,Adnexed,almost free,
+FCV00198,FCC00082,Gill Attachment,Sinuate,Gills curving up in a smooth notch just before they join the stem.,Glossary of terminology (Boletineae project)
+FCV00199,FCC00082,Gill Attachment,Decurrent,Gills that extend down the stem from where they meet it.,Glossary of Mycological Terminology
+FCV00200,FCC00082,Gill Attachment,Collared,The gills join a small ring of tissue around the stem and do not reach the stem itself.,
+FCV00201,FCC00082,Gill Attachment,Free,Gills not joined to the stem.,Glossary of terminology (Boletineae project)
+FCV00202,FCC00082,Gill Attachment,Other,,
+FCV00203,FCC00082,Gill Attachment,Free - remote,"Free, ending well short of the stem and leaving a clear gap around it.",How To Look at Fungi: Gill Attachment
+FCV00204,FCC00082,Gill Attachment,Free - close,"Free, but ending just short of the stem with only a narrow gap.",How To Look at Fungi: Gill Attachment
+FCV00205,FCC00082,Gill Attachment,Adnate - horizontal,"Joined to the stem straight across, neither rising toward the cap nor running down the stem.",California Fungi: Glossary
+FCV00206,FCC00082,Gill Attachment,Adnate - ascending,"Joined to the stem, but the gills rise toward the cap where they meet it.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00207,FCC00082,Gill Attachment,Emarginate (notched),Gills abruptly notched just before they join the stem.,Glossary of terminology (Boletineae project)
+FCV00208,FCC00082,Gill Attachment,Decurrent - long,Gills running a long way down the stem.,Glossary of terminology (Boletineae project)
+FCV00209,FCC00082,Gill Attachment,Decurrent - short,Gills that extend down the stem only a little way.,Glossary of Mycological Terminology
+FCV00210,FCC00082,Gill Attachment,Seceding (breaking away),"Attached to the stem when young, then separating from it as the cap expands.",Fungi of Saskatchewan: Glossary
+FCV00211,FCC00082,Gill Attachment,Uncinate (w/decurrent tooth),Gills joined to the stem by a small tooth that runs down it.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00212,FCC00084,Spore Print Deposit Heaviness,Light,,
+FCV00213,FCC00084,Spore Print Deposit Heaviness,Moderate,,
+FCV00214,FCC00084,Spore Print Deposit Heaviness,Heavy,,
+FCV00215,FCC00091,Short Gill Arrangement,Random,"Short gills are scattered irregularly between the full-length gills, with no set pattern.",MushroomExpert.com
+FCV00216,FCC00091,Short Gill Arrangement,In tiers,"Short gills come in two or more set lengths, arranged in regular ranks between the full-length gills.",MushroomExpert.com
+FCV00217,FCC00091,Short Gill Arrangement,Other,,
+FCV00218,FCC00097,Gill Edge Texture,Serrated,Gill edges notched with saw-like teeth; same meaning as Serrate.,Wiktionary
+FCV00219,FCC00097,Gill Edge Texture,Eroded,"""gnawed""",
+FCV00220,FCC00097,Gill Edge Texture,Sinuate,"Gill edges wavy, curving in and out along their length.",Wiktionary
+FCV00221,FCC00097,Gill Edge Texture,Wrinkled,Gill edges with small creases or folds.,Wiktionary
+FCV00222,FCC00097,Gill Edge Texture,Other,,
+FCV00223,FCC00097,Gill Edge Texture,Even - entire,"Gill edges smooth and unbroken, with no teeth, notches or fringe.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00224,FCC00097,Gill Edge Texture,Serrate,Gill edges cut into sharp teeth like a saw blade.,Glossary of Mycological Terminology
+FCV00225,FCC00097,Gill Edge Texture,Serrulate,"Gill edges lined with very small, fine saw-like teeth.",Wikipedia
+FCV00226,FCC00097,Gill Edge Texture,Fimbriate (fringed),Gill edges finely torn into a ragged fringe.,Glossary of terminology (Boletineae project)
+FCV00227,FCC00097,Gill Edge Texture,Marginate (diff. color),Gill edges a different color from the gill faces.,MushroomExpert.com
+FCV00228,FCC00097,Gill Edge Texture,Crenate (scalloped),"Gill edges cut into a row of shallow, rounded scallops.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00229,FCC00097,Gill Edge Texture,Acute,Gill edges thin and sharp in cross-section.,Glossary of terminology (Boletineae project)
+FCV00230,FCC00097,Gill Edge Texture,Obtuse (blunt),"Gill edges thick and rounded in cross-section, not sharp.",Fungi of Saskatchewan: Glossary
+FCV00231,FCC00097,Gill Edge Texture,Crisped (crinkled),"Gill edges finely curled, like a frizzy fringe.",Wikipedia
+FCV00232,FCC00101,Gill Edge Pigmented (Not Cystidia),None,,
+FCV00233,FCC00101,Gill Edge Pigmented (Not Cystidia),Partially,,
+FCV00234,FCC00101,Gill Edge Pigmented (Not Cystidia),Completely,,
+FCV00235,FCC00110,Annulus or Annular Zone,Annulus,"A ring of tissue on the stem, left from the partial veil.",Glossary of terminology (Boletineae project)
+FCV00236,FCC00110,Annulus or Annular Zone,Annular zone,Only a faint band or traces where a ring was; no distinct ring.,Wikipedia
+FCV00237,FCC00110,Annulus or Annular Zone,Absent,,
+FCV00238,FCC00115,Annulus Persistence,Persistent,The ring lasts and is still present on mature specimens.,"Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00239,FCC00115,Annulus Persistence,Disappearing with age,"The ring is lost as the mushroom matures, falling away or fading into the stem.",Wikipedia
+FCV00240,FCC00117,Annulus Position,Superior,"Near the top of the stem (Wikipedia, “Annulus (mycology)”). Another glossary, drawing on Courtecuisse & Duhem (1994), instead uses “superior” of a ring to mean a descending ring.",
+FCV00241,FCC00117,Annulus Position,Apical,"Above the middle of the stem (Wikipedia, “Annulus (mycology)”). In general use, “apical” means at or close to the top (glossary drawing on Courtecuisse & Duhem 1994 and Moser 1978).",
+FCV00242,FCC00117,Annulus Position,Median,About halfway up the stem.,
+FCV00243,FCC00117,Annulus Position,Inferior,On the lower part of the stem.,
+FCV00244,FCC00117,Annulus Position,Basal,At or very near the foot of the stem.,
+FCV00245,FCC00117,Annulus Position,None,The stem has no ring.,
+FCV00246,FCC00119,Partial Veil Texture,Membranous (skin-like),"The partial veil is a thin, flexible sheet of tissue, like skin.",Glossary of terminology (Boletineae project)
+FCV00247,FCC00119,Partial Veil Texture,Cortinate (cobwebby),"The partial veil is a cortina: a web of fine, silky threads.",Glossary of terminology (Boletineae project)
+FCV00248,FCC00119,Partial Veil Texture,Fibrillose (thready),The partial veil is made of loose fibers or threads rather than a sheet.,Fungi of Saskatchewan: Glossary
+FCV00249,FCC00119,Partial Veil Texture,Gelatinous (slimy),The partial veil is slimy or jelly-like.,Fungi of Saskatchewan: Glossary
+FCV00250,FCC00120,Partial Veil Fate,Disappearing - Evanescent,"Seen only at the button stage, then gone.",
+FCV00251,FCC00120,Partial Veil Fate,Persistent,"Remains, leaving pieces attached to the cap.",
+FCV00252,FCC00121,Partial Veil Appearance,Two Rings (from 2 veils),"Two separate rings on the stem, one left by each veil (partial and universal).",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00253,FCC00121,Partial Veil Appearance,Doubly-flared Ring,A double ring whose layers both flare outward away from the stem.,Wikipedia
+FCV00254,FCC00121,Partial Veil Appearance,Cogwheel Stellate,"The underside of the ring is split into tooth-like points, so it looks like a cogwheel or star.",Wikipedia
+FCV00255,FCC00121,Partial Veil Appearance,Floccose (downy tufts),"The veil is woolly, breaking into soft cottony tufts.",Wikipedia
+FCV00256,FCC00121,Partial Veil Appearance,Cortinate PV & Fibrillose Annular Zone,A cobwebby partial veil (cortina) that leaves only a fibrous ring zone on the stem.,Glossary of terminology (Boletineae project)
+FCV00257,FCC00121,Partial Veil Appearance,Single Ring thick on edge,"One ring only, with its free edge noticeably thickened.",Wikipedia
+FCV00258,FCC00121,Partial Veil Appearance,Pendant (hanging),"The ring hangs down from where it is attached, like a skirt.",MushroomExpert.com
+FCV00259,FCC00121,Partial Veil Appearance,Subperonate,Partly peronate: the veil sheathes the lower stem only in part or only weakly.,Glossary of terminology (Boletineae project)
+FCV00260,FCC00121,Partial Veil Appearance,"Peronate (w/""boot"")","The veil forms a sheath around the lower stem, like a boot or stocking.",MushroomExpert.com
+FCV00261,FCC00122,Veil Type,Flaring,"The ring spreads upward and outward from the stem, like a funnel.",
+FCV00262,FCC00122,Veil Type,Pendant,The ring hangs down like a skirt.,
+FCV00263,FCC00122,Veil Type,Double Rings,"Two separate rings, or one ring with two distinct layers.",
+FCV00264,FCC00122,Veil Type,Ring Zone,"No membrane remains, only a band of fibers or a mark where the veil was attached.",
+FCV00265,FCC00122,Veil Type,Cortinate,"Having a cortina, a veil of fine cobweb-like threads.",
+FCV00266,FCC00122,Veil Type,Stellate,The underside of the ring breaks into patches in a star or cogwheel pattern.,
+FCV00267,FCC00122,Veil Type,Floccose,The veil is soft and cottony.,
+FCV00268,FCC00122,Veil Type,Peronate,The veil sheathes the lower stem like a boot or stocking.,
+FCV00269,FCC00124,Veil Relative Strength,Weak,,
+FCV00270,FCC00124,Veil Relative Strength,Moderate,,
+FCV00271,FCC00124,Veil Relative Strength,Strong,,
+FCV00272,FCC00129,Universal Veil Appearance,Two Rings (from 2 veils),"Two separate rings on the stem, one left by each veil (universal and partial).",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00273,FCC00129,Universal Veil Appearance,Doubly-flared Ring,Universal veil remains form a double ring whose layers both flare outward from the stem.,Wikipedia
+FCV00274,FCC00129,Universal Veil Appearance,Cogwheel Stellate,"Universal veil remains on the stem are split into tooth-like points, like a cogwheel or star.",Wikipedia
+FCV00275,FCC00129,Universal Veil Appearance,Floccose (downy tufts),"The universal veil is woolly, breaking into soft cottony tufts.",Wikipedia
+FCV00276,FCC00129,Universal Veil Appearance,Cortinate PV & Fibrillose Annular Zone,,
+FCV00277,FCC00129,Universal Veil Appearance,Single Ring thick on edge,"Universal veil remains form one ring only, with its free edge noticeably thickened.",Wikipedia
+FCV00278,FCC00129,Universal Veil Appearance,Pendant (hanging),"Universal veil remains hang down from where they are attached, like a skirt.",MushroomExpert.com
+FCV00279,FCC00129,Universal Veil Appearance,Subperonate,Partly peronate: universal veil remains sheathe the lower stem only in part or only weakly.,Glossary of terminology (Boletineae project)
+FCV00280,FCC00129,Universal Veil Appearance,"Peronate (w/""boot"")","Universal veil remains form a sheath around the lower stem, like a boot or stocking.",MushroomExpert.com
+FCV00281,FCC00130,Universal Veil Fate,Disappearing,The universal veil leaves no lasting remains on the mature mushroom.,Glossary of terminology (Boletineae project)
+FCV00282,FCC00130,Universal Veil Fate,Leaving fragments on cap,Pieces of the universal veil stay on the cap as patches or warts.,"Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00283,FCC00131,Universal Veil Texture,Membranous (skin-like),"The universal veil holds together as a thin, skin-like sheet.","Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00284,FCC00131,Universal Veil Texture,Cortinate (cobwebby),"The universal veil is cobwebby, made of fine silky threads.",Glossary of terminology (Boletineae project)
+FCV00285,FCC00131,Universal Veil Texture,Fibrillose (thready),The universal veil is made of loose fibers or threads rather than a sheet.,Fungi of Saskatchewan: Glossary
+FCV00286,FCC00131,Universal Veil Texture,Gelatinous (slimy),The universal veil is a layer of slime.,"Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00287,FCC00135,Volva Persistence,Evanescent,The volva is short-lived and soon breaks down or disappears.,Wikipedia
+FCV00288,FCC00135,Volva Persistence,Persistent,The volva lasts and is still present at the stem base on mature specimens.,"Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00289,FCC00138,Stem Location,Central,The stem joins the cap at its center.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00290,FCC00138,Stem Location,Eccentric - off-center,The stem joins the cap away from the center but not at the edge.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00291,FCC00138,Stem Location,Lateral - attached at margin,The stem joins the cap at its edge or side.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00292,FCC00138,Stem Location,Sessile - missing,There is no stem; the cap sits directly on what it grows from.,Glossary of terminology (Boletineae project)
+FCV00293,FCC00146,Stem Shape,Terete (round),Circular in cross-section and smooth all round.,Wikipedia
+FCV00294,FCC00146,Stem Shape,Compressed (flattened),"Flattened, so the stem is oval or flat in cross-section.",Wikipedia
+FCV00295,FCC00146,Stem Shape,Equal,The same width from top to bottom.,Glossary of terminology (Boletineae project)
+FCV00296,FCC00146,Stem Shape,Clavate (club),"Club-shaped: widening gradually toward one end, usually the base.",Glossary of terminology (Boletineae project)
+FCV00297,FCC00146,Stem Shape,"Radicating (w/""root"")","Extending into the ground in a long, root-like base.",Glossary of terminology (Boletineae project)
+FCV00298,FCC00146,Stem Shape,Flexuous,"Wavy or bent, not straight.",Wikipedia
+FCV00299,FCC00146,Stem Shape,Ventricose Fusiform,"Swollen in the middle and tapering toward both ends, like a spindle.",Glossary of Mycological Terminology
+FCV00300,FCC00146,Stem Shape,Tapering,Narrowing gradually toward one end.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00301,FCC00146,Stem Shape,Abruptly bulbous,Ending in a bulb that swells out sharply from the stem.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00303,FCC00146,Stem Shape,Oblique (angle),Set at a slant rather than upright.,Wiktionary
+FCV00304,FCC00146,Stem Shape,Marginate,Ending in an abrupt bulb with a distinct rim around its upper edge.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00305,FCC00155,Stem Surface Texture,Smooth,"Even and plain, with no relief or noticeable texture.",
+FCV00306,FCC00155,Stem Surface Texture,Banded,Marked with bands of different color or texture around the stem.,Wiktionary
+FCV00307,FCC00155,Stem Surface Texture,Peronate,Wrapped from the base upward in a stocking-like layer of veil tissue.,Glossary of terminology (Boletineae project)
+FCV00308,FCC00155,Stem Surface Texture,Fibrose,"Same meaning as Fibrous: tough and stringy, made of lengthwise fibers.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00309,FCC00155,Stem Surface Texture,Lacunose,w/dp.grooves,
+FCV00310,FCC00155,Stem Surface Texture,Longitudinally Striate,Marked with fine lines or grooves running along the length of the stem.,Glossary of terminology (Boletineae project)
+FCV00311,FCC00155,Stem Surface Texture,Ribbed,Also called: Costate; Costate,
+FCV00312,FCC00155,Stem Surface Texture,Scabrous,scabby,
+FCV00313,FCC00155,Stem Surface Texture,Pruinose,Also called: Powdery; Powdery,
+FCV00314,FCC00155,Stem Surface Texture,Speckled,Marked with small spots or dots.,Wiktionary
+FCV00315,FCC00155,Stem Surface Texture,Punctate,w/small dots,
+FCV00316,FCC00155,Stem Surface Texture,Glandular-Dotted,w/dark sticky dots,
+FCV00317,FCC00155,Stem Surface Texture,Reticulate,fishnet,
+FCV00318,FCC00155,Stem Surface Texture,Other,,
+FCV00319,FCC00155,Stem Surface Texture,Uneven,"Irregular in level, with bumps or hollows.",
+FCV00320,FCC00155,Stem Surface Texture,Rugose,Distinctly wrinkled.,
+FCV00321,FCC00155,Stem Surface Texture,Rugulose,Finely or faintly wrinkled.,
+FCV00322,FCC00155,Stem Surface Texture,Rivulose,"Marked with fine winding lines or cracks, like streams on a map; some authors mean concentric cracks near the cap edge.",
+FCV00323,FCC00155,Stem Surface Texture,Scrobiculate,Marked with shallow pits or small depressions.,
+FCV00324,FCC00155,Stem Surface Texture,Warty,Bearing small raised warts or patches; in some fungi these are left by the universal veil.,
+FCV00325,FCC00155,Stem Surface Texture,Virgate,"Streaked, typically with fine lines of a different color.",
+FCV00326,FCC00155,Stem Surface Texture,Hygrophanous,"Changing color with water content: darker and water-soaked when moist, paler and opaque on drying.",
+FCV00327,FCC00155,Stem Surface Texture,Sericeous,"Silky, often with a soft sheen from fine flattened fibers.",
+FCV00328,FCC00155,Stem Surface Texture,Fibrillose,"Covered with, or made up of, visible fine fibers.",
+FCV00329,FCC00155,Stem Surface Texture,Squamose,Bearing scales.,
+FCV00330,FCC00155,Stem Surface Texture,Squarrose,Rough with scales whose tips stand out or curve back.,
+FCV00331,FCC00155,Stem Surface Texture,Pulverulent,Looking dusted with fine powder.,
+FCV00332,FCC00155,Stem Surface Texture,Granulose,Covered with small grains.,
+FCV00333,FCC00155,Stem Surface Texture,Furfuraceous,Covered with small flakes like bran.,
+FCV00334,FCC00155,Stem Surface Texture,Zonate,Marked with concentric bands that differ in color or texture.,
+FCV00335,FCC00155,Stem Surface Texture,Areolate,"Broken by cracks into small patches, like dried mud.",
+FCV00336,FCC00155,Stem Surface Texture,Rimose,"Split by cracks, often running outward toward the edge.",
+FCV00337,FCC00155,Stem Surface Texture,Laccate,Looking varnished or polished.,
+FCV00338,FCC00155,Stem Surface Texture,Viscid,"Tacky or sticky to the touch, especially when moist.",
+FCV00339,FCC00155,Stem Surface Texture,Glutinous,Coated with a thick layer of slime.,
+FCV00340,FCC00155,Stem Surface Texture,Glabrous - Hairy,"Lacking hairs, whether or not otherwise textured.",
+FCV00341,FCC00155,Stem Surface Texture,Velvety - Hairy,Like velvet: a dense pile of very short soft hairs.,
+FCV00342,FCC00155,Stem Surface Texture,Pubescent - Hairy,"Downy, with short, fine, soft hairs.",
+FCV00343,FCC00155,Stem Surface Texture,Canescent - Hairy,Hoary: a fine pale down gives a whitish or grayish cast.,
+FCV00344,FCC00155,Stem Surface Texture,Floccose - Hairy,"Bearing loose, cottony or woolly tufts.",
+FCV00345,FCC00155,Stem Surface Texture,Tomentose - Hairy,"Covered with a dense, matted, woolly layer of hairs.",
+FCV00346,FCC00155,Stem Surface Texture,Hispid - Hairy,"Rough with stiff, bristly hairs.",
+FCV00347,FCC00155,Stem Surface Texture,Hirsute - Hairy,"Shaggy with long, rather stiff hairs.",
+FCV00348,FCC00155,Stem Surface Texture,Villose - Hairy,"Bearing long, soft hairs that are not matted.",
+FCV00349,FCC00155,Stem Surface Texture,Strigose - Hairy,"Bearing long, coarse, sharp bristles, often lying in one direction.",
+FCV00350,FCC00155,Stem Surface Texture,Fibrous,"Tough and stringy, made of lengthwise fibers.",Fungi of Saskatchewan: Glossary
+FCV00351,FCC00155,Stem Surface Texture,Ribbed/Costate,Bearing raised ribs.,Glossary of terminology (Boletineae project)
+FCV00352,FCC00156,Stem Texture (Consistency),Fragile,The stem breaks very easily.,Fungi of Saskatchewan: Glossary
+FCV00353,FCC00156,Stem Texture (Consistency),Pliable,The stem bends easily without breaking.,Wiktionary
+FCV00354,FCC00156,Stem Texture (Consistency),Chalky,"The stem crumbles when broken, like a stick of chalk.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00355,FCC00156,Stem Texture (Consistency),Rigid,The stem is stiff and does not bend.,Wiktionary
+FCV00356,FCC00156,Stem Texture (Consistency),Fibrous (Fleshy-Fibrous),"Usually a fairly thick stem; broken in two, it leaves a ragged, stringy break.",
+FCV00357,FCC00156,Stem Texture (Consistency),Cartilaginous,"Usually a thin stem that, bent double, breaks with a firm split, somewhat like cartilage.",
+FCV00358,FCC00156,Stem Texture (Consistency),Firm,The stem is solid and holds its shape when squeezed.,Wiktionary
+FCV00359,FCC00156,Stem Texture (Consistency),Woody,The stem is hard and tough like wood.,Wikipedia
+FCV00360,FCC00156,Stem Texture (Consistency),Corky,"The stem is dry and tough, with the texture of cork.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00361,FCC00156,Stem Texture (Consistency),Leathery (coriaceous),The stem is tough and flexible like leather.,Glossary of Mycological Terminology
+FCV00362,FCC00156,Stem Texture (Consistency),Breaking with a snap,,
+FCV00363,FCC00159,Stem Interior,Centrally solid,"Firm all the way through the center, with no hollow.",Fungi: Examples of macroscopic features
+FCV00364,FCC00159,Stem Interior,Stuffed (with hyphae),"The center of the stem is filled with soft, cotton-like tissue.",Fungi of Saskatchewan: Glossary
+FCV00365,FCC00159,Stem Interior,Hollow,Empty in the center.,Fungi: Examples of macroscopic features
+FCV00366,FCC00159,Stem Interior,Fistulose,"Hollow with a narrow, pipe-like central tube.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00367,FCC00159,Stem Interior,Broadly fistulose,Hollow with a wide central tube.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00368,FCC00159,Stem Interior,Partially stuffed/partially hollow,Stuffed with soft tissue in part of the stem and hollow elsewhere.,Fungi of Saskatchewan: Glossary
+FCV00369,FCC00159,Stem Interior,Chambered,Divided inside into separate hollow chambers.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00370,FCC00159,Stem Interior,Stuffed (w/hyphae),"Same as Stuffed (with hyphae): the center of the stem is filled with soft, cotton-like tissue.",Fungi of Saskatchewan: Glossary
+FCV00371,FCC00163,Stem Base Shape,Napiform (turnip),Swollen like a turnip: a rounded bulb narrowing sharply below.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00372,FCC00163,Stem Base Shape,Saccate,"With a loose, sack-like volva around the base.",Glossary of terminology (Boletineae project)
+FCV00373,FCC00163,Stem Base Shape,Sheathing,"A volva that fits closely around the stem base, with no free cup edge.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00374,FCC00163,Stem Base Shape,Collar,A rolled rim of volva left around the top of the basal bulb.,Wikipedia
+FCV00375,FCC00163,Stem Base Shape,Granular,"Covered with fine granules, often left from the veil.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00376,FCC00163,Stem Base Shape,Concentric rings or scales,With volva remnants left as rings or rows of scales around the bulb.,Wikipedia
+FCV00377,FCC00163,Stem Base Shape,"Friable, disappearing",With a fragile volva that crumbles easily and may soon disappear.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00378,FCC00163,Stem Base Shape,Fusiform,"Spindle-shaped at the base, swollen then tapering to a point below.",Glossary of Mycological Terminology
+FCV00379,FCC00163,Stem Base Shape,Marginate-depressed,A bulb with a distinct rim and a flattened or sunken top around the stem.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00380,FCC00163,Stem Base Shape,Cleft,With a bulb split by vertical clefts.,Wikipedia
+FCV00381,FCC00175,Basal Mycelium Amyloidity,Amyloid,Hyphae of the basal mycelium turn blue to blue-black in Melzer's reagent.,Glossary of terminology (Boletineae project)
+FCV00382,FCC00175,Basal Mycelium Amyloidity,Inamyloid,Also called: Nonamyloid,
+FCV00383,FCC00175,Basal Mycelium Amyloidity,Dextrinoid,Hyphae of the basal mycelium turn reddish brown in Melzer's reagent.,Glossary of terminology (Boletineae project)
+FCV00384,FCC00178,Stem Form,Flexuose,"The stem is wavy, bending one way and then another.",Wikipedia
+FCV00385,FCC00178,Stem Form,Straight,"The stem runs straight, without bends.",Wiktionary
+FCV00386,FCC00178,Stem Form,Multiple forms,,
+FCV00387,FCC00178,Stem Form,Extremely flexuose,"The stem is strongly wavy, with many pronounced bends.",Wikipedia
+FCV00388,FCC00178,Stem Form,Somewhat flexuose,"The stem is slightly wavy, with only gentle bends.",Wikipedia
+FCV00389,FCC00178,Stem Form,Consistently straight,"Every stem in the collection is straight, without bends.",Wiktionary
+FCV00390,FCC00178,Stem Form,Other,,
+FCV00391,FCC00185,Stem Longitudinal Lines,Strict,The lengthwise lines on the stem run straight and evenly parallel.,Glossary of terminology (Boletineae project)
+FCV00392,FCC00185,Stem Longitudinal Lines,Relaxed,"The lengthwise lines on the stem run loosely, wavering rather than perfectly straight.",Wiktionary
+FCV00393,FCC00185,Stem Longitudinal Lines,Absent,,
+FCV00394,FCC00189,Stem Surface Tissue Peeling,Peeling up,"Strips of the stem's surface tissue lift away and curl upward, toward the cap.",Wiktionary
+FCV00395,FCC00189,Stem Surface Tissue Peeling,Peeling down,"Strips of the stem's surface tissue lift away and curl downward, toward the base.",Wiktionary
+FCV00396,FCC00189,Stem Surface Tissue Peeling,None,,
+FCV00397,FCC00196,Stem Taper,Tapered upward,The stem narrows toward the top and is widest at the base.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00398,FCC00196,Stem Taper,Tapered downward,The stem narrows toward the base and is widest at the top.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00399,FCC00196,Stem Taper,Equal,The stem is the same width from top to bottom.,Glossary of terminology (Boletineae project)
+FCV00400,FCC00206,Habitat,Terrestrial (on soil - bare),"Growing on the ground, on bare soil with little or no plant litter.",Glossary of terminology (Boletineae project)
+FCV00401,FCC00206,Habitat,Terrestrial (on soil - burned),"Growing on the ground where the soil has been burned, as after a fire.",Wikipedia
+FCV00402,FCC00206,Habitat,Terrestrial (on soil - disturbed),"Growing on the ground where the soil has been disturbed, as along roads, paths or waste ground.",Wikipedia
+FCV00403,FCC00206,Habitat,Lignicolous (on wood) - what kind of tree?,Growing on wood; note the kind of tree if known.,Glossary of terminology (Boletineae project)
+FCV00404,FCC00206,Habitat,"Humicolous (on humus, duff) - conifer, other?",Growing in humus or duff; note whether under conifers or other trees.,Wiktionary
+FCV00405,FCC00206,Habitat,Coprophilous (on dung) what kind?,Growing on dung; note the kind of animal if known.,Glossary of terminology (Boletineae project)
+FCV00406,FCC00206,Habitat,"In grassy area - lawn, pasture, etc?","Growing in grass, such as a lawn, meadow or pasture.",Wikipedia
+FCV00407,FCC00206,Habitat,"In forest - conifer, hardwood, mixed?","Growing in woodland; note whether conifer, hardwood or mixed.",Wikipedia
+FCV00408,FCC00206,Habitat,Fungicolous,Living on or in other fungi.,
+FCV00409,FCC00208,Substrate,On Soil,Growing directly on soil.,Glossary of terminology (Boletineae project)
+FCV00410,FCC00208,Substrate,Decaying Wood,"Growing on dead, rotting wood.",Wikipedia
+FCV00411,FCC00208,Substrate,Humus,"Growing in humus, the dark decomposed organic layer of the soil.",Wiktionary
+FCV00412,FCC00208,Substrate,Duff,"Growing in duff, the layer of decaying leaves, needles and other litter on the forest floor.",Wikipedia
+FCV00413,FCC00208,Substrate,Bryophytes,Growing on or among mosses or liverworts.,Wikipedia
+FCV00414,FCC00208,Substrate,Dung,Growing on animal dung.,Wikipedia
+FCV00415,FCC00208,Substrate,Grass,Growing on or among grass.,Wikipedia
+FCV00416,FCC00208,Substrate,Tree Cones,Growing on fallen tree cones.,Wikipedia
+FCV00417,FCC00208,Substrate,Tree Needles,Growing on fallen conifer needles.,Wikipedia
+FCV00418,FCC00208,Substrate,Leaves,"Growing on leaves, living or fallen.",Wikipedia
+FCV00419,FCC00208,Substrate,Other,,
+FCV00420,FCC00211,Nutrition Mode,Saprophytic,"Feeding on dead organic matter such as wood, leaves or dung.",Glossary of Mycological Terminology
+FCV00421,FCC00211,Nutrition Mode,Parasitic,Feeding on a living host and harming it.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00422,FCC00211,Nutrition Mode,Endophytic,Living inside plant tissues without visibly harming the plant.,Glossary of Mycological Terminology
+FCV00423,FCC00211,Nutrition Mode,Ectomycorrhizal,"Living in partnership with tree or shrub roots, forming a sheath around the root tips.",Glossary of Mycological Terminology
+FCV00424,FCC00211,Nutrition Mode,Symbiotic,"Living in close association with another organism, often to the benefit of both.",Glossary of terminology (Boletineae project)
+FCV00425,FCC00211,Nutrition Mode,Other,,
+FCV00426,FCC00220,Soil Type,Unknown,,
+FCV00427,FCC00220,Soil Type,Loam,Soil with a mix of sand and silt and a smaller amount of clay.,Wikipedia
+FCV00428,FCC00225,Natural Fruiting Time of Year,January,,
+FCV00429,FCC00225,Natural Fruiting Time of Year,February,,
+FCV00430,FCC00225,Natural Fruiting Time of Year,March,,
+FCV00431,FCC00225,Natural Fruiting Time of Year,April,,
+FCV00432,FCC00225,Natural Fruiting Time of Year,May,,
+FCV00433,FCC00225,Natural Fruiting Time of Year,June,,
+FCV00434,FCC00225,Natural Fruiting Time of Year,July,,
+FCV00435,FCC00225,Natural Fruiting Time of Year,August,,
+FCV00436,FCC00225,Natural Fruiting Time of Year,September,,
+FCV00437,FCC00225,Natural Fruiting Time of Year,October,,
+FCV00438,FCC00225,Natural Fruiting Time of Year,November,,
+FCV00439,FCC00225,Natural Fruiting Time of Year,December,,
+FCV00440,FCC00233,Fruitbody Build,Fragile,The fruitbody breaks very easily.,Fungi of Saskatchewan: Glossary
+FCV00441,FCC00233,Fruitbody Build,Normal,,
+FCV00442,FCC00233,Fruitbody Build,Tough,"The fruitbody is strong and resilient, hard to tear or break.",Wiktionary
+FCV00443,FCC00234,Handling Color Change,None,,
+FCV00444,FCC00234,Handling Color Change,Subtle,,
+FCV00445,FCC00234,Handling Color Change,Drastic,,
+FCV00446,FCC00260,Commonness or Rarity,Common,,
+FCV00447,FCC00260,Commonness or Rarity,Occasional,,
+FCV00448,FCC00260,Commonness or Rarity,Rare,,
+FCV00449,FCC00261,Fleshiness When Fresh,Thin,,
+FCV00450,FCC00261,Fleshiness When Fresh,Moderately fleshy,,
+FCV00451,FCC00261,Fleshiness When Fresh,Very fleshy,,
+FCV00452,FCC00281,Field Chemical Reaction Test (General),"Ammonia (NH4OH, Ammonium Hydroxide)",A drop or two of ammonia solution is put on the tissue to watch for a color change.,Wikipedia
+FCV00453,FCC00281,Field Chemical Reaction Test (General),KOH (Potassium Hydroxide) - 3%,A 3% potassium hydroxide solution is put on the tissue to watch for a color change.,Wikipedia
+FCV00454,FCC00282,Aroma,Almond-like,Smelling of almonds or marzipan.,MushroomExpert.com
+FCV00455,FCC00282,Aroma,Bakery-like,"Smelling like a bakery, of fresh bread or dough; close to Farinaceous.",Twenty smelliest mushrooms
+FCV00457,FCC00282,Aroma,Apricot-like,"Smelling fruity, like apricots.",MushroomExpert.com
+FCV00459,FCC00282,Aroma,Normal/common,"An ordinary mushroom smell, with nothing distinctive.",MushroomExpert.com
+FCV00460,FCC00282,Aroma,Cucumber-like,Smelling like fresh cucumber.,Wikipedia
+FCV00461,FCC00282,Aroma,Anise-like,"Smelling of anise, sweet like licorice.",MushroomExpert.com
+FCV00462,FCC00282,Aroma,Garlic-like,Smelling of garlic.,MushroomExpert.com
+FCV00463,FCC00282,Aroma,Coal-tar-like,Smelling of coal tar or coal gas.,MushroomExpert.com
+FCV00464,FCC00282,Aroma,Radish-like,Smelling of radish.,Glossary of terminology (Boletineae project)
+FCV00466,FCC00282,Aroma,Bleach-like,Smelling of chlorine bleach.,MushroomExpert.com
+FCV00467,FCC00282,Aroma,Spermatic,Smelling like semen; common in fibercaps (Inocybe).,MushroomExpert.com
+FCV00468,FCC00282,Aroma,Shrimp-like,"Smelling of shrimp or crab, sometimes fishy.",MushroomExpert.com
+FCV00469,FCC00282,Aroma,Maraschino-cherry-like,"Smelling sweet, like maraschino cherries.",Wikipedia
+FCV00470,FCC00282,Aroma,Acrid,"A sharp, harsh smell that stings the nose.",Wiktionary
+FCV00471,FCC00282,Aroma,Other,,
+FCV00472,FCC00282,Aroma,None,,
+FCV00473,FCC00282,Aroma,Fruity,Smelling sweetly of fruit.,Fungi: Examples of macroscopic features
+FCV00474,FCC00282,Aroma,Lemony,Smelling of lemon.,Wikipedia
+FCV00475,FCC00282,Aroma,Anise (licorice),"Smelling of anise, sweet like licorice.",MushroomExpert.com
+FCV00476,FCC00282,Aroma,Farinaceous (like fresh meal),"Smelling mealy, like fresh flour or meal.",MushroomExpert.com
+FCV00477,FCC00282,Aroma,Pungent,"A strong, penetrating smell.",Glossary of terminology (Boletineae project)
+FCV00478,FCC00282,Aroma,Nauseous,"An unpleasant, sickening smell.",Fungi: Examples of macroscopic features
+FCV00479,FCC00282,Aroma,Nitrous,"A sharp chemical smell like bleach, as in some small Mycena species.",Wikipedia
+FCV00480,FCC00282,Aroma,Earthy,Smelling of damp soil.,What is that odor?
+FCV00481,FCC00282,Aroma,Garlic,Smelling of garlic.,MushroomExpert.com
+FCV00482,FCC00282,Aroma,Maraschino cherries,"Smelling sweet, like maraschino cherries.",Wikipedia
+FCV00484,FCC00282,Aroma,Spicy - red hots - dirty socks,"A spicy, cinnamon-candy smell mixed with a note of dirty socks, as in matsutake.",Twenty smelliest mushrooms
+FCV00485,FCC00285,Taste,Mildly bitter,Slightly bitter.,Wikipedia
+FCV00486,FCC00285,Taste,Acrid,"A hot, burning or peppery sensation on the tongue.",Glossary of terminology (Boletineae project)
+FCV00488,FCC00285,Taste,Spicy,"A hot, spicy taste with a burning feel on the tongue.",Wiktionary
+FCV00489,FCC00285,Taste,None,"I tasted it, but no noticeable taste",
+FCV00490,FCC00285,Taste,Common,"An ordinary taste, with nothing distinctive.",Wikipedia
+FCV00491,FCC00285,Taste,Other,,
+FCV00492,FCC00285,Taste,Mild,"Without sharpness, heat or bitterness.",Wikipedia
+FCV00493,FCC00285,Taste,Bitter,Distinctly bitter.,Wikipedia
+FCV00494,FCC00285,Taste,Acrid (= puckery? astringent)/Peppery,"Acrid: hot, burning or peppery. The name also mentions an astringent, puckering feel, which is a different sensation.",Glossary of terminology (Boletineae project)
+FCV00495,FCC00285,Taste,Agreeable,A pleasant taste.,Wiktionary
+FCV00496,FCC00285,Taste,Farinaceous (like fresh meal),"Tasting mealy, like fresh flour or meal.",Glossary of terminology (Boletineae project)
+FCV00497,FCC00285,Taste,Mushroom,"Tastes the way many mushrooms do: a general, ordinary mushroom taste with nothing distinctive.",Unpublished observations
+FCV00498,FCC00285,Taste,I did not taste,Not the same as 'None'.,
+FCV00499,FCC00287,Pileipellis Pattern,Cutis,"Cap skin made of hyphae lying flat, parallel to the cap surface.",Wikipedia
+FCV00500,FCC00287,Pileipellis Pattern,Dry Cutis,"A cutis whose hyphae are not gelatinized, so the cap surface is dry.",Wikipedia
+FCV00501,FCC00287,Pileipellis Pattern,Ixocutis,"A cutis whose flat-lying hyphae are embedded in gelatin, making the cap sticky or slimy.",Glossary of terminology (Boletineae project)
+FCV00502,FCC00287,Pileipellis Pattern,Hymeniderm,Cap skin built like a hymenium: a palisade of upright cells all arising at the same level.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00503,FCC00287,Pileipellis Pattern,Pluristratous Hymeniderm,,
+FCV00504,FCC00287,Pileipellis Pattern,Hymeniform,"Cap skin of upright cells, swollen at the tip or rounded, set side by side in one even layer as in a hymenium; close to Hymeniderm.",Glossary of terminology (Boletineae project)
+FCV00505,FCC00287,Pileipellis Pattern,Trichoderm,Cap skin of hyphae that stand up from the surface like hairs.,Wikipedia
+FCV00506,FCC00287,Pileipellis Pattern,Other,,
+FCV00507,FCC00313,Spore Measurement Method,Manual,,
+FCV00508,FCC00313,Spore Measurement Method,"Software-assisted (e.g. Piximètre, ImageJ)",,
+FCV00509,FCC00313,Spore Measurement Method,Other,,
+FCV00510,FCC00358,Gill Trama Pattern,Parallel,"Trama hyphae run side by side down the gill, roughly parallel.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00511,FCC00358,Gill Trama Pattern,Subregular,"Trama hyphae nearly parallel, but less strictly so than in a Parallel trama.",Glossary of terminology (Boletineae project)
+FCV00512,FCC00358,Gill Trama Pattern,Interwoven,Trama hyphae tangled together with no clear direction.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00513,FCC00358,Gill Trama Pattern,Divergent,Also called: Bilateral; Bilateral,
+FCV00514,FCC00358,Gill Trama Pattern,Divergent (Bilateral) & Multi-Sized,A divergent (bilateral) trama whose hyphae vary noticeably in width.,Glossary of terminology (Boletineae project)
+FCV00515,FCC00358,Gill Trama Pattern,Convergent,Trama hyphae slant inward from the gill faces toward the center (also called inverse).,"Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00516,FCC00358,Gill Trama Pattern,Subcellular,,
+FCV00517,FCC00358,Gill Trama Pattern,Other,,
+FCV00518,FCC00397,Cell Reaction Melzer's,Amyloid,Cells turn blue to blue-black in Melzer's reagent.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00519,FCC00397,Cell Reaction Melzer's,Inamyloid,Also called: Nonamyloid,
+FCV00520,FCC00397,Cell Reaction Melzer's,Dextrinoid,Cells turn reddish brown in Melzer's reagent.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00521,FCC00407,Spore Reaction Melzer's,Amyloid,"Spores, or their ornaments, turn blue to blue-black in Melzer's reagent.",California Fungi: Glossary
+FCV00522,FCC00407,Spore Reaction Melzer's,Inamyloid,Also called: Nonamyloid,
+FCV00523,FCC00407,Spore Reaction Melzer's,Dextrinoid,Spores turn reddish brown in Melzer's reagent.,Glossary of terminology (Boletineae project)
+FCV00524,FCC00408,Lab Analysis Method,LC-MS,"Liquid chromatography–mass spectrometry: compounds are separated by liquid chromatography, then identified by their mass.",Wikipedia
+FCV00525,FCC00408,Lab Analysis Method,GC,Gas chromatography: separates and measures compounds that can be turned into vapor.,Wikipedia
+FCV00526,FCC00408,Lab Analysis Method,HPLC,"High-performance liquid chromatography: liquid chromatography run at high pressure to separate, identify and measure compounds.",Wikipedia
+FCV00527,FCC00408,Lab Analysis Method,Other,,
+FCV00528,FCC00409,Tissue Tested,Cap,,
+FCV00529,FCC00409,Tissue Tested,Stem,,
+FCV00530,FCC00409,Tissue Tested,Gill Tissue,,
+FCV00531,FCC00409,Tissue Tested,Mycelium,,
+FCV00532,FCC00419,Mating Compatibility (Agar),Compatible,The two strains mate: their hyphae fuse and form a dikaryotic mycelium.,Wikipedia
+FCV00533,FCC00419,Mating Compatibility (Agar),Incompatible,"The two strains fail to mate, so no dikaryotic mycelium forms where they meet.",Wikipedia
+FCV00534,FCC00426,Hyphal Wall Thickness,Thin-walled,,
+FCV00535,FCC00426,Hyphal Wall Thickness,Thick-walled,,
+FCV00536,FCC00426,Hyphal Wall Thickness,Both,,
+FCV00537,FCC00437,Colony Shape,Circular,The colony grows outward evenly into a round shape.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00538,FCC00437,Colony Shape,Filamentous,The colony spreads out as thread-like strands.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00539,FCC00437,Colony Shape,Rhizomorphic,The colony grows out in root-like cords of massed hyphae.,Glossary of terminology (Boletineae project)
+FCV00540,FCC00437,Colony Shape,Other,,
+FCV00541,FCC00447,Mycelium Tropisms,Gravitropism,Growth that turns in response to gravity.,Wikipedia
+FCV00542,FCC00447,Mycelium Tropisms,Phototropism,Growth that bends toward or away from light.,Wikipedia
+FCV00543,FCC00447,Mycelium Tropisms,Thigmotropism,Growth that changes direction in response to touch or contact.,Wikipedia
+FCV00544,FCC00447,Mycelium Tropisms,Aerotropism,Growth that turns toward or away from air or oxygen.,Wikipedia
+FCV00545,FCC00447,Mycelium Tropisms,Galvanotropism,Growth that turns in response to an electric field.,Wikipedia
+FCV00546,FCC00447,Mycelium Tropisms,Other,,
+FCV00547,FCC00452,Additional Region Sequences,RPB1,"Gene for RNA polymerase II's largest subunit, the enzyme that copies genes into messenger RNA.",Wikipedia
+FCV00548,FCC00452,Additional Region Sequences,RPB2,Gene for RNA polymerase II's second-largest subunit.,Wikipedia
+FCV00549,FCC00452,Additional Region Sequences,LSU,"Large-subunit nuclear ribosomal RNA gene (also called 28S or 25S), lying beside the ITS region.",Wikipedia
+FCV00550,FCC00452,Additional Region Sequences,SSU,"Small-subunit nuclear ribosomal RNA gene (also called 18S), lying beside the ITS region.",Wikipedia
+FCV00551,FCC00452,Additional Region Sequences,tef1-α,"Gene for translation elongation factor 1-alpha, which helps lengthen protein chains as they are made.",Wikipedia
+FCV00552,FCC00452,Additional Region Sequences,Other,,
+FCV00553,FCC00720,Perennial or Annual,Perennial,"The fruitbody lives for several years, adding new growth each year.",Wikipedia
+FCV00554,FCC00720,Perennial or Annual,Annual,The fruitbody lasts a single season and is replaced by new ones.,Wikipedia
+FCV00555,FCC00732,Flesh Layer Uniform or Duplex,Uniform,"The flesh is alike throughout, without separate layers.",Glossary of Mycological Terminology
+FCV00556,FCC00732,Flesh Layer Uniform or Duplex,Duplex,"The flesh has two clearly different layers, often with a dark line between them.","Mushroom, the Journal of Wild Mushrooming: Great Lakes mushroom terms"
+FCV00557,FCC00736,Tube Layer Single or Stratified,Single,"One layer of tubes only, with no older layers stacked above it.",Wikipedia
+FCV00558,FCC00736,Tube Layer Single or Stratified,Stratified,"Tubes in several stacked layers, a new one added each growing season.",Wikipedia
+FCV00559,FCC00738,Upper Surface Features,Smooth,"The upper surface is even and plain, without ornament.",Glossary of terminology (Boletineae project)
+FCV00560,FCC00738,Upper Surface Features,Wrinkled,The upper surface is creased with many small furrows.,Wiktionary
+FCV00561,FCC00738,Upper Surface Features,Concentrically Zoned,The upper surface shows bands of color or texture set one inside another.,Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00562,FCC00738,Upper Surface Features,Sulcate,The upper surface is marked with distinct grooves.,Glossary of terminology (Boletineae project)
+FCV00563,FCC00738,Upper Surface Features,Soft,The upper surface gives when pressed.,Wiktionary
+FCV00564,FCC00738,Upper Surface Features,Hard,The upper surface is firm and does not give when pressed.,Wiktionary
+FCV00565,FCC00738,Upper Surface Features,Encrusted,The upper surface is covered by a hard crust.,Wiktionary
+FCV00566,FCC00739,Upper Surface Texture,Tufted,The upper surface bears small tufts of hairs or fibers.,Wiktionary
+FCV00567,FCC00739,Upper Surface Texture,Glabrous,"The upper surface is bald, with no hairs or fibers.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00568,FCC00739,Upper Surface Texture,Tomentose,"The upper surface is covered with a soft, woolly mat of long, tangled hairs.",Glossary of terminology (Boletineae project)
+FCV00569,FCC00739,Upper Surface Texture,Hirsute,"The upper surface is covered with fairly long, coarse hairs.",Glossary (after Courtecuisse & Duhem 1994 and Moser 1978)
+FCV00570,FCC00091,Short Gill Arrangement,Only near the cap margin,Short gills occur only close to the cap edge and stay very short.,MushroomExpert.com
+FCV00571,FCC00437,Colony Shape,Aerial,Much of the mycelium rises up off the agar surface.,Mycology Online: Glossary of mycological terms
+FCV00572,FCC00437,Colony Shape,Appressed,The mycelium lies flat and close against the agar.,Wikipedia
+FCV00573,FCC00437,Colony Shape,Cottony,"The mycelium is loose and fluffy, like cotton wool.",Mycology Online: Glossary of mycological terms
+FCV00574,FCC00441,Colony Surface,Smooth,"The colony surface is even, without bumps or folds.",Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00575,FCC00441,Colony Surface,Glistening,"The colony surface is shiny, as if wet.",Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00576,FCC00441,Colony Surface,Rough,The colony surface is uneven and coarse.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00577,FCC00441,Colony Surface,Wrinkled,The colony surface is creased into folds or ridges.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00578,FCC00441,Colony Surface,Dull,"The colony surface is matte, without shine.",Wiktionary
+FCV00579,FCC00441,Colony Surface,Other,,
+FCV00580,FCC00442,Colony Opacity,Transparent,Light passes straight through the colony; it is clear.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00581,FCC00442,Colony Opacity,Translucent,"Some light passes through the colony, but it is not clear.",Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00582,FCC00442,Colony Opacity,Opaque,No light passes through the colony.,Colony Morphology: Describing Microbial Colonies on Agar (study guide)
+FCV00583,FCC00442,Colony Opacity,Other,,
+FCV00584,FCC00452,Additional Region Sequences,CO1,"Mitochondrial gene for cytochrome c oxidase subunit I; the same gene as COX1, under another abbreviation.",Wikipedia
+FCV00585,FCC00452,Additional Region Sequences,COX1,Mitochondrial gene for subunit I of cytochrome c oxidase; the same gene as CO1.,Wikipedia
+FCV00586,FCC00452,Additional Region Sequences,RPB1-intron 2,"The stretch of the RPB1 gene around its second intron, between conserved domains A and B.",PolyPEET project: primer information
+FCV00587,FCC00452,Additional Region Sequences,18S,Gene for the 18S ribosomal RNA of the small ribosomal subunit; the same region as SSU.,Wikipedia
+FCV00588,FCC00452,Additional Region Sequences,25S,Gene for the 25S ribosomal RNA of the large ribosomal subunit; the same region as LSU.,Wikipedia
+FCV00589,FCC00452,Additional Region Sequences,β-tubulin II (TUB2),"Gene for beta-tubulin, a protein that builds microtubules.",Wikipedia
+FCV00590,FCC00452,Additional Region Sequences,γ-actin (ACT),"Gene for actin, the protein that forms the cell's microfilaments (listed here as γ-actin).",Wikipedia
+FCV00591,FCC00748,Spore-Bearing Surface,Gills,Thin blades (lamellae).,
+FCV00592,FCC00748,Spore-Bearing Surface,Pores,Openings of tubes.,
+FCV00593,FCC00748,Spore-Bearing Surface,Teeth,Hanging spines or teeth.,
+FCV00594,FCC00748,Spore-Bearing Surface,Folds or ridges,Blunt folds or veins rather than separate blades.,
+FCV00595,FCC00748,Spore-Bearing Surface,Smooth,"No gills, pores, teeth or folds.",
+FCV00596,FCC00748,Spore-Bearing Surface,Spores develop inside,"Spores form inside the fruit body rather than on an outer surface, as in puffballs.",
+FCV00597,FCC00748,Spore-Bearing Surface,Other,,

@@ -132,12 +132,17 @@ class ToolFileTests(TestCase):
         with self.assertRaises(AssertionError):
             value_schema(c)
 
-    def test_earlier_releases_rebuild_exactly(self):
-        for version in ("1.4.0", "1.5.0"):
+    def test_release_files_rebuild_exactly(self):
+        for version in ("1.4.0", "1.5.0", "1.6.0"):
             doc = release_doc(version)
             access = release_access(doc)
             self.assertEqual(_load(version, "schema"), json.loads(json.dumps(build_schema(doc, access))))
             self.assertEqual(_load(version, "photo_tool"), json.loads(json.dumps(build_photo_tool(doc, access))))
+        doc = release_doc("1.6.0")
+        self.assertEqual(_load("1.6.0", "photo_tool_openai"),
+                         json.loads(json.dumps(build_openai_tool(doc, release_access(doc)))))
+        self.assertNotIn("oneOf", json.dumps(_load("1.6.0", "photo_tool")))
+        self.assertEqual(_load("1.6.0", "photo_tool")["input_schema"]["properties"]["FCC00019"]["x-unit"], "mm")
 
     # Task 3: sizes in mm, when a ruler shows
     def test_mm_sizes_in_the_tool(self):
