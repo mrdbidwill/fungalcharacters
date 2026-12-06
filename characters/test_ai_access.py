@@ -390,3 +390,51 @@ class CameFromTests(TestCase):
         for bad in ("https://example.com/", "//example.com/", "/" + "a" * 400):
             html = self.client.get("/accessibility/", {"from": bad}).content.decode()
             self.assertIn('href="/accessibility/" rel="nofollow"', html)
+
+
+class FeedbackSpamTests(TestCase):
+    """Sales and robot messages stay out of the admin's feedback list (Will, 2026-12-06)."""
+    SAMPLES = [
+        "I'm reaching out on behalf of Ajamco W.L.L Co. to explore potential investment, financing, and strategic "
+        "partnership opportunities. Submit your pitch deck, executive summary, or business plan for our review.",
+        "I've been researching your industry and found your website. I noticed a few issues that may be hindering your "
+        "potential ranking on Google. I've compiled a multi-page analysis of your website. Is there a good time for "
+        "you to talk next week?",
+        "Want to start targeted traffic on all AI-powered search platforms? Expert help like: SEO, Google Ads, "
+        "Meta / Social Ads. Just reply with your specific needs, contact number, and a suitable time to talk to you.",
+    ]
+    REAL = ["The definition of Gill Attachment should mention adnexed gills.",
+            "Cap Width says mm but the example gives cm. Also the Habitat options read like questions.",
+            "Great site! Could you add a search by Latin name? I use it for my club's survey of a forest."]
+
+    def setUp(self):
+        cache.clear()
+
+    def send(self, note, **extra):
+        from django.core import signing
+        from characters.views import FEEDBACK_SALT
+        loaded = signing.dumps(int(__import__("time").time()) - 60, salt=FEEDBACK_SALT)
+        return self.client.post("/feedback/", {"note": note, "page": "/", "loaded": loaded, **extra})
+
+    def test_sales_filed_as_resolved(self):
+        from characters.models import ReviewRequest
+        for note in self.SAMPLES:
+            cache.clear()
+            self.send(note)
+        self.assertEqual(ReviewRequest.objects.filter(resolved=True, resolved_note__startswith="Filtered").count(), 3)
+
+    def test_real_feedback_reaches_admin(self):
+        from characters.models import ReviewRequest
+        for note in self.REAL:
+            cache.clear()
+            self.send(note)
+        self.assertEqual(ReviewRequest.objects.filter(resolved=False).count(), 3)
+
+    def test_robots_dropped(self):
+        from django.core import signing
+        from characters.models import ReviewRequest
+        from characters.views import FEEDBACK_SALT
+        self.send(self.REAL[0], website="http://spam.example")
+        fast = signing.dumps(int(__import__("time").time()), salt=FEEDBACK_SALT)
+        self.client.post("/feedback/", {"note": self.REAL[0], "loaded": fast})
+        self.assertEqual(ReviewRequest.objects.count(), 0)

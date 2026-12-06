@@ -1,5 +1,7 @@
 import re
+import time
 from django.conf import settings
+from django.core import signing
 from django.contrib import messages
 from django.contrib.auth import logout
 from django.contrib.auth.decorators import login_required
@@ -491,16 +493,48 @@ def feedback(request):
         note = request.POST.get("note", "").strip()[:1000]
         if not note:
             messages.error(request, _("Please write a few words first."))
+        elif _feedback_robot(request):
+            # A robot (trap field filled in, or sent within seconds of the page loading): same answer, nothing saved.
+            messages.success(request, _("Thank you. Your feedback will help."))
+            return redirect(reverse("characters:feedback"))
         elif _review_allowed(request):
+            sales = bool(SALES.search(note))
             ReviewRequest.objects.create(item_type="Feedback", item_id=0, item_label="Feedback", page=(page or "/")[:300],
-                                         note=note, reporter=request.user if request.user.is_authenticated else None)
+                                         note=note, reporter=request.user if request.user.is_authenticated else None,
+                                         resolved=sales, resolved_note=SALES_NOTE if sales else "")
             messages.success(request, _("Thank you. Your feedback will help."))
             return redirect(reverse("characters:feedback"))
         else:
             # Unlike a one-line report, typed feedback is worth keeping on screen.
             messages.error(request, _("Not sent: too many messages from you in the last hour. Your text is still below; "
                                       "try again later or email contact@fungalcharacters.org."))
-    return render(request, "characters/feedback.html", {"page": page, "note": request.POST.get("note", "")[:1000]})
+    return render(request, "characters/feedback.html", {"page": page, "note": request.POST.get("note", "")[:1000],
+                                                         "loaded": signing.dumps(int(time.time()), salt=FEEDBACK_SALT)})
+
+
+# Feedback spam (Will, 2026-12-06: sales, SEO and investment messages arrived through the form). No CAPTCHA, for
+# accessibility. Robots are dropped silently; sales messages are kept but filed as resolved, so they stay out of the
+# admin's list and can still be found (Admin › Review requests, resolved, note "Filtered automatically").
+FEEDBACK_SALT = "feedback-loaded"
+FEEDBACK_MIN_SECONDS = 3
+SALES_NOTE = "Filtered automatically: looks like a sales, marketing or investment message."
+SALES = re.compile(r"\bSEO\b|google ads|meta ads|social (media )?ads|backlinks?|\bGEO\b|search engine optimi[sz]ation"
+                   r"|(organic|targeted|more) traffic|business leads|lead generation|\bconversions\b|digital marketing"
+                   r"|web ?(site )?(design|development) (services?|company|agency)|ranking on google|rank (higher|on google)"
+                   r"|pitch deck|executive summary|business plan|investment (management|proposals?|opportunit)"
+                   r"|(seeking|for) funding|financing|free (audit|report|analysis|quote)|multi-page analysis"
+                   r"|contact number|suitable time to talk|good time (for you )?to talk|whatsapp|crypto",
+                   re.IGNORECASE)
+
+
+def _feedback_robot(request):
+    if request.POST.get("website"):
+        return True
+    try:
+        loaded = signing.loads(request.POST.get("loaded", ""), salt=FEEDBACK_SALT, max_age=86400)
+    except signing.BadSignature:
+        return False   # an old page (sent without the field) is not held against anyone
+    return time.time() - loaded < FEEDBACK_MIN_SECONDS
 
 
 def by_code(request, code):

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 12:15+0000\n"
+"POT-Creation-Date: 2026-12-06 13:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -41,7 +41,7 @@ msgstr ""
 
 #: characters/examples.py:128
 #: characters/templates/characters/describe_result.html:45
-#: characters/templates/characters/example.html:48 characters/views.py:142
+#: characters/templates/characters/example.html:48 characters/views.py:144
 msgid "Saved."
 msgstr ""
 
@@ -87,7 +87,7 @@ msgstr ""
 
 #: characters/forms.py:172 characters/suggestions.py:30
 #: characters/templates/characters/detail.html:27
-#: characters/templates/characters/list.html:21 characters/views.py:33
+#: characters/templates/characters/list.html:21 characters/views.py:35
 msgid "Latin name"
 msgstr ""
 
@@ -120,7 +120,7 @@ msgstr ""
 #: characters/forms.py:189 characters/suggestions.py:30
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:25
-#: characters/templates/characters/list.html:21 characters/views.py:33
+#: characters/templates/characters/list.html:21 characters/views.py:35
 msgid "Name"
 msgstr ""
 
@@ -128,7 +128,7 @@ msgstr ""
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:28
 #: characters/templates/characters/one_page.html:32
-#: characters/templates/characters/one_page.html:45 characters/views.py:33
+#: characters/templates/characters/one_page.html:45 characters/views.py:35
 msgid "Definition"
 msgstr ""
 
@@ -356,7 +356,7 @@ msgstr ""
 msgid "comments"
 msgstr ""
 
-#: characters/models.py:145 characters/models.py:195 characters/views.py:36
+#: characters/models.py:145 characters/models.py:195 characters/views.py:38
 msgid "value type"
 msgstr ""
 
@@ -380,7 +380,7 @@ msgstr ""
 msgid "type"
 msgstr ""
 
-#: characters/models.py:176 characters/models.py:199 characters/views.py:36
+#: characters/models.py:176 characters/models.py:199 characters/views.py:38
 msgid "source"
 msgstr ""
 
@@ -400,11 +400,11 @@ msgstr ""
 msgid "observation method"
 msgstr ""
 
-#: characters/models.py:212 characters/views.py:35
+#: characters/models.py:212 characters/views.py:37
 msgid "character"
 msgstr ""
 
-#: characters/models.py:246 characters/views.py:35
+#: characters/models.py:246 characters/views.py:37
 msgid "value option"
 msgstr ""
 
@@ -1285,7 +1285,7 @@ msgid "What happened, or what do you need?"
 msgstr ""
 
 #: characters/templates/characters/accessibility.html:68
-#: characters/templates/characters/feedback.html:17
+#: characters/templates/characters/feedback.html:19
 msgid "Send"
 msgstr ""
 
@@ -1418,7 +1418,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:27
-#: characters/templates/characters/list.html:14 characters/views.py:597
+#: characters/templates/characters/list.html:14 characters/views.py:631
 msgid "Add a character"
 msgstr ""
 
@@ -2309,7 +2309,7 @@ msgstr ""
 msgid "Listed under"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:816
+#: characters/templates/characters/detail.html:38 characters/views.py:850
 msgid "Core order"
 msgstr ""
 
@@ -2660,7 +2660,7 @@ msgid ""
 "a>."
 msgstr ""
 
-#: characters/templates/characters/feedback.html:14
+#: characters/templates/characters/feedback.html:16
 msgid "Your feedback"
 msgstr ""
 
@@ -3185,8 +3185,8 @@ msgstr ""
 msgid "not added:"
 msgstr ""
 
-#: characters/templates/characters/inat_post.html:16 characters/views.py:809
-#: characters/views.py:815
+#: characters/templates/characters/inat_post.html:16 characters/views.py:843
+#: characters/views.py:849
 msgid "added"
 msgstr ""
 
@@ -3826,7 +3826,7 @@ msgstr ""
 msgid "Agreed"
 msgstr ""
 
-#: characters/templates/characters/report.html:11 characters/views.py:848
+#: characters/templates/characters/report.html:11 characters/views.py:882
 msgid "Changed"
 msgstr ""
 
@@ -3940,7 +3940,7 @@ msgid ""
 "definitions come from. Anyone signed in can cite them or add to the list."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:709
+#: characters/templates/characters/source_list.html:7 characters/views.py:743
 msgid "Add a source"
 msgstr ""
 
@@ -4200,7 +4200,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:650
+#: characters/views.py:684
 msgid "Add a value type"
 msgstr ""
 
@@ -4270,258 +4270,258 @@ msgstr ""
 msgid "Please wait a minute before posting again."
 msgstr ""
 
-#: characters/views.py:151
+#: characters/views.py:153
 msgid "You can edit only your own work."
 msgstr ""
 
-#: characters/views.py:153
+#: characters/views.py:155
 #, python-format
 msgid "Edit %(kind)s: %(name)s"
 msgstr ""
 
-#: characters/views.py:175
+#: characters/views.py:177
 msgid "You can delete only your own work."
 msgstr ""
 
-#: characters/views.py:203
+#: characters/views.py:205
 #, python-format
 msgid "Deleted %(kind)s “%(name)s”."
 msgstr ""
 
-#: characters/views.py:250
+#: characters/views.py:252
 msgid "Excel workbook"
 msgstr ""
 
-#: characters/views.py:250
+#: characters/views.py:252
 msgid "Browse in Excel or Numbers."
 msgstr ""
 
-#: characters/views.py:251
+#: characters/views.py:253
 msgid "CSV: characters"
 msgstr ""
 
-#: characters/views.py:251
+#: characters/views.py:253
 msgid "One row per character."
 msgstr ""
 
-#: characters/views.py:252 characters/views.py:253
+#: characters/views.py:254 characters/views.py:255
 msgid "CSV: value options"
 msgstr ""
 
-#: characters/views.py:252
+#: characters/views.py:254
 msgid "One row per value option."
 msgstr ""
 
-#: characters/views.py:253
+#: characters/views.py:255
 msgid "One row per value option (called “values” in this release)."
 msgstr ""
 
-#: characters/views.py:254
+#: characters/views.py:256
 msgid "JSON Schema for AI tools"
 msgstr ""
 
-#: characters/views.py:254
+#: characters/views.py:256
 msgid ""
 "Every character with its permanent code, value options, unit, and what it "
 "takes to observe it."
 msgstr ""
 
-#: characters/views.py:255
+#: characters/views.py:257
 msgid "Tool definition for AI vision"
 msgstr ""
 
-#: characters/views.py:255
+#: characters/views.py:257
 msgid ""
 "Only the characters a photo can show, ready to give to an AI model as a tool."
 msgstr ""
 
-#: characters/views.py:256
+#: characters/views.py:258
 msgid "Tool definition for AI vision (OpenAI form)"
 msgstr ""
 
-#: characters/views.py:256
+#: characters/views.py:258
 msgid "The same tool in the form OpenAI's models accept."
 msgstr ""
 
-#: characters/views.py:257
+#: characters/views.py:259
 msgid "For programmers."
 msgstr ""
 
-#: characters/views.py:258
+#: characters/views.py:260
 msgid "SQL for PostgreSQL 16/17"
 msgstr ""
 
-#: characters/views.py:258 characters/views.py:259
+#: characters/views.py:260 characters/views.py:261
 msgid "Creates the tables and loads all data."
 msgstr ""
 
-#: characters/views.py:259
+#: characters/views.py:261
 msgid "SQL for MySQL 8"
 msgstr ""
 
-#: characters/views.py:260
+#: characters/views.py:262
 msgid "SKOS vocabulary (Turtle)"
 msgstr ""
 
-#: characters/views.py:260
+#: characters/views.py:262
 msgid "For vocabulary tools (W3C SKOS)."
 msgstr ""
 
-#: characters/views.py:261
+#: characters/views.py:263
 msgid "SDD 1.1 (TDWG XML)"
 msgstr ""
 
-#: characters/views.py:261
+#: characters/views.py:263
 msgid "For identification-key tools."
 msgstr ""
 
-#: characters/views.py:262
+#: characters/views.py:264
 msgid "Release notes"
 msgstr ""
 
-#: characters/views.py:262
+#: characters/views.py:264
 msgid "What is in the release, and how to cite it."
 msgstr ""
 
-#: characters/views.py:263
+#: characters/views.py:265
 msgid "Changelog"
 msgstr ""
 
-#: characters/views.py:263
+#: characters/views.py:265
 msgid "What changed in each release."
 msgstr ""
 
-#: characters/views.py:493
+#: characters/views.py:495
 msgid "Please write a few words first."
 msgstr ""
 
-#: characters/views.py:497
+#: characters/views.py:498 characters/views.py:505
 msgid "Thank you. Your feedback will help."
 msgstr ""
 
-#: characters/views.py:501
+#: characters/views.py:509
 msgid ""
 "Not sent: too many messages from you in the last hour. Your text is still "
 "below; try again later or email contact@fungalcharacters.org."
 msgstr ""
 
-#: characters/views.py:554
+#: characters/views.py:588
 msgid "A character used to describe fungi."
 msgstr ""
 
-#: characters/views.py:555
+#: characters/views.py:589
 #, python-format
 msgid "Part: %(part)s."
 msgstr ""
 
-#: characters/views.py:556
+#: characters/views.py:590
 #, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:624
+#: characters/views.py:658
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:735
+#: characters/views.py:769
 msgid ""
 "Not hidden: this character is from the original XDE / nolo_mode list, and "
 "those stay visible."
 msgstr ""
 
-#: characters/views.py:740
+#: characters/views.py:774
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:740
+#: characters/views.py:774
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:809 characters/views.py:815
+#: characters/views.py:843 characters/views.py:849
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:809 characters/views.py:815
+#: characters/views.py:843 characters/views.py:849
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:810
+#: characters/views.py:844
 msgid "Applies to"
 msgstr ""
 
-#: characters/views.py:848
+#: characters/views.py:882
 msgid "Created"
 msgstr ""
 
-#: characters/views.py:848
+#: characters/views.py:882
 msgid "Deleted"
 msgstr ""
 
-#: characters/views.py:1042
+#: characters/views.py:1076
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:1042
+#: characters/views.py:1076
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:1062
+#: characters/views.py:1096
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:1113
+#: characters/views.py:1147
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:1123
+#: characters/views.py:1157
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1166
+#: characters/views.py:1200
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1215
+#: characters/views.py:1249
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1216
+#: characters/views.py:1250
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1217
+#: characters/views.py:1251
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1218
+#: characters/views.py:1252
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1219
+#: characters/views.py:1253
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1220
+#: characters/views.py:1254
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1221
+#: characters/views.py:1255
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1244
+#: characters/views.py:1278
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1246
+#: characters/views.py:1280
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

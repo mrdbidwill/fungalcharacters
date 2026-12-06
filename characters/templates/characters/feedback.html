@@ -10,6 +10,8 @@
 <form class="form" method="post" action="{% url 'characters:feedback' %}">
   {% csrf_token %}
   <input type="hidden" name="page" value="{{ page }}">
+  <input type="hidden" name="loaded" value="{{ loaded }}">
+  <div class="trap" aria-hidden="true"><label for="fb-website">Website</label> <input id="fb-website" name="website" tabindex="-1" autocomplete="off"></div>
   <div>
     <label for="fb-note">{% translate "Your feedback" %}</label>
     <textarea id="fb-note" name="note" rows="7" maxlength="1000" required>{{ note }}</textarea>
