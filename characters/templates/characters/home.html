@@ -1,6 +1,7 @@
 {% extends "characters/base.html" %}
 {% load i18n %}
 {% block structured_data %}{{ structured_data }}{% endblock %}
+{% block meta_description %}{% translate "A free, publicly maintained list of the characters used to describe and identify fungi, with downloads, a free API, and tool files for AI models." %}{% endblock %}
 {% block content %}
 <div class="prose">
 <h1>Fungal Characters</h1>
@@ -34,6 +35,7 @@
     <h2>{% translate "Get the data" %}</h2>
     <p>{% translate "Download the complete set as a dated release: Excel, CSV, JSON, SQL, SKOS and SDD. Free to use in any way (CC0)." %}</p>
     <p>{% translate "The list is built so that AI tools can describe fungi from good photos using these characters: releases from 1.4.0 on include a schema and a tool definition for them." %}</p>
+    <p>{% url 'characters:api_docs' as api_url %}{% blocktranslate trimmed %}Programs and AI assistants can also read the live data through the free <a href="{{ api_url }}">API</a>; no key is needed.{% endblocktranslate %}</p>
     <p><a class="button" href="{% url 'characters:downloads' %}">{% translate "Downloads" %}</a></p>
   </section>
   <section class="card">

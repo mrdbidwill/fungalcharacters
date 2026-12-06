@@ -218,6 +218,14 @@ def home(request):
          "description": "Characters (observable features) used to describe and identify fungi, with definitions, "
                         "scientific names, value types and value options. Each has a permanent code.",
          "license": LICENSE_URL, "isAccessibleForFree": True},
+        # The API and the files for AI tools, so search engines and AI assistants can find them (Will, 2026-12-06).
+        {"@type": "WebAPI", "@id": f"{SITE_URL}/api/#api", "url": f"{SITE_URL}/api/v1/", "name": "Fungal Characters API",
+         "description": "Free read-only JSON API for the characters and value options, no key needed. OpenAPI "
+                        "description, an llms.txt summary, and tool definitions for AI vision models (Claude, "
+                        "OpenAI, Gemini) in each release.",
+         "documentation": f"{SITE_URL}/api/", "termsOfService": f"{SITE_URL}/api/",
+         "provider": {"@type": "Organization", "name": "Fungal Characters", "url": f"{SITE_URL}/"},
+         "license": LICENSE_URL, "isAccessibleForFree": True},
     ]}
     return render(request, "characters/home.html", {
         "n_characters": visible(Character, request.user).count(),

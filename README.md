@@ -9,6 +9,13 @@ definitions, value types and value options, each with a permanent code.
 - Browse and search on the site; every code has a permanent address, for example https://fungalcharacters.org/id/FCC00019.
 - Latest dated release (Excel, CSV, JSON, SQL for PostgreSQL and MySQL, SKOS, SDD): https://fungalcharacters.org/downloads/
 - Read-only API with the current data: https://fungalcharacters.org/api/
+
+## For programs and AI tools
+- The API is free, needs no key, answers in JSON, and AI assistants may read it (robots.txt allows it).
+  OpenAPI 3.1 description: https://fungalcharacters.org/api/openapi.json ; summary for AI tools: https://fungalcharacters.org/llms.txt
+- Each release from 1.4.0 has a JSON Schema for a description of one fungus and a tool (function) definition so an AI
+  vision model can record characters from photos; from 1.6.0 also in OpenAI's shape, with sizes when a ruler is visible,
+  and optional evidence and gaps. Which file to use with Claude, OpenAI or Gemini: https://fungalcharacters.org/api/
 - Releases are also in [data/releases/](data/releases/), as GitHub releases, and archived on Zenodo:
   https://doi.org/10.5281/zenodo.24591613 (all releases; each release also has its own DOI).
 

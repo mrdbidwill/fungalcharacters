@@ -342,3 +342,18 @@ class LiveTests(TestCase):
         answer = json.loads(reply["choices"][0]["message"]["tool_calls"][0]["function"]["arguments"])
         v = Draft202012Validator(tool["function"]["parameters"])
         self.assertTrue(v.is_valid(answer), [e.message for e in v.iter_errors(answer)][:5])
+
+
+class FindableTests(TestCase):
+    """Search engines and AI assistants can tell from the pages that the API and AI files exist (Will, 2026-12-06)."""
+
+    def test_home_names_the_api(self):
+        html = self.client.get("/").content.decode()
+        self.assertIn('"@type":"WebAPI"', html)
+        self.assertIn('href="/api/"', html)
+        self.assertIn('rel="service-desc"', html)
+        self.assertIn("a free API", html)
+
+    def test_api_page_description(self):
+        html = self.client.get("/api/").content.decode()
+        self.assertIn('<meta name="description" content="Free read-only API', html)
