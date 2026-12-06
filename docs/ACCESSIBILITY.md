@@ -47,6 +47,8 @@ aria-expanded, no sideways scrolling; without JavaScript the full menu shows.
 light and dark (local and live); the API page no longer scrolls sideways at 390 px (long code now wraps).
 2026-12-05: a description result (own photos) and the worked example with the uncertain tags and shorter phone cards:
 **0 violations**, light and dark.
+2026-12-06 (phone review fixes): Home, the characters list (pages 1 and 2, word search), Sources as cards, a character page, Feedback, Describe, All on one page, Help: **0 violations**, light and dark (the two pagers got distinct labels after the first run); none scrolls sideways at 390 px.
+2026-12-06 (full re-run): 29 public pages on the live site (home, lists, All on one page, Describe a mushroom, two character pages, history, Suggest, Describe from photos, the worked example, sources, downloads, API, help, recent changes, thanks, feedback, languages, value types, documents, accessibility, privacy, sign in, sign up, password reset, a search) and 17 signed-in pages locally (account, add character / value option / value type / source, edit, translate, delete, Describe, suggestions, corrections report, email, password, two-factor, sessions, translate next, a character page): 92 page views, **0 violations**, light and dark.
 2026-12-01 (recognized experts): Sources, a source page with the "Unpublished work" note, Add a source (signed in):
 **0 violations**, light and dark.
 2026-12-01 (definition sources): two character pages, a source page with its definitions list, All on one page:

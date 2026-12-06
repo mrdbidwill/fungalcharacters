@@ -357,3 +357,22 @@ class FindableTests(TestCase):
     def test_api_page_description(self):
         html = self.client.get("/api/").content.decode()
         self.assertIn('<meta name="description" content="Free read-only API', html)
+
+
+class PhoneReviewTests(TestCase):
+    """Fixes from the phone review of 2026-12-06."""
+
+    def test_sort_name_ignores_greek_prefix(self):
+        from characters.views import _sort_name
+        self.assertEqual(_sort_name("α-Amanitin"), "amanitin")
+        self.assertEqual(_sort_name("Cap Width"), "cap width")
+
+    def test_stems(self):
+        from characters.views import _stems
+        self.assertEqual(_stems("gills attached"), ["gill", "attach"])
+        self.assertEqual(_stems("gill attachment"), ["gill", "attach"])
+
+    def test_notice_has_a_short_form_for_phones(self):
+        html = self.client.get("/id/FCC00019").content.decode()
+        self.assertIn('class="plea-short"', html)
+        self.assertIn('data-close="Close menu"', html)

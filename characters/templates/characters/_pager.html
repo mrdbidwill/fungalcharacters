@@ -1,0 +1,7 @@
+{% load i18n %}{% if page.has_other_pages %}
+<nav class="pager" aria-label="{% if top %}{% translate "Pages, above the list" %}{% else %}{% translate "Pages, below the list" %}{% endif %}">
+  {% if page.has_previous %}<a class="button secondary" href="?set=all&amp;q={{ q|urlencode }}&amp;part={{ part }}&amp;fungus={{ fungus }}&amp;page={{ page.previous_page_number }}">← {% translate "Previous" %}</a>{% endif %}
+  <span>{% blocktranslate trimmed with number=page.number pages=page.paginator.num_pages %}Page {{ number }} of {{ pages }}{% endblocktranslate %}</span>
+  {% if page.has_next %}<a class="button secondary" href="?set=all&amp;q={{ q|urlencode }}&amp;part={{ part }}&amp;fungus={{ fungus }}&amp;page={{ page.next_page_number }}">{% translate "Next" %} →</a>{% endif %}
+</nav>
+{% endif %}

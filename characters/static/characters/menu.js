@@ -7,5 +7,6 @@
     var open = button.getAttribute("aria-expanded") !== "true";
     button.setAttribute("aria-expanded", open ? "true" : "false");
     panel.classList.toggle("open", open);
+    button.textContent = open ? button.dataset.close : button.dataset.open;   // "Close" while open (2026-12-06)
   });
 })();

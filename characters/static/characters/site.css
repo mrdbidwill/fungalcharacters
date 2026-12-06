@@ -251,6 +251,8 @@ fieldset.field summary { cursor: pointer; font-weight: 700; }
 /* ---------- photo description example ---------- */
 .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; }
 .photo-grid figure { margin: 0; }
+.photo-grid figcaption { margin-top: .15rem; line-height: 1.3; }   /* close to its own photo, not the next (2026-12-06) */
+.photo-grid { row-gap: 1.75rem; }
 .photo-grid img { width: 100%; height: 16rem; object-fit: contain; background: var(--stripe); border-radius: 6px; }
 /* The worked example stands apart from the visitor's own work. */
 .example-card { max-width: 42rem; border: 3px dashed var(--primary); border-radius: 12px; background: var(--stripe); padding: .75rem 1.25rem; margin: 1rem 0 1.5rem; }
@@ -289,7 +291,7 @@ html:has(.savebar) { scroll-padding-bottom: 5rem; }  /* the bar never covers wha
   table.cards td.name { font-size: 1.15rem; font-weight: 700; }
   table.cards td[data-label]::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 700; color: var(--muted); }
   /* Shorter cards: the label sits beside a short value instead of above it (2026-12-05). */
-  table.cards td[data-label]:not(.photos)::before { display: inline; margin-inline-end: .4rem; }
+  table.cards td[data-label]:not(.photos):not(.stack)::before { display: inline; margin-inline-end: .4rem; }
   table.cards tr.is-uncertain { border-inline-start: 6px solid var(--focus); }
   table.cards tr.is-uncertain td:first-child { box-shadow: none; }
   td.photos a { padding: .5rem .75rem; border: 2px solid var(--primary); border-radius: 6px; margin-bottom: .25rem; }
@@ -366,6 +368,17 @@ ul.compact li { margin: .1rem 0; }
 .button.secondary, .button.secondary:link, .button.secondary:visited { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
 @media (forced-colors: active) { .plea { border: 2px solid CanvasText; } }
 .plea .plea-thanks { margin: .9rem 0 0; }
+/* Phones (Will, 2026-12-06): the notice filled the whole first screen; there it is the heading, one line and the
+   buttons, so the page itself starts on the first screen. The full text shows on wider screens. */
+.plea-short { display: none; }
+@media (max-width: 40rem) {
+  .plea { padding: .6rem .8rem; margin: .5rem 0 .9rem; }
+  .plea h2 { font-size: 1.1rem; margin-bottom: .25rem; }
+  .plea .plea-short { display: block; margin-bottom: .25rem; }
+  .plea-long, .plea .plea-thanks { display: none; }
+  .plea-actions { margin-top: .4rem; gap: .4rem .6rem; }
+  .plea-actions .button { padding-inline: .7rem; }
+}
 
 /* Home: find a character straight away (2026-12-02) */
 .home-search { margin: 1rem 0 1.25rem; }
@@ -411,3 +424,7 @@ h2.step { font-size: 1.15rem; border: 0; padding: 0; margin-top: 1.25rem; }
 
 /* Long addresses in code (the API example URL) wrap on phones instead of widening the page (2026-12-05). */
 .prose code { overflow-wrap: anywhere; white-space: normal; }
+
+/* Characters list pager, above and below the table, with buttons big enough to tap (2026-12-06, phone review) */
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .75rem 0; }
+.pager .button { padding: .5rem .9rem; }

@@ -44,7 +44,7 @@ class ReleaseDataTests(TestCase):
         self.assertEqual(CodeCounter.objects.get(prefix="FCV").last_number, 590)
 
     def test_list_shows_all_characters(self):
-        self.assertContains(self.client.get(reverse("characters:list")), "Showing 747 of 747 characters")
+        self.assertContains(self.client.get(reverse("characters:list")), "Showing 1–50 of 747 characters")
 
     def test_gill_attachment_has_16_value_options(self):
         r = self.client.get("/id/FCC00082")
@@ -185,7 +185,8 @@ class EditingRulesTests(TestCase):
         self.client.post(reverse("characters:toggle_hidden", args=["character", item.pk]))
         self.client.logout()
         self.assertEqual(self.client.get(f"/id/{item.code}").status_code, 404)
-        self.assertNotContains(self.client.get(reverse("characters:list") + "?set=all&q=" + item.code), f">{item.code}<")
+        self.assertRedirects(self.client.get(reverse("characters:list") + "?set=all&q=" + item.code), f"/id/{item.code}",
+                             target_status_code=404)   # a code opens its page, which is hidden
         self.login(self.alice)
         self.assertEqual(self.client.get(f"/id/{item.code}").status_code, 404)
         self.login(self.admin)
@@ -208,7 +209,7 @@ class SitePagesTests(TestCase):
 
     def test_characters_list_moved_and_menu_marks_current_page(self):
         r = self.client.get("/characters/")
-        self.assertContains(r, "Showing 747 of 747 characters")
+        self.assertContains(r, "Showing 1–50 of 747 characters")
         self.assertContains(r, '<a href="/characters/" aria-current="page">Characters</a>', html=True)
 
     def test_thanks_page(self):
@@ -2094,8 +2095,10 @@ class SearchTests(TestCase):
         self.assertEqual(ranks, sorted(ranks))
         self.assertTrue(names[0].lower().startswith("gill"))
         self.assertContains(page, "Clear")
-        code = self.client.get("/characters/?q=FCC00019")
-        self.assertEqual(code.context["page"][0].code, "FCC00019")
+        self.assertRedirects(self.client.get("/characters/?q=fcc00019"), "/id/FCC00019", fetch_redirect_response=False)
+        words = self.client.get("/characters/?set=all&q=gills+attached")   # each word, in any form (2026-12-06)
+        self.assertIn("FCC00082", [c.code for c in words.context["page"]])
+        self.assertContains(words, "in any order or form")
         empty = self.client.get("/characters/?q=zzzzqq")
         self.assertContains(empty, "No character matches")
         self.assertContains(empty, "lamellae for gills")

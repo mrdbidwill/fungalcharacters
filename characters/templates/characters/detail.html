@@ -30,6 +30,7 @@
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}
   <dt>{% translate "Recorded as" %}</dt><dd>{% if c.display_option %}<a href="{% url 'characters:value_type_detail' c.display_option.pk %}">{{ c.display_option }}</a>{% else %}—{% endif %}</dd>
+  {% if access %}<dt>{% translate "What it takes to observe" %}</dt><dd>{{ access.label }}<br><span class="muted small" lang="en">{{ access.reason }}</span></dd>{% endif %}
   <dt>{% translate "Fungus type" %}</dt><dd>{% for f in applies_to %}{{ f }}{% if not forloop.last %}, {% endif %}{% empty %}{% translate "All fungi" %}{% endfor %}</dd>
   <dt>{% translate "Listed under" %}</dt><dd>{{ c.part|default:"—" }} · {{ c.observation_method|default:"—" }}</dd>
   <dt>{% translate "Source" %}</dt><dd>{% if c.source %}<a href="{% url 'characters:source_detail' c.source.pk %}">{{ c.source.title }}</a>{% if c.source.author %} — {{ c.source.author }}{% endif %}{% else %}—{% endif %}</dd>

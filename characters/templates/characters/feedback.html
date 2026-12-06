@@ -6,7 +6,7 @@
 <div class="prose">
 <h1>{% translate "Feedback" %}</h1>
 <p>{% translate "What would make these characters easier to use? Which ones belong in the Basic set, and which do not? What is wrong or missing?" %}</p>
-<p>{% translate "No account needed. Only the site's administrator sees what you send. To get a reply, include your email address or write to contact@fungalcharacters.org." %}</p>
+<p>{% blocktranslate trimmed %}No account needed. Only the site's administrator sees what you send. To get a reply, include your email address or write to <a href="mailto:contact@fungalcharacters.org">contact@fungalcharacters.org</a>.{% endblocktranslate %}</p>
 <form class="form" method="post" action="{% url 'characters:feedback' %}">
   {% csrf_token %}
   <input type="hidden" name="page" value="{{ page }}">

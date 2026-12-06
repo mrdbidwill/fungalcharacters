@@ -1,3 +1,4 @@
+import re
 from django.conf import settings
 from django.contrib import messages
 from django.contrib.auth import logout
@@ -391,9 +392,20 @@ def character_list(request):
         .annotate(n_values=Count("value_options"))
         .order_by("name", "id")
     )
+    by_words = False
+    if q and CODE_ONLY.match(q):   # a permanent code opens its page (2026-12-06)
+        return redirect(f"/id/{q.upper()}")
     if q:
         sci_matches = Label.objects.filter(labelable_type=CHARACTER_TYPE, text__icontains=q).values("labelable_id")
-        qs = qs.filter(Q(name__icontains=q) | Q(description__icontains=q) | Q(code__iexact=q) | Q(pk__in=sci_matches))
+        phrase = Q(name__icontains=q) | Q(description__icontains=q) | Q(code__iexact=q) | Q(pk__in=sci_matches)
+        if not qs.filter(phrase).exists() and len(q.split()) > 1:
+            # Nothing has the words together: look for each word, in any order and form (gills attached → gill,
+            # attach; 2026-12-06, from the phone review).
+            phrase, by_words = Q(), True
+            for stem in _stems(q):
+                labels = Label.objects.filter(labelable_type=CHARACTER_TYPE, text__icontains=stem).values("labelable_id")
+                phrase &= Q(name__icontains=stem) | Q(description__icontains=stem) | Q(pk__in=labels)
+        qs = qs.filter(phrase)
         # Best matches first (2026-12-02): the code, then names that start with the words, names that contain them,
         # Latin names, and last those that only mention them in the definition.
         from django.db.models import Case, IntegerField, Value, When
@@ -415,10 +427,28 @@ def character_list(request):
     return render(request, "characters/list.html", {
         "noindex": bool(q or part or fungus),
         "has_basic": CharacterSet.objects.filter(slug="basic").exists(),
-        "page": page, "q": q, "part": part, "fungus": fungus,
+        "page": page, "q": q, "part": part, "fungus": fungus, "by_words": by_words,
         "parts": Part.objects.order_by("name"), "fungus_types": FungusType.objects.order_by("name"),
         "total": total, "scientific": scientific_mode(request),
     })
+
+
+CODE_ONLY = re.compile(r"^FC[CV]\d{5}$", re.IGNORECASE)
+ENDINGS = ("ments", "ment", "ings", "ing", "ed", "es", "s")
+
+
+def _stems(q):
+    """Each word of a search, without a common English ending (attached → attach, gills → gill), keeping at least
+    four letters; words of one or two letters are dropped."""
+    out = []
+    for word in q.lower().split():
+        for end in ENDINGS:
+            if word.endswith(end) and len(word) - len(end) >= 4:
+                word = word[: -len(end)]
+                break
+        if len(word) > 2:
+            out.append(word)
+    return out or [q]
 
 
 def field_form(request):
@@ -547,7 +577,18 @@ def character_detail(request, c):
         "core_sequences": c.core_sequences.select_related("fungus_type"),
         "created_by_name": creators(Character, [c.pk]).get(c.pk),
         "hidden": is_hidden(c), "scientific_mode": scientific_mode(request),
+        "access": _access(c),
     })
+
+
+def _access(c):
+    """What it takes to observe the character, as on All on one page (shown on its own page from 2026-12-06)."""
+    from .models import PhotoAccess
+    from .photo_access import CHOICES
+    if not settings.RELEASE_PHOTO_FLAG_AND_SCHEMA:
+        return None
+    a = PhotoAccess.objects.filter(character=c).first()
+    return {"label": dict(CHOICES).get(a.access), "reason": a.reason} if a else None
 
 
 @contributor_required
@@ -1234,7 +1275,7 @@ def one_page(request):
         characters = [c for c in characters if not c["applies_to_fungus_types"]]
     elif fungus_name:
         characters = [c for c in characters if fungus_name in c["applies_to_fungus_types"]]
-    characters = sorted(characters, key=lambda c: ((c["name"] or "").lower(), c["code"]))
+    characters = sorted(characters, key=lambda c: (_sort_name(c["name"]), c["code"]))
     # The photo flag (published 2026-12-01).
     show_access = settings.RELEASE_PHOTO_FLAG_AND_SCHEMA
     # Names in the languages published on the site (other than English), as their translators wrote them.
@@ -1246,7 +1287,7 @@ def one_page(request):
     labels = dict(CHOICES)   # translated for the page
     rows, letters = [], []
     for c in characters:
-        first = (c["name"] or "#")[:1].upper()
+        first = (_sort_name(c["name"]) or "#")[:1].upper()
         letter = first if first.isalpha() else "#"
         new_letter = not letters or letters[-1] != letter
         if new_letter:
@@ -1265,6 +1306,15 @@ def one_page(request):
         "n_options": sum(len(c["value_options"]) for c in characters), "filtered": filtered, "q": q,
         "part_name": part_name, "fungus_name": fungus_name, "fungus_all": fungus == "all",
     })
+
+
+GREEK_PREFIX = re.compile(r"^[α-ωΑ-Ω][-‐ ]")
+
+
+def _sort_name(name):
+    """The name for sorting: a Greek-letter prefix is ignored, so α-Amanitin sorts under A beside Amanitin
+    (2026-12-06, from the phone review)."""
+    return GREEK_PREFIX.sub("", name or "").lower()
 
 
 def one_page_download(request, kind):

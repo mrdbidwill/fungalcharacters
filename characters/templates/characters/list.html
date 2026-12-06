@@ -8,12 +8,14 @@
 {% block content %}
 <h1>{% translate "Characters" %}</h1>
 {% if has_basic %}{% include "characters/_views.html" with current="all" %}{% endif %}
-{% if q %}<p class="muted">{% translate "Best matches first: names that begin with your words, then names that contain them, Latin names, and last characters that only mention them in their definition (shown under each name)." %}</p>
+{% if by_words %}<p class="muted">{% blocktranslate trimmed %}Nothing has “{{ q }}” as written, so these are the characters that have each of its words, in any order or form.{% endblocktranslate %}</p>
+{% elif q %}<p class="muted">{% translate "Best matches first: names that begin with your words, then names that contain them, Latin names, and last characters that only mention them in their definition (shown under each name)." %}</p>
 {% else %}<p class="muted">{% translate "Characters are listed in alphabetical order, with names that begin with numbers first. Don't be alarmed by the chemical names: the list is meant to include everything, on the understanding that no one will use every character." %}</p>{% endif %}
 {% if user.is_authenticated %}<p><a href="{% url 'characters:create' %}">+ {% translate "Add a character" %}</a></p>{% endif %}
 {% include "characters/_filter.html" %}
-<p class="muted">{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}
+<p class="muted">{% if page.has_other_pages %}{% blocktranslate trimmed with first=page.start_index last=page.end_index shown=page.paginator.count %}Showing {{ first }}–{{ last }} of {{ shown }} characters.{% endblocktranslate %}{% if page.paginator.count != total %} {% blocktranslate trimmed %}({{ total }} in all){% endblocktranslate %}{% endif %}{% else %}{% blocktranslate trimmed with shown=page.paginator.count %}Showing {{ shown }} of {{ total }} characters.{% endblocktranslate %}{% endif %}
   {% if page.paginator.count %}<a href="{% url 'characters:one_page' %}{% if q or part or fungus %}?q={{ q|urlencode }}&amp;part={{ part|urlencode }}&amp;fungus={{ fungus|urlencode }}{% endif %}">{% if q or part or fungus %}{% translate "View these on one page" %}{% else %}{% translate "View all on one page" %}{% endif %}</a>{% endif %}</p>
+{% include "characters/_pager.html" with top=1 %}
 <div class="table-wrap">
 <table class="char-table">
   <thead><tr><th class="wide-only">{% translate "Code" %}</th><th>{% if scientific %}{% translate "Latin name" %}{% else %}{% translate "Name" %}{% endif %}</th><th class="wide-only">{% if scientific %}{% translate "Name" %}{% else %}{% translate "Latin name" %}{% endif %}</th><th>{% translate "Part" %}</th><th class="wide-only">{% translate "Observation" %}</th><th class="wide-only">{% translate "Recorded as" %}</th><th class="wide-only">{% translate "Value options" %}</th><th class="wide-only">{% translate "By" %}</th></tr></thead>
@@ -40,11 +42,5 @@
   </tbody>
 </table>
 </div>
-{% if page.has_other_pages %}
-<p>
-  {% if page.has_previous %}<a href="?set=all&q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.previous_page_number }}">← {% translate "Previous" %}</a>{% endif %}
-  {% blocktranslate trimmed with number=page.number pages=page.paginator.num_pages %}Page {{ number }} of {{ pages }}{% endblocktranslate %}
-  {% if page.has_next %}<a href="?set=all&q={{ q|urlencode }}&part={{ part }}&fungus={{ fungus }}&page={{ page.next_page_number }}">{% translate "Next" %} →</a>{% endif %}
-</p>
-{% endif %}
+{% include "characters/_pager.html" %}
 {% endblock %}

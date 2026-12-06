@@ -2,7 +2,7 @@
 <section class="example-card" aria-labelledby="ex-title">
   <p class="badge">{% translate "EXAMPLE" %}</p>
   <h2 id="ex-title">{% translate "See the whole process on one mushroom" %}</h2>
-  {% if thumb %}<img src="{% url 'characters:example_photo' example.observation thumb %}" alt="{% translate "The mushroom used in the example" %}">{% endif %}
+  {% if thumb %}<img src="{% url 'characters:example_photo' example.observation thumb %}" alt="{% translate "The mushroom used in the example" %}" loading="lazy">{% endif %}
   <p>{% translate "Photos, what the AI proposed, the collector’s check, and the finished description." %}</p>
   <p><a class="button" href="{% url 'characters:example' example.observation %}">{% translate "See the example" %}</a></p>
 </section>

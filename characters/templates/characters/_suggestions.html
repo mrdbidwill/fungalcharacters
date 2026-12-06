@@ -1,2 +1,2 @@
 {% load i18n %}<p>{% translate "Suggestions only. A person decides whether to add them." %}</p>
-<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }} {{ s.why }}</li>{% empty %}<li>{% translate "None." %}</li>{% endfor %}</ul>
+<ul>{% for s in suggestions %}<li lang="en"><strong>{{ s.name }}</strong>: {{ s.definition }}{% if s.why %}<br><span class="muted">{% translate "Why:" %}</span> {{ s.why }}{% endif %}</li>{% empty %}<li>{% translate "None." %}</li>{% endfor %}</ul>

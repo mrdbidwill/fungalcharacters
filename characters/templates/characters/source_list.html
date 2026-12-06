@@ -6,10 +6,10 @@
 <p class="muted">{% translate "The books, papers and websites that characters, value options and definitions come from. Anyone signed in can cite them or add to the list." %}</p>
 {% if user.is_authenticated %}<p><a href="{% url 'characters:source_create' %}">+ {% translate "Add a source" %}</a></p>{% endif %}
 <div class="table-wrap">
-<table>
-  <thead><tr><th scope="col">{% translate "Title" %}</th><th scope="col">{% translate "Author" %}</th><th scope="col">{% translate "Type" %}</th><th scope="col">{% translate "Used for" %}</th></tr></thead>
-  <tbody>{% for o in items %}<tr><td><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a></td><td>{{ o.author }}</td><td>{{ o.source_type|default:"" }}</td>
-    <td class="small">{% if o.n %}{% blocktranslate trimmed count n=o.n %}{{ n }} character{% plural %}{{ n }} characters{% endblocktranslate %}<br>{% endif %}{% if o.n_options %}{% blocktranslate trimmed count n=o.n_options %}{{ n }} value option{% plural %}{{ n }} value options{% endblocktranslate %}<br>{% endif %}{% if o.n_definitions %}{% blocktranslate trimmed count n=o.n_definitions %}{{ n }} definition{% plural %}{{ n }} definitions{% endblocktranslate %}{% endif %}{% if not o.n and not o.n_options and not o.n_definitions %}<span class="muted">{% translate "Listed for reference" %}</span>{% endif %}</td></tr>{% endfor %}</tbody>
+{% translate "Author" as h_author %}{% translate "Type" as h_type %}{% translate "Used for" as h_used %}<table class="cards" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">{% translate "Title" %}</th><th scope="col" role="columnheader">{{ h_author }}</th><th scope="col" role="columnheader">{{ h_type }}</th><th scope="col" role="columnheader">{{ h_used }}</th></tr></thead>
+  <tbody role="rowgroup">{% for o in items %}<tr role="row"><td role="cell"><a href="{% url 'characters:source_detail' o.pk %}">{{ o.title }}</a></td><td role="cell"{% if o.author %} data-label="{{ h_author }}"{% endif %}>{{ o.author }}</td><td role="cell"{% if o.source_type %} data-label="{{ h_type }}"{% endif %}>{{ o.source_type|default:"" }}</td>
+    <td role="cell" class="small stack" data-label="{{ h_used }}">{% if o.n %}{% blocktranslate trimmed count n=o.n %}{{ n }} character{% plural %}{{ n }} characters{% endblocktranslate %}<br>{% endif %}{% if o.n_options %}{% blocktranslate trimmed count n=o.n_options %}{{ n }} value option{% plural %}{{ n }} value options{% endblocktranslate %}<br>{% endif %}{% if o.n_definitions %}{% blocktranslate trimmed count n=o.n_definitions %}{{ n }} definition{% plural %}{{ n }} definitions{% endblocktranslate %}{% endif %}{% if not o.n and not o.n_options and not o.n_definitions %}<span class="muted">{% translate "Listed for reference" %}</span>{% endif %}</td></tr>{% endfor %}</tbody>
 </table>
 </div>
 {% endblock %}

@@ -1,8 +1,11 @@
 {% load i18n %}{% if site_notice %}<section class="plea" aria-labelledby="plea-heading">
   <h2 id="plea-heading">{% if site_notice.heading %}{{ site_notice.heading }}{% else %}{% translate "We need your eyes on this" %}{% endif %}</h2>
   {% if site_notice.text %}{{ site_notice.text|linebreaks }}{% else %}
+  <p class="plea-short">{% translate "Spot something unclear, wrong or missing? Please tell us: no account needed." %}</p>
+  <div class="plea-long">
   <p>{% translate "If you are here, you have more than a passing interest in mushrooms. This list of characters is a niche subject, but it is the groundwork for describing fungi, and it is only as good as the people who check it." %}</p>
-  <p>{% translate "If a definition is unclear, wrong or missing something, please say so: no account needed. Don't assume someone else already has. Right now, very few people have." %}</p>{% endif %}
+  <p>{% translate "If a definition is unclear, wrong or missing something, please say so: no account needed. Don't assume someone else already has. Right now, very few people have." %}</p>
+  </div>{% endif %}
   <div class="plea-actions">
     <a class="button" href="{% url 'characters:feedback' %}?from={{ request.path|urlencode }}">{% translate "Send feedback" %}</a>
     <a class="button secondary" href="{% url 'characters:help' %}">{% translate "How to help" %}</a>
