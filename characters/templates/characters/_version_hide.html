@@ -1,0 +1,1 @@
+{% load i18n %}<form class="inline" method="post" action="{% url 'characters:definition_hide' v.pk %}">{% csrf_token %}<button class="link" type="submit">{% translate "Hide (abuse)" %}</button></form>

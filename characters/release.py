@@ -159,7 +159,7 @@ def definition_sources(data):
     return out
 
 
-def build_views(data, access=None, def_sources=None):
+def build_views(data, access=None, def_sources=None, versions=None):
     by = lambda t: {r["id"]: r for r in data[t]}
     parts, meths, disps, fts, srcs = by("parts"), by("observation_methods"), by("display_options"), by("fungus_types"), by("source_data")
     vals, tags = {}, {}
@@ -200,7 +200,7 @@ def build_views(data, access=None, def_sources=None):
         labels.setdefault((l["labelable_type"], l["labelable_id"]), []).append(
             {"language": l["language"], "type": l["label_type"], "text": l["text"]})
     return {"vals": vals, "tags": tags, "flat": flat, "flat_vals": flat_vals, "labels": labels, "vt_labels": vt_labels,
-            "access": access, "def_sources": def_sources}
+            "access": access, "def_sources": def_sources, "versions": versions}
 
 
 def jsonable(v):
@@ -236,6 +236,13 @@ def write_json(data, v, version, released, path):
     return doc
 
 
+def _versions(v, item_type, item_id):
+    """"definitions": every community version of the definition, main first, when an item has more than one (from
+    release 1.7.0; Will, 2026-12-06). "definition" stays the main one."""
+    found = (v.get("versions") or {}).get((item_type, item_id), [])
+    return {"definitions": found} if len(found) > 1 else {}
+
+
 def json_doc(data, v, version, released):
     """The release JSON document (also used for the live download, characters/onepage.py)."""
     doc = {"name": "fungal_characters", "version": version, "released": released, "license": LICENSE, "license_url": LICENSE_URL,
@@ -259,7 +266,9 @@ def json_doc(data, v, version, released):
             "value_options": [{"code": o["code"], "name": o["name"], "definition": o["description"],
                                **({"definition_source": v["def_sources"].get(("LookupItem", o["id"]))}
                                   if v.get("def_sources") is not None else {}),
+                               **_versions(v, "LookupItem", o["id"]),
                                "labels": v["labels"].get(("LookupItem", o["id"]), [])} for o in v["vals"].get(c["id"], [])]})
+        doc["characters"][-1].update(_versions(v, "MrCharacter", c["id"]))
         if v.get("def_sources") is not None:
             doc["characters"][-1]["definition_source"] = v["def_sources"].get(("MrCharacter", c["id"]))
         if v.get("access") is not None:
@@ -453,6 +462,11 @@ Definitions are written in our own words. Where a definition's source is recorde
 `definition_source` (title and address) on the character or value option, and the flat CSVs have a `definition_source`
 column. This is separate from `source`, which says where the term itself came from.
 
+Anyone with an account on fungalcharacters.org may write their own version of a definition; versions never overwrite
+each other. `definition` is the main one: the version most people agree with (ties go to the older). Where an item has
+more than one version, the JSON also lists them all as `definitions` (main first), each with `text`, `by` (the
+author's username; null for the definition the item had before), `source`, `agree` (how many agree) and `main`.
+
 ## License and citation
 {LICENSE} (public domain dedication, {LICENSE_URL}). Free to use in any way, including commercially, with no permission or credit required.
 {cite(version)}
@@ -539,7 +553,9 @@ def build_release(version, released, notes="", out_root=None, previous=None):
     stem = f"fungal_characters_v{version}"
     # The photo flag and the schema files (Will, 2026-11-30) join releases once Will has approved them.
     access = photo_access_for_release() if settings.RELEASE_PHOTO_FLAG_AND_SCHEMA else None
-    v = build_views(data, access, definition_sources(data))   # where each definition comes from (from 1.5.0)
+    from .definitions import release_versions
+    v = build_views(data, access, definition_sources(data),   # where each definition comes from (from 1.5.0)
+                    release_versions())                       # every community version (from 1.7.0)
     write_postgresql(data, version, prev_dir / f"fungal_characters_v{previous}_postgresql.sql", out / f"{stem}_postgresql.sql")
     write_mysql(data, version, prev_dir / f"fungal_characters_v{previous}.sql", out / f"{stem}.sql")
     write_csv(out / "csv" / "characters_flat.csv", v["flat"])

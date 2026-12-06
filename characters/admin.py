@@ -198,3 +198,28 @@ class SiteNoticeAdmin(admin.ModelAdmin):
 
     def has_delete_permission(self, request, obj=None):
         return False
+
+
+@admin.register(models.DefinitionVersion)
+class DefinitionVersionAdmin(admin.ModelAdmin):
+    """Community definitions (2026-12-06). Admins only hide abuse; users write and agree on the site itself."""
+    list_display = ("item_type", "item_id", "author", "hidden", "updated_at", "text")
+    list_filter = ("hidden", "item_type")
+    search_fields = ("text", "author__username")
+    readonly_fields = ("item_type", "item_id", "author", "text", "source", "locator", "created_at", "updated_at")
+    actions = ("hide", "show_again")
+
+    def has_add_permission(self, request):
+        return False
+
+    @admin.action(description="Hide the selected definitions (abuse)")
+    def hide(self, request, queryset):
+        from .definitions import set_hidden
+        for version in queryset:
+            set_hidden(version, True, request.user)
+
+    @admin.action(description="Show the selected definitions again")
+    def show_again(self, request, queryset):
+        from .definitions import set_hidden
+        for version in queryset:
+            set_hidden(version, False, request.user)

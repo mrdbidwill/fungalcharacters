@@ -558,10 +558,13 @@ def character_detail(request, c):
     value_by = creators(ValueOption, [v.pk for v in values])
     hidden_values = set(hidden_ids(ValueOption).values_list("item_id", flat=True)) if is_admin(request.user) else set()
     v_sources = definition_sources(VALUE_TYPE, [v.pk for v in values])
+    from . import definitions
+    v_versions = definitions.for_items(VALUE_TYPE, [v.pk for v in values], request.user)
     for v in values:
         v.created_by_name = value_by.get(v.pk)
         v.hidden = v.pk in hidden_values
         v.def_source = v_sources.get(v.pk)
+        v.versions = v_versions.get(v.pk, [])
     sci = labels_for(CHARACTER_TYPE, [c.pk], "scientific_name").get(c.pk, "")
     lang = data_language()
     translated_name = translated_definition = ""
@@ -612,6 +615,7 @@ def character_detail(request, c):
         "created_by_name": creators(Character, [c.pk]).get(c.pk),
         "hidden": is_hidden(c), "scientific_mode": scientific_mode(request),
         "access": _access(c),
+        "versions": definitions.for_items(CHARACTER_TYPE, [c.pk], request.user).get(c.pk, []),
     })
 
 
@@ -829,6 +833,27 @@ def _label_rows(item_type, item_id):
     return rows
 
 
+def _version_rows(item_type, item_id):
+    """Community definition versions (2026-12-06): each added, changed, removed or hidden version."""
+    from .models import DefinitionVersion
+    rows, last = [], {}
+    for rec in (DefinitionVersion.history.filter(item_type=item_type, item_id=item_id, author__isnull=False)
+                .select_related("history_user", "author").order_by("history_date", "history_id")):
+        who = rec.author.username if rec.author_id and rec.author else _("the earlier definition")
+        label = _("Definition by %(who)s") % {"who": who}
+        before = last.get(rec.id)
+        if rec.history_type == "-":
+            change = (label, before.text if before else "", "—")
+        elif before is not None and before.hidden != rec.hidden:
+            change = (label, "", _("hidden") if rec.hidden else _("shown again"))
+        else:
+            change = (label, before.text if before else "", rec.text)
+        if before is None or change[1] != change[2]:
+            rows.append({"rec": rec, "changes": [change]})
+        last[rec.id] = rec
+    return rows
+
+
 def _history_page(request, model, pk, current):
     records = list(model.history.filter(id=pk).select_related("history_user").order_by("history_date", "history_id"))
     rows = _rows_for(model, records)
@@ -837,6 +862,8 @@ def _history_page(request, model, pk, current):
         label_rows = _label_rows({Character: CHARACTER_TYPE, ValueOption: VALUE_TYPE, DisplayOption: "DisplayOption"}[model], pk)
         # A label written in the same save as the item itself is shown as part of that change.
         rows += label_rows
+    if model in (Character, ValueOption):
+        rows += _version_rows({Character: CHARACTER_TYPE, ValueOption: VALUE_TYPE}[model], pk)
     if model is Character:
         for rec in CharacterFungusType.history.filter(character_id=pk).select_related("history_user", "fungus_type"):
             ft = FungusType.objects.filter(pk=rec.fungus_type_id).first()
@@ -919,6 +946,7 @@ def recent_changes(request):
             rows.append({"rec": rec, "kind": kind, "label": model._meta.verbose_name,
                          "name": getattr(rec, "name", None) or getattr(rec, "title", "") or "",
                          "code": getattr(rec, "code", None)})
+    rows += _recent_version_rows(request)
     rows.sort(key=lambda r: r["rec"].history_date, reverse=True)
     groups = []
     for r in rows:
@@ -936,6 +964,25 @@ def recent_changes(request):
     for g in groups:
         g["reason"] = shared_start(g["reasons"])
     return render(request, "characters/recent_changes.html", {"groups": groups})
+
+
+def _recent_version_rows(request):
+    """Community definition versions in Recent changes (2026-12-06), listed under their character or value option."""
+    from .models import DefinitionVersion
+    # The earlier definition follows the item's own changes, which Recent changes already lists.
+    qs = DefinitionVersion.history.filter(author__isnull=False).select_related("history_user").order_by("-history_date")
+    if not is_admin(request.user):
+        qs = qs.filter(hidden=False)
+    recs = list(qs[:1500])
+    items = {}
+    for model, kind in ((Character, CHARACTER_TYPE), (ValueOption, VALUE_TYPE)):
+        ids = {r.item_id for r in recs if r.item_type == kind}
+        for obj in visible(model, request.user).filter(pk__in=ids).only("pk", "name", "code"):
+            items[(kind, obj.pk)] = obj
+    label = gettext_lazy("definition")
+    return [{"rec": r, "kind": "character", "label": label, "name": items[(r.item_type, r.item_id)].name,
+             "code": items[(r.item_type, r.item_id)].code}
+            for r in recs if (r.item_type, r.item_id) in items]
 
 
 def shared_start(reasons):
@@ -1229,6 +1276,8 @@ Disallow: /sources/new/
 Disallow: /languages/*/next/
 Disallow: /*/edit/
 Disallow: /*/suggest/
+Disallow: /*/definition/
+Disallow: /definitions/
 Disallow: /suggestions/
 Disallow: /*/delete/
 Disallow: /*/translate/

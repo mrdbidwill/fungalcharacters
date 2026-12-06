@@ -26,6 +26,7 @@
   {% if translated_name %}<dt>{% blocktranslate trimmed with language=current_language_name %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_name }}</dd>{% endif %}
   <dt>{% translate "Latin name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
   <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}
+    {% include "characters/_definitions.html" with versions=versions code=c.code about=c.name %}
     {% include "characters/_suggest_link.html" with code=c.code block=1 %}</dd>
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}
@@ -50,6 +51,7 @@
       <code class="small muted">{{ v.code }}</code>{% if v.hidden %} <strong>({% translate "hidden" %})</strong>{% endif %}</p>
     {% if v.translated_definition or v.description %}<p class="option-def"><span{% if not_english and not v.translated_definition %} lang="en"{% endif %}>{{ v.translated_definition|default:v.description }}</span>{% if v.def_source %} {% include "characters/_def_source.html" with d=v.def_source %}{% endif %}</p>
     {% else %}<p class="option-def muted small">{% translate "No definition yet." %}</p>{% endif %}
+    {% include "characters/_definitions.html" with versions=v.versions code=v.code about=v.name %}
     {% if v.comments %}<p class="small">{{ v.comments }}</p>{% endif %}
     {% if v.source and v.source_id != c.source_id or v.created_by_name %}<p class="muted small">{% if v.source and v.source_id != c.source_id %}{% translate "Source:" %} {{ v.source }}{% endif %}{% if v.created_by_name %}{% if v.source and v.source_id != c.source_id %} · {% endif %}{% blocktranslate trimmed with name=v.created_by_name %}added by {{ name }}{% endblocktranslate %}{% endif %}</p>{% endif %}
     <p class="actions small">

@@ -7,8 +7,9 @@
 <div class="prose">
 <h1>{% blocktranslate %}Suggest an improvement: {{ name }}{% endblocktranslate %}</h1>
 <p><code>{{ obj.code }}</code></p>
-<p>{% translate "Change the wording below to what you think it should be. A clearer definition, a missing distinction, a better name: every improvement helps. Nothing changes until an admin accepts it." %}</p>
-{% if visitor %}<p>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}No account is needed. Accepted wording is public, credited to the name you give (or “a visitor”), and dedicated to the public domain (CC0), so please write it in your own words. With an <a href="{{ signup }}">account</a> you can also edit and add characters yourself.{% endblocktranslate %}</p>
+<p class="note">{% url 'characters:definition' obj.code as def_url %}{% blocktranslate trimmed %}<strong>To improve the definition</strong>, <a href="{{ def_url }}">write your own</a>: it is shown straight away with your name, beside the others. That needs a free account (one minute).{% endblocktranslate %}</p>
+<p>{% translate "This page is for the name, the Latin name, or removing an entry that repeats another. Nothing changes until an admin accepts it." %}</p>
+{% if visitor %}<p>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}No account is needed. Accepted wording is public, credited to the name you give (or “a visitor”), and dedicated to the public domain (CC0), so please write it in your own words. With an <a href="{{ signup }}">account</a> you can also write definitions and add characters yourself.{% endblocktranslate %}</p>
 {% else %}<p>{% translate "Accepted wording is public, credited to you, and dedicated to the public domain (CC0). An accepted removal hides the entry from the public." %}</p>{% endif %}
 </div>
 <form class="form" method="post">{% csrf_token %}

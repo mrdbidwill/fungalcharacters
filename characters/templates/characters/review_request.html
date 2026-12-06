@@ -5,7 +5,7 @@
 <div class="prose">
 <h1>{% translate "Needs review" %}</h1>
 <p>{% blocktranslate trimmed %}Report a problem with <strong>{{ label }}</strong>: something wrong, missing, a duplicate, or anything inappropriate. Your report goes to a list the site's administrator works through. No account is needed.{% endblocktranslate %}</p>
-{% if obj.code %}<p>{% url 'characters:suggest' obj.code as suggest_url %}{% blocktranslate trimmed %}Know the better wording? <a href="{{ suggest_url }}">💡 Suggest an improvement</a> instead: you can write it in, and an admin can accept it as it is.{% endblocktranslate %}</p>{% endif %}
+{% if obj.code %}<p>{% url 'characters:suggest' obj.code as suggest_url %}{% url 'characters:definition' obj.code as def_url %}{% blocktranslate trimmed %}Know the better definition? <a href="{{ def_url }}">✏️ Write your own</a> instead: with a free account it shows at once, beside the others. For a better name, <a href="{{ suggest_url }}">💡 suggest a name change</a>.{% endblocktranslate %}</p>{% endif %}
 <form class="form" method="post">
   {% csrf_token %}
   <div>

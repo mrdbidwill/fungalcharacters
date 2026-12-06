@@ -2,6 +2,8 @@
 
 - Logged-in users edit only their own work. Items from a data release are
   edited only by site admins (Will and the admins he adds, 2026-12-01), who can edit anything.
+- Definitions are the exception (Will, 2026-12-06): any logged-in user writes their own version of the definition of
+  any character or value option, and agrees with the best one (characters/definitions.py).
 - A creator cannot delete an item once others have added to it.
 - Value types and sources still in use cannot be deleted by anyone until the
   items using them are changed.

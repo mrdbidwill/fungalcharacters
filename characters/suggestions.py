@@ -32,7 +32,7 @@ FIELDS = {"name": gettext_lazy("Name"), "scientific_name": gettext_lazy("Latin n
 
 
 def current_wording(obj):
-    values = {"name": obj.name or "", "definition": obj.description or ""}
+    values = {"name": obj.name or ""}   # definitions: each person writes their own version (2026-12-06)
     if isinstance(obj, Character):
         values["scientific_name"] = obj.props.get("name_scientific", "")
     return values
@@ -45,8 +45,6 @@ def _clean(text):
 class SuggestForm(forms.Form):
     name = forms.CharField(label=FIELDS["name"], max_length=255)
     scientific_name = forms.CharField(label=FIELDS["scientific_name"], max_length=255, required=False)
-    definition = forms.CharField(label=FIELDS["definition"], required=False, max_length=4000,
-                                 widget=forms.Textarea(attrs={"rows": 5}))
     hide = forms.BooleanField(label=gettext_lazy("This entry should be removed (for example, it repeats another)"),
                               required=False)
     why = forms.CharField(label=gettext_lazy("Why (optional)"), max_length=1000, required=False,
@@ -78,7 +76,7 @@ class SuggestForm(forms.Form):
         data = super().clean()
         if self.visitor:
             # Visitors' text is checked for links, the usual cargo of spam; people with an account may cite them.
-            for field in ("name", "scientific_name", "definition", "why", "visitor_name"):
+            for field in ("name", "scientific_name", "why", "visitor_name"):
                 if LINK.search(data.get(field) or ""):
                     self.add_error(field, _("Please leave out web addresses. Name the book or website instead."))
         self.after = {k: _clean(data.get(k)) for k in self.before
@@ -190,7 +188,7 @@ def name_taken(suggestion, obj):
     return next((o for o in others if normalize_name(o.name or "") == wanted), None)
 
 
-def _apply(suggestion, obj):
+def _apply(suggestion, obj, admin=None):
     # Credited to the person who suggested it (and follows them if the account is anonymized); a visitor without an
     # account is named in the reason, since the history's user column holds accounts only.
     why = " ".join(CONTROL.sub("", suggestion.why).split())
@@ -205,8 +203,6 @@ def _apply(suggestion, obj):
         after = suggestion.after
         if "name" in after:
             obj.name = after["name"]
-        if "definition" in after:
-            obj.description = after["definition"]
         if "scientific_name" in after:
             props = dict(obj.properties or {})
             props.pop("name_scientific", None)
@@ -215,9 +211,14 @@ def _apply(suggestion, obj):
             obj.properties = props
         obj._change_reason, obj._history_user = reason, suggestion.user
         obj.save()
-        for field, label_type in [("name", "name"), ("definition", "definition"), ("scientific_name", "scientific_name")]:
+        for field, label_type in [("name", "name"), ("scientific_name", "scientific_name")]:
             if field in after:
                 set_label(item_type, obj.pk, label_type, after[field], reason, user=suggestion.user)
+        if after.get("definition"):
+            # A definition suggested before community definitions (2026-12-06) becomes a version, credited to the
+            # person who suggested it, or for a visitor to the admin who accepts it (the reason names the visitor).
+            from . import definitions
+            definitions.save_version(obj, suggestion.user or admin, after["definition"], reason=reason)
     if suggestion.hide:
         meta, _created = ItemMeta.objects.get_or_create(item_type=item_type, item_id=obj.pk)
         meta.is_hidden = True
@@ -256,7 +257,7 @@ def decide(request, pk):
                            % {"code": other.code})
             return redirect("characters:suggestions")
         if accept:
-            _apply(suggestion, obj)
+            _apply(suggestion, obj, request.user)
         suggestion.status = Suggestion.ACCEPTED if accept else Suggestion.DECLINED
         suggestion.answer = request.POST.get("answer", "").strip()[:1000]
         suggestion.decided_at = timezone.now()

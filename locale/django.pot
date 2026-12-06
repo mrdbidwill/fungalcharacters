@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 13:04+0000\n"
+"POT-Creation-Date: 2026-12-06 13:26+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,6 +17,82 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: characters/definition_views.py:17
+msgid "Your definition"
+msgstr ""
+
+#: characters/definition_views.py:18
+msgid ""
+"One or two short sentences in your own words, saying what is observed. Do "
+"not paste text from books, websites or AI tools: everything here is public "
+"domain (CC0)."
+msgstr ""
+
+#: characters/definition_views.py:21 characters/forms.py:222
+#: characters/forms.py:282
+msgid "No source"
+msgstr ""
+
+#: characters/definition_views.py:22
+msgid "Based on (optional)"
+msgstr ""
+
+#: characters/definition_views.py:23
+msgid ""
+"The book, paper or website your definition follows, if any. Not in the list? "
+"Add it under Sources first."
+msgstr ""
+
+#: characters/definition_views.py:26
+msgid "Page or web address (optional)"
+msgstr ""
+
+#: characters/definition_views.py:27
+msgid "For example a page number, or the address of the Wikipedia article."
+msgstr ""
+
+#: characters/definition_views.py:29
+msgid "Note for the history (optional)"
+msgstr ""
+
+#: characters/definition_views.py:30
+msgid "Why you wrote or changed it; shown in the public edit history."
+msgstr ""
+
+#: characters/definition_views.py:35 characters/suggestions.py:86
+msgid "Please do not begin with “=”."
+msgstr ""
+
+#: characters/definition_views.py:55
+msgid "Your definition was removed."
+msgstr ""
+
+#: characters/definition_views.py:65
+msgid "Saved. Yours is now the main definition."
+msgstr ""
+
+#: characters/definition_views.py:67
+msgid ""
+"Saved. Your definition is listed with the others; it becomes the main one "
+"when more people agree with it than with the current main definition."
+msgstr ""
+
+#: characters/definition_views.py:90
+msgid "You cannot agree with your own definition."
+msgstr ""
+
+#: characters/definition_views.py:92
+msgid "Thank you: you agree with this definition."
+msgstr ""
+
+#: characters/definition_views.py:94
+msgid "Your agreement was taken back."
+msgstr ""
+
+#: characters/definition_views.py:107
+msgid "Hidden."
+msgstr ""
 
 #: characters/examples.py:75 characters/models.py:418
 #: characters/photo_access.py:24
@@ -70,7 +146,7 @@ msgstr ""
 msgid "Save anyway: this is not the same as the similar names listed above"
 msgstr ""
 
-#: characters/forms.py:125 characters/suggestions.py:90
+#: characters/forms.py:125 characters/suggestions.py:88
 msgid "Must contain at least one letter or number."
 msgstr ""
 
@@ -85,46 +161,46 @@ msgid ""
 "then tick “Save anyway”."
 msgstr ""
 
-#: characters/forms.py:172 characters/suggestions.py:30
+#: characters/forms.py:179 characters/suggestions.py:30
 #: characters/templates/characters/detail.html:27
 #: characters/templates/characters/list.html:21 characters/views.py:35
 msgid "Latin name"
 msgstr ""
 
-#: characters/forms.py:173
+#: characters/forms.py:180
 msgid ""
 "The same name with only the mushroom term in Latin: cap = pileus, stem = "
 "stipe, gills = lamellae. For example Pileus Width for Cap Width."
 msgstr ""
 
-#: characters/forms.py:175 characters/templates/characters/detail.html:31
+#: characters/forms.py:182 characters/templates/characters/detail.html:32
 msgid "Unit"
 msgstr ""
 
-#: characters/forms.py:175
+#: characters/forms.py:182
 msgid "e.g. mm, µm. Leave blank if none."
 msgstr ""
 
-#: characters/forms.py:179 characters/templates/characters/_filter.html:10
-#: characters/templates/characters/detail.html:34
+#: characters/forms.py:186 characters/templates/characters/_filter.html:10
+#: characters/templates/characters/detail.html:35
 #: characters/templates/characters/one_page.html:35
 msgid "Fungus type"
 msgstr ""
 
-#: characters/forms.py:179
+#: characters/forms.py:186
 msgid ""
 "A rough grouping by common kind of mushroom, used to narrow the list. Leave "
 "all unticked if the character applies to all fungi."
 msgstr ""
 
-#: characters/forms.py:189 characters/suggestions.py:30
+#: characters/forms.py:196 characters/suggestions.py:30
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:25
 #: characters/templates/characters/list.html:21 characters/views.py:35
 msgid "Name"
 msgstr ""
 
-#: characters/forms.py:189 characters/forms.py:259 characters/suggestions.py:31
+#: characters/forms.py:196 characters/forms.py:268 characters/suggestions.py:31
 #: characters/templates/characters/_translate_field.html:2
 #: characters/templates/characters/detail.html:28
 #: characters/templates/characters/one_page.html:32
@@ -132,167 +208,163 @@ msgstr ""
 msgid "Definition"
 msgstr ""
 
-#: characters/forms.py:189 characters/templates/characters/_filter.html:5
+#: characters/forms.py:196 characters/templates/characters/_filter.html:5
 #: characters/templates/characters/list.html:21
 msgid "Part"
 msgstr ""
 
-#: characters/forms.py:190
+#: characters/forms.py:197
 msgid "Observation method"
 msgstr ""
 
-#: characters/forms.py:190 characters/templates/characters/detail.html:32
+#: characters/forms.py:197 characters/templates/characters/detail.html:33
 #: characters/templates/characters/list.html:21
 #: characters/templates/characters/one_page.html:34
 msgid "Recorded as"
 msgstr ""
 
-#: characters/forms.py:191 characters/forms.py:259
-#: characters/templates/characters/detail.html:36
+#: characters/forms.py:198 characters/forms.py:268
+#: characters/templates/characters/detail.html:37
 #: characters/templates/characters/one_page.html:37
 msgid "Source"
 msgstr ""
 
-#: characters/forms.py:191 characters/forms.py:259 characters/forms.py:296
-#: characters/forms.py:344 characters/templates/characters/detail.html:37
+#: characters/forms.py:198 characters/forms.py:268 characters/forms.py:307
+#: characters/forms.py:355 characters/templates/characters/detail.html:38
 #: characters/templates/characters/one_page.html:38
 #: characters/templates/characters/source_detail.html:21
 #: characters/templates/characters/value_type_detail.html:15
 msgid "Comments"
 msgstr ""
 
-#: characters/forms.py:193
+#: characters/forms.py:200
 msgid "A plain English name, for example Cap Width or Gill Attachment."
 msgstr ""
 
-#: characters/forms.py:194
+#: characters/forms.py:201
 msgid ""
 "One or two short sentences, in your own words, saying what is observed. Do "
 "not paste text from books or websites."
 msgstr ""
 
-#: characters/forms.py:196
+#: characters/forms.py:203
 msgid ""
 "The part of the fungus it describes; used to group the list (shown as "
 "“Listed under”)."
 msgstr ""
 
-#: characters/forms.py:197
+#: characters/forms.py:204
 msgid ""
 "How it is observed: by eye, with a hand lens, a microscope, a chemical test…"
 msgstr ""
 
-#: characters/forms.py:198
+#: characters/forms.py:205
 msgid ""
 "How a value is written down when describing a mushroom: a number, text, a "
 "color, one or more choices from a list…"
 msgstr ""
 
-#: characters/forms.py:200 characters/forms.py:263
+#: characters/forms.py:207 characters/forms.py:272
 msgid ""
 "Where the term or its definition comes from. Not in the list? Add it under "
 "Sources first."
 msgstr ""
 
-#: characters/forms.py:201
+#: characters/forms.py:208
 msgid "Optional notes kept with the character."
 msgstr ""
 
-#: characters/forms.py:205
+#: characters/forms.py:212
 msgid ""
-"Search the list first: if the character is already there, use “Suggest a "
-"change” on it instead. A new character needs a name, a short definition in "
-"your own words, and how it is recorded. After saving, add its value options "
-"from the character's page."
+"Search the list first: if the character is already there, write your "
+"definition on its page instead. A new character needs a name, a short "
+"definition in your own words, and how it is recorded. After saving, add its "
+"value options from the character's page."
 msgstr ""
 
-#: characters/forms.py:212
+#: characters/forms.py:221
 msgid "Choose a part"
 msgstr ""
 
-#: characters/forms.py:212
+#: characters/forms.py:221
 msgid "Choose how it is observed"
 msgstr ""
 
-#: characters/forms.py:213
+#: characters/forms.py:222
 msgid "Choose how it is recorded"
 msgstr ""
 
-#: characters/forms.py:213 characters/forms.py:273
-msgid "No source"
-msgstr ""
-
-#: characters/forms.py:259 characters/templates/characters/one_page.html:45
+#: characters/forms.py:268 characters/templates/characters/one_page.html:45
 msgid "Value option"
 msgstr ""
 
-#: characters/forms.py:261
+#: characters/forms.py:270
 msgid ""
 "One allowed choice for this character, for example Adnate under Gill "
 "Attachment."
 msgstr ""
 
-#: characters/forms.py:262
+#: characters/forms.py:271
 msgid ""
 "One short sentence, in your own words, saying what this choice means for "
 "this character."
 msgstr ""
 
-#: characters/forms.py:264
+#: characters/forms.py:273
 msgid "Optional notes kept with the value option."
 msgstr ""
 
-#: characters/forms.py:268
+#: characters/forms.py:277
 msgid ""
-"Check the character's page first: if the choice is already listed, use "
-"“Suggest a change” on it instead. Give the choice a short name and say what "
-"it means."
+"Check the character's page first: if the choice is already listed, write "
+"your definition for it there instead. Give the choice a short name and say "
+"what it means."
 msgstr ""
 
-#: characters/forms.py:290
+#: characters/forms.py:301
 #: characters/templates/characters/value_type_list.html:10
 msgid "Value type"
 msgstr ""
 
-#: characters/forms.py:291
+#: characters/forms.py:302
 msgid "The name people see, for example “Number (mm)”."
 msgstr ""
 
-#: characters/forms.py:296
+#: characters/forms.py:307
 #: characters/templates/characters/value_type_detail.html:15
 #: characters/templates/characters/value_type_list.html:10
 msgid "Description"
 msgstr ""
 
-#: characters/forms.py:303
+#: characters/forms.py:314
 #, python-format
 msgid ""
 "The name people see. Its permanent key, used by programs, stays “%(key)s”."
 msgstr ""
 
-#: characters/forms.py:335
+#: characters/forms.py:346
 msgid "Only recognized experts can add unpublished work as a source."
 msgstr ""
 
-#: characters/forms.py:343 characters/templates/characters/source_list.html:10
+#: characters/forms.py:354 characters/templates/characters/source_list.html:10
 msgid "Title"
 msgstr ""
 
-#: characters/forms.py:343 characters/templates/characters/source_list.html:9
+#: characters/forms.py:354 characters/templates/characters/source_list.html:9
 msgid "Author"
 msgstr ""
 
-#: characters/forms.py:343
+#: characters/forms.py:354
 #: characters/templates/characters/source_detail.html:19
 msgid "Reference / URL"
 msgstr ""
 
-#: characters/forms.py:343
+#: characters/forms.py:354
 #: characters/templates/characters/source_detail.html:20
 msgid "Item code"
 msgstr ""
 
-#: characters/forms.py:344
+#: characters/forms.py:355
 #: characters/templates/characters/source_detail.html:18
 #: characters/templates/characters/source_list.html:9
 msgid "Type"
@@ -388,7 +460,7 @@ msgstr ""
 msgid "code"
 msgstr ""
 
-#: characters/models.py:185
+#: characters/models.py:185 characters/models.py:616 characters/views.py:982
 msgid "definition"
 msgstr ""
 
@@ -464,78 +536,78 @@ msgstr ""
 msgid "recognized expert"
 msgstr ""
 
-#: characters/models.py:596
+#: characters/models.py:596 characters/models.py:621
 msgid "page or entry"
 msgstr ""
 
-#: characters/models.py:637
+#: characters/models.py:697
 msgid "show it"
 msgstr ""
 
-#: characters/models.py:638
+#: characters/models.py:698
 msgid "heading"
 msgstr ""
 
-#: characters/models.py:639
+#: characters/models.py:699
 msgid "Leave empty for the site's own, translated wording."
 msgstr ""
 
-#: characters/models.py:640
+#: characters/models.py:700
 msgid "text"
 msgstr ""
 
-#: characters/models.py:641
+#: characters/models.py:701
 msgid "Leave empty for the site's own, translated wording. Plain text."
 msgstr ""
 
-#: characters/models.py:645 characters/models.py:646
+#: characters/models.py:705 characters/models.py:706
 msgid "notice to visitors"
 msgstr ""
 
-#: characters/models.py:649
+#: characters/models.py:709
 msgid "Notice to visitors"
 msgstr ""
 
-#: characters/permissions.py:43
+#: characters/permissions.py:45
 #, python-format
 msgid "%(n)d value option on it was added by another user."
 msgid_plural "%(n)d value options on it were added by other users."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:45
+#: characters/permissions.py:47
 msgid "It is part of a core character order."
 msgstr ""
 
-#: characters/permissions.py:51
+#: characters/permissions.py:53
 #, python-format
 msgid "%(n)d character uses this value type. Change it first."
 msgid_plural "%(n)d characters use this value type. Change them first."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:56
+#: characters/permissions.py:58
 #, python-format
 msgid "%(n)d character cites this source. Change it first."
 msgid_plural "%(n)d characters cite this source. Change them first."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:59
+#: characters/permissions.py:61
 #, python-format
 msgid "%(n)d value option cites this source. Change it first."
 msgid_plural "%(n)d value options cite this source. Change them first."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:62
+#: characters/permissions.py:64
 #, python-format
 msgid "%(n)d definition was written after this source."
 msgid_plural "%(n)d definitions were written after this source."
 msgstr[0] ""
 msgstr[1] ""
 
-#: characters/permissions.py:64
+#: characters/permissions.py:66
 msgid "This kind of item is managed by the admin."
 msgstr ""
 
@@ -577,80 +649,76 @@ msgstr ""
 msgid "Keep me signed in on this device"
 msgstr ""
 
-#: characters/suggestions.py:50
+#: characters/suggestions.py:48
 msgid "This entry should be removed (for example, it repeats another)"
 msgstr ""
 
-#: characters/suggestions.py:52
+#: characters/suggestions.py:50
 msgid "Why (optional)"
 msgstr ""
 
-#: characters/suggestions.py:54
+#: characters/suggestions.py:52
 msgid ""
 "What is wrong or missing, and where your wording comes from (a book, a page, "
 "your own experience). If accepted, the beginning is shown in the public edit "
 "history."
 msgstr ""
 
-#: characters/suggestions.py:57
+#: characters/suggestions.py:55
 msgid "Your name (optional)"
 msgstr ""
 
-#: characters/suggestions.py:58
+#: characters/suggestions.py:56
 msgid ""
 "Shown with the change if it is accepted. Leave it empty to be credited as “a "
 "visitor”."
 msgstr ""
 
-#: characters/suggestions.py:83
+#: characters/suggestions.py:81
 msgid "Please leave out web addresses. Name the book or website instead."
 msgstr ""
 
-#: characters/suggestions.py:88
-msgid "Please do not begin with “=”."
-msgstr ""
-
-#: characters/suggestions.py:92
+#: characters/suggestions.py:90
 msgid "Nothing is different yet. Change the wording, or tick the box."
 msgstr ""
 
-#: characters/suggestions.py:122
+#: characters/suggestions.py:120
 msgid ""
 "Thank you. Your suggestion is waiting for an admin, who will accept it, "
 "decline it or look at it again soon."
 msgstr ""
 
-#: characters/suggestions.py:134
+#: characters/suggestions.py:132
 msgid "That is the most suggestions for one day. Please continue tomorrow."
 msgstr ""
 
-#: characters/suggestions.py:238
+#: characters/suggestions.py:239
 #, python-format
 msgid "Set aside. It comes back to the list in %(n)d days."
 msgstr ""
 
-#: characters/suggestions.py:246
+#: characters/suggestions.py:247
 msgid ""
 "Not accepted: a name needs a letter or number, and no text may begin with "
 "“=”."
 msgstr ""
 
-#: characters/suggestions.py:252
+#: characters/suggestions.py:253
 msgid "That entry no longer exists."
 msgstr ""
 
-#: characters/suggestions.py:255
+#: characters/suggestions.py:256
 #, python-format
 msgid ""
 "Not accepted: %(code)s already has that name. Decline it, or edit the entry "
 "yourself."
 msgstr ""
 
-#: characters/suggestions.py:264
+#: characters/suggestions.py:265
 msgid "Accepted: the change is live."
 msgstr ""
 
-#: characters/suggestions.py:264
+#: characters/suggestions.py:265
 msgid "Declined."
 msgstr ""
 
@@ -701,12 +769,81 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
+#: characters/templates/characters/_agree.html:1
+msgid "You agree (undo)"
+msgstr ""
+
+#: characters/templates/characters/_agree.html:1
+#: characters/templates/characters/agree.html:13
+msgid "I agree"
+msgstr ""
+
 #: characters/templates/characters/_def_source.html:1
 msgid "Definition after"
 msgstr ""
 
 #: characters/templates/characters/_def_source.html:1
 msgid "page"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:4
+#, python-format
+msgid "Main definition, by %(name)s"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:4
+msgid "Main definition: the earlier one (its history shows who wrote it)"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:4
+#: characters/templates/characters/_definitions.html:9
+#: characters/templates/characters/_other_versions.html:1
+#: characters/templates/characters/definition_form.html:12
+#, python-format
+msgid "%(n)s person agrees"
+msgid_plural "%(n)s people agree"
+msgstr[0] ""
+msgstr[1] ""
+
+#: characters/templates/characters/_definitions.html:7
+#, python-format
+msgid "%(n)s other definition"
+msgid_plural "%(n)s other definitions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: characters/templates/characters/_definitions.html:9
+#, python-format
+msgid "by %(name)s"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:9
+#: characters/templates/characters/_other_versions.html:1
+#: characters/templates/characters/definition_form.html:12
+#: characters/views.py:842
+msgid "the earlier definition"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:9
+#: characters/templates/characters/one_page.html:32
+#: characters/templates/characters/one_page.html:46
+msgid "after"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:15
+#: characters/templates/characters/definition_form.html:3
+#: characters/templates/characters/definition_form.html:7
+msgid "Edit your definition"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:15
+#: characters/templates/characters/definition_form.html:3
+#: characters/templates/characters/definition_form.html:7
+msgid "Write your definition"
+msgstr ""
+
+#: characters/templates/characters/_definitions.html:15
+msgid "Sign in to write a definition"
 msgstr ""
 
 #: characters/templates/characters/_describe_intro.html:3
@@ -861,6 +998,10 @@ msgstr ""
 msgid "Tell us what would help"
 msgstr ""
 
+#: characters/templates/characters/_other_versions.html:1
+msgid "Also:"
+msgstr ""
+
 #: characters/templates/characters/_pager.html:2
 msgid "Pages, above the list"
 msgstr ""
@@ -942,7 +1083,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/_suggest_link.html:1
-msgid "Suggest an improvement"
+msgid "Suggest a name change"
 msgstr ""
 
 #: characters/templates/characters/_suggestion_body.html:1
@@ -1014,7 +1155,7 @@ msgid "Why:"
 msgstr ""
 
 #: characters/templates/characters/_suggestions.html:2
-#: characters/templates/characters/detail.html:65
+#: characters/templates/characters/detail.html:67
 #: characters/templates/characters/report.html:20
 #: characters/templates/characters/report.html:25
 #: characters/templates/characters/suggestions.html:15
@@ -1075,6 +1216,10 @@ msgid ""
 "photos. The optional <code>evidence</code> and <code>gaps</code> lists let "
 "the model say which photos show each value, how sure it is, and what the "
 "photos cannot show."
+msgstr ""
+
+#: characters/templates/characters/_version_hide.html:1
+msgid "Hide (abuse)"
 msgstr ""
 
 #: characters/templates/characters/_views.html:1
@@ -1318,6 +1463,7 @@ msgid "Email"
 msgstr ""
 
 #: characters/templates/characters/account.html:12
+#: characters/templates/characters/definition_form.html:12
 msgid "main"
 msgstr ""
 
@@ -1418,12 +1564,12 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:27
-#: characters/templates/characters/list.html:14 characters/views.py:631
+#: characters/templates/characters/list.html:14 characters/views.py:635
 msgid "Add a character"
 msgstr ""
 
 #: characters/templates/characters/account.html:27
-#: characters/templates/characters/detail.html:43
+#: characters/templates/characters/detail.html:44
 #, python-format
 msgid "Value options (%(count)s)"
 msgstr ""
@@ -1470,11 +1616,8 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/agree.html:13
-msgid "I agree"
-msgstr ""
-
-#: characters/templates/characters/agree.html:13
 #: characters/templates/characters/confirm_delete.html:15
+#: characters/templates/characters/definition_form.html:29
 #: characters/templates/characters/delete_account.html:11
 #: characters/templates/characters/form.html:31
 #: characters/templates/characters/review_request.html:16
@@ -1539,29 +1682,38 @@ msgid ""
 "translation."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:20
+#: characters/templates/characters/api_docs.html:19
+msgid ""
+"<code>definition</code> is the main definition. Anyone with an account may "
+"write their own version; where there is more than one, <code>definitions</"
+"code> lists them all (main first) with the author (<code>by</code>), source "
+"and how many people agree (<code>agree</code>). The version most people "
+"agree with is the main one."
+msgstr ""
+
+#: characters/templates/characters/api_docs.html:21
 msgid "One value option and the character it belongs to."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:22
+#: characters/templates/characters/api_docs.html:23
 msgid "The dated releases."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:25
+#: characters/templates/characters/api_docs.html:26
 msgid ""
 "Codes may be written in any case. Every error, including an unknown address "
 "under /api/, is answered in JSON with an error message."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:27
+#: characters/templates/characters/api_docs.html:28
 msgid "Example"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:30
+#: characters/templates/characters/api_docs.html:31
 msgid "Machine-readable description"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:31
+#: characters/templates/characters/api_docs.html:32
 #, python-format
 msgid ""
 "An OpenAPI 3.1 description of these addresses, for tools that build API "
@@ -1570,11 +1722,11 @@ msgid ""
 "a>."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:34
+#: characters/templates/characters/api_docs.html:35
 msgid "For AI tools: schema and tool definition"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:35
+#: characters/templates/characters/api_docs.html:36
 #, python-format
 msgid ""
 "Release %(version)s includes two files for software that describes fungi "
@@ -1585,34 +1737,34 @@ msgid ""
 "character."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:37
+#: characters/templates/characters/api_docs.html:38
 msgid ""
 "Give the tool definition to an AI model together with photos of one fungus."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:38
+#: characters/templates/characters/api_docs.html:39
 msgid ""
 "The model fills in only what the photos clearly show, as permanent codes: "
 "characters as FCC#####, value options as FCV#####."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:39
+#: characters/templates/characters/api_docs.html:40
 msgid ""
 "A person checks every value against the fungus before it is used or shared."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:40
+#: characters/templates/characters/api_docs.html:41
 msgid ""
 "Each property also says what it takes to observe that character (x-observed-"
 "by), so you can see which characters need a microscope, a chemical test, "
 "smell or a measurement instead."
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:45
+#: characters/templates/characters/api_docs.html:46
 msgid "Fair use"
 msgstr ""
 
-#: characters/templates/characters/api_docs.html:46
+#: characters/templates/characters/api_docs.html:47
 #, python-format
 msgid ""
 "Up to %(limit)s requests a minute from one address; beyond that the answer "
@@ -1809,8 +1961,9 @@ msgstr ""
 
 #: characters/templates/characters/basic.html:11
 msgid ""
-"Think a name or definition should be clearer? Open the character and choose "
-"“💡 Suggest an improvement”. No account is needed."
+"Think a definition should be clearer? Open the character and choose “✏️ Write "
+"your definition” (a free account is needed). It shows at once with your "
+"name, beside the others."
 msgstr ""
 
 #: characters/templates/characters/basic.html:13
@@ -1848,10 +2001,48 @@ msgstr[1] ""
 #: characters/templates/characters/confirm_delete.html:15
 #: characters/templates/characters/describe_result.html:68
 #: characters/templates/characters/detail.html:17
-#: characters/templates/characters/detail.html:56
+#: characters/templates/characters/detail.html:58
 #: characters/templates/characters/source_detail.html:11
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Delete"
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:8
+#, python-format
+msgid "A value option of <a href=\"%(cancel_url)s\">%(character)s</a>."
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:9
+msgid ""
+"Your definition is shown with your name beside the others; nobody else's is "
+"changed. Signed-in people can agree with the one they think is best, and the "
+"one most agree with becomes the main definition, used in the downloads and "
+"by AI tools."
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:11
+msgid "Definitions so far"
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:26
+#: characters/templates/characters/form.html:28
+#: characters/templates/characters/translate.html:38
+#, python-format
+msgid ""
+"What you save is public and dedicated to the public domain (CC0). <a "
+"href=\"%(privacy_url)s\">Contributions and privacy</a>."
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:28
+#: characters/templates/characters/describe_result.html:45
+#: characters/templates/characters/example.html:48
+#: characters/templates/characters/form.html:30
+#: characters/templates/characters/translate.html:41
+msgid "Save"
+msgstr ""
+
+#: characters/templates/characters/definition_form.html:34
+msgid "Remove my definition"
 msgstr ""
 
 #: characters/templates/characters/delete_account.html:6
@@ -2160,13 +2351,6 @@ msgid ""
 "To stop sharing, untick and save."
 msgstr ""
 
-#: characters/templates/characters/describe_result.html:45
-#: characters/templates/characters/example.html:48
-#: characters/templates/characters/form.html:30
-#: characters/templates/characters/translate.html:41
-msgid "Save"
-msgstr ""
-
 #: characters/templates/characters/describe_result.html:47
 msgid "Your finished description"
 msgstr ""
@@ -2249,7 +2433,7 @@ msgid "HIDDEN"
 msgstr ""
 
 #: characters/templates/characters/detail.html:17
-#: characters/templates/characters/detail.html:56
+#: characters/templates/characters/detail.html:58
 #: characters/templates/characters/source_detail.html:11
 #: characters/templates/characters/value_type_detail.html:10
 msgid "Edit"
@@ -2289,70 +2473,70 @@ msgstr ""
 msgid "the same as the name"
 msgstr ""
 
-#: characters/templates/characters/detail.html:30
+#: characters/templates/characters/detail.html:31
 #, python-format
 msgid "Definition in %(language)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:33
+#: characters/templates/characters/detail.html:34
 #: characters/templates/characters/one_page.html:39
 msgid "What it takes to observe"
 msgstr ""
 
-#: characters/templates/characters/detail.html:34
+#: characters/templates/characters/detail.html:35
 #: characters/templates/characters/one_page.html:35
 msgid "All fungi"
 msgstr ""
 
-#: characters/templates/characters/detail.html:35
+#: characters/templates/characters/detail.html:36
 #: characters/templates/characters/one_page.html:36
 msgid "Listed under"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38 characters/views.py:850
+#: characters/templates/characters/detail.html:39 characters/views.py:877
 msgid "Core order"
 msgstr ""
 
-#: characters/templates/characters/detail.html:38
+#: characters/templates/characters/detail.html:39
 #, python-format
 msgid "number %(n)s in the core list for %(type)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:39
+#: characters/templates/characters/detail.html:40
 msgid "Translations"
 msgstr ""
 
-#: characters/templates/characters/detail.html:44
+#: characters/templates/characters/detail.html:45
 msgid "Add a value option"
 msgstr ""
 
-#: characters/templates/characters/detail.html:50
+#: characters/templates/characters/detail.html:51 characters/views.py:848
 msgid "hidden"
 msgstr ""
 
-#: characters/templates/characters/detail.html:52
+#: characters/templates/characters/detail.html:53
 msgid "No definition yet."
 msgstr ""
 
-#: characters/templates/characters/detail.html:54
+#: characters/templates/characters/detail.html:56
 msgid "Source:"
 msgstr ""
 
-#: characters/templates/characters/detail.html:54
+#: characters/templates/characters/detail.html:56
 #, python-format
 msgid "added by %(name)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:59
+#: characters/templates/characters/detail.html:61
 msgid "History"
 msgstr ""
 
-#: characters/templates/characters/detail.html:69
+#: characters/templates/characters/detail.html:71
 #, python-format
 msgid "More characters for %(part)s"
 msgstr ""
 
-#: characters/templates/characters/detail.html:71
+#: characters/templates/characters/detail.html:73
 #, python-format
 msgid "All %(n)s other characters for %(part)s"
 msgstr ""
@@ -2807,80 +2991,75 @@ msgstr ""
 msgid "Similar names already exist:"
 msgstr ""
 
-#: characters/templates/characters/form.html:28
-#: characters/templates/characters/translate.html:38
-#, python-format
-msgid ""
-"What you save is public and dedicated to the public domain (CC0). <a "
-"href=\"%(privacy_url)s\">Contributions and privacy</a>."
-msgstr ""
-
 #: characters/templates/characters/help.html:4
 msgid ""
-"How to correct and add to the list of fungal characters: suggest a change, "
-"add characters and value options, write definitions with sources, translate."
+"How to improve the list of fungal characters: write a definition for any "
+"character, agree with the best one, add characters and value options, "
+"translate."
 msgstr ""
 
 #: characters/templates/characters/help.html:8
 msgid ""
-"This list is maintained by the people who use it. Anyone can read it and "
-"suggest improvements, no account needed; anyone with an account can also "
-"edit it and add to it. Every change is public and shows who made it and why."
+"This list is maintained by the people who use it. Anyone with a free account "
+"can write a definition for any character or value option, and add characters "
+"and value options. Every change is public and shows who made it."
 msgstr ""
 
 #: characters/templates/characters/help.html:10
-msgid "1. Suggest an improvement (no account needed)"
+msgid "1. Make an account (one minute)"
 msgstr ""
 
 #: characters/templates/characters/help.html:12
+#, python-format
+msgid "Choose <a href=\"%(signup)s\">Sign up</a> at the top of any page."
+msgstr ""
+
+#: characters/templates/characters/help.html:13
+msgid ""
+"Give a username (it is shown with everything you write), your email address "
+"and a password."
+msgstr ""
+
+#: characters/templates/characters/help.html:14
+msgid "Open the confirmation email and click its link."
+msgstr ""
+
+#: characters/templates/characters/help.html:17
+msgid "2. Improve a definition"
+msgstr ""
+
+#: characters/templates/characters/help.html:19
 #, python-format
 msgid ""
 "Find the character in <a href=\"%(list_url)s\">Characters</a> (search by "
 "name, Latin name, definition or code) and open it."
 msgstr ""
 
-#: characters/templates/characters/help.html:13
+#: characters/templates/characters/help.html:20
 msgid ""
-"Choose “💡 Suggest an improvement” under its definition, or beside one of "
-"its value options."
-msgstr ""
-
-#: characters/templates/characters/help.html:14
-msgid ""
-"Write the better name, Latin name or definition and, if you can, a short "
-"reason: what was unclear or missing, and where your wording comes from. You "
-"can also propose that an entry be removed."
-msgstr ""
-
-#: characters/templates/characters/help.html:15
-msgid ""
-"An admin approves it, declines it, or sets it aside to look at again. Once "
-"approved, the change shows on the site, credited to you in its history."
-msgstr ""
-
-#: characters/templates/characters/help.html:17
-msgid ""
-"Not sure what is wrong, only that something is? Choose “Needs review” "
-"instead and say what you noticed."
-msgstr ""
-
-#: characters/templates/characters/help.html:19
-msgid "2. Make an account to edit and add"
+"Choose “✏️ Write your definition” under its definition, or under one of its "
+"value options."
 msgstr ""
 
 #: characters/templates/characters/help.html:21
-#, python-format
-msgid "Choose <a href=\"%(signup)s\">Sign up</a> at the top of any page."
+msgid ""
+"Write it in your own words and, if you can, name what it is based on. Save: "
+"it shows at once, with your name, beside the definitions already there. "
+"Nobody else's wording is changed."
 msgstr ""
 
 #: characters/templates/characters/help.html:22
 msgid ""
-"Give a username (it is shown on everything you add), your email address and "
-"a password."
+"If you think another person's definition is the best, choose “I agree” "
+"beside it. The definition most people agree with becomes the main one, used "
+"in the downloads and by AI tools. You can change your own definition, or "
+"your agreement, at any time."
 msgstr ""
 
-#: characters/templates/characters/help.html:23
-msgid "Open the confirmation email and click its link."
+#: characters/templates/characters/help.html:24
+msgid ""
+"Without an account you can still suggest a better name, choose “Needs "
+"review” to say something looks wrong, or send feedback."
 msgstr ""
 
 #: characters/templates/characters/help.html:26
@@ -2910,49 +3089,55 @@ msgid ""
 "delete it."
 msgstr ""
 
-#: characters/templates/characters/help.html:34
+#: characters/templates/characters/help.html:32
+msgid ""
+"To rename an existing entry, use “💡 Suggest a name change”: an admin looks "
+"at renames."
+msgstr ""
+
+#: characters/templates/characters/help.html:35
 msgid "Writing a definition"
 msgstr ""
 
-#: characters/templates/characters/help.html:36
-msgid ""
-"Write it in your own words, short and plain. Do not paste text from books or "
-"websites: everything here is public domain (CC0)."
-msgstr ""
-
 #: characters/templates/characters/help.html:37
-msgid "Name your source, so others can check it."
+msgid ""
+"Write it in your own words, short and plain. Do not paste text from books, "
+"websites or AI tools: everything here is public domain (CC0)."
 msgstr ""
 
 #: characters/templates/characters/help.html:38
+msgid "Name your source, so others can check it."
+msgstr ""
+
+#: characters/templates/characters/help.html:39
 msgid "Say what is observed, not what it means for identifying a species."
 msgstr ""
 
-#: characters/templates/characters/help.html:41
+#: characters/templates/characters/help.html:42
 msgid "Other ways to help"
 msgstr ""
 
-#: characters/templates/characters/help.html:43
+#: characters/templates/characters/help.html:44
 #, python-format
 msgid ""
 "<a href=\"%(lang_url)s\">Translate</a> character names and definitions into "
 "your language."
 msgstr ""
 
-#: characters/templates/characters/help.html:44
+#: characters/templates/characters/help.html:45
 #, python-format
 msgid ""
 "<a href=\"%(describe_url)s\">Describe a mushroom from your photos</a> and "
 "check every value: your corrections show where definitions need work."
 msgstr ""
 
-#: characters/templates/characters/help.html:45
+#: characters/templates/characters/help.html:46
 #, python-format
 msgid ""
 "<a href=\"%(feedback_url)s\">Tell us</a> what is hard to use or missing."
 msgstr ""
 
-#: characters/templates/characters/help.html:47
+#: characters/templates/characters/help.html:48
 #, python-format
 msgid ""
 "What you add is public and dedicated to the public domain: see <a "
@@ -3079,10 +3264,10 @@ msgstr ""
 
 #: characters/templates/characters/home.html:25
 msgid ""
-"Anyone can suggest a clearer name or definition: choose “💡 Suggest an "
-"improvement” on any character, no account needed. Sign up to add characters, "
-"value options, value types and sources, and to edit. Every change is public, "
-"showing who made it and why."
+"Anyone with a free account can write a definition for any character or value "
+"option: it shows at once with their name, beside the others, and the one "
+"most people agree with becomes the main definition. Signed-in people also "
+"add characters, value options and sources. Every change is public."
 msgstr ""
 
 #: characters/templates/characters/home.html:26
@@ -3185,8 +3370,8 @@ msgstr ""
 msgid "not added:"
 msgstr ""
 
-#: characters/templates/characters/inat_post.html:16 characters/views.py:843
-#: characters/views.py:849
+#: characters/templates/characters/inat_post.html:16 characters/views.py:870
+#: characters/views.py:876
 msgid "added"
 msgstr ""
 
@@ -3532,11 +3717,6 @@ msgstr ""
 msgid "Jump to a letter"
 msgstr ""
 
-#: characters/templates/characters/one_page.html:32
-#: characters/templates/characters/one_page.html:46
-msgid "after"
-msgstr ""
-
 #: characters/templates/characters/one_page.html:34
 msgid "unit"
 msgstr ""
@@ -3645,6 +3825,14 @@ msgstr ""
 
 #: characters/templates/characters/privacy.html:26
 msgid ""
+"If you write a definition: its wording, its source if you give one, and the "
+"time, shown publicly with your username; earlier wordings stay in the public "
+"history. If you agree with a definition: that you agree, kept so you can "
+"take it back; only the number of people who agree is shown."
+msgstr ""
+
+#: characters/templates/characters/privacy.html:27
+msgid ""
 "If you suggest an improvement: your wording, your reason and the time, shown "
 "to the admins (and to you, if you are signed in). Without an account, also "
 "the name you give, if any; your IP address is not stored with it (it is used "
@@ -3655,14 +3843,14 @@ msgid ""
 "yet decided."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:27
+#: characters/templates/characters/privacy.html:28
 msgid ""
 "If you send feedback: your words, the page you came from, the time and, if "
 "you are signed in, your username. The “Describe a mushroom” form sends and "
 "saves nothing."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:28
+#: characters/templates/characters/privacy.html:29
 msgid ""
 "If you use “Describe from your photos”: your photos (location and other "
 "hidden data removed), the AI’s description, your corrections and anything "
@@ -3675,11 +3863,11 @@ msgid ""
 "count the five each visitor may make."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:28
+#: characters/templates/characters/privacy.html:29
 msgid "Anthropic’s terms"
 msgstr ""
 
-#: characters/templates/characters/privacy.html:29
+#: characters/templates/characters/privacy.html:30
 msgid ""
 "Only if you tick “Share my decisions”: the administrator sees, in a report "
 "without your name, what the AI proposed for that description, its suggested "
@@ -3688,7 +3876,7 @@ msgid ""
 "delete the description, and it leaves the report."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:30
+#: characters/templates/characters/privacy.html:31
 msgid ""
 "Photos are deleted after 30 days. You can delete photos and description "
 "sooner, and deleting your account deletes them. Database backups keep "
@@ -3697,14 +3885,14 @@ msgid ""
 "many photos, how it went) is kept."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:31
+#: characters/templates/characters/privacy.html:32
 msgid ""
 "To limit heavy use of the report, accessibility and feedback forms and of "
 "the API, your IP address is used only in scrambled form, as a counter that "
 "is deleted after an hour or less."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:32
+#: characters/templates/characters/privacy.html:33
 msgid ""
 "Cookies: for signing in and security, for one-time notices on the next page, "
 "and to remember your choice of language and of common or scientific names, "
@@ -3714,30 +3902,30 @@ msgid ""
 "fonts from other companies."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:35
+#: characters/templates/characters/privacy.html:36
 msgid "Where it is kept"
 msgstr ""
 
-#: characters/templates/characters/privacy.html:37
+#: characters/templates/characters/privacy.html:38
 msgid ""
 "The site runs on a server rented from Hostinger, in the United States. Email "
 "is sent through Resend, in the United States."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:38
+#: characters/templates/characters/privacy.html:39
 msgid ""
 "The server's web logs (IP address, page requested, browser) are kept for 14 "
 "days. The site's own logs (time, page requested, browser) are limited in "
 "size and overwritten as new entries arrive."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:39
+#: characters/templates/characters/privacy.html:40
 msgid ""
 "The database is backed up every night; the server keeps 30 days of backups, "
 "and the administrator keeps a copy off the server."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:40
+#: characters/templates/characters/privacy.html:41
 msgid ""
 "When something goes wrong, the site emails an error report to its "
 "administrator through Resend. It can include your username, IP address, "
@@ -3745,11 +3933,11 @@ msgid ""
 "are hidden)."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:43
+#: characters/templates/characters/privacy.html:44
 msgid "Your choices"
 msgstr ""
 
-#: characters/templates/characters/privacy.html:45
+#: characters/templates/characters/privacy.html:46
 #, python-format
 msgid ""
 "See and change your email addresses and password, turn on two-factor sign-"
@@ -3757,7 +3945,7 @@ msgid ""
 "page</a>."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:46
+#: characters/templates/characters/privacy.html:47
 msgid ""
 "Delete your account from your account page (“Delete my account”; your "
 "password is asked again). Your email addresses, password, two-factor "
@@ -3768,14 +3956,14 @@ msgid ""
 "backups expire after 30 days."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:47
+#: characters/templates/characters/privacy.html:48
 msgid ""
 "Questions about your data: <a "
 "href=\"mailto:contact@fungalcharacters.org\">contact@fungalcharacters.org</"
 "a>."
 msgstr ""
 
-#: characters/templates/characters/privacy.html:49
+#: characters/templates/characters/privacy.html:50
 msgid ""
 "If the contribution terms change, the date above changes and you are asked "
 "to agree again before adding anything."
@@ -3826,7 +4014,7 @@ msgstr ""
 msgid "Agreed"
 msgstr ""
 
-#: characters/templates/characters/report.html:11 characters/views.py:882
+#: characters/templates/characters/report.html:11 characters/views.py:909
 msgid "Changed"
 msgstr ""
 
@@ -3872,9 +4060,9 @@ msgstr ""
 #: characters/templates/characters/review_request.html:8
 #, python-format
 msgid ""
-"Know the better wording? <a href=\"%(suggest_url)s\">💡 Suggest an "
-"improvement</a> instead: you can write it in, and an admin can accept it as "
-"it is."
+"Know the better definition? <a href=\"%(def_url)s\">✏️ Write your own</a> "
+"instead: with a free account it shows at once, beside the others. For a "
+"better name, <a href=\"%(suggest_url)s\">💡 suggest a name change</a>."
 msgstr ""
 
 #: characters/templates/characters/review_request.html:12
@@ -3940,7 +4128,7 @@ msgid ""
 "definitions come from. Anyone signed in can cite them or add to the list."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:743
+#: characters/templates/characters/source_list.html:7 characters/views.py:747
 msgid "Add a source"
 msgstr ""
 
@@ -3977,28 +4165,35 @@ msgid "Suggest an improvement: %(name)s"
 msgstr ""
 
 #: characters/templates/characters/suggest.html:10
+#, python-format
 msgid ""
-"Change the wording below to what you think it should be. A clearer "
-"definition, a missing distinction, a better name: every improvement helps. "
-"Nothing changes until an admin accepts it."
+"<strong>To improve the definition</strong>, <a href=\"%(def_url)s\">write "
+"your own</a>: it is shown straight away with your name, beside the others. "
+"That needs a free account (one minute)."
 msgstr ""
 
 #: characters/templates/characters/suggest.html:11
+msgid ""
+"This page is for the name, the Latin name, or removing an entry that repeats "
+"another. Nothing changes until an admin accepts it."
+msgstr ""
+
+#: characters/templates/characters/suggest.html:12
 #, python-format
 msgid ""
 "No account is needed. Accepted wording is public, credited to the name you "
 "give (or “a visitor”), and dedicated to the public domain (CC0), so please "
 "write it in your own words. With an <a href=\"%(signup)s\">account</a> you "
-"can also edit and add characters yourself."
+"can also write definitions and add characters yourself."
 msgstr ""
 
-#: characters/templates/characters/suggest.html:12
+#: characters/templates/characters/suggest.html:13
 msgid ""
 "Accepted wording is public, credited to you, and dedicated to the public "
 "domain (CC0). An accepted removal hides the entry from the public."
 msgstr ""
 
-#: characters/templates/characters/suggest.html:20
+#: characters/templates/characters/suggest.html:21
 msgid "Send suggestion"
 msgstr ""
 
@@ -4200,7 +4395,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:684
+#: characters/views.py:688
 msgid "Add a value type"
 msgstr ""
 
@@ -4405,123 +4600,132 @@ msgid ""
 "below; try again later or email contact@fungalcharacters.org."
 msgstr ""
 
-#: characters/views.py:588
+#: characters/views.py:591
 msgid "A character used to describe fungi."
 msgstr ""
 
-#: characters/views.py:589
+#: characters/views.py:592
 #, python-format
 msgid "Part: %(part)s."
 msgstr ""
 
-#: characters/views.py:590
+#: characters/views.py:593
 #, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:658
+#: characters/views.py:662
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:769
+#: characters/views.py:773
 msgid ""
 "Not hidden: this character is from the original XDE / nolo_mode list, and "
 "those stay visible."
 msgstr ""
 
-#: characters/views.py:774
+#: characters/views.py:778
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:774
+#: characters/views.py:778
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:843 characters/views.py:849
+#: characters/views.py:843
+#, python-format
+msgid "Definition by %(who)s"
+msgstr ""
+
+#: characters/views.py:848
+msgid "shown again"
+msgstr ""
+
+#: characters/views.py:870 characters/views.py:876
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:843 characters/views.py:849
+#: characters/views.py:870 characters/views.py:876
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:844
+#: characters/views.py:871
 msgid "Applies to"
 msgstr ""
 
-#: characters/views.py:882
+#: characters/views.py:909
 msgid "Created"
 msgstr ""
 
-#: characters/views.py:882
+#: characters/views.py:909
 msgid "Deleted"
 msgstr ""
 
-#: characters/views.py:1076
+#: characters/views.py:1123
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:1076
+#: characters/views.py:1123
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:1096
+#: characters/views.py:1143
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:1147
+#: characters/views.py:1194
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:1157
+#: characters/views.py:1204
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1200
+#: characters/views.py:1247
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1249
+#: characters/views.py:1298
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1250
+#: characters/views.py:1299
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1251
+#: characters/views.py:1300
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1252
+#: characters/views.py:1301
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1253
+#: characters/views.py:1302
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1254
+#: characters/views.py:1303
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1255
+#: characters/views.py:1304
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1278
+#: characters/views.py:1327
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1280
+#: characters/views.py:1329
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

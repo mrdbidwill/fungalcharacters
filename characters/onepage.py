@@ -79,7 +79,9 @@ def build(published=False):
     data = release.read_tables()
     release.drop_hidden(data)
     access = photo_access()
-    views = release.build_views(data, access if published else None, release.definition_sources(data))
+    from .definitions import release_versions
+    views = release.build_views(data, access if published else None, release.definition_sources(data),
+                                release_versions())
     built = timezone.now()
     doc = release.json_doc(data, views, "live", None)
     doc.update({"generated": built.isoformat(timespec="seconds"), "notice": NOTICE})

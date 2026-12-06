@@ -428,3 +428,11 @@ h2.step { font-size: 1.15rem; border: 0; padding: 0; margin-top: 1.25rem; }
 /* Characters list pager, above and below the table, with buttons big enough to tap (2026-12-06, phone review) */
 .pager { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .75rem 0; }
 .pager .button { padding: .5rem .9rem; }
+
+/* Community definitions (2026-12-06): compact credit, other versions and actions under a definition */
+.versions { margin-top: .35rem; white-space: normal; }   /* dl.fields dd keeps line breaks; not here */
+.versions p, .versions ul, .versions details, .versions .version-credit { margin: .2rem 0; }
+.versions li { margin: .25rem 0 .5rem; }
+.versions form.inline { display: inline; margin-inline-start: .5rem; }
+.versions summary { cursor: pointer; padding: .3rem 0; }
+.other-versions-list { margin: .3rem 0 0; }

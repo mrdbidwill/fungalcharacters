@@ -158,6 +158,13 @@ class TrackedForm(forms.ModelForm):
         obj.save()
         if is_new:
             ItemMeta.objects.create(item_type=item_type_of(obj), item_id=obj.pk, created_by=self.user)
+            if isinstance(obj, (Character, ValueOption)) and obj.description:
+                # The creator's definition is their version (community definitions, 2026-12-06).
+                from .models import DefinitionVersion
+                version = DefinitionVersion(item_type=item_type_of(obj), item_id=obj.pk, text=obj.description,
+                                            author=self.user)
+                version._change_reason, version._history_user = self.change_reason() or "Definition added", self.user
+                version.save()
         self.after_save(obj)
         return obj
 
@@ -202,13 +209,15 @@ class CharacterForm(TrackedForm):
         }
         widgets = {"description": forms.Textarea(attrs={"rows": 4}), "comments": forms.Textarea(attrs={"rows": 3})}
 
-    intro = _("Search the list first: if the character is already there, use “Suggest a change” on it instead. "
+    intro = _("Search the list first: if the character is already there, write your definition on its page instead. "
               "A new character needs a name, a short definition in your own words, and how it is recorded. "
               "After saving, add its value options from the character's page.")
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.order_fields(self.Meta.fields)
+        if self.instance.pk:   # definitions are edited as versions (✏️ on the page; Will, 2026-12-06)
+            del self.fields["description"]
         for name, empty in (("part", _("Choose a part")), ("observation_method", _("Choose how it is observed")),
                             ("display_option", _("Choose how it is recorded")), ("source", _("No source"))):
             self.fields[name].empty_label = empty
@@ -265,12 +274,14 @@ class ValueOptionForm(TrackedForm):
         }
         widgets = {"description": forms.Textarea(attrs={"rows": 3}), "comments": forms.Textarea(attrs={"rows": 3})}
 
-    intro = _("Check the character's page first: if the choice is already listed, use “Suggest a change” on it "
-              "instead. Give the choice a short name and say what it means.")
+    intro = _("Check the character's page first: if the choice is already listed, write your definition for it "
+              "there instead. Give the choice a short name and say what it means.")
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.fields["source"].empty_label = _("No source")
+        if self.instance.pk:   # definitions are edited as versions (✏️ on the page; Will, 2026-12-06)
+            del self.fields["description"]
 
     def candidates(self):
         return ValueOption.objects.filter(character=self.instance.character)

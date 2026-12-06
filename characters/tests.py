@@ -1192,33 +1192,44 @@ class SuggestionTests(TestCase):
         c = Character.objects.get(code="FCC00019")
         url = "/id/FCC00019/suggest/"
         self.assertContains(self.client.get(url), "No account is needed")             # open to visitors (2026-12-02)
+        self.assertContains(self.client.get(url), "write your own")                   # definitions: own versions
         ann = contributor("ann")
         self.client.force_login(ann)
-        current = {"name": c.name, "scientific_name": label(c, "scientific_name"), "definition": c.description}
-        current["scientific_name"] = c.props.get("name_scientific", "")
-        long_why = "The present wording does not say where on the cap the measurement is taken, so readers differ. " * 3
+        current = {"name": c.name, "scientific_name": c.props.get("name_scientific", "")}
+        long_why = "Diameter is the word most field guides use for this measurement, so readers find it faster. " * 3
         self.assertContains(self.client.post(url, dict(current, why="x")), "Nothing is different yet")
-        self.client.post(url, dict(current, definition="Widest distance across the cap.", why=long_why))
+        self.client.post(url, dict(current, name="Cap Diameter", why=long_why))
         s = Suggestion.objects.get()
-        self.assertEqual(s.after, {"definition": "Widest distance across the cap."})
+        self.assertEqual(s.after, {"name": "Cap Diameter"})
         c.refresh_from_db()
-        self.assertNotEqual(c.description, s.after["definition"])                     # nothing changes yet
+        self.assertNotEqual(c.name, "Cap Diameter")                                     # nothing changes yet
         self.assertEqual(self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept"}).status_code, 404)
         self.client.force_login(contributor("bob"))
-        self.assertNotContains(self.client.get("/suggestions/"), "Widest distance")   # private to its author
+        self.assertNotContains(self.client.get("/suggestions/"), "Cap Diameter")       # private to its author
         admin = make_admin("boss")
         self.client.force_login(admin)
         self.assertContains(self.client.get("/suggestions/"), "Suggestions (1)")
         self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept", "answer": "Thanks"})
         c.refresh_from_db()
-        self.assertEqual(c.description, "Widest distance across the cap.")
-        self.assertEqual(label(c, "definition"), "Widest distance across the cap.")
+        self.assertEqual(c.name, "Cap Diameter")
         latest = c.history.order_by("-history_date", "-history_id").first()
         self.assertEqual(latest.history_user, ann)                                    # credited to the suggester
         self.assertIn("Accepted suggestion", latest.history_change_reason)
         page = self.client.get("/id/FCC00019/history/").content.decode()
         self.assertIn("ann", page)
         self.assertEqual(self.client.post(f"/suggestions/{s.pk}/", {"decision": "decline"}).status_code, 404)
+
+    def test_old_definition_suggestion_becomes_a_version(self):
+        """A definition suggested before 2026-12-06 is accepted as the suggester's own version."""
+        from .models import DefinitionVersion, Suggestion
+        c = Character.objects.get(code="FCC00019")
+        ann = contributor("ann")
+        s = Suggestion.objects.create(item_type="MrCharacter", item_id=c.pk, user=ann,
+                                      before={"definition": c.description}, after={"definition": "Widest distance across the cap."})
+        self.client.force_login(make_admin("boss"))
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept"})
+        v = DefinitionVersion.objects.get(item_type="MrCharacter", item_id=c.pk, author=ann)
+        self.assertEqual(v.text, "Widest distance across the cap.")
 
     def test_value_option_removal_hides_and_decline_changes_nothing(self):
         from .models import Suggestion, ValueOption
@@ -1241,13 +1252,13 @@ class VisitorSuggestionTests(TestCase):
 
     def post(self, code="FCC00019", **data):
         c = Character.objects.filter(code=code).first()
-        base = {"name": c.name, "scientific_name": c.props.get("name_scientific", ""), "definition": c.description or ""}
+        base = {"name": c.name, "scientific_name": c.props.get("name_scientific", "")}
         return self.client.post(f"/id/{code}/suggest/", dict(base, **data), REMOTE_ADDR="198.51.100.20")
 
     def test_visitor_suggests_and_admin_tidies_and_approves(self):
         from .models import Suggestion
-        self.assertContains(self.client.get("/id/FCC00019", follow=True), "Suggest an improvement")
-        self.post(definition="Aborts are dead primordia, not pins.", why="Pins are healthy.", visitor_name="Pat")
+        self.assertContains(self.client.get("/id/FCC00019", follow=True), "Suggest a name change")
+        self.post(name="Cap diameter", why="The usual word.", visitor_name="Pat")
         s = Suggestion.objects.get()
         self.assertIsNone(s.user)
         self.assertEqual((s.visitor_name, s.by), ("Pat", "Pat"))
@@ -1256,12 +1267,12 @@ class VisitorSuggestionTests(TestCase):
         page = self.client.get("/suggestions/")
         self.assertContains(page, "Look again in 7 days")
         self.assertContains(page, "Suggestions (1)")
-        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept", "edit_definition": "Aborted primordia: dead."})
+        self.client.post(f"/suggestions/{s.pk}/", {"decision": "accept", "edit_name": "Cap Diameter"})
         s.refresh_from_db()
         self.assertEqual(s.status, "accepted")
-        self.assertEqual(s.as_sent, {"definition": "Aborts are dead primordia, not pins."})
+        self.assertEqual(s.as_sent, {"name": "Cap diameter"})
         c = Character.objects.get(code="FCC00019")
-        self.assertEqual(c.description, "Aborted primordia: dead.")
+        self.assertEqual(c.name, "Cap Diameter")
         latest = c.history.order_by("-history_date", "-history_id").first()
         self.assertIsNone(latest.history_user)
         self.assertIn("from Pat", latest.history_change_reason)
@@ -1269,7 +1280,7 @@ class VisitorSuggestionTests(TestCase):
 
     def test_look_again_sets_aside_for_seven_days(self):
         from .models import Suggestion
-        self.post(definition="Clearer.")
+        self.post(name="Cap Size")
         s = Suggestion.objects.get()
         self.assertEqual(s.by, "a visitor")
         self.client.force_login(make_admin("boss"))
@@ -1284,14 +1295,14 @@ class VisitorSuggestionTests(TestCase):
 
     def test_spam_guards(self):
         from .models import Suggestion
-        self.post(definition="Robot text.", website="http://spam.example")          # trap filled: nothing saved
+        self.post(name="Robot Name", website="http://spam.example")                # trap filled: nothing saved
         self.assertFalse(Suggestion.objects.exists())
-        self.assertContains(self.post(definition="See https://spam.example"), "leave out web addresses")
+        self.assertContains(self.post(name="Cap Size", why="See https://spam.example"), "leave out web addresses")
         self.assertFalse(Suggestion.objects.exists())
         from django.core.cache import cache
         cache.clear()
         for i in range(25):
-            self.post(definition=f"Version {i}.")
+            self.post(name=f"Cap Size {i}")
         self.assertEqual(Suggestion.objects.count(), 20)
 
 
@@ -2006,7 +2017,7 @@ class NavigationTests(TestCase):
         self.assertIn('href="/value-types/"', footer)
         self.assertIn('href="/thanks/"', footer)
         help_page = self.client.get("/help/")
-        self.assertContains(help_page, "Suggest an improvement")
+        self.assertContains(help_page, "Write your definition")
         self.assertContains(help_page, "No advice about consumption.")
 
 

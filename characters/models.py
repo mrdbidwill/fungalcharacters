@@ -603,16 +603,76 @@ class DefinitionSource(models.Model):
         return f"{self.item_type} {self.item_id}: {self.source}"
 
 
+class DefinitionVersion(models.Model):
+    """One person's version of the definition of a character or value option (Will, 2026-12-06: any signed-in user
+    may write a definition for any item; versions never overwrite each other and each is shown with its author).
+    author None: the definition the item already had (from the release or its earlier edits; its history names who
+    wrote it). One version per author per item; editing it keeps the history. The version most people agree with is
+    the item's main definition (characters/definitions.py), copied into the release table's description. Website
+    table."""
+
+    item_type = models.CharField(max_length=50)    # MrCharacter or LookupItem
+    item_id = models.BigIntegerField()
+    text = models.TextField(_("definition"), max_length=2000)
+    author = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True,
+                               related_name="definition_versions")
+    source = models.ForeignKey(Source, on_delete=models.SET_NULL, null=True, blank=True, related_name="+",
+                               db_constraint=False)
+    locator = models.CharField(_("page or entry"), max_length=300, blank=True)
+    created_at = models.DateTimeField(default=timezone.now)
+    updated_at = models.DateTimeField(auto_now=True)
+    hidden = models.BooleanField(default=False)    # hidden by an admin (abuse); kept in the history
+    history = HistoricalRecords(table_name="characters_history_definition_versions", excluded_fields=["updated_at"])
+
+    class Meta:
+        indexes = [models.Index(fields=["item_type", "item_id"])]
+        constraints = [models.UniqueConstraint(fields=["item_type", "item_id", "author"],
+                                               condition=models.Q(author__isnull=False), name="one_version_per_author"),
+                       models.UniqueConstraint(fields=["item_type", "item_id"], condition=models.Q(author__isnull=True),
+                                               name="one_earlier_version")]
+
+    def __str__(self):
+        return f"{self.item_type} {self.item_id} by {self.author or 'earlier'}"
+
+
+class DefinitionAgreement(models.Model):
+    """A signed-in user agrees with one version of an item's definition (one agreement per person per item; agreeing
+    with another version moves it). Only the count is shown. Website table."""
+
+    version = models.ForeignKey(DefinitionVersion, on_delete=models.CASCADE, related_name="agreements")
+    item_type = models.CharField(max_length=50)
+    item_id = models.BigIntegerField()
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="+")
+    created_at = models.DateTimeField(default=timezone.now)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["item_type", "item_id", "user"], name="one_agreement_per_item")]
+
+
 @receiver(pre_save, sender=Character)
 @receiver(pre_save, sender=ValueOption)
 def _definition_changed(sender, instance, **kwargs):
     """A changed definition no longer follows its recorded source, unless the change sets a new one."""
-    if instance.pk is None or getattr(instance, "_definition_source_set", False):
+    if instance.pk is None or getattr(instance, "_from_versions", False):
         return
     old = sender.objects.filter(pk=instance.pk).values_list("description", flat=True).first()
-    if old != instance.description:
-        kind = CHARACTER_TYPE if sender is Character else VALUE_TYPE
+    if old == instance.description:
+        return
+    kind = CHARACTER_TYPE if sender is Character else VALUE_TYPE
+    if not getattr(instance, "_definition_source_set", False):
         DefinitionSource.objects.filter(item_type=kind, item_id=instance.pk).delete()
+    # Changed outside the community versions (an admin's maintenance script): the earlier definition follows it.
+    earlier = DefinitionVersion.objects.filter(item_type=kind, item_id=instance.pk, author__isnull=True).first()
+    if instance.description:
+        if earlier is None:
+            earlier = DefinitionVersion(item_type=kind, item_id=instance.pk, created_at=instance.created_at or timezone.now())
+        earlier.text = instance.description
+        earlier._change_reason = getattr(instance, "_change_reason", "") or "Definition changed"
+        earlier._history_user = getattr(instance, "_history_user", None)
+        earlier.save()
+    elif earlier is not None:
+        earlier._change_reason = getattr(instance, "_change_reason", "") or "Definition removed"
+        earlier.delete()
 
 
 # The original XDE / nolo_mode character list (Will, 2026-12-01): every character whose name came from it stays visible,

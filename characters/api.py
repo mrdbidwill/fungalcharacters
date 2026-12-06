@@ -73,13 +73,22 @@ def _labels(item_type, ids):
     return out
 
 
-def _value(v, labels):
-    return {"code": v.code, "url": f"https://fungalcharacters.org/id/{v.code}", "name": v.name,
-            "definition": v.description or None, "labels": labels.get(v.pk, []),
-            "source": v.source.title if v.source_id and v.source else None}
+def _versions(item_type, ids):
+    """Every community version of each item's definition, when it has more than one (2026-12-06)."""
+    from .definitions import release_versions
+    return {item_id: found for (_, item_id), found in release_versions(item_type, ids).items() if len(found) > 1}
 
 
-def _character(c, labels, applies, values=None, value_labels=None):
+def _value(v, labels, versions=None):
+    d = {"code": v.code, "url": f"https://fungalcharacters.org/id/{v.code}", "name": v.name,
+         "definition": v.description or None, "labels": labels.get(v.pk, []),
+         "source": v.source.title if v.source_id and v.source else None}
+    if versions and v.pk in versions:
+        d["definitions"] = versions[v.pk]
+    return d
+
+
+def _character(c, labels, applies, values=None, value_labels=None, versions=None, value_versions=None):
     p = c.props
     d = {"code": c.code, "url": f"https://fungalcharacters.org/id/{c.code}", "name": c.name,
          "scientific_name": p.get("name_scientific"), "definition": c.description or None, "unit": p.get("unit"),
@@ -89,8 +98,10 @@ def _character(c, labels, applies, values=None, value_labels=None):
          "value_type_label": c.display_option.display_name("en") if c.display_option_id else None,
          "applies_to_fungus_types": applies.get(c.pk, []), "source": c.source.title if c.source_id and c.source else None,
          "labels": labels.get(c.pk, []), "updated_at": c.updated_at.isoformat()}
+    if versions and c.pk in versions:
+        d["definitions"] = versions[c.pk]
     if values is not None:
-        d["value_options"] = [_value(v, value_labels) for v in values]
+        d["value_options"] = [_value(v, value_labels, value_versions) for v in values]
     return d
 
 
@@ -140,10 +151,11 @@ def characters(request):
     def link(n):
         params["page"] = n
         return f"{base}?{params.urlencode()}"
+    versions = _versions(CHARACTER_TYPE, [c.pk for c in items])
     return _json({**META, "count": paginator.count, "page": page.number, "pages": paginator.num_pages,
                   "next": link(page.next_page_number()) if page.has_next() else None,
                   "previous": link(page.previous_page_number()) if page.has_previous() else None,
-                  "results": [_character(c, labels, applies) for c in items]})
+                  "results": [_character(c, labels, applies, versions=versions) for c in items]})
 
 
 @api_view
@@ -153,7 +165,8 @@ def character(request, code):
         return _json({"error": "No such character (or it is hidden).", "code": code}, status=404)
     values = list(_visible(ValueOption).filter(character=c).select_related("source").order_by("id"))
     return _json({**META, **_character(c, _labels(CHARACTER_TYPE, [c.pk]), _applies([c.pk]), values,
-                                       _labels(VALUE_TYPE, [v.pk for v in values]))})
+                                       _labels(VALUE_TYPE, [v.pk for v in values]), _versions(CHARACTER_TYPE, [c.pk]),
+                                       _versions(VALUE_TYPE, [v.pk for v in values]))})
 
 
 @api_view
@@ -161,7 +174,7 @@ def value_option(request, code):
     v = _visible(ValueOption).select_related("character", "source").filter(code=code).first()
     if v is None:
         return _json({"error": "No such value option (or it is hidden).", "code": code}, status=404)
-    return _json({**META, **_value(v, _labels(VALUE_TYPE, [v.pk])),
+    return _json({**META, **_value(v, _labels(VALUE_TYPE, [v.pk]), _versions(VALUE_TYPE, [v.pk])),
                   "character": {"code": v.character.code, "name": v.character.name,
                                 "url": f"https://fungalcharacters.org/id/{v.character.code}"}})
 
@@ -211,12 +224,18 @@ def _openapi_spec():
     nullable = {"type": ["string", "null"]}
     label = {"type": "object", "properties": {"language": {"type": "string"}, "type": {"type": "string"},
                                               "text": {"type": "string"}}}
+    versions = {"type": "array", "description": "Every community version of the definition, main first; present "
+                                                "only when there is more than one. 'definition' is the main one.",
+                "items": {"type": "object", "properties": {
+                    "text": {"type": "string"}, "by": nullable, "agree": {"type": "integer"}, "main": {"type": "boolean"},
+                    "source": {"type": ["object", "null"], "properties": {"title": {"type": "string"}, "url": nullable}}}}}
     value = {"type": "object", "properties": {
         "code": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "name": {"type": "string"},
-        "definition": nullable, "labels": {"type": "array", "items": label}, "source": nullable}}
+        "definition": nullable, "definitions": versions, "labels": {"type": "array", "items": label},
+        "source": nullable}}
     character = {"type": "object", "properties": {
         "code": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "name": {"type": "string"},
-        "scientific_name": nullable, "definition": nullable, "unit": nullable, "part": nullable,
+        "scientific_name": nullable, "definition": nullable, "definitions": versions, "unit": nullable, "part": nullable,
         "observation_method": nullable, "value_type": nullable, "value_type_label": nullable,
         "applies_to_fungus_types": {"type": "array", "items": {"type": "string"},
                                     "description": "Empty: applies to all fungi."},

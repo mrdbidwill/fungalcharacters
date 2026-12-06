@@ -1,0 +1,37 @@
+{% extends "characters/base.html" %}
+{% load i18n %}
+{% block title %}{% if mine %}{% translate "Edit your definition" %}{% else %}{% translate "Write your definition" %}{% endif %}: {{ obj.name }} · Fungal Characters{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+<div class="prose">
+<h1>{% if mine %}{% translate "Edit your definition" %}{% else %}{% translate "Write your definition" %}{% endif %}: {{ obj.name }} <code class="small muted">{{ obj.code }}</code></h1>
+{% if not is_character %}<p>{% blocktranslate trimmed with character=obj.character.name %}A value option of <a href="{{ cancel_url }}">{{ character }}</a>.{% endblocktranslate %}</p>{% endif %}
+<p class="lead">{% translate "Your definition is shown with your name beside the others; nobody else's is changed. Signed-in people can agree with the one they think is best, and the one most agree with becomes the main definition, used in the downloads and by AI tools." %}</p>
+{% if others %}
+<h2>{% translate "Definitions so far" %}</h2>
+<ul>{% for v in others %}<li><span lang="en">{{ v.text }}</span> <span class="muted small">— {% if v.author %}{{ v.author.username }}{% else %}{% translate "the earlier definition" %}{% endif %}{% if v.is_main %}, {% translate "main" %}{% endif %} · {% blocktranslate trimmed count n=v.n_agree %}{{ n }} person agrees{% plural %}{{ n }} people agree{% endblocktranslate %}</span></li>{% endfor %}</ul>
+{% endif %}
+</div>
+<form class="form" method="post">
+  {% csrf_token %}
+  {{ form.non_field_errors }}
+  {% for field in form %}
+    <div>
+      {{ field.label_tag }}
+      {{ field.errors }}
+      {{ field }}
+      {% if field.help_text %}<span class="helptext" id="{{ field.auto_id }}_helptext">{{ field.help_text }}</span>{% endif %}
+    </div>
+  {% endfor %}
+  <p class="muted small">{% url 'characters:privacy' as privacy_url %}{% blocktranslate trimmed %}What you save is public and dedicated to the public domain (CC0). <a href="{{ privacy_url }}">Contributions and privacy</a>.{% endblocktranslate %}</p>
+  <div class="actions">
+    <button type="submit">{% translate "Save" %}</button>
+    <a href="{{ cancel_url }}">{% translate "Cancel" %}</a>
+  </div>
+</form>
+{% if mine %}
+<form class="form" method="post">{% csrf_token %}<input type="hidden" name="action" value="remove">
+  <button type="submit" class="secondary">{% translate "Remove my definition" %}</button>
+</form>
+{% endif %}
+{% endblock %}

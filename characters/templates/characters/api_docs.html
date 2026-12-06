@@ -15,7 +15,8 @@
   <dd>{% blocktranslate trimmed %}All characters, {{ page_size }} per page (follow <code>next</code>). Optional: <code>q</code> (search names in every language, definitions and codes), <code>part</code>, <code>fungus_type</code>, <code>general</code>, <code>updated_since</code> (a date such as 2026-11-26), <code>page</code>.{% endblocktranslate %}<br>
   {% blocktranslate trimmed %}<code>fungus_type</code> (for example Boletes) gives the characters for that fungus type together with those for all fungi (an empty <code>applies_to_fungus_types</code>); add <code>general=false</code> for only the type's own.{% endblocktranslate %}</dd>
   <dt><code>/api/v1/characters/FCC00019</code></dt>
-  <dd>{% translate "One character with its value options, scientific name, definition and every translation." %}</dd>
+  <dd>{% translate "One character with its value options, scientific name, definition and every translation." %}<br>
+  {% blocktranslate trimmed %}<code>definition</code> is the main definition. Anyone with an account may write their own version; where there is more than one, <code>definitions</code> lists them all (main first) with the author (<code>by</code>), source and how many people agree (<code>agree</code>). The version most people agree with is the main one.{% endblocktranslate %}</dd>
   <dt><code>/api/v1/value-options/FCV00001</code></dt>
   <dd>{% translate "One value option and the character it belongs to." %}</dd>
   <dt><code>/api/v1/releases/</code></dt>

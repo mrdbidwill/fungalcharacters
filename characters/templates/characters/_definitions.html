@@ -1,0 +1,16 @@
+{% load i18n charperms %}{# Community definitions (Will, 2026-12-06): who wrote the main one, the other versions, agree, write your own. #}
+<div class="versions small">
+{% with main=versions.0 %}
+  {% if main.author or versions|length > 1 %}<div class="muted version-credit">{% if main.author %}{% blocktranslate trimmed with name=main.author.username %}Main definition, by {{ name }}{% endblocktranslate %}{% else %}{% translate "Main definition: the earlier one (its history shows who wrote it)" %}{% endif %}{% if main.n_agree %} · {% blocktranslate trimmed count n=main.n_agree %}{{ n }} person agrees{% plural %}{{ n }} people agree{% endblocktranslate %}{% endif %}
+    {% if versions|length > 1 %}{% include "characters/_agree.html" with v=main %}{% endif %}{% if user.is_superuser and main.author %} {% include "characters/_version_hide.html" with v=main %}{% endif %}</div>{% endif %}
+  {% if versions|length > 1 %}
+  <details class="other-versions"><summary>{% blocktranslate trimmed count n=versions|length|add:"-1" %}{{ n }} other definition{% plural %}{{ n }} other definitions{% endblocktranslate %}<span class="visually-hidden">: {{ about }}</span></summary>
+    <ul class="compact">{% for v in versions|slice:"1:" %}
+      <li><span lang="en">{{ v.text }}</span><br><span class="muted">{% if v.author %}{% blocktranslate trimmed with name=v.author.username %}by {{ name }}{% endblocktranslate %}{% else %}{% translate "the earlier definition" %}{% endif %}{% if v.source %} · {% translate "after" %} <a href="{% url 'characters:source_detail' v.source_id %}">{{ v.source.title }}</a>{% endif %} · {% blocktranslate trimmed count n=v.n_agree %}{{ n }} person agrees{% plural %}{{ n }} people agree{% endblocktranslate %}</span>
+        {% include "characters/_agree.html" with v=v %}{% if user.is_superuser %} {% include "characters/_version_hide.html" with v=v %}{% endif %}</li>
+    {% endfor %}</ul>
+  </details>
+  {% endif %}
+{% endwith %}
+  <p class="version-actions">{% if user.is_authenticated %}<a href="{% url 'characters:definition' code %}">✏️ {% if versions|has_mine %}{% translate "Edit your definition" %}{% else %}{% translate "Write your definition" %}{% endif %}<span class="visually-hidden">: {{ about }}</span></a>{% else %}<a href="{% url 'account_login' %}?next={% url 'characters:definition' code %}" rel="nofollow">✏️ {% translate "Sign in to write a definition" %}<span class="visually-hidden">: {{ about }}</span></a>{% endif %}</p>
+</div>

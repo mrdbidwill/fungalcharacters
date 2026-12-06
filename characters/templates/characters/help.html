@@ -1,27 +1,27 @@
 {% extends "characters/base.html" %}
 {% load i18n %}
 {% block title %}{% translate "How to help" %} · Fungal Characters{% endblock %}
-{% block meta_description %}{% translate "How to correct and add to the list of fungal characters: suggest a change, add characters and value options, write definitions with sources, translate." %}{% endblock %}
+{% block meta_description %}{% translate "How to improve the list of fungal characters: write a definition for any character, agree with the best one, add characters and value options, translate." %}{% endblock %}
 {% block content %}
 <div class="prose">
 <h1>{% translate "How to help" %}</h1>
-<p class="lead">{% translate "This list is maintained by the people who use it. Anyone can read it and suggest improvements, no account needed; anyone with an account can also edit it and add to it. Every change is public and shows who made it and why." %}</p>
+<p class="lead">{% translate "This list is maintained by the people who use it. Anyone with a free account can write a definition for any character or value option, and add characters and value options. Every change is public and shows who made it." %}</p>
 
-<h2>{% translate "1. Suggest an improvement (no account needed)" %}</h2>
-<ol>
-  <li>{% url 'characters:list' as list_url %}{% blocktranslate trimmed %}Find the character in <a href="{{ list_url }}">Characters</a> (search by name, Latin name, definition or code) and open it.{% endblocktranslate %}</li>
-  <li>{% translate "Choose “💡 Suggest an improvement” under its definition, or beside one of its value options." %}</li>
-  <li>{% translate "Write the better name, Latin name or definition and, if you can, a short reason: what was unclear or missing, and where your wording comes from. You can also propose that an entry be removed." %}</li>
-  <li>{% translate "An admin approves it, declines it, or sets it aside to look at again. Once approved, the change shows on the site, credited to you in its history." %}</li>
-</ol>
-<p class="muted">{% translate "Not sure what is wrong, only that something is? Choose “Needs review” instead and say what you noticed." %}</p>
-
-<h2>{% translate "2. Make an account to edit and add" %}</h2>
+<h2>{% translate "1. Make an account (one minute)" %}</h2>
 <ol>
   <li>{% url 'account_signup' as signup %}{% blocktranslate trimmed %}Choose <a href="{{ signup }}">Sign up</a> at the top of any page.{% endblocktranslate %}</li>
-  <li>{% translate "Give a username (it is shown on everything you add), your email address and a password." %}</li>
+  <li>{% translate "Give a username (it is shown with everything you write), your email address and a password." %}</li>
   <li>{% translate "Open the confirmation email and click its link." %}</li>
 </ol>
+
+<h2>{% translate "2. Improve a definition" %}</h2>
+<ol>
+  <li>{% url 'characters:list' as list_url %}{% blocktranslate trimmed %}Find the character in <a href="{{ list_url }}">Characters</a> (search by name, Latin name, definition or code) and open it.{% endblocktranslate %}</li>
+  <li>{% translate "Choose “✏️ Write your definition” under its definition, or under one of its value options." %}</li>
+  <li>{% translate "Write it in your own words and, if you can, name what it is based on. Save: it shows at once, with your name, beside the definitions already there. Nobody else's wording is changed." %}</li>
+  <li>{% translate "If you think another person's definition is the best, choose “I agree” beside it. The definition most people agree with becomes the main one, used in the downloads and by AI tools. You can change your own definition, or your agreement, at any time." %}</li>
+</ol>
+<p class="muted">{% translate "Without an account you can still suggest a better name, choose “Needs review” to say something looks wrong, or send feedback." %}</p>
 
 <h2>{% translate "3. Add a character or value option" %}</h2>
 <ol>
@@ -29,11 +29,12 @@
   <li>{% url 'characters:create' as create_url %}{% blocktranslate trimmed %}To add a character, choose <a href="{{ create_url }}">Add a character</a>. To add a value option, open its character and choose “Add a value option”.{% endblocktranslate %}</li>
   <li>{% translate "Give a definition and, where you can, the source it comes from." %}</li>
   <li>{% translate "You can edit what you added. Once others have added to it, only an admin can delete it." %}</li>
+  <li>{% translate "To rename an existing entry, use “💡 Suggest a name change”: an admin looks at renames." %}</li>
 </ol>
 
 <h2>{% translate "Writing a definition" %}</h2>
 <ul>
-  <li>{% translate "Write it in your own words, short and plain. Do not paste text from books or websites: everything here is public domain (CC0)." %}</li>
+  <li>{% translate "Write it in your own words, short and plain. Do not paste text from books, websites or AI tools: everything here is public domain (CC0)." %}</li>
   <li>{% translate "Name your source, so others can check it." %}</li>
   <li>{% translate "Say what is observed, not what it means for identifying a species." %}</li>
 </ul>
