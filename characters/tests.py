@@ -767,7 +767,7 @@ class AccessibilityPageTests(TestCase):
         self.assertContains(r, "We are not accessibility experts")
         for url in ["/", "/characters/", "/id/FCC00019", "/accounts/signup/"]:
             body = self.client.get(url).content.decode()
-            self.assertIn('class="skip" href="/accessibility/?from=', body, url)
+            self.assertIn('class="skip" rel="nofollow" href="/accessibility/?from=', body, url)
             self.assertLess(body.index("Skip to content"), body.index("Accessibility help"), url)
 
     def test_report_saved_without_account(self):

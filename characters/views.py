@@ -1187,6 +1187,7 @@ Disallow: /i18n/
 Disallow: /names/
 Disallow: /review/
 Disallow: /feedback/
+Disallow: /accessibility/?
 Disallow: /hide/
 Disallow: /characters/new/
 Disallow: /value-types/new/

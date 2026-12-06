@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 12:02+0000\n"
+"POT-Creation-Date: 2026-12-06 12:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -4487,41 +4487,41 @@ msgstr ""
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1214
+#: characters/views.py:1215
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1215
+#: characters/views.py:1216
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1216
+#: characters/views.py:1217
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1217
+#: characters/views.py:1218
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1218
+#: characters/views.py:1219
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1219
+#: characters/views.py:1220
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1220
+#: characters/views.py:1221
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1243
+#: characters/views.py:1244
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1245
+#: characters/views.py:1246
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

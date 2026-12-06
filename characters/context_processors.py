@@ -23,6 +23,17 @@ def site_notice(request):
     return notice
 
 
+ASIDE_PAGES = ("/accessibility/", "/feedback/")
+
+
+def came_from(request):
+    """The page the Accessibility and Feedback links say a visitor came from. On those two pages it passes on the
+    page they came from, not itself: nesting it made endless, ever longer addresses that a crawler followed
+    (2026-12-06). Only a plain path on this site, at most 300 characters."""
+    here = request.GET.get("from", "") if request.path in ASIDE_PAGES else request.get_full_path()
+    return here if here.startswith("/") and not here.startswith("//") and len(here) <= 300 else ""
+
+
 def data_release(request):
     release = Release.objects.order_by("-released_at", "-id").first()
     waiting = 0
@@ -30,6 +41,7 @@ def data_release(request):
         waiting = Suggestion.due().count()
     return {
         "site_notice": site_notice(request),
+        "came_from": came_from(request),
         "suggestions_waiting": waiting,
         "data_release": release,
         "scientific_names": request.COOKIES.get("names") == "scientific",

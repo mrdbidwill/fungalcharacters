@@ -376,3 +376,17 @@ class PhoneReviewTests(TestCase):
         html = self.client.get("/id/FCC00019").content.decode()
         self.assertIn('class="plea-short"', html)
         self.assertIn('data-close="Close menu"', html)
+
+
+class CameFromTests(TestCase):
+    """The Accessibility and Feedback links pass on where the visitor came from without nesting (2026-12-06)."""
+
+    def test_no_nesting(self):
+        html = self.client.get("/accessibility/?from=/id/FCC00019").content.decode()
+        self.assertIn('href="/accessibility/?from=/id/FCC00019"', html)
+        self.assertNotIn("from=/accessibility/%3F", html)
+
+    def test_outside_or_long_addresses_dropped(self):
+        for bad in ("https://example.com/", "//example.com/", "/" + "a" * 400):
+            html = self.client.get("/accessibility/", {"from": bad}).content.decode()
+            self.assertIn('href="/accessibility/" rel="nofollow"', html)
