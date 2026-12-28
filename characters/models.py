@@ -13,14 +13,11 @@ Everything the website adds lives in its own tables, never in the release tables
 Permanent public identifiers are the codes: FCC##### (characters) and
 FCV##### (values). They are never changed or reused.
 """
-import shutil
 from datetime import timezone as dt_timezone
-from pathlib import Path
 
 from django.conf import settings
-from django.contrib.auth.signals import user_logged_in
 from django.db import models, transaction
-from django.db.models.signals import post_delete, pre_save
+from django.db.models.signals import pre_save
 from django.dispatch import receiver
 from django.urls import reverse
 from django.utils import timezone
@@ -425,67 +422,6 @@ class CharacterSetItem(models.Model):
     class Meta:
         ordering = ["set", "position", "id"]
         constraints = [models.UniqueConstraint(fields=["set", "character"], name="unique_set_character")]
-
-
-class PhotoExample(models.Model):
-    """A worked photo description of one iNaturalist observation. The draft is what the AI proposed, never edited;
-    `review` holds the owner's check. Private until the owner publishes it (docs/DECISIONS.md, 2026-11-29)."""
-
-    observation = models.BigIntegerField(unique=True)
-    data = models.JSONField()                      # the file written by `manage.py draft_example`
-    review = models.JSONField(default=dict)        # decisions (characters/review.py) and "hidden_photos": [numbers]
-    published = models.BooleanField(default=False)
-    published_at = models.DateTimeField(null=True, blank=True)
-    created_at = models.DateTimeField(default=timezone.now)
-
-    def __str__(self):
-        return f"Photo description of iNaturalist {self.observation}"
-
-
-class PhotoJob(models.Model):
-    """A visitor's own photos, described by AI (complimentary while the month's credit lasts). Private to its owner.
-    Photos are kept on the server, outside the database, and removed after KEEP_DAYS or when the owner deletes."""
-
-    UPLOADING, QUEUED, RUNNING, DONE, FAILED = "uploading", "queued", "running", "done", "failed"
-    MAX_PHOTOS = 20
-    PER_PERSON = 5   # Will, 2026-12-03 (was 2); per account, or per visitor without one
-    KEEP_DAYS = 30
-
-    # Empty for a visitor without an account (Will, 2026-12-03: open to anyone for now); their browser's session
-    # holds the job, and visitor_key (the address, hashed with the site's secret; never the address) counts their five.
-    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="photo_jobs",
-                             null=True, blank=True)
-    visitor_key = models.CharField(max_length=64, blank=True, db_index=True)
-    status = models.CharField(max_length=10, default=UPLOADING)
-    n_photos = models.PositiveIntegerField(default=0)
-    data = models.JSONField(default=dict)    # {"draft": ..., "meta": ...}
-    review = models.JSONField(default=dict)  # the owner's decisions (characters/review.py)
-    problem = models.CharField(max_length=20, blank=True)  # "credit", "not_fungus", "error"
-    cost_usd = models.DecimalField(max_digits=7, decimal_places=3, default=0)
-    created_at = models.DateTimeField(default=timezone.now)
-    started_at = models.DateTimeField(null=True, blank=True)
-    photos_removed = models.BooleanField(default=False)
-    deleted = models.BooleanField(default=False)  # content removed by the owner; the row stays for the monthly count
-
-    class Meta:
-        ordering = ["-created_at"]
-
-    def __str__(self):
-        return f"Photo description {self.pk} ({self.status})"
-
-
-@receiver(user_logged_in)
-def _claim_visitor_jobs(sender, request, user, **kwargs):
-    """Descriptions made in this browser before signing in move to the account (the session keeps their numbers)."""
-    ids = request.session.get("photo_jobs", []) if request is not None else []
-    if ids:
-        PhotoJob.objects.filter(pk__in=ids, user__isnull=True).update(user=user)
-
-
-@receiver(post_delete, sender=PhotoJob)
-def _remove_photo_files(sender, instance, **kwargs):
-    """However a job row goes (including with its user), its photos go too."""
-    shutil.rmtree(Path(settings.UPLOADS_DIR) / str(instance.pk), ignore_errors=True)
 
 
 class Suggestion(models.Model):

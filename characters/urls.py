@@ -1,6 +1,7 @@
-from django.urls import path, register_converter
+from django.urls import path, re_path, register_converter
+from django.views.generic import RedirectView
 
-from . import api, definition_views, examples, hosted, report, suggestions, uploads, views
+from . import api, definition_views, hosted, suggestions, views
 
 
 class CodeConverter:
@@ -28,25 +29,14 @@ urlpatterns = [
     path("characters/all.csv", views.one_page_download, {"kind": "csv"}, name="one_page_csv"),
     path("characters/all.json", views.one_page_download, {"kind": "json"}, name="one_page_json"),
     path("feedback/", views.feedback, name="feedback"),
-    path("examples/<int:observation>/", examples.page, name="example"),
-    path("corrections/", report.page, name="report"),
     path("suggestions/", suggestions.page, name="suggestions"),
     path("suggestions/<int:pk>/", suggestions.decide, name="suggestion_decide"),
     path("id/<code:code>/suggest/", suggestions.suggest, name="suggest"),
     path("id/<code:code>/definition/", definition_views.definition, name="definition"),
     path("definitions/<int:pk>/agree/", definition_views.agree, name="definition_agree"),
     path("definitions/<int:pk>/hide/", definition_views.hide, name="definition_hide"),
-    path("describe/", uploads.home, name="describe"),
-    path("describe/new/", uploads.new, name="describe_new"),
-    path("describe/<int:pk>/", uploads.result, name="describe_result"),
-    path("describe/<int:pk>/upload/", uploads.upload, name="describe_upload"),
-    path("describe/<int:pk>/start/", uploads.start, name="describe_start"),
-    path("describe/<int:pk>/status/", uploads.status, name="describe_status"),
-    path("describe/<int:pk>/inat/connect/", uploads.inat_connect, name="inat_connect"),
-    path("describe/<int:pk>/inat/", uploads.inat_post, name="inat_post"),
-    path("describe/inat/callback/", uploads.inat_callback, name="inat_callback"),
-    path("describe/<int:pk>/photo/<int:number>.jpg", uploads.photo, name="describe_photo"),
-    path("examples/<int:observation>/photo/<int:number>.jpg", examples.photo, name="example_photo"),
+    # Describe from photos and its worked example were removed (Will, 2026-12-28): old addresses go to the home page.
+    re_path(r"^(describe|examples|corrections)/", RedirectView.as_view(url="/", permanent=True)),
     path("thanks/", views.thanks, name="thanks"),
     path("help/", views.help_page, name="help"),
     path("downloads/", views.downloads, name="downloads"),

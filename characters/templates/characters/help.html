@@ -42,7 +42,6 @@
 <h2>{% translate "Other ways to help" %}</h2>
 <ul>
   <li>{% url 'characters:languages' as lang_url %}{% blocktranslate trimmed %}<a href="{{ lang_url }}">Translate</a> character names and definitions into your language.{% endblocktranslate %}</li>
-  <li>{% url 'characters:describe' as describe_url %}{% blocktranslate trimmed %}<a href="{{ describe_url }}">Describe a mushroom from your photos</a> and check every value: your corrections show where definitions need work.{% endblocktranslate %}</li>
   <li>{% url 'characters:feedback' as feedback_url %}{% blocktranslate trimmed %}<a href="{{ feedback_url }}">Tell us</a> what is hard to use or missing.{% endblocktranslate %}</li>
 </ul>
 <p class="muted">{% url 'characters:privacy' as privacy_url %}{% blocktranslate trimmed %}What you add is public and dedicated to the public domain: see <a href="{{ privacy_url }}">Contributions and privacy</a>.{% endblocktranslate %}</p>

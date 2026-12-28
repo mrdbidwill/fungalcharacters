@@ -37,6 +37,7 @@ MIDDLEWARE = [
     "allauth.account.middleware.AccountMiddleware",
     "allauth.usersessions.middleware.UserSessionsMiddleware",
     "characters.middleware.AdminTwoFactorMiddleware",
+    "characters.middleware.NestedReturnAddressMiddleware",
     "simple_history.middleware.HistoryRequestMiddleware",
 ]
 
@@ -201,10 +202,6 @@ LOGGING = {
     "root": {"handlers": ["console"], "level": "WARNING"},
 }
 
-# Photo descriptions (characters/describe.py): the API key is read from a file, never from the environment or git.
-ANTHROPIC_KEY_FILE = os.environ.get("ANTHROPIC_KEY_FILE", "/run/secrets/anthropic_key")
-UPLOADS_DIR = os.environ.get("UPLOADS_DIR", str(BASE_DIR / "uploads"))
-DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
 # Proposals (Will, 2026-11-30). The photo flag was approved on 2026-12-01 (RELEASE_PHOTO_FLAG_AND_SCHEMA on live):
 # show the schema proposal on the Downloads and API pages (and the photo flag, marked as a proposal, on All on one
 # page); RELEASE_PHOTO_FLAG_AND_SCHEMA: the flag is approved and public: releases carry it and the schema files, and
@@ -212,15 +209,3 @@ DESCRIBE_ENABLED = os.environ.get("DESCRIBE_ENABLED", "0") == "1"
 # The site owner (Will): the only one who adds or removes site admins, and whose account other admins cannot change.
 SITE_OWNER_USERNAME = os.environ.get("SITE_OWNER_USERNAME", "will")
 RELEASE_PHOTO_FLAG_AND_SCHEMA = os.environ.get("RELEASE_PHOTO_FLAG_AND_SCHEMA", "0") == "1"
-# Describe -> iNaturalist / Mushroom Observer (Will, 2026-11-30): built, switched off.
-# Stage A: copy-and-paste notes after the collector has checked every value. Stage B: post to iNaturalist
-# observation fields, one observation at a time, by the person pressing the button (needs Will's app registration).
-INAT_NOTES_ENABLED = os.environ.get("INAT_NOTES_ENABLED", "0") == "1"
-INAT_POSTING_ENABLED = os.environ.get("INAT_POSTING_ENABLED", "0") == "1"
-INAT_CLIENT_ID = os.environ.get("INAT_CLIENT_ID", "")
-INAT_CLIENT_SECRET_FILE = os.environ.get("INAT_CLIENT_SECRET_FILE", "/run/secrets/inat_client_secret")
-# {character code: iNaturalist observation field id}; characters not listed are not posted.
-INAT_FIELDS = {code: int(field) for code, field in
-               (pair.split(":") for pair in os.environ.get("INAT_FIELDS", "").split(",") if ":" in pair)}
-DESCRIBE_CREDIT_DAY = int(os.environ.get("DESCRIBE_CREDIT_DAY", "11"))           # the API credit renews on the 11th
-DESCRIBE_MONTH_LIMIT_USD = float(os.environ.get("DESCRIBE_MONTH_LIMIT_USD", "95"))  # of the $100 monthly credit

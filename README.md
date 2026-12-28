@@ -43,8 +43,6 @@ Needs Docker.
    PostgreSQL file instead.
 3. Tests: `docker compose exec web python manage.py test characters`
 
-Photo descriptions need your own Anthropic API key (see [docs/DEPLOY.md](docs/DEPLOY.md)).
-
 ## Documents
 - [docs/DECISIONS.md](docs/DECISIONS.md): project decisions, the authority for this project
 - [docs/RELEASING.md](docs/RELEASING.md), [docs/DEPLOY.md](docs/DEPLOY.md), [docs/TRANSLATING.md](docs/TRANSLATING.md), [docs/ACCESSIBILITY.md](docs/ACCESSIBILITY.md)

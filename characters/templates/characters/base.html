@@ -47,7 +47,6 @@
         <li><a href="{% url 'characters:home' %}"{% if here == 'home' %} aria-current="page"{% endif %}>{% translate "Home" %}</a></li>
         <li><a href="{% url 'characters:list' %}"{% if here == 'list' or here == 'field_form' or here == 'by_code' or here == 'create' %} aria-current="page"{% endif %}>{% translate "Characters" %}</a></li>
         <li><a href="{% url 'characters:one_page' %}"{% if here == 'one_page' %} aria-current="page"{% endif %}>{% translate "All on one page" %}</a></li>
-        <li><a href="{% url 'characters:describe' %}"{% if here == 'describe' or here == 'describe_result' or here == 'example' %} aria-current="page"{% endif %}>{% translate "Describe from photos" %}</a></li>
         <li><a href="{% url 'characters:source_list' %}"{% if here == 'source_list' or here == 'source_detail' %} aria-current="page"{% endif %}>{% translate "Sources" %}</a></li>
         <li><a href="{% url 'characters:downloads' %}"{% if here == 'downloads' %} aria-current="page"{% endif %}>{% translate "Downloads" %}</a></li>
         <li><a href="{% url 'characters:recent_changes' %}"{% if here == 'recent_changes' %} aria-current="page"{% endif %}>{% translate "Recent changes" %}</a></li>
@@ -63,7 +62,7 @@
       {% if user.is_authenticated %}
         <a href="{% url 'characters:account' %}" title="{% translate "Your account" %}"{% if here == 'account' %} aria-current="page"{% endif %}><strong>{{ user.username }}</strong></a>
         <a href="{% url 'characters:suggestions' %}">{% translate "Suggestions" %}{% if suggestions_waiting %} ({{ suggestions_waiting }}){% endif %}</a>
-        {% if user.is_superuser %}<a href="{% url 'characters:report' %}">{% translate "Corrections" %}</a> <a href="{% url 'admin:index' %}">{% translate "Admin" %}</a>{% endif %}
+        {% if user.is_superuser %}<a href="{% url 'admin:index' %}">{% translate "Admin" %}</a>{% endif %}
         <form class="inline" method="post" action="{% url 'account_logout' %}">{% csrf_token %}<button class="link" type="submit">{% translate "Sign out" %}</button></form>
       {% else %}
         <a rel="nofollow" href="{% url 'account_login' %}{% if came_from %}?next={{ came_from|urlencode }}{% endif %}">{% translate "Sign in" %}</a>

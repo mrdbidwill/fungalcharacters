@@ -35,21 +35,15 @@ other sites is changed.
    site. Then Will signs in and confirms.
 
 ## Updates after launch
-`deploy/deploy.sh` (copies the code, waits while a photo description is running, rebuilds, restarts; migrations run at start). Claude runs it after tests pass.
+`deploy/deploy.sh` (copies the code, rebuilds, restarts, removes containers no longer in docker-compose.prod.yml; migrations run at start). Claude runs it after tests pass.
 
-## Photo descriptions (2026-11-29)
-- A second container, `worker`, describes visitors' photos; only it has the Anthropic API key. Photos are in the Docker volume `uploads` (not backed up).
-- The key is on the server only, at `/home/fc/app/secrets/anthropic_key`; deploy.sh does not copy or touch `secrets/`. It must exist **before** `up` (otherwise Docker makes a directory there). Folder `secrets` mode 700 (other users on the shared server cannot enter it); file mode 644 (the container's user can read the mounted file).
-- To replace the key (expires 2027-03-31): copy the new file over it, then `docker compose -f docker-compose.prod.yml restart worker`.
-- Off switch: set `DESCRIBE_ENABLED` to "0" in docker-compose.prod.yml and deploy. Monthly limit: `DESCRIBE_MONTH_LIMIT_USD` (default 95).
+## Photo descriptions (2026-11-29; removed 2026-12-28)
+Describe from photos was removed (Will, 2026-12-28; docs/DECISIONS.md). The `worker` container and the `uploads` volume
+are gone; the site holds no Anthropic key. The iNaturalist switches below went with it.
 
 ## Proposals and switches (2026-11-30; flag published 2026-12-01)
-`RELEASE_PHOTO_FLAG_AND_SCHEMA` is on (the photo flag is public, Will 2026-12-01). These stay off in the server's
-`.env` until Will says otherwise: `INAT_NOTES_ENABLED`, `INAT_POSTING_ENABLED`. (`SHOW_PROPOSALS` was removed with
-release 1.4.0.) Before Stage B: the
-privacy page says that the iNaturalist token sits in the sign-in session. Stage B also needs `INAT_CLIENT_ID`, the client secret in the file
-`INAT_CLIENT_SECRET_FILE` (like the Anthropic key, never in git or `.env`), and `INAT_FIELDS`
-(`FCC00082:917,…`). iNaturalist's redirect address: `https://fungalcharacters.org/describe/inat/callback/`.
+`RELEASE_PHOTO_FLAG_AND_SCHEMA` is on (the photo flag is public, Will 2026-12-01). (`SHOW_PROPOSALS` was removed with
+release 1.4.0; the iNaturalist switches with Describe from photos, 2026-12-28.)
 
 Deploy of 2026-12-01 (Will: publish the photo flag; push and deploy after review):
 1. deploy.sh (migrations 0010–0012 run at start).
@@ -60,12 +54,6 @@ Deploy of 2026-12-01 (Will: publish the photo flag; push and deploy after review
    Loading the flag first means it is never public half-empty.
 4. Check: /characters/all/ shows 748 characters with "What it takes to observe"; /characters/all.csv and .json load;
    FCC00270 shows its new definition.
-
-Stage B secret: Claude puts the iNaturalist client secret in `/home/fc/app/secrets/inat_client_secret` (mode 644,
-like the Anthropic key; deploy.sh never touches `secrets/`), piped from the Mac's Keychain item `fungalcharacters-inat`
-(filled once by Will through a hidden-entry dialog) and never displayed. Only once that file exists, add
-`- ./secrets/inat_client_secret:/run/secrets/inat_client_secret:ro` to the `web` service's volumes in
-docker-compose.prod.yml (otherwise Docker makes a directory there), then switch Stage B on.
 
 Deploy of 2026-12-01 (review fixes): after deploy.sh, once: `manage.py credit_history` and
 `manage.py apply_review_2026_12_01` (both safe to run again).

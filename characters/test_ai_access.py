@@ -2,8 +2,9 @@
 each fix's "done when". Run before each release with the other tests (docs/RELEASING.md).
 
 The optional live tests send the photo tool and the CC0 example photos (iNaturalist 396922066) to a model and validate
-the answer. They run only where a key is configured (Anthropic: settings.ANTHROPIC_KEY_FILE; OpenAI: OPENAI_API_KEY)
-and the photos are on disk; otherwise they are skipped. Keys are never in the repository."""
+the answer. They run only where a key is configured (Anthropic: a key file at ANTHROPIC_KEY_FILE; OpenAI:
+OPENAI_API_KEY) and the photos are on disk (AI_TEST_PHOTOS; kept outside the repository since Describe from photos was
+removed, 2026-12-28); otherwise they are skipped. Keys are never in the repository."""
 import base64
 import copy
 import json
@@ -19,7 +20,10 @@ from jsonschema import Draft202012Validator
 from .schema import RULER, build_openai_tool, build_photo_tool, build_schema, release_access, release_doc
 
 RELEASES = settings.BASE_DIR / "data" / "releases"
-PHOTOS = settings.BASE_DIR / "data" / "examples" / "396922066"
+from pathlib import Path
+PHOTOS = Path(os.environ.get("AI_TEST_PHOTOS", str(settings.BASE_DIR / "data" / "examples" / "396922066")))
+ANTHROPIC_KEY_FILE = os.environ.get("ANTHROPIC_KEY_FILE", "/run/secrets/anthropic_key")
+MODEL = "claude-opus-5-5"
 
 
 def _load(version, kind):
@@ -307,12 +311,11 @@ def _live_tool():
 class LiveTests(TestCase):
     """Optional: a real model fills in the tool from the CC0 example photos; the answer must validate."""
 
-    @unittest.skipUnless(os.path.exists(settings.ANTHROPIC_KEY_FILE) and PHOTOS.is_dir(), "no Anthropic key or photos")
+    @unittest.skipUnless(os.path.exists(ANTHROPIC_KEY_FILE) and PHOTOS.is_dir(), "no Anthropic key or photos")
     def test_claude(self):
         import anthropic
-        from .describe import MODEL
         tool = _live_tool()
-        with open(settings.ANTHROPIC_KEY_FILE, encoding="utf-8") as f:
+        with open(ANTHROPIC_KEY_FILE, encoding="utf-8") as f:
             client = anthropic.Anthropic(api_key=f.read().strip())
         content = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": d}}
                    for d in _photo_blocks()] + [{"type": "text", "text": f"Use the {tool['name']} tool to record what "
@@ -451,6 +454,15 @@ class NoNestedReturnAddressTests(TestCase):
             links = " ".join(re.findall(r'href="([^"]*)"', html))
             self.assertNotIn("%3Fnext%3D", links, url)
             self.assertNotIn("next=/accounts/", links, url)
+
+
+    def test_nested_addresses_redirect_to_plain(self):
+        r = self.client.get("/accounts/login/?next=/accounts/login/%3Fnext%3D/names/english/%253Fnext%253D/id/FCC00019")
+        self.assertEqual((r.status_code, r["Location"]), (301, "/accounts/login/?next=/id/FCC00019"))
+        r = self.client.get("/accounts/signup/?next=%2Faccounts%2Flogin%2F%3Fnext%3D%2Fid%2FFCC00019")
+        self.assertEqual(r["Location"], "/accounts/signup/?next=/id/FCC00019")
+        # A plain return address to an account page still works
+        self.assertEqual(self.client.get("/accounts/login/?next=/accounts/email/").status_code, 200)
 
 
 class SearchIndexSpamTests(TestCase):

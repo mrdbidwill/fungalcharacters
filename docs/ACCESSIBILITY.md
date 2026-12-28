@@ -62,6 +62,8 @@ closed with all links when open.
 change, Your account: **0 violations**, light and dark.
 2026-12-02 (grouped Recent changes, phone list, Sources, Sign up): **0 violations**, light and dark; no sideways
 scrolling at 390 px on the list, Recent changes or Sources.
+2026-12-28 (Describe from photos removed: Home, How to help, Privacy, Describe a mushroom, a character page, API,
+Downloads): **0 violations**, light and dark.
 Not audited: Django's own admin pages (used only by the admin).
 
 How to run (Claude runs it): start Chrome headless with `--remote-debugging-port=9333`, then

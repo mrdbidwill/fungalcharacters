@@ -2,7 +2,7 @@ from django.conf import settings
 from .models import Release, SiteNotice, Suggestion
 
 NOTICE_COOKIE = "notice_hidden"
-FORM_PAGES = ("/describe/", "/characters/basic/form/", "/accounts/", "/account/", "/feedback/", "/review/", "/notice/", "/suggestions/", "/admin/")
+FORM_PAGES = ("/characters/basic/form/", "/accounts/", "/account/", "/feedback/", "/review/", "/notice/", "/suggestions/", "/admin/")
 FORM_PARTS = ("/suggest/", "/edit/", "/new/", "/delete/", "/translate/")
 
 
@@ -35,13 +35,23 @@ def came_from(request):
         here = request.GET.get("from") or request.GET.get("next") or ""
     else:
         here = request.get_full_path()
-    for _ in range(3):   # a return address that is itself one of these pages: use the page it points back to
+    here = unwrap(here)
+    return here if here.startswith("/") and not here.startswith("//") and len(here) <= 300 else ""
+
+
+def unwrap(here, nested_only=False):
+    """A return address that is itself one of the aside pages: use the page it points back to. With nested_only,
+    an aside page without a return address of its own (e.g. /accounts/email/) is kept."""
+    from urllib.parse import parse_qs, urlsplit
+    for _ in range(20):
         if not here.startswith(ASIDE_PAGES):
             break
-        from urllib.parse import parse_qs, urlsplit
         query = parse_qs(urlsplit(here).query)
-        here = (query.get("from") or query.get("next") or [""])[0]
-    return here if here.startswith("/") and not here.startswith("//") and len(here) <= 300 else ""
+        inner = (query.get("from") or query.get("next") or [None])[0]
+        if inner is None and nested_only:
+            break
+        here = inner or ""
+    return here
 
 
 def data_release(request):
