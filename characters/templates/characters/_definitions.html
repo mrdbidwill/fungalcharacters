@@ -12,5 +12,5 @@
   </details>
   {% endif %}
 {% endwith %}
-  <p class="version-actions">{% if user.is_authenticated %}<a href="{% url 'characters:definition' code %}">✏️ {% if versions|has_mine %}{% translate "Edit your definition" %}{% else %}{% translate "Write your definition" %}{% endif %}<span class="visually-hidden">: {{ about }}</span></a>{% else %}<a href="{% url 'account_login' %}?next={% url 'characters:definition' code %}" rel="nofollow">✏️ {% translate "Sign in to write a definition" %}<span class="visually-hidden">: {{ about }}</span></a>{% endif %}</p>
+  <p class="version-actions">{% if user.is_authenticated %}<a href="{% url 'characters:definition' code %}">✏️ {% if versions|has_mine %}{% translate "Edit your definition" %}{% else %}{% translate "Write your definition" %}{% endif %}<span class="visually-hidden">: {{ about }}</span></a>{% elif visitor_link %}<a href="{% url 'account_login' %}?next={{ request.path|urlencode }}" rel="nofollow">✏️ {% translate "Sign in to write a definition for this character or its value options" %}</a>{% endif %}</p>
 </div>

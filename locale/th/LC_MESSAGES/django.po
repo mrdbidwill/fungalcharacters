@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fungalcharacters\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 13:26+0000\n"
+"POT-Creation-Date: 2026-12-28 11:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -460,7 +460,7 @@ msgstr ""
 msgid "code"
 msgstr ""
 
-#: characters/models.py:185 characters/models.py:616 characters/views.py:982
+#: characters/models.py:185 characters/models.py:616 characters/views.py:983
 msgid "definition"
 msgstr ""
 
@@ -817,7 +817,7 @@ msgstr ""
 #: characters/templates/characters/_definitions.html:9
 #: characters/templates/characters/_other_versions.html:1
 #: characters/templates/characters/definition_form.html:12
-#: characters/views.py:842
+#: characters/views.py:843
 msgid "the earlier definition"
 msgstr ""
 
@@ -840,7 +840,7 @@ msgid "Write your definition"
 msgstr ""
 
 #: characters/templates/characters/_definitions.html:15
-msgid "Sign in to write a definition"
+msgid "Sign in to write a definition for this character or its value options"
 msgstr ""
 
 #: characters/templates/characters/_describe_intro.html:3
@@ -1560,7 +1560,7 @@ msgstr ""
 
 #: characters/templates/characters/account.html:26
 #: characters/templates/characters/home.html:27
-#: characters/templates/characters/list.html:14 characters/views.py:635
+#: characters/templates/characters/list.html:14 characters/views.py:636
 msgid "Add a character"
 msgstr ""
 
@@ -2488,7 +2488,7 @@ msgstr ""
 msgid "Listed under"
 msgstr ""
 
-#: characters/templates/characters/detail.html:39 characters/views.py:877
+#: characters/templates/characters/detail.html:39 characters/views.py:878
 msgid "Core order"
 msgstr ""
 
@@ -2505,7 +2505,7 @@ msgstr ""
 msgid "Add a value option"
 msgstr ""
 
-#: characters/templates/characters/detail.html:51 characters/views.py:848
+#: characters/templates/characters/detail.html:51 characters/views.py:849
 msgid "hidden"
 msgstr ""
 
@@ -3365,8 +3365,8 @@ msgstr ""
 msgid "not added:"
 msgstr ""
 
-#: characters/templates/characters/inat_post.html:16 characters/views.py:870
-#: characters/views.py:876
+#: characters/templates/characters/inat_post.html:16 characters/views.py:871
+#: characters/views.py:877
 msgid "added"
 msgstr ""
 
@@ -4004,7 +4004,7 @@ msgstr ""
 msgid "Agreed"
 msgstr ""
 
-#: characters/templates/characters/report.html:11 characters/views.py:909
+#: characters/templates/characters/report.html:11 characters/views.py:910
 msgid "Changed"
 msgstr ""
 
@@ -4118,7 +4118,7 @@ msgid ""
 "definitions come from. Anyone signed in can cite them or add to the list."
 msgstr ""
 
-#: characters/templates/characters/source_list.html:7 characters/views.py:747
+#: characters/templates/characters/source_list.html:7 characters/views.py:748
 msgid "Add a source"
 msgstr ""
 
@@ -4382,7 +4382,7 @@ msgid ""
 msgstr ""
 
 #: characters/templates/characters/value_type_list.html:7
-#: characters/views.py:688
+#: characters/views.py:689
 msgid "Add a value type"
 msgstr ""
 
@@ -4587,132 +4587,132 @@ msgid ""
 "below; try again later or email contact@fungalcharacters.org."
 msgstr ""
 
-#: characters/views.py:591
-msgid "A character used to describe fungi."
-msgstr ""
-
 #: characters/views.py:592
-#, python-format
-msgid "Part: %(part)s."
+msgid "A character used to describe fungi."
 msgstr ""
 
 #: characters/views.py:593
 #, python-format
+msgid "Part: %(part)s."
+msgstr ""
+
+#: characters/views.py:594
+#, python-format
 msgid "Value type: %(type)s."
 msgstr ""
 
-#: characters/views.py:662
+#: characters/views.py:663
 #, python-format
 msgid "Add a value option to “%(name)s”"
 msgstr ""
 
-#: characters/views.py:773
+#: characters/views.py:774
 msgid ""
 "Not hidden: this character is from the original XDE / nolo_mode list, and "
 "those stay visible."
 msgstr ""
 
-#: characters/views.py:778
+#: characters/views.py:779
 #, python-format
 msgid "Hidden: %(name)s."
 msgstr ""
 
-#: characters/views.py:778
+#: characters/views.py:779
 #, python-format
 msgid "Shown again: %(name)s."
 msgstr ""
 
-#: characters/views.py:843
+#: characters/views.py:844
 #, python-format
 msgid "Definition by %(who)s"
 msgstr ""
 
-#: characters/views.py:848
+#: characters/views.py:849
 msgid "shown again"
 msgstr ""
 
-#: characters/views.py:870 characters/views.py:876
+#: characters/views.py:871 characters/views.py:877
 msgid "removed"
 msgstr ""
 
-#: characters/views.py:870 characters/views.py:876
+#: characters/views.py:871 characters/views.py:877
 msgid "changed"
 msgstr ""
 
-#: characters/views.py:871
+#: characters/views.py:872
 msgid "Applies to"
 msgstr ""
 
-#: characters/views.py:909
+#: characters/views.py:910
 msgid "Created"
 msgstr ""
 
-#: characters/views.py:909
+#: characters/views.py:910
 msgid "Deleted"
 msgstr ""
 
-#: characters/views.py:1123
+#: characters/views.py:1124
 #, python-format
 msgid "Saved %(n)d translation(s)."
 msgstr ""
 
-#: characters/views.py:1123
+#: characters/views.py:1124
 msgid "Nothing changed."
 msgstr ""
 
-#: characters/views.py:1143
+#: characters/views.py:1144
 msgid "Every character has a name in this language. Thank you!"
 msgstr ""
 
-#: characters/views.py:1194
+#: characters/views.py:1195
 msgid "The admin account cannot be deleted here."
 msgstr ""
 
-#: characters/views.py:1204
+#: characters/views.py:1205
 msgid ""
 "Your account has been deleted. Your contributions stay on the site, credited "
 "to a former contributor."
 msgstr ""
 
-#: characters/views.py:1247
+#: characters/views.py:1248
 msgid "Thank you. Your report has been added to the list for review."
 msgstr ""
 
-#: characters/views.py:1298
+#: characters/views.py:1299
 msgid "Not saying"
 msgstr ""
 
-#: characters/views.py:1299
+#: characters/views.py:1300
 msgid "Screen reader"
 msgstr ""
 
-#: characters/views.py:1300
+#: characters/views.py:1301
 msgid "Zoom or magnifier"
 msgstr ""
 
-#: characters/views.py:1301
+#: characters/views.py:1302
 msgid "Keyboard only"
 msgstr ""
 
-#: characters/views.py:1302
+#: characters/views.py:1303
 msgid "Voice control"
 msgstr ""
 
-#: characters/views.py:1303
+#: characters/views.py:1304
 msgid "High contrast or my own colours"
 msgstr ""
 
-#: characters/views.py:1304
+#: characters/views.py:1305
 msgid "Something else"
 msgstr ""
 
-#: characters/views.py:1327
+#: characters/views.py:1328
 msgid ""
 "Thank you. Your message has been added to the list the site's administrator "
 "works through."
 msgstr ""
 
-#: characters/views.py:1329
+#: characters/views.py:1330
 msgid "Please write a few words about the problem or what you need."
 msgstr ""
 

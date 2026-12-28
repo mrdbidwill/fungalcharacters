@@ -26,7 +26,7 @@
   {% if translated_name %}<dt>{% blocktranslate trimmed with language=current_language_name %}Name in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_name }}</dd>{% endif %}
   <dt>{% translate "Latin name" %}</dt><dd>{% if scientific and scientific == c.name %}{{ scientific }} <span class="muted small">({% translate "the same as the name" %})</span>{% else %}{{ scientific|default:"—" }}{% endif %}</dd>
   <dt>{% translate "Definition" %}</dt><dd><span lang="en">{{ c.description|default:"—" }}</span>{% if def_source %}<br>{% include "characters/_def_source.html" with d=def_source %}{% endif %}
-    {% include "characters/_definitions.html" with versions=versions code=c.code about=c.name %}
+    {% include "characters/_definitions.html" with versions=versions code=c.code about=c.name visitor_link=1 %}
     {% include "characters/_suggest_link.html" with code=c.code block=1 %}</dd>
   {% if translated_definition %}<dt>{% blocktranslate trimmed with language=current_language_name %}Definition in {{ language }}{% endblocktranslate %}</dt><dd>{{ translated_definition }}</dd>{% endif %}
   {% if c.props.unit %}<dt>{% translate "Unit" %}</dt><dd>{{ c.props.unit }}</dd>{% endif %}

@@ -23,14 +23,24 @@ def site_notice(request):
     return notice
 
 
-ASIDE_PAGES = ("/accessibility/", "/feedback/")
+ASIDE_PAGES = ("/accessibility/", "/feedback/", "/accounts/", "/names/")
 
 
 def came_from(request):
-    """The page the Accessibility and Feedback links say a visitor came from. On those two pages it passes on the
-    page they came from, not itself: nesting it made endless, ever longer addresses that a crawler followed
-    (2026-12-06). Only a plain path on this site, at most 300 characters."""
-    here = request.GET.get("from", "") if request.path in ASIDE_PAGES else request.get_full_path()
+    """Where the Accessibility, Feedback, Sign in and names-switch links say to come back to. On those pages (and the
+    other sign-in pages) it passes on the page the visitor came from, not the page itself: nesting it made endless,
+    ever longer addresses that crawlers followed (2026-12-06; extended to Sign in and the names switch 2026-12-28).
+    Only a plain path on this site, at most 300 characters."""
+    if request.path.startswith(ASIDE_PAGES):
+        here = request.GET.get("from") or request.GET.get("next") or ""
+    else:
+        here = request.get_full_path()
+    for _ in range(3):   # a return address that is itself one of these pages: use the page it points back to
+        if not here.startswith(ASIDE_PAGES):
+            break
+        from urllib.parse import parse_qs, urlsplit
+        query = parse_qs(urlsplit(here).query)
+        here = (query.get("from") or query.get("next") or [""])[0]
     return here if here.startswith("/") and not here.startswith("//") and len(here) <= 300 else ""
 
 

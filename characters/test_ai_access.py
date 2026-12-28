@@ -438,3 +438,25 @@ class FeedbackSpamTests(TestCase):
         fast = signing.dumps(int(__import__("time").time()), salt=FEEDBACK_SALT)
         self.client.post("/feedback/", {"note": self.REAL[0], "loaded": fast})
         self.assertEqual(ReviewRequest.objects.count(), 0)
+
+
+class NoNestedReturnAddressTests(TestCase):
+    """Sign in and the names switch do not nest return addresses either (crawler loops, 2026-12-28)."""
+
+    def test_bounded(self):
+        for url in ("/accounts/login/?next=/id/FCC00019", "/names/english/?next=/id/FCC00019",
+                    "/accessibility/?from=/accounts/signup/%3Fnext%3D/id/FCC00019"):
+            import re
+            html = self.client.get(url, follow=True).content.decode()
+            links = " ".join(re.findall(r'href="([^"]*)"', html))
+            self.assertNotIn("%3Fnext%3D", links, url)
+            self.assertNotIn("next=/accounts/", links, url)
+
+
+class SearchIndexSpamTests(TestCase):
+    def test_search_index_offers_filtered(self):
+        from characters.views import SALES
+        for note in ("Register fungalcharacters.org in Google's Search Index so it can appear in online search results",
+                     "Submit fungalcharacters.org in Google's Search Index to be visible in Google search results!"):
+            self.assertTrue(SALES.search(note))
+        self.assertFalse(SALES.search("The search results for gill attachment miss Adnexed."))

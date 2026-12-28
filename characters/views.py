@@ -523,7 +523,8 @@ SALES = re.compile(r"\bSEO\b|google ads|meta ads|social (media )?ads|backlinks?|
                    r"|web ?(site )?(design|development) (services?|company|agency)|ranking on google|rank (higher|on google)"
                    r"|pitch deck|executive summary|business plan|investment (management|proposals?|opportunit)"
                    r"|(seeking|for) funding|financing|free (audit|report|analysis|quote)|multi-page analysis"
-                   r"|contact number|suitable time to talk|good time (for you )?to talk|whatsapp|crypto",
+                   r"|contact number|suitable time to talk|good time (for you )?to talk|whatsapp|crypto"
+                   r"|search index|google.{0,20}index|appear in (online |google )?search results",
                    re.IGNORECASE)
 
 
